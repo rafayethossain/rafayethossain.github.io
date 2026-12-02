@@ -8,11 +8,11 @@ permalink: /aboutme
 .aboutme-modern {
   max-width: 700px;
   margin: 2.5rem auto 2rem auto;
-  background: var(--background-primary);
+  background: var(--color-bg);
   border-radius: 1.2rem;
   box-shadow: 0 4px 32px rgba(0,0,0,0.07);
   padding: 2.5rem 2rem 2rem 2rem;
-  font-family: var(--font-family-primary);
+  font-family: var(--body-font);
 }
 .aboutme-modern .avatar {
   text-align: center;
@@ -28,24 +28,24 @@ permalink: /aboutme
   border: 2px solid #e0e7ef;
 }
 .aboutme-modern h1 {
-  font-family: var(--font-family-primary);
+  font-family: var(--header-font);
   font-size: 2.2rem;
   font-weight: 900;
-  color: var(--text-primary);
+  color: var(--color-text-main);
   text-align: center;
   margin-bottom: 0.3rem;
 }
 .aboutme-modern .subtitle {
   text-align: center;
-  color: var(--primary-100);
+  color: var(--color-accent);
   font-size: 1.15em;
   font-weight: 600;
   margin-bottom: 0.7em;
 }
 .aboutme-modern blockquote {
-  border-left: 4px solid var(--primary-100);
-  background: var(--neutral-200);
-  color: var(--text-primary);
+  border-left: 4px solid var(--color-accent);
+  background: var(--color-surface-alt);
+  color: var(--color-text-main);
   font-size: 1.1rem;
   margin: 1.5rem 0;
   padding: 1rem 1.5rem;
@@ -64,7 +64,7 @@ permalink: /aboutme
   line-height: 1.7;
 }
 .aboutme-modern .highlight {
-  color: var(--link-col, #008AFF);
+  color: var(--color-link);
   font-weight: 600;
 }
 .aboutme-modern .social {
@@ -119,7 +119,7 @@ permalink: /aboutme
 
   <div class="social">
     <a href="https://www.linkedin.com/in/rafayethossain/" target="_blank">
-      <img src="https://img.shields.io/badge/-LinkedIn-008AFF?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn">
+      <img src="https://img.shields.io/badge/-LinkedIn-574A93?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn">
     </a>
     <a href="https://github.com/rafayethossain" target="_blank">
       <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">

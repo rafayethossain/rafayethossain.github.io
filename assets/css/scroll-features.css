@@ -5,13 +5,13 @@
     left: 0;
     width: 0;
     height: 4px;
-    background: var(--link-color, #0085A1);
+    background: var(--color-accent);
     z-index: 9999;
     transition: width 0.2s ease-out;
 }
 
 [data-theme="dark"] #reading-progress-bar {
-    background: var(--link-color-dark, #3FB0AC);
+    background: var(--color-accent);
 }
 
 /* Back to Top Button */
@@ -22,9 +22,9 @@
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background: var(--background-color, #FFF);
-    color: var(--text-color, #404040);
-    border: 2px solid var(--text-color, #404040);
+    background: var(--color-surface);
+    color: var(--color-text-main);
+    border: 2px solid var(--color-text-main);
     cursor: pointer;
     display: none;
     font-size: 20px;
@@ -35,19 +35,19 @@
 }
 
 #back-to-top-btn:hover {
-    background: var(--link-color, #0085A1);
-    color: var(--background-color, #FFF);
-    border-color: var(--link-color, #0085A1);
+    background: var(--color-accent);
+    color: var(--color-bg);
+    border-color: var(--color-accent);
 }
 
 [data-theme="dark"] #back-to-top-btn {
-    background: var(--background-color-dark, #2C3E50);
-    color: var(--text-color-dark, #E6E6E6);
-    border-color: var(--text-color-dark, #E6E6E6);
+    background: var(--color-surface);
+    color: var(--color-text-main);
+    border: 2px solid var(--color-text-main);
 }
 
 [data-theme="dark"] #back-to-top-btn:hover {
-    background: var(--link-color-dark, #3FB0AC);
-    color: var(--background-color-dark, #2C3E50);
-    border-color: var(--link-color-dark, #3FB0AC);
+    background: var(--color-accent);
+    color: var(--color-surface);
+    border-color: var(--color-accent);
 }

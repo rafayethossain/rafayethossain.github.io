@@ -8,16 +8,16 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
 .books-modern {
   max-width: 900px;
   margin: 2.5rem auto 2rem auto;
-  background: var(--background-primary);
+  background: var(--color-bg);
   border-radius: 1.2rem;
   box-shadow: 0 4px 32px rgba(0,0,0,0.07);
   padding: 2.5rem 2rem 2rem 2rem;
-  font-family: var(--font-family-primary);
+  font-family: var(--body-font);
 }
 .books-modern h1, .books-modern h2, .books-modern h3 {
-  font-family: var(--font-family-primary);
+  font-family: var(--header-font);
   font-weight: 800;
-  color: var(--text-primary);
+  color: var(--color-text-main);
   margin-top: 2.2rem;
 }
 .books-modern h1 {
@@ -44,14 +44,14 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
   margin-bottom: 0.7rem;
 }
 .books-modern .section-desc {
-  color: var(--text-secondary);
+  color: var(--color-text-muted);
   text-align: center;
   margin-bottom: 2rem;
   font-size: 1.1rem;
 }
 .books-modern .disclaimer {
-  background: #f8f8f8;
-  border-left: 4px solid var(--hover-col, #003366);
+  background: var(--color-surface-alt);
+  border-left: 4px solid var(--color-accent);
   padding: 1rem 1.5rem;
   margin: 2rem 0 2.5rem 0;
   color: #888;
@@ -65,8 +65,8 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
   display: inline-block;
   margin: 0 0.7rem 0.7rem 0;
   padding: 0.4rem 1.2rem;
-  background: var(--navbar-col, #F8F9FA);
-  color: var(--link-col, #0056B3);
+  background: var(--color-surface);
+  color: var(--color-link);
   border-radius: 1.2rem;
   text-decoration: none;
   font-weight: 600;
@@ -74,7 +74,7 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
   transition: background 0.2s, color 0.2s;
 }
 .books-modern nav a:hover {
-  background: var(--hover-col, #003366);
+  background: var(--color-link-hover);
   color: #fff;
 }
 .books-modern ul {
@@ -88,7 +88,7 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
 .books-modern .backtotop {
   display: inline-block;
   margin: 1.5rem 0 2.5rem 0;
-  color: var(--hover-col, #003366);
+  color: var(--color-link);
   font-weight: 700;
   text-decoration: none;
   font-size: 1.05rem;
@@ -101,7 +101,7 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
   text-align: center;
 }
 .books-modern .about-creator h2 {
-  color: var(--link-col, #0056B3);
+  color: var(--color-link);
   margin-bottom: 0.7rem;
 }
 .books-modern .about-creator a {
