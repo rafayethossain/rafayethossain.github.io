@@ -15,7 +15,8 @@ seo_title: "Wireframing for UI Design: Step-by-Step Guide to Create Better UX"
 seo_description: "Master wireframing for intuitive UI design. Learn practical steps, tools like Figma & Balsamiq, and boost UX & engagement."
 categories: [UI Design, UX, Wireframing, Product Design]
 author: Rafayet Hossain
-canonical_url: https://yourblog.com/master-wireframing-ui-design
+canonical_url: https://rafayethossain.github.io/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/
+last-updated: 2026-12-07
 ---
 
 Imagine this: you’ve built an amazing SaaS product. It’s launch day — but users can’t find the *checkout* button. Conversions tank. The post-mortem? **No wireframes.** Critical UX details got lost in the chaos.
