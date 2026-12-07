@@ -18,6 +18,11 @@
 
 <header class="header-section {% if page.cover-img %}has-img{% endif %}">
 <div class="intro-header {% if page.cover-img %} big-img {% endif %}">
+  {% if page.layout == "home" and page.cover-img %}
+  <div class="hero-ambient" aria-hidden="true">
+    <canvas id="hero-canvas" class="hero-canvas"></canvas>
+  </div>
+  {% endif %}
   {% if page.cover-img or page.title %}
   <div class="container-md">
     <div class="row">

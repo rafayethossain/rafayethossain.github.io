@@ -803,6 +803,31 @@ footer .footer-custom-content {
   -o-background-size: cover;
   margin-top: 3.1875rem; /* The small navbar is 50px tall + 1px border */
   margin-bottom: 2.1875rem;
+  overflow: hidden;
+}
+
+.hero-ambient {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.hero-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0.38;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-ambient { display: none; }
+}
+.intro-header.big-img .container-md,
+.intro-header.big-img .img-desc {
+  position: relative;
+  z-index: 2;
+}
+.intro-header.big-img .big-img-transition {
+  z-index: 0;
 }
 
 .intro-header.big-img h1,
