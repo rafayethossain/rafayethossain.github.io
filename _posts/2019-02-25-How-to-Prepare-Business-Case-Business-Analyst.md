@@ -1,7 +1,8 @@
 ---
 layout: post
-title: How to Prepare a Business Case for Project
-subtitle: How to Write a Business Case  
+title: "How to Prepare a Business Case for a Project"
+subtitle: "A practical guide to building a clear, convincing business case."
+last-updated: 2026-12-07
 tags: [business system analysis, system analysis, business analysis]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -14,11 +15,8 @@ You have a brilliant idea. You want to assemble an expert team and demonstrate t
 
 **But how do you make that work?**
 
-Before your plan may be approved, you must explain how you intend to fund and continue your initiative. A business case can help with this. ([Project Initiation Activities of a Business Analyst](/project-initiation-business-analysis-activities/))
+Before your idea gets approved, you need to show why it's worth doing, what it will cost, and what happens if you do nothing. That's what a business case is for. (Related: [Project Initiation Activities of a Business Analyst](/2019-02-07-Project-Initiation-Business-Analysis-Activities/))
 
-## Quick Links to Specific Topics:
-
-- [Quick Links to Specific Topics:](#quick-links-to-specific-topics)
 - [Understanding Business Objective](#understanding-business-objective)
 - [03 Questions to Ask Yourself](#03-questions-to-ask-yourself)
 - [What is a Business Case?](#what-is-a-business-case)
@@ -194,16 +192,13 @@ The next thing is you want to touch on each risk. You don't want a deep dive and
 
 You want to make sure that you're ending with those benefits and that return on investment. So you want to end with saying, you know, this is going to help solve that problem. And here are the benefits, here's when we get our return, and then everything after that is profit.
 
-So those are the five phases that a business analyst shall utilize in creating an effective business case.
+So those are the five phases that a business analyst can use to build a clear business case.
 
+## Related reads
 
-
-
+- [Project Initiation Activities of a Business Analyst](/2019-02-07-Project-Initiation-Business-Analysis-Activities/) — where the business case fits in early project work.
+- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — get the right people behind the case.
+- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — what comes after approval.
+- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Technique/) — gather the facts you need for a solid case.
 
 {% include blog-footer.html %}
-
-{: .box-success}
-Enjoy !!!
-**See Yaaa, Next.**
-
-![Diary](/assets/img/diary.png "Diary")

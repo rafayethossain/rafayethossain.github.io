@@ -1,7 +1,8 @@
 ---
 layout: post
-title: Project Initiation Activities of a Business Analyst
-subtitle: Pre-Project Activities of a Business Analyst
+title: "Project Initiation Activities for a Business Analyst"
+subtitle: "What a BA should clarify before a project gathers speed."
+last-updated: 2026-12-07
 tags: [system analysis, business analysis, business analyst, project management, project initiation, business case, feasibility study, project charter, stakeholder management]
 image: /assets/img/diary.png
 bigimg: /assets/img/cover.jpg
@@ -174,5 +175,12 @@ This exercise will help you apply the concepts of project initiation in a practi
 Project initiation is the bedrock of successful project delivery, and the Business Analyst plays an indispensable role in this foundational phase. By meticulously defining the problem, assessing feasibility, securing authorization, and aligning stakeholders, BAs set projects on a clear path towards achieving their objectives. Embracing these initiation activities proactively not only mitigates risks but also ensures that the solutions developed truly deliver value to the organization. Your expertise in this phase is a testament to your strategic importance in the world of project management.
 
 **What's the most challenging part of project initiation for you? Share your thoughts in the comments below!**
+
+## Related reads
+
+- [How to Prepare a Business Case](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/) — justify the project before it starts.
+- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — identify and align the right people early.
+- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Technique/) — gather early requirements and context.
+- [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — keep scope clear from the start.
 
 {% include blog-footer.html %}
