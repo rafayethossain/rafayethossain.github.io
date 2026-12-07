@@ -1,10 +1,11 @@
 ---
 layout: post
-title: "Python Fundamentals: A Beginner's Guide to Basic Python Coding"
-subtitle: "Learn the Core Concepts of Python Programming, Including Variables, Data Types, Operators, and More, to Kickstart Your Coding Journey."
+title: "Basic Python Coding for Beginners"
+subtitle: "A small starter page for variables, numbers, booleans, and strings in Python."
 date: 2019-01-05
+last-updated: 2026-12-07
 author: "Rafayet Hossain"
-description: "A beginner's guide to basic Python coding. Learn the fundamentals of Python programming, including variables, data types, operators, comments, and input/output."
+description: "A beginner-friendly starter for basic Python coding: variables, numbers, booleans, strings, and a few simple examples."
 tags: [Python, Python for Beginners, Basic Python, Python Programming, Python Tutorial, Coding for Beginners, Variables, Data Types, Operators, Comments, Input, Output]
 categories: [Python, Development]
 cover-img: /assets/img/selenium-with-python.png
@@ -19,25 +20,9 @@ toc: true
 toc_float: true
 ---
 
-Welcome back! I'm going to share with you some really basic Python code for beginners.
+If you're just starting with Python, these small examples are a good place to begin.
 
-
-
-{: .box-warning}
-**Disclaimer**: The contributor(s) cannot be held responsible for any misuse of the data.
-_Quick Link to Specific Topic:_
-
-- [Part 1- Variable declaration in Python.](#part-1--variable-declaration-in-python)
-  - [Some Variable Declaration Rules:](#some-variable-declaration-rules)
-- [Part 2- Playing with Numbers.](#part-2--playing-with-numbers)
-- [Part 3- Get to know python Boolean .](#part-3--get-to-know-python-boolean-)
-- [Part 4- String in Python .](#part-4--string-in-python-)
-- [Part 5- Source Code from Books:](#part-5--source-code-from-books)
-  - [Python The Hard Way](#python-the-hard-way)
-  - [Automate The Boring Staff with Python](#automate-the-boring-staff-with-python)
-- [Extras:](#extras)
-  - [Selenium Python](#selenium-python)
-  - [Selenium Python Crash Course](#selenium-python-crash-course)
+This page covers the basics: variables, numbers, booleans, and strings. If you haven't installed Python yet, start with [How to Install Python on Windows](/how-to-install-python-on-windows/).
 
 # Part 1- Variable declaration in Python.
 
@@ -138,33 +123,21 @@ a = "This is a single\
 print(a)
 ```
 
-**As this is a introductory series we will not discuss everything about python.**
-_But here sharing some source code for better practices_
+## A practical next step
 
-# Part 5- Source Code from Books:
+Type these examples yourself (don't just copy-paste), then change one value at a time and see what happens. That small habit builds confidence fast.
 
-## Python The Hard Way
+## Practice resources
 
-[**Python The Hard Way**](https://github.com/rafayethossain/Basic-Python-Script/tree/master/01.%20Python-The-Hard-Way)
+- [Python The Hard Way (source code)](https://github.com/rafayethossain/Basic-Python-Script/tree/master/01.%20Python-The-Hard-Way)
+- [Automate The Boring Stuff with Python (source code)](https://github.com/rafayethossain/Basic-Python-Script/tree/master/02.%20Automate-The-Boring-Stuff-With-Python)
+- [Selenium Python examples](https://github.com/rafayethossain/Basic-Python-Script/tree/master/03.%20Selenium-Python)
+- [Selenium Python Crash Course](https://github.com/rafayethossain/Basic-Python-Script/tree/master/04.%20Selenium%20Crash%20Course)
 
-## Automate The Boring Staff with Python
+## Related reads
 
-[**Automate The Boring Staff with Python**](https://github.com/rafayethossain/Basic-Python-Script/tree/master/02.%20Automate-The-Boring-Stuff-With-Python)
-
-# Extras:
-
-## Selenium Python
-
-[**Selenium Python**](https://github.com/rafayethossain/Basic-Python-Script/tree/master/03.%20Selenium-Python)
-
-## Selenium Python Crash Course
-
-[**Selenium Python Crash Course**](https://github.com/rafayethossain/Basic-Python-Script/tree/master/04.%20Selenium%20Crash%20Course)
-
-
-
+- [How to Install Python on Windows](/how-to-install-python-on-windows/)
+- [10 Practical Tips for Learning Python](/beginner-tips-for-learning-python/)
+- [Free Python Books](/free-python-books/)
 
 {% include blog-footer.html %}
-
-
-![Selenium with Python](/assets/img/selenium-with-python.png "Selenium with Python")
