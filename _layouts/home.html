@@ -109,16 +109,60 @@ layout: page
 </ul>
 
 {% if paginator.total_pages > 1 %}
-<ul class="pagination">
-  {% if paginator.previous_page %}
-  <li class="page-item previous">
-    <a class="page-link" href="{{ paginator.previous_page_path | absolute_url }}">&larr; Newer Posts</a>
-  </li>
-  {% endif %}
-  {% if paginator.next_page %}
-  <li class="page-item next">
-    <a class="page-link" href="{{ paginator.next_page_path | absolute_url }}">Older Posts &rarr;</a>
-  </li>
-  {% endif %}
-</ul>
+<nav aria-label="Blog pagination">
+  <ul class="pagination">
+    <li class="page-item previous{% unless paginator.previous_page %} disabled{% endunless %}">
+      {% if paginator.previous_page %}
+      <a class="page-link" href="{{ paginator.previous_page_path | absolute_url }}" aria-label="Newer posts">&laquo; Newer</a>
+      {% else %}
+      <span class="page-link" aria-disabled="true">&laquo; Newer</span>
+      {% endif %}
+    </li>
+
+    {% assign window = 2 %}
+    {% assign start = paginator.page | minus: window %}
+    {% assign end = paginator.page | plus: window %}
+    {% if start < 1 %}{% assign start = 1 %}{% endif %}
+    {% if end > paginator.total_pages %}{% assign end = paginator.total_pages %}{% endif %}
+
+    {% if start > 1 %}
+    <li class="page-item{% if paginator.page == 1 %} active{% endif %}">
+      <a class="page-link" href="{{ '/' | absolute_url }}">1</a>
+    </li>
+    {% if start > 2 %}
+    <li class="page-item disabled" aria-hidden="true"><span class="page-link">&hellip;</span></li>
+    {% endif %}
+    {% endif %}
+
+    {% for i in (start..end) %}
+    <li class="page-item{% if i == paginator.page %} active{% endif %}">
+      {% if i == paginator.page %}
+      <span class="page-link" aria-current="page">{{ i }}</span>
+      {% elsif i == 1 %}
+      <a class="page-link" href="{{ '/' | absolute_url }}">{{ i }}</a>
+      {% else %}
+      <a class="page-link" href="{{ site.paginate_path | default: '/page:num/' | relative_url | replace: ':num', i | absolute_url }}">{{ i }}</a>
+      {% endif %}
+    </li>
+    {% endfor %}
+
+    {% if end < paginator.total_pages %}
+    {% assign before_last = paginator.total_pages | minus: 1 %}
+    {% if end < before_last %}
+    <li class="page-item disabled" aria-hidden="true"><span class="page-link">&hellip;</span></li>
+    {% endif %}
+    <li class="page-item{% if paginator.page == paginator.total_pages %} active{% endif %}">
+      <a class="page-link" href="{{ site.paginate_path | default: '/page:num/' | relative_url | replace: ':num', paginator.total_pages | absolute_url }}">{{ paginator.total_pages }}</a>
+    </li>
+    {% endif %}
+
+    <li class="page-item next{% unless paginator.next_page %} disabled{% endunless %}">
+      {% if paginator.next_page %}
+      <a class="page-link" href="{{ paginator.next_page_path | absolute_url }}" aria-label="Older posts">Older &raquo;</a>
+      {% else %}
+      <span class="page-link" aria-disabled="true">Older &raquo;</span>
+      {% endif %}
+    </li>
+  </ul>
+</nav>
 {% endif %}

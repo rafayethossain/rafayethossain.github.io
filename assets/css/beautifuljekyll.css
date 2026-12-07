@@ -924,50 +924,7 @@ nav.top-nav-short-permanent ~ header > .intro-header.big-img {
   }
 }
 
-/* --- Pagination --- */
 
-.pagination {
-  margin: 0.625rem 0 0;
-  justify-content: space-between;
-}
-
-.pagination.blog-pager {
-  margin-top: 0;
-}
-
-.pagination .page-item.next {
-  margin-left: auto;
-}
-
-@media (min-width: 768px) {
-  .pagination.blog-pager {
-    margin-top: 0.625rem;
-  }
-}
-
-.pagination .page-item .page-link {
-  font-family: var(--header-font);
-  text-transform: uppercase;
-  font-size: 0.875rem;
-  font-weight: 800;
-  letter-spacing: 1px;
-  padding: 0.625rem 0.3125rem;
-  background-color: var(--color-bg);
-  border-radius: 0;
-  color: var(--color-text-main);
-  padding: 0.75rem 1rem;
-}
-@media (min-width: 768px) {
-  .pagination .page-item .page-link {
-    padding: 0.9375rem 1.5625rem;
-  }
-}
-.pagination .page-item .page-link:hover,
-.pagination .page-item .page-link:focus {
-  color: var(--color-bg);
-  border: 1px solid var(--color-link-hover);
-  background-color: var(--color-link-hover);
-}
 
 /* --- Tables --- */
 
@@ -1541,16 +1498,20 @@ textarea:focus {
 .pagination {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
   margin: var(--space-6) 0 0;
 }
 
 .pagination .page-item .page-link {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.45em;
-  padding: 0.6rem 1.15rem;
+  min-width: 2.6rem;
+  min-height: 2.6rem;
+  padding: 0.55rem 0.95rem;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-pill);
   background: var(--color-surface);
@@ -1565,16 +1526,42 @@ textarea:focus {
     border-color 0.18s ease, transform 0.18s ease;
 }
 
-.pagination .page-item .page-link:hover,
-.pagination .page-item .page-link:focus {
+.pagination .page-item:not(.active):not(.disabled) .page-link:hover,
+.pagination .page-item:not(.active):not(.disabled) .page-link:focus {
   background: var(--color-button-bg);
   border-color: var(--color-button-bg);
   color: var(--color-button-text);
   transform: translateY(-1px);
 }
 
-.pagination .page-item.previous {
-  margin-right: auto;
+.pagination .page-item.active .page-link,
+.pagination .page-item.active .page-link:hover,
+.pagination .page-item.active .page-link:focus {
+  background: var(--color-button-bg);
+  border-color: var(--color-button-bg);
+  color: var(--color-button-text);
+  transform: none;
+  cursor: default;
+}
+
+.pagination .page-item.disabled .page-link {
+  color: var(--color-text-muted);
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  transform: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+@media (min-width: 768px) {
+  .pagination .page-item.previous {
+    margin-right: auto;
+  }
+
+  .pagination .page-item.next {
+    margin-left: auto;
+  }
 }
 
 /* --- Post hero and reading measure ------------------------------------- */
