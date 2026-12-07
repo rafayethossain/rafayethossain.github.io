@@ -17,8 +17,6 @@ If you're new to Python, start with [How to Install Python on Windows](/how-to-i
 
 **Note:** The original source for many of these snippets is [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code/).
 
-### Table of contents
-
 ### :books: List
 
 <details><summary>View contents</summary> <ul><li><a href = "#bubble_sort"><code>bubble_sort</code></a></li>

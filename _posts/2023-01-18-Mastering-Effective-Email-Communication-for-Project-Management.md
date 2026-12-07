@@ -26,34 +26,6 @@ Sound familiar? You're not alone.
 **Here's the uncomfortable truth:** Most business analysts are accidentally sabotaging their own projects through poor email communication. But here's the good news—it's completely fixable.
 
 
-_Quick Link to Specific Topic:_
-
-- [Why Your Emails Aren't Working (The Hidden Culprits)](#why-your-emails-arent-working-the-hidden-culprits)
-  - [The Tone Trap](#the-tone-trap)
-  - [The Information Avalanche](#the-information-avalanche)
-  - [The Context Gap](#the-context-gap)
-  - [The Subject Line Sabotage](#the-subject-line-sabotage)
-- [The 6-Part Email Framework That Actually Works](#the-6-part-email-framework-that-actually-works)
-  - [1. Start With Connection, Not Information](#1-start-with-connection-not-information)
-  - [2. Lead With Your Why (In 15 Words or Less)](#2-lead-with-your-why-in-15-words-or-less)
-  - [3. Give Context That Matters](#3-give-context-that-matters)
-  - [4. Structure for Scanners (Because Everyone Scans)](#4-structure-for-scanners-because-everyone-scans)
-  - [5. Make Action Crystal Clear](#5-make-action-crystal-clear)
-  - [6. Close With Confidence, Not Apology](#6-close-with-confidence-not-apology)
-- [The Power Templates That Save Time and Confusion](#the-power-templates-that-save-time-and-confusion)
-  - [Project Status Update That People Actually Read](#project-status-update-that-people-actually-read)
-  - [Requirements Clarification That Gets Results](#requirements-clarification-that-gets-results)
-  - [Meeting Request That Actually Gets Scheduled](#meeting-request-that-actually-gets-scheduled)
-- [Beyond the Basics: Advanced Email Strategies](#beyond-the-basics-advanced-email-strategies)
-  - [The Stakeholder-Specific Approach](#the-stakeholder-specific-approach)
-  - [The Conflict Resolution Email](#the-conflict-resolution-email)
-  - [The Follow-Up That Doesn't Annoy](#the-follow-up-that-doesnt-annoy)
-- [Measuring Your Email Effectiveness](#measuring-your-email-effectiveness)
-- [The 30-Second Email Audit Checklist](#the-30-second-email-audit-checklist)
-- [Your Next Steps](#your-next-steps)
-
-
-
 ## Why Your Emails Aren't Working (The Hidden Culprits)
 
 ### The Tone Trap

@@ -31,19 +31,6 @@ Real project success runs much deeper. After managing dozens of projects and see
 Let's dive into what actually matters.
 
 
-_Quick Link to Specific Topic:_
-
-- [Why Most Project Managers Measure Success Wrong](#why-most-project-managers-measure-success-wrong)
-- [1. Project Completion: The Foundation (But Not the Whole House)](#1-project-completion-the-foundation-but-not-the-whole-house)
-- [2. Quality of Deliverables: What Actually Gets Used](#2-quality-of-deliverables-what-actually-gets-used)
-- [3. Stakeholder Satisfaction: The Ultimate Reality Check](#3-stakeholder-satisfaction-the-ultimate-reality-check)
-- [4. Resource Utilization: The Efficiency Multiplier](#4-resource-utilization-the-efficiency-multiplier)
-- [5. Return on Investment (ROI): The Business Impact Truth](#5-return-on-investment-roi-the-business-impact-truth)
-- [Your Project Success Scorecard](#your-project-success-scorecard)
-- [The Success Mindset Shift That Changes Everything](#the-success-mindset-shift-that-changes-everything)
-- [Ready to Level Up Your PM Game?](#ready-to-level-up-your-pm-game)
-
-
 ---
 
 

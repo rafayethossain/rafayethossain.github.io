@@ -19,38 +19,6 @@ As a project manager, your success depends on your ability to plan, execute and 
 
 
 
-_Quick Link to Specific Topic:_
-- [What is a Project Charter?](#what-is-a-project-charter)
-- [Importance of Project Charter](#importance-of-project-charter)
-- [Key Elements of a Project Charter](#key-elements-of-a-project-charter)
-  - [Executive Summary:](#executive-summary)
-  - [Project Objective:](#project-objective)
-  - [Project Scope and Exclusion:](#project-scope-and-exclusion)
-  - [Benefits \& Costs:](#benefits--costs)
-  - [Risks \& Assumptions:](#risks--assumptions)
-  - [Measuring Success:](#measuring-success)
-  - [Project Timelines/ Milestones:](#project-timelines-milestones)
-  - [Key stakeholders:](#key-stakeholders)
-- [How to Prepare a Project Charter](#how-to-prepare-a-project-charter)
-  - [Define the executive summary](#define-the-executive-summary)
-  - [Identify project objectives](#identify-project-objectives)
-  - [Define Project Scope and Exclusion](#define-project-scope-and-exclusion)
-  - [Define Benefits and Costs](#define-benefits-and-costs)
-  - [Define Project Risk and Assumptions](#define-project-risk-and-assumptions)
-  - [Measuring Success of the Project](#measuring-success-of-the-project)
-  - [Project Timelines and Milestones](#project-timelines-and-milestones)
-  - [Key Stakeholders](#key-stakeholders-1)
-- [Best Practices for Preparing a Project Charter](#best-practices-for-preparing-a-project-charter)
-  - [Involve key stakeholders:](#involve-key-stakeholders)
-  - [Be clear and concise:](#be-clear-and-concise)
-  - [Be SMART:](#be-smart)
-  - [Define roles and responsibilities:](#define-roles-and-responsibilities)
-  - [Keep it flexible:](#keep-it-flexible)
-  - [Use it as a reference:](#use-it-as-a-reference)
-  - [Keep it updated:](#keep-it-updated)
-  - [Review and approve:](#review-and-approve)
-
-
 # What is a Project Charter?
 
 A project charter is a formal document that authorizes the start of a project and provides a high-level overview of the project's goals, objectives and parameters. It outlines the project scope, objectives, assumptions, risks, timelines, budget, and more. 

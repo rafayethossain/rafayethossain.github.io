@@ -36,26 +36,6 @@ If you're new to the world of project management, you've probably heard the term
 
 ---
 
-_Quick Link to Specific Topic:_
-
-- [What is Agile?](#what-is-agile)
-- [What is Scrum?](#what-is-scrum)
-- [Main components of Scrum Framework](#main-components-of-scrum-framework)
-  - [03 Scrum Roles and their responsibilites](#03-scrum-roles-and-their-responsibilites)
-- [Responsibility of Each Individuals in Scrum](#responsibility-of-each-individuals-in-scrum)
-  - [Responsibilities of the Scrum Product Owner](#responsibilities-of-the-scrum-product-owner)
-  - [Responsibilities of the Scrum Master](#responsibilities-of-the-scrum-master)
-  - [Responsibilities of the Development team/ Scrum Team](#responsibilities-of-the-development-team-scrum-team)
-- [05 Scrum Events](#05-scrum-events)
-    - [WHAT-Meeting](#what-meeting)
-    - [HOW-Meeting](#how-meeting)
-    - [Rules \& Norms:](#rules--norms)
-- [03 Artifacts of Scrum](#03-artifacts-of-scrum)
-- [How to Implement Scrum](#how-to-implement-scrum)
-- [Examples of Scrum in Software Projects](#examples-of-scrum-in-software-projects)
-  - [Scrum User Stories](#scrum-user-stories)
-  - [Distributed Scrum Teams](#distributed-scrum-teams)
-
 # What is Agile?
 
 **Agile** is a mindset and a set of principles for software development that values:

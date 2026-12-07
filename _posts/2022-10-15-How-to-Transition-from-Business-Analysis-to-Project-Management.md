@@ -25,23 +25,6 @@ meta_keywords: "business analyst to project manager, ba to pm transition, projec
 
 Are you a Business Analyst who's ready to take on a new challenge? Do you want to have a greater impact on project success? If so, a career as a Project Manager might be the perfect next step for you. This guide will show you how to leverage your BA skills to make a successful transition to a PM role.
 
-_Quick Link to Specific Topic:_
-
-- [Transition to Project Management Career](#transition-to-project-management-career)
-  - [Understand the Role of a Project Manager](#understand-the-role-of-a-project-manager)
-  - [Identify Your Transferable Skills](#identify-your-transferable-skills)
-  - [Communication skill:](#communication-skill)
-  - [Leadership skill:](#leadership-skill)
-  - [Analytical Thinking skill:](#analytical-thinking-skill)
-  - [Time Management skill:](#time-management-skill)
-  - [Problem Solving skill:](#problem-solving-skill)
-  - [Stakeholder Management skill:](#stakeholder-management-skill)
-  - [Flexibility:](#flexibility)
-- [Gain Experience in Project Management](#gain-experience-in-project-management)
-- [Get Certified](#get-certified)
-- [Network with Project Managers](#network-with-project-managers)
-- [Be Open to Learning](#be-open-to-learning)
-
 # The Key Differences Between a BA and a PM
 
 While the roles of a Business Analyst and a Project Manager are closely related, they are not the same. Here are the key differences:

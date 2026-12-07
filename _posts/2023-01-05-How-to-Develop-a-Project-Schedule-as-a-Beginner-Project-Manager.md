@@ -20,17 +20,6 @@ As a beginner project manager, developing a project schedule can be a daunting t
 
 
 
-_Quick Link to Specific Topic:_
-- [Scenario:](#scenario)
-  - [Step 1: Define the project scope and deliverables](#step-1-define-the-project-scope-and-deliverables)
-  - [Step 2: Identify the project tasks](#step-2-identify-the-project-tasks)
-  - [Step 3: Determine task dependencies](#step-3-determine-task-dependencies)
-  - [Step 4: Estimate task duration](#step-4-estimate-task-duration)
-  - [Step 5: Create the project schedule](#step-5-create-the-project-schedule)
-- [Best practices for developing a project schedule:](#best-practices-for-developing-a-project-schedule)
-- [Benefits of developing a project schedule:](#benefits-of-developing-a-project-schedule)
-
-
 # Scenario: 
 You have been assigned as the project manager for a new software development project. The project involves developing a new web application that will allow users to create and share digital art. The project has a duration of six months, and you have a team of four developers working on the project. Your project sponsor has asked you to develop a project schedule that outlines the major milestones of the project and the timeline for each milestone.
 

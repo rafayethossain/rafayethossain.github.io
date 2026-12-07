@@ -22,14 +22,6 @@ The best plans are clear about scope, owners, risks, and how changes will be han
 
 
 
-_Quick Link to Specific Topic:_
-- [Define the Scope of the Project](#define-the-scope-of-the-project)
-- [Identify the Stakeholders](#identify-the-stakeholders)
-- [Develop a Communication Plan](#develop-a-communication-plan)
-- [Establish a Project Timeline](#establish-a-project-timeline)
-- [Monitor and Control the Project](#monitor-and-control-the-project)
-
-
 ## Why Most Project Plans Fail (And Yours Won't)
 
 **Let's start with brutal honesty:** Most project management plans are beautiful documents that nobody follows.

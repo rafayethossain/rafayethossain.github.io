@@ -37,20 +37,6 @@ For a foundational understanding of the Business Analysis domain, you can [learn
 ---
 
 
-_Quick Link to Specific Topic:_
-
-- [Key Takeaways](#key-takeaways)
-- [The Core Activities of Requirement Specification](#the-core-activities-of-requirement-specification)
-  - [1. Categorizing Requirements: Building a Solid Foundation](#1-categorizing-requirements-building-a-solid-foundation)
-  - [2. Deriving Requirements: From Broad to Specific](#2-deriving-requirements-from-broad-to-specific)
-  - [3. Assigning Requirement Attributes: Adding Context and Clarity](#3-assigning-requirement-attributes-adding-context-and-clarity)
-  - [4. Prioritizing Requirements: Focusing on What Matters Most](#4-prioritizing-requirements-focusing-on-what-matters-most)
-  - [5. Validating Requirements with the SMART Criteria](#5-validating-requirements-with-the-smart-criteria)
-- [Types of Requirements Documentation](#types-of-requirements-documentation)
-- [Tools for Requirement Specification](#tools-for-requirement-specification)
-- [Practical Exercise: Specify a Feature](#practical-exercise-specify-a-feature)
-- [Conclusion](#conclusion)
-
 ## The Core Activities of Requirement Specification
 
 Requirement specification is more than just writing things down. It involves a series of activities to ensure the final document is complete and accurate:

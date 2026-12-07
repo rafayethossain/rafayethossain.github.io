@@ -30,27 +30,6 @@ If you've ever wondered which type of test to run and when, this guide gives you
 
 ---
 
-## Table of Contents
-
-- [Key Takeaways](#key-takeaways)
-- [Table of Contents](#table-of-contents)
-- [Functional vs. Non-Functional Testing](#functional-vs-non-functional-testing)
-  - [Functional Testing](#functional-testing)
-  - [Non-Functional Testing](#non-functional-testing)
-  - [Key Differences: Functional vs. Non-Functional Testing](#key-differences-functional-vs-non-functional-testing)
-- [Levels of Testing](#levels-of-testing)
-  - [Unit Testing](#unit-testing)
-  - [Integration Testing](#integration-testing)
-  - [System Testing](#system-testing)
-  - [Acceptance Testing](#acceptance-testing)
-- [Testing Methodologies](#testing-methodologies)
-  - [Agile Testing](#agile-testing)
-  - [Waterfall Testing](#waterfall-testing)
-- [Other Important Testing Types](#other-important-testing-types)
-- [The Testing Pyramid](#the-testing-pyramid)
-- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
-- [Conclusion](#conclusion)
-
 ---
 
 ## Functional vs. Non-Functional Testing

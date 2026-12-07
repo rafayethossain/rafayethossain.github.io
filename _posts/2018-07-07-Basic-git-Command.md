@@ -30,19 +30,6 @@ Git is the cornerstone of modern software development, an indispensable version 
 
 ---
 
-## Table of Contents
-
-- [Key Takeaways](#key-takeaways)
-- [Why Git is Essential for Developers](#why-git-is-essential-for-developers)
-- [Getting Started with Git](#getting-started-with-git)
-- [Core Git Concepts](#core-git-concepts)
-- [Essential Git Commands (with Examples)](#essential-git-commands-with-examples)
-- [A Simple Git Workflow Example](#a-simple-git-workflow-example)
-- [Resolving Merge Conflicts](#resolving-merge-conflicts)
-- [Pro Tips for Mastering Git](#pro-tips-for-mastering-git)
-- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
-- [Conclusion](#conclusion)
-
 ---
 
 

@@ -28,26 +28,6 @@ Agile methodologies have revolutionized the way projects are managed, emphasizin
 
 ---
 
-## Table of Contents
-
-- [Key Takeaways](#key-takeaways)
-- [Table of Contents](#table-of-contents)
-- [Introduction to Agile for Business Analysts](#introduction-to-agile-for-business-analysts)
-- [The Business Analyst's Role in Agile Frameworks](#the-business-analysts-role-in-agile-frameworks)
-  - [Business Analyst in Scrum](#business-analyst-in-scrum)
-  - [Business Analyst in Kanban](#business-analyst-in-kanban)
-- [Key Agile Techniques for Business Analysts](#key-agile-techniques-for-business-analysts)
-  - [User Stories](#user-stories)
-  - [Backlog Refinement (Grooming)](#backlog-refinement-grooming)
-  - [Collaborative Workshops](#collaborative-workshops)
-  - [Prototyping and Wireframing](#prototyping-and-wireframing)
-  - [Acceptance Test-Driven Development (ATDD)](#acceptance-test-driven-development-atdd)
-- [Benefits of Agile for Business Analysts](#benefits-of-agile-for-business-analysts)
-- [Common Challenges and How to Overcome Them](#common-challenges-and-how-to-overcome-them)
-- [Best Practices for Business Analysts in Agile](#best-practices-for-business-analysts-in-agile)
-- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
-- [Conclusion](#conclusion)
-
 ## Introduction to Agile for Business Analysts
 
 Agile methodologies are a collection of principles and practices that promote iterative development, collaboration, and continuous feedback. Unlike traditional waterfall approaches, Agile embraces change and focuses on delivering value incrementally. For Business Analysts, understanding Agile is crucial because it fundamentally shifts how requirements are managed, how teams collaborate, and how value is delivered to stakeholders.

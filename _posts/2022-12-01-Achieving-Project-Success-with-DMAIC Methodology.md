@@ -22,21 +22,6 @@ DMAIC stands for Define, Measure, Analyze, Improve, and Control. This methodolog
 In this article, we will discuss how to implement DMAIC project management methodology as a beginner project manager for your ecommerce website project.
 
 
-_Quick Link to Specific Topic:_
-
-- [Define](#define)
-- [Measure](#measure)
-- [Analyze](#analyze)
-- [Improve](#improve)
-- [Control](#control)
-  - [Real-World Example](#real-world-example)
-  - [Define:](#define-1)
-  - [Measure:](#measure-1)
-  - [Analyze:](#analyze-1)
-  - [Improve:](#improve-1)
-  - [Control:](#control-1)
-
-
 # Define
 
 The first step in the DMAIC methodology is to define the problem you are trying to solve. In the context of your ecommerce website project, you need to clearly define the scope of the project and the goals you want to achieve. This includes identifying the target audience, the type of products or services you will offer, and the website's functionality and design.

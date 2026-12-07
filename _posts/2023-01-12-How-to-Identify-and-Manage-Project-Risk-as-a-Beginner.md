@@ -18,18 +18,6 @@ cover-img: /assets/img/cover.jpg
 As a beginner project manager, it can be overwhelming to handle all the aspects of your project, especially when it comes to identifying and managing project risks. Risks can occur at any stage of the project and can lead to project failure if not managed properly. Therefore, it's important to have a risk management plan in place to mitigate and manage risks. To ensure your project runs smoothly, it's essential to have a solid risk management plan in place. In this article, we'll go over some steps that you can take to identify and manage project risks effectively. In this blog post, we'll explore the steps you can take to identify and manage project risks, with a scenario-based approach to developing an e-commerce website.
 
 
-_Quick Link to Specific Topic:_
-- [Step 1: Identify Potential Risks](#step-1-identify-potential-risks)
-- [Step 2: Assess the Probability and Impact of Each Risk](#step-2-assess-the-probability-and-impact-of-each-risk)
-- [Step 3: Develop a Risk Management Plan](#step-3-develop-a-risk-management-plan)
-- [Step 4: Monitor and Review Risks](#step-4-monitor-and-review-risks)
-- [Step 5: Evaluate the Effectiveness of the Risk Management Plan](#step-5-evaluate-the-effectiveness-of-the-risk-management-plan)
-- [Real-World Example: Developing an E-commerce Website](#real-world-example-developing-an-e-commerce-website)
-- [Benefits of managing project risks](#benefits-of-managing-project-risks)
-- [Best practices for managing project risks](#best-practices-for-managing-project-risks)
-
-
-
 # Step 1: Identify Potential Risks
 
 The first step in managing project risks is to identify potential risks that may affect your project. In the case of e-commerce website development, potential risks can include:

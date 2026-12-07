@@ -27,43 +27,6 @@ Seven minutes later, she walked out with full stakeholder buy-in, additional fun
 Here's exactly how she did it (and how you can master the same techniques).
 
 
-_Quick Link to Specific Topic:_
-- [Why Most BA Presentations Fail Before You Even Start Speaking](#why-most-ba-presentations-fail-before-you-even-start-speaking)
-- [The STORY Framework That Turns Data Into Decisions](#the-story-framework-that-turns-data-into-decisions)
-  - [**S** - Situation (Set the Scene)](#s---situation-set-the-scene)
-  - [**T** - Tension (Identify the Problem)](#t---tension-identify-the-problem)
-  - [**O** - Options (Present Solutions)](#o---options-present-solutions)
-  - [**R** - Recommendation (Make Your Case)](#r---recommendation-make-your-case)
-  - [**Y** - Yield (Show the Outcome)](#y---yield-show-the-outcome)
-- [Sarah's 7-Minute Presentation Breakdown](#sarahs-7-minute-presentation-breakdown)
-  - [Slide 1: The Situation (60 seconds)](#slide-1-the-situation-60-seconds)
-  - [Slides 2-3: The Tension (90 seconds)](#slides-2-3-the-tension-90-seconds)
-  - [Slides 4-5: The Options (2 minutes)](#slides-4-5-the-options-2-minutes)
-  - [Slide 6: The Recommendation (2 minutes)](#slide-6-the-recommendation-2-minutes)
-  - [Slide 7: The Yield (90 seconds)](#slide-7-the-yield-90-seconds)
-- [The Advanced Techniques That Separate Great Presenters From Good Ones](#the-advanced-techniques-that-separate-great-presenters-from-good-ones)
-  - [The "So What?" Test](#the-so-what-test)
-  - [The Rule of Three](#the-rule-of-three)
-  - [The Curiosity Gap](#the-curiosity-gap)
-- [The Presentation Templates That Work Every Time](#the-presentation-templates-that-work-every-time)
-  - [The Project Status Update That Engages](#the-project-status-update-that-engages)
-  - [The Requirements Presentation That Gets Approval](#the-requirements-presentation-that-gets-approval)
-  - [The "Problem-Solution" Presentation That Drives Action](#the-problem-solution-presentation-that-drives-action)
-- [Handling the Hard Moments (When Things Go Sideways)](#handling-the-hard-moments-when-things-go-sideways)
-  - [When Someone Challenges Your Data](#when-someone-challenges-your-data)
-  - [When You Don't Know the Answer](#when-you-dont-know-the-answer)
-  - [When Time Runs Short](#when-time-runs-short)
-- [The Technology Stack That Makes You Look Like a Pro](#the-technology-stack-that-makes-you-look-like-a-pro)
-  - [For Visual Impact](#for-visual-impact)
-  - [For Data Visualization](#for-data-visualization)
-  - [For Presentation Delivery](#for-presentation-delivery)
-- [The 48-Hour Presentation Prep Framework](#the-48-hour-presentation-prep-framework)
-  - [Day 1: Content Creation](#day-1-content-creation)
-  - [Day 2: Delivery Preparation](#day-2-delivery-preparation)
-- [Measuring Your Presentation Success](#measuring-your-presentation-success)
-- [Your Next Presentation Action Plan](#your-next-presentation-action-plan)
-
-
 ## Why Most BA Presentations Fail Before You Even Start Speaking
 
 Let's be brutally honest: Most business analyst presentations are digital sleeping pills.

@@ -35,27 +35,6 @@ These tips are for the early stage, when the hardest part is staying consistent.
 
 ---
 
-## Table of Contents
-
-- [Key Takeaways](#key-takeaways)
-- [Table of Contents](#table-of-contents)
-- [Why Python is a Great Language for Beginners](#why-python-is-a-great-language-for-beginners)
-- [10 Actionable Tips for Learning Python](#10-actionable-tips-for-learning-python)
-  - [1. Code Every Single Day](#1-code-every-single-day)
-  - [2. Learn the Fundamentals First](#2-learn-the-fundamentals-first)
-  - [3. Write It Out](#3-write-it-out)
-  - [4. Take Strategic Breaks](#4-take-strategic-breaks)
-  - [5. Teach What You Learn](#5-teach-what-you-learn)
-  - [6. Pair Program](#6-pair-program)
-  - [7. Build Something, Anything](#7-build-something-anything)
-  - [8. Contribute to Open Source](#8-contribute-to-open-source)
-  - [9. Don't Be Afraid to Ask for Help](#9-dont-be-afraid-to-ask-for-help)
-  - [10. Have Fun!](#10-have-fun)
-- [Resources for Learning Python](#resources-for-learning-python)
-- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
-- [Further Reading](#further-reading)
-- [Conclusion](#conclusion)
-
 ---
 
 ## Why Python is a Great Language for Beginners

@@ -37,31 +37,6 @@ Markdown is a lightweight, easy-to-use markup language that allows you to format
 
 ---
 
-## Table of Contents
-
-- [Key Takeaways](#key-takeaways)
-- [Table of Contents](#table-of-contents)
-- [Getting Started: The Basic Syntax](#getting-started-the-basic-syntax)
-  - [Headings](#headings)
-  - [Paragraphs and Line Breaks](#paragraphs-and-line-breaks)
-  - [Emphasis: Bold and Italic](#emphasis-bold-and-italic)
-  - [Blockquotes](#blockquotes)
-  - [Lists: Ordered and Unordered](#lists-ordered-and-unordered)
-  - [Links](#links)
-  - [Images](#images)
-  - [Code: Inline and Blocks](#code-inline-and-blocks)
-  - [Horizontal Rules](#horizontal-rules)
-- [Advanced Markdown: Beyond the Basics](#advanced-markdown-beyond-the-basics)
-  - [Tables](#tables)
-  - [Fenced Code Blocks with Syntax Highlighting](#fenced-code-blocks-with-syntax-highlighting)
-  - [Task Lists](#task-lists)
-  - [Strikethrough](#strikethrough)
-  - [Emoji](#emoji)
-- [Pro Tips for Markdown Mastery](#pro-tips-for-markdown-mastery)
-- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
-
-
-
 ---
 
 ## Getting Started: The Basic Syntax

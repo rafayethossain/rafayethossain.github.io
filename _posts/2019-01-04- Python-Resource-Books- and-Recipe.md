@@ -35,14 +35,6 @@ New to Python? Start with [How to Install Python on Windows](/how-to-install-pyt
 
 ---
 
-_Quick Link to Specific Topic:_
-
-- [List of Free Books](#list-of-free-books)
-  - [Further Reading](#further-reading)
-  - [Conclusion](#conclusion)
-
-
-
 This is a curated list of free Python-related eBooks from the Internet. Please share and learn as much as you can.
 
 
