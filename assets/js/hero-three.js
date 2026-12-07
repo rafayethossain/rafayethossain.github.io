@@ -51,22 +51,22 @@
     function applyTheme() {
       var dark = document.documentElement.getAttribute('data-theme') === 'dark';
       if (dark) {
-        ambient.color.setHex(0xCFC4E8); ambient.intensity = 0.55;
-        key.color.setHex(0xB3A5E8); key.intensity = 0.9;
-        fill.color.setHex(0xD89A63); fill.intensity = 0.2;
-        materialA.color.setHex(0xBEB3D4); materialA.opacity = 0.40;
-        materialB.color.setHex(0xD89A63); materialB.opacity = 0.28;
-        materialC.color.setHex(0x8E7CC2); materialC.opacity = 0.22;
-        pMat.color.setHex(0xD6CDEF); pMat.opacity = 0.45;
+        ambient.color.setHex(0xD8D0EC); ambient.intensity = 0.5;
+        key.color.setHex(0xC9B9F2); key.intensity = 0.95;
+        fill.color.setHex(0xE0A56A); fill.intensity = 0.18;
+        materialA.color.setHex(0xD0C2F2); materialA.opacity = 0.34;
+        materialB.color.setHex(0xE0A56A); materialB.opacity = 0.24;
+        materialC.color.setHex(0x9A86CF); materialC.opacity = 0.20;
+        pMat.color.setHex(0xE6DFF7); pMat.opacity = 0.40;
         if (renderer.setClearColor) renderer.setClearColor(0x000000, 0);
       } else {
-        ambient.color.setHex(0xF4EFE4); ambient.intensity = 0.75;
-        key.color.setHex(0x7A63B8); key.intensity = 0.65;
-        fill.color.setHex(0xC98A52); fill.intensity = 0.22;
-        materialA.color.setHex(0x7A63B8); materialA.opacity = 0.28;
-        materialB.color.setHex(0xB86A3A); materialB.opacity = 0.22;
-        materialC.color.setHex(0x574A93); materialC.opacity = 0.16;
-        pMat.color.setHex(0x6B5A97); pMat.opacity = 0.35;
+        ambient.color.setHex(0xFBF8F1); ambient.intensity = 0.8;
+        key.color.setHex(0x5C4594); key.intensity = 0.55;
+        fill.color.setHex(0xA85C34); fill.intensity = 0.18;
+        materialA.color.setHex(0x5C4594); materialA.opacity = 0.20;
+        materialB.color.setHex(0xA85C34); materialB.opacity = 0.16;
+        materialC.color.setHex(0x412F6B); materialC.opacity = 0.13;
+        pMat.color.setHex(0x5C4594); pMat.opacity = 0.28;
         if (renderer.setClearColor) renderer.setClearColor(0x000000, 0);
       }
       materialA.needsUpdate = materialB.needsUpdate = materialC.needsUpdate = pMat.needsUpdate = true;
