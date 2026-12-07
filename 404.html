@@ -16,9 +16,10 @@ permalink: /404.html
     font-family: var(--body-font);
     background: var(--color-bg);
   }
-  .modern-404 h1 {
+  .modern-404 .error-code {
     font-size: 7rem;
     font-weight: 900;
+    line-height: 1;
     margin-bottom: 0.5rem;
     color: var(--color-link);
     font-family: var(--header-font);
@@ -28,7 +29,7 @@ permalink: /404.html
     font-size: 2rem;
     font-weight: 400;
     margin-bottom: 1.5rem;
-    color: var(--color-text-muted);
+    color: var(--color-text-main);
   }
   .modern-404 p {
     font-size: 1.2rem;
@@ -48,18 +49,18 @@ permalink: /404.html
     transition: background 0.2s, color 0.2s;
   }
   .modern-404 a.home-btn:hover {
-    background: var(--color-link-hover);
-    color: #fff;
+    background: var(--color-button-bg-hover);
+    color: var(--color-button-text);
   }
   @media (max-width: 600px) {
-    .modern-404 h1 { font-size: 4rem; }
+    .modern-404 .error-code { font-size: 4rem; }
     .modern-404 h2 { font-size: 1.2rem; }
     .modern-404 p { font-size: 1rem; }
   }
 </style>
 
 <div class="modern-404">
-  <h1>404</h1>
+  <div class="error-code" aria-hidden="true">404</div>
   <h2>Oops! Page Not Found</h2>
   <p>
     The page you are looking for might have been removed,<br>

@@ -13,14 +13,6 @@ title: 'Tag Index'
   padding: 2.5rem 2rem 2rem 2rem;
   font-family: var(--body-font);
 }
-.tags-modern h1 {
-  font-family: var(--header-font);
-  font-size: 2.2rem;
-  font-weight: 900;
-  color: var(--color-text-main);
-  text-align: center;
-  margin-bottom: 2.2rem;
-}
 .tags-modern .tag-nav {
   display: flex;
   flex-wrap: wrap;
@@ -42,8 +34,8 @@ title: 'Tag Index'
   border: none;
 }
 .tags-modern .tag-btn:hover {
-  background: var(--color-accent);
-  color: var(--color-surface);
+  background: var(--color-button-bg);
+  color: var(--color-button-text);
 }
 .tags-modern .tag-section {
   margin-bottom: 2.5rem;
@@ -102,14 +94,12 @@ title: 'Tag Index'
 }
 @media (max-width: 600px) {
   .tags-modern { padding: 1.2rem 0.5rem; }
-  .tags-modern h1 { font-size: 1.3rem; }
   .tags-modern h2 { font-size: 1.05rem; }
   .tags-modern .post-list { grid-template-columns: 1fr; }
 }
 </style>
 
 <div class="tags-modern">
-  <h1>Tag Index</h1>
   {% assign date_format = site.date_format | default: "%B %-d, %Y" %}
   {%- capture site_tags -%}
       {%- for tag in site.tags -%}

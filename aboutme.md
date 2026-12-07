@@ -23,14 +23,15 @@ permalink: /aboutme
   height: 110px;
   border-radius: 50%;
   object-fit: cover;
-  box-shadow: 0 2px 12px rgba(0,138,255,0.10);
+  box-shadow: var(--shadow-sm);
   margin-bottom: 1.2rem;
-  border: 2px solid #e0e7ef;
+  border: 2px solid var(--color-border);
+  background: var(--color-surface);
 }
-.aboutme-modern h1 {
+.aboutme-modern h2 {
   font-family: var(--header-font);
   font-size: 2.2rem;
-  font-weight: 900;
+  font-weight: 800;
   color: var(--color-text-main);
   text-align: center;
   margin-bottom: 0.3rem;
@@ -78,14 +79,14 @@ permalink: /aboutme
 }
 .aboutme-modern .closing {
   text-align: center;
-  color: #888;
+  color: var(--color-text-muted);
   font-size: 1em;
   margin-top: 2rem;
   font-style: italic;
 }
 @media (max-width: 600px) {
   .aboutme-modern { padding: 1.2rem 0.5rem; }
-  .aboutme-modern h1 { font-size: 1.3rem; }
+  .aboutme-modern h2 { font-size: 1.5rem; }
 }
 </style>
 
@@ -93,7 +94,7 @@ permalink: /aboutme
   <div class="avatar">
     <img src="/assets/img/my-avatar.png" alt="Rafayet Hossain avatar" loading="lazy">
   </div>
-  <h1>Rafayet Hossain</h1>
+  <h2>Rafayet Hossain</h2>
   <div class="subtitle">
     Business Systems Analyst &nbsp;|&nbsp; Project Manager &nbsp;|&nbsp; SQA Engineer
   </div>
@@ -118,13 +119,13 @@ permalink: /aboutme
   </div>
 
   <div class="social">
-    <a href="https://www.linkedin.com/in/rafayethossain/" target="_blank">
+    <a href="https://www.linkedin.com/in/rafayethossain/" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/-LinkedIn-574A93?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn">
     </a>
-    <a href="https://github.com/rafayethossain" target="_blank">
+    <a href="https://github.com/rafayethossain" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
     </a>
-    <a href="mailto:rafayet13@gmail.com" target="_blank">
+    <a href="mailto:rafayet13@gmail.com" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/-Gmail-c14438?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail">
     </a>
   </div>

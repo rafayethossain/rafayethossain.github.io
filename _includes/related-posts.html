@@ -1,84 +1,77 @@
 <style>
 .related-posts-section {
-  max-width: 700px;
-  margin: 2.5rem auto 2rem auto;
+  max-width: 760px;
+  margin: var(--space-7) auto var(--space-6);
   background: var(--color-surface);
-  border-radius: 1.2rem;
-  box-shadow: 0 4px 24px rgba(30,41,59,0.08);
-  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: clamp(1.25rem, 3vw, 2rem);
   font-family: var(--body-font);
   color: var(--color-text-main);
-  transition: background 0.3s, color 0.3s;
 }
 .related-posts-section h2 {
   font-family: var(--header-font);
-  font-size: 1.3rem;
-  font-weight: 800;
-  color: var(--color-link);
-  margin-bottom: 1.1rem;
+  font-size: var(--step-1);
+  font-weight: 700;
+  color: var(--color-heading);
+  margin-bottom: var(--space-5);
   text-align: center;
 }
 .related-posts-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 1.2rem;
+  gap: var(--space-4);
   justify-content: center;
 }
 .related-post-card {
   background: var(--color-surface-alt);
-  border-radius: 0.7rem;
-  box-shadow: 0 1px 6px rgba(30,41,59,0.03);
-  padding: 1rem 1.1rem 0.7rem 1.1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.1rem 0.9rem;
   min-width: 180px;
-  max-width: 220px;
+  max-width: 230px;
   flex: 1 1 180px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   color: var(--color-text-main);
-  transition: background 0.3s, color 0.3s;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.related-post-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--color-border-strong);
 }
 .related-post-card a {
   color: var(--color-link);
-  font-weight: 700;
-  font-size: 1.08rem;
+  font-weight: 600;
+  font-size: 1.02rem;
+  line-height: 1.35;
   text-decoration: none;
-  margin-bottom: 0.3rem;
-  transition: color 0.2s;
+  margin-bottom: 0.35rem;
 }
-.related-post-card a:hover {
+.related-post-card a:hover,
+.related-post-card a:focus {
   color: var(--color-link-hover);
+  text-decoration: underline;
 }
-.related-post-card .date {
-  color: var(--color-text-muted);
-  font-size: 0.98em;
-  margin-bottom: 0.2rem;
-}
+.related-post-card .date,
 .related-post-card .desc {
   color: var(--color-text-muted);
-  font-size: 0.97em;
-  margin-top: 0.2rem;
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+.related-post-card .date {
+  margin-bottom: 0.2rem;
 }
 @media (max-width: 600px) {
-  .related-posts-section { padding: 1.2rem 0.5rem; }
+  .related-posts-section { padding: 1.2rem 0.75rem; }
   .related-posts-list { flex-direction: column; gap: 0.7rem; }
+  .related-post-card { max-width: none; }
 }
-[data-theme="dark"] .related-posts-section {
-  background: var(--color-surface);
-  color: var(--color-text-main);
-  box-shadow: 0 4px 24px rgba(65,47,107,0.12);
-}
-[data-theme="dark"] .related-post-card {
-  background: var(--color-surface-alt);
-  color: var(--color-text-main);
-  box-shadow: 0 1px 6px rgba(65,47,107,0.05);
-}
-[data-theme="dark"] .related-post-card .date,
-[data-theme="dark"] .related-post-card .desc {
-  color: var(--color-text-muted);
-}
-[data-theme="dark"] .related-posts-section h2 {
-  color: var(--color-link);
+@media (prefers-reduced-motion: reduce) {
+  .related-post-card:hover { transform: none; }
 }
 </style>
 

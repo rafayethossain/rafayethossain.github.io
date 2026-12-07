@@ -10,7 +10,7 @@
     <span class="navbar-toggler-icon"></span>
   </button>
 
-  <div class="collapse navbar-collapse" id="main-navbar">
+  <div class="collapse navbar-collapse" id="main-navbar" tabindex="-1">
     <ul class="navbar-nav ml-auto">
       {%- for link in site.navbar-links -%}
         {%- if link[1].first %}
@@ -31,17 +31,22 @@
         {%- endif -%}
       {%- endfor -%}
       {% if site.post_search %}
-        <li class="nav-item" role="none">
-          <a class="nav-link" id="nav-search-link" href="#" title="Search" role="menuitem" tabindex="0">
+        <li class="nav-item">
+          <a class="nav-link" id="nav-search-link" href="#" title="Search" aria-label="Search this site">
             <span id="nav-search-icon" class="fa fa-search" aria-hidden="true"></span>
             <span id="nav-search-text" class="d-none d-md-inline">Search</span>
           </a>
         </li>
       {%- endif -%}
-      <li class="nav-item" role="none">
-        <button id="darkModeToggle" class="btn btn-sm" aria-pressed="false" aria-label="Switch between dark and light mode" title="Switch between dark and light mode" role="switch">
-          <span id="darkModeIcon" aria-hidden="true">🌙</span>
-          <span class="dark-mode-label">Dark Mode</span>
+      <li class="nav-item">
+        <button id="darkModeToggle" class="btn btn-sm" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <span id="darkModeIcon" class="toggle-icon icon-moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </span>
+          <span class="toggle-icon icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+          </span>
+          <span class="dark-mode-label">Dark</span>
         </button>
       </li>
     </ul>

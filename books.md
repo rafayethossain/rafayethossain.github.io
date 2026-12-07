@@ -14,15 +14,11 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
   padding: 2.5rem 2rem 2rem 2rem;
   font-family: var(--body-font);
 }
-.books-modern h1, .books-modern h2, .books-modern h3 {
+.books-modern h2, .books-modern h3 {
   font-family: var(--header-font);
-  font-weight: 800;
+  font-weight: 700;
   color: var(--color-text-main);
   margin-top: 2.2rem;
-}
-.books-modern h1 {
-  font-size: 2.5rem;
-  margin-bottom: 0.5rem;
 }
 .books-modern h2 {
   font-size: 1.6rem;
@@ -51,11 +47,13 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
 }
 .books-modern .disclaimer {
   background: var(--color-surface-alt);
-  border-left: 4px solid var(--color-accent);
+  border-left: 4px solid var(--color-blockquote-border);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   padding: 1rem 1.5rem;
   margin: 2rem 0 2.5rem 0;
-  color: #888;
+  color: var(--color-text-main);
   font-size: 1rem;
+  line-height: 1.65;
 }
 .books-modern nav {
   margin-bottom: 2.2rem;
@@ -74,8 +72,8 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
   transition: background 0.2s, color 0.2s;
 }
 .books-modern nav a:hover {
-  background: var(--color-link-hover);
-  color: #fff;
+  background: var(--color-button-bg-hover);
+  color: var(--color-button-text);
 }
 .books-modern ul {
   margin-left: 1.2rem;
@@ -94,8 +92,9 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
   font-size: 1.05rem;
 }
 .books-modern .about-creator {
-  background: #f8f8f8;
-  border-radius: 0.7rem;
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
   padding: 1.5rem 1.2rem;
   margin-top: 2.5rem;
   text-align: center;
@@ -109,14 +108,13 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
   display: inline-block;
 }
 .books-modern .about-creator .quote {
-  color: #888;
+  color: var(--color-text-muted);
   font-size: 0.98em;
   margin-top: 1.2rem;
 }
 @media (max-width: 600px) {
   .books-modern { padding: 1.2rem 0.5rem; }
-  .books-modern h1 { font-size: 1.5rem; }
-  .books-modern h2 { font-size: 1.1rem; }
+  .books-modern h2 { font-size: 1.15rem; }
 }
 </style>
 
@@ -125,7 +123,6 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
     <img src="/assets/img/my-avatar.png" alt="Rafayet Hossain avatar" loading="lazy">
   </div>
 
-  <h1>100+ Free Programming & Testing Books: Ultimate Developer Resource Library 2025</h1>
   <div class="section-desc">
     The Ultimate Free eBooks Library for Developers & Testers. Please share and enjoy!
   </div>
@@ -136,7 +133,7 @@ subtitle: The Ultimate Free eBooks Library for Developers & Testers
 
   <!-- Original content preserved below -->
 
-# The Ultimate Free eBooks Library for Developers & Testers
+## The Ultimate Free eBooks Library for Developers & Testers
 
 _Discover 100+ hand-picked technical books that won't cost you a penny—your shortcut to mastering software testing, Python programming, and development skills._
 

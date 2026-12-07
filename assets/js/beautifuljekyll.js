@@ -8,14 +8,24 @@ let BeautifulJekyllJS = {
   init : function() {
     setTimeout(BeautifulJekyllJS.initNavbar, 10);
 
-    // Shorten the navbar after scrolling a little bit down
-    $(window).scroll(function() {
-        if ($(".navbar").offset().top > 50) {
-            $(".navbar").addClass("top-nav-short");
-        } else {
-            $(".navbar").removeClass("top-nav-short");
-        }
+    // Shorten the navbar after scrolling a little bit down.
+    // The navbar is position:fixed, so measure the window scroll offset, not the element.
+    let navbarTicking = false;
+    const syncNavbar = function () {
+      if (window.scrollY > 50) {
+        $(".navbar").addClass("top-nav-short");
+      } else {
+        $(".navbar").removeClass("top-nav-short");
+      }
+      navbarTicking = false;
+    };
+    $(window).on("scroll", function () {
+      if (!navbarTicking) {
+        navbarTicking = true;
+        window.requestAnimationFrame(syncNavbar);
+      }
     });
+    syncNavbar();
 
     // On mobile, hide the avatar when expanding the navbar menu
     $('#main-navbar').on('show.bs.collapse', function () {
@@ -25,25 +35,36 @@ let BeautifulJekyllJS = {
       $(".navbar").removeClass("top-nav-expanded");
     });
 
+    // Wire up search before the hero image code, so a failure there can never
+    // leave the search button dead.
+    BeautifulJekyllJS.initSearch();
+
     // show the big header image
     BeautifulJekyllJS.initImgs();
-
-    BeautifulJekyllJS.initSearch();
   },
 
   initNavbar : function() {
-    // Set the navbar-dark/light class based on its background color
-    const rgb = $('.navbar').css("background-color").replace(/[^\d,]/g,'').split(",");
-    const brightness = Math.round(( // http://www.w3.org/TR/AERT#color-contrast
-      parseInt(rgb[0]) * 299 +
-      parseInt(rgb[1]) * 587 +
-      parseInt(rgb[2]) * 114
-    ) / 1000);
-    if (brightness <= 125) {
-      $(".navbar").removeClass("navbar-light").addClass("navbar-dark");
-    } else {
-      $(".navbar").removeClass("navbar-dark").addClass("navbar-light");
-    }
+    // Set the navbar-dark/light class based on its background color.
+    // Re-run whenever the theme flips so Bootstrap contrast classes stay correct.
+    const apply = function () {
+      const cssColor = $('.navbar').css("background-color") || "";
+      const rgb = cssColor.replace(/[^\d,]/g, '').split(",");
+      if (rgb.length < 3) { return; }
+      const brightness = Math.round(( // http://www.w3.org/TR/AERT#color-contrast
+        parseInt(rgb[0]) * 299 +
+        parseInt(rgb[1]) * 587 +
+        parseInt(rgb[2]) * 114
+      ) / 1000);
+      if (brightness <= 125) {
+        $(".navbar").removeClass("navbar-light").addClass("navbar-dark");
+      } else {
+        $(".navbar").removeClass("navbar-dark").addClass("navbar-light");
+      }
+    };
+    apply();
+    document.addEventListener("themechange", function () {
+      window.requestAnimationFrame(apply);
+    });
   },
 
   initImgs : function() {
@@ -105,33 +126,76 @@ let BeautifulJekyllJS = {
 
   setImg : function(src, desc) {
     $(".intro-header.big-img").css("background-image", 'url(' + src + ')');
+    // jQuery slim has no .show()/.hide(), so toggle display directly.
     if (typeof desc !== typeof undefined && desc !== false) {
-      $(".img-desc").text(desc).show();
+      $(".img-desc").text(desc).css("display", "block");
     } else {
-      $(".img-desc").hide();
+      $(".img-desc").css("display", "none");
     }
   },
 
   initSearch : function() {
-    if (!document.getElementById("beautifuljekyll-search-overlay")) {
+    const overlayEl = document.getElementById("beautifuljekyll-search-overlay");
+    if (!overlayEl) {
       return;
     }
 
-    $("#nav-search-link").click(function(e) {
-      e.preventDefault();
-      $("#beautifuljekyll-search-overlay").show();
-      $("#nav-search-input").focus().select();
+    const trigger = document.getElementById("nav-search-link");
+    const input = document.getElementById("nav-search-input");
+    let lastFocused = null;
+
+    function openSearch(e) {
+      if (e) { e.preventDefault(); }
+      lastFocused = document.activeElement;
+      // Set display directly: the site loads jQuery slim, which has no .show()/.hide().
+      overlayEl.style.display = "block";
+      overlayEl.setAttribute("aria-hidden", "false");
       $("body").addClass("overflow-hidden");
-    });
-    $("#nav-search-exit").click(function(e) {
-      e.preventDefault();
-      $("#beautifuljekyll-search-overlay").hide();
+      if (input) {
+        input.focus();
+        input.select();
+      }
+    }
+
+    function closeSearch(e) {
+      if (e) { e.preventDefault(); }
+      overlayEl.style.display = "none";
+      overlayEl.setAttribute("aria-hidden", "true");
       $("body").removeClass("overflow-hidden");
+      if (lastFocused && typeof lastFocused.focus === "function") {
+        lastFocused.focus();
+      } else if (trigger) {
+        trigger.focus();
+      }
+    }
+
+    if (trigger) {
+      trigger.addEventListener("click", openSearch);
+    }
+
+    $("#nav-search-exit").on("click", closeSearch);
+
+    $(document).on("keyup", function (e) {
+      if (e.key === "Escape" && overlayEl.getAttribute("aria-hidden") === "false") {
+        closeSearch(e);
+      }
     });
-    $(document).on('keyup', function(e) {
-      if (e.key == "Escape") {
-        $("#beautifuljekyll-search-overlay").hide();
-        $("body").removeClass("overflow-hidden");
+
+    // Keep keyboard focus inside the open dialog.
+    overlayEl.addEventListener("keydown", function (e) {
+      if (e.key !== "Tab") { return; }
+      const focusables = overlayEl.querySelectorAll(
+        'a[href], button:not([disabled]), input, [tabindex]:not([tabindex="-1"])'
+      );
+      if (!focusables.length) { return; }
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
       }
     });
   }

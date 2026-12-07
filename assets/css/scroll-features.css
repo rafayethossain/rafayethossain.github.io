@@ -4,50 +4,70 @@
     top: 0;
     left: 0;
     width: 0;
-    height: 4px;
-    background: var(--color-accent);
+    height: 3px;
+    background: var(--color-link);
+    border-radius: 0 2px 2px 0;
     z-index: 9999;
-    transition: width 0.2s ease-out;
+    transition: width 0.15s linear;
 }
 
 [data-theme="dark"] #reading-progress-bar {
-    background: var(--color-accent);
+    background: var(--color-link);
 }
 
 /* Back to Top Button */
 #back-to-top-btn {
     position: fixed;
-    bottom: 20px;
-    right: 20px;
-    width: 40px;
-    height: 40px;
+    bottom: 1.25rem;
+    right: 1.25rem;
+    width: 2.75rem;
+    height: 2.75rem;
     border-radius: 50%;
     background: var(--color-surface);
-    color: var(--color-text-main);
-    border: 2px solid var(--color-text-main);
+    color: var(--color-link);
+    border: 1px solid var(--color-border-strong);
+    box-shadow: var(--shadow-md);
     cursor: pointer;
     display: none;
-    font-size: 20px;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
     line-height: 1;
     padding: 0;
     z-index: 1000;
-    transition: all 0.3s ease;
+    transition: background-color 0.2s ease, color 0.2s ease,
+        border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-#back-to-top-btn:hover {
-    background: var(--color-accent);
-    color: var(--color-bg);
-    border-color: var(--color-accent);
+#back-to-top-btn:hover,
+#back-to-top-btn:focus-visible {
+    background: var(--color-button-bg);
+    color: var(--color-button-text);
+    border-color: var(--color-button-bg);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
 }
 
 [data-theme="dark"] #back-to-top-btn {
     background: var(--color-surface);
-    color: var(--color-text-main);
-    border: 2px solid var(--color-text-main);
+    color: var(--color-link);
+    border: 1px solid var(--color-border-strong);
 }
 
-[data-theme="dark"] #back-to-top-btn:hover {
-    background: var(--color-accent);
-    color: var(--color-surface);
-    border-color: var(--color-accent);
+[data-theme="dark"] #back-to-top-btn:hover,
+[data-theme="dark"] #back-to-top-btn:focus-visible {
+    background: var(--color-button-bg);
+    color: var(--color-button-text);
+    border-color: var(--color-button-bg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #reading-progress-bar {
+        transition: none;
+    }
+
+    #back-to-top-btn:hover,
+    #back-to-top-btn:focus-visible {
+        transform: none;
+    }
 }

@@ -1,24 +1,35 @@
-// Initialize scroll features when the DOM is ready
-document.addEventListener('DOMContentLoaded', function() {
+// Reading progress bar + back-to-top control.
+// The progress bar only appears on article pages; the button is global.
+document.addEventListener('DOMContentLoaded', function () {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const isPost = Boolean(document.querySelector('.blog-post'));
+
     // Create and append the reading progress bar
     const progressBar = document.createElement('div');
     progressBar.id = 'reading-progress-bar';
+    progressBar.setAttribute('role', 'progressbar');
+    progressBar.setAttribute('aria-label', 'Reading progress');
+    progressBar.setAttribute('aria-valuemin', '0');
+    progressBar.setAttribute('aria-valuemax', '100');
+    progressBar.setAttribute('aria-valuenow', '0');
+    if (!isPost) {
+        progressBar.hidden = true;
+    }
     document.body.appendChild(progressBar);
 
     // Create and append the back to top button
     const backToTopButton = document.createElement('button');
+    backToTopButton.type = 'button';
     backToTopButton.id = 'back-to-top-btn';
     backToTopButton.setAttribute('aria-label', 'Scroll back to top');
-    backToTopButton.innerHTML = '↑';
+    backToTopButton.innerHTML = '&uarr;';
     document.body.appendChild(backToTopButton);
 
-    // Function to update reading progress
     function updateReadingProgress() {
         const docElement = document.documentElement;
         const body = document.body;
         const windowHeight = window.innerHeight;
-        
-        // Calculate total scrollable height
+
         const scrollable = Math.max(
             body.scrollHeight,
             body.offsetHeight,
@@ -26,38 +37,38 @@ document.addEventListener('DOMContentLoaded', function() {
             docElement.scrollHeight,
             docElement.offsetHeight
         ) - windowHeight;
-        
-        // Calculate how far we've scrolled
-        const scrolled = window.scrollY;
-        
-        // Calculate and set the progress percentage
-        const progressPercentage = (scrolled / scrollable) * 100;
-        progressBar.style.width = `${Math.min(100, Math.max(0, progressPercentage))}%`;
 
-        // Show/hide back to top button
-        backToTopButton.style.display = scrolled > windowHeight / 2 ? 'block' : 'none';
+        const scrolled = window.scrollY || docElement.scrollTop || 0;
+        const progressPercentage = scrollable > 0 ? (scrolled / scrollable) * 100 : 0;
+        const clamped = Math.min(100, Math.max(0, progressPercentage));
+
+        if (isPost) {
+            progressBar.style.width = clamped + '%';
+            progressBar.setAttribute('aria-valuenow', String(Math.round(clamped)));
+        }
+
+        // Show/hide back to top button (CSS keeps the flex centering).
+        backToTopButton.style.display = scrolled > windowHeight / 2 ? 'flex' : 'none';
     }
 
-    // Scroll to top function
-    backToTopButton.addEventListener('click', function() {
-        window.scrollTo({
-            top: 0,
-            behavior: 'smooth'
-        });
+    backToTopButton.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+        const main = document.getElementById('main-navbar');
+        if (main) {
+            main.focus({ preventScroll: true });
+        }
     });
 
-    // Listen for scroll events
     let ticking = false;
-    document.addEventListener('scroll', function() {
+    document.addEventListener('scroll', function () {
         if (!ticking) {
-            window.requestAnimationFrame(function() {
+            window.requestAnimationFrame(function () {
                 updateReadingProgress();
                 ticking = false;
             });
             ticking = true;
         }
-    });
+    }, { passive: true });
 
-    // Initial update
     updateReadingProgress();
 });

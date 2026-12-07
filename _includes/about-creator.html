@@ -1,15 +1,15 @@
 <style>
 .creator-card {
-  max-width: 420px;
-  margin: 2.5rem auto 1.5rem auto;
+  max-width: 440px;
+  margin: var(--space-7) auto var(--space-5);
   background: var(--color-surface);
-  border-radius: 1.2rem;
-  box-shadow: 0 4px 24px rgba(30,41,59,0.08);
-  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: clamp(1.5rem, 3vw, 2rem);
   font-family: var(--body-font);
   text-align: center;
   color: var(--color-text-main);
-  transition: background 0.3s, color 0.3s;
 }
 .creator-card .avatar {
   width: 80px;
@@ -17,57 +17,49 @@
   border-radius: 50%;
   object-fit: cover;
   margin-bottom: 1rem;
-  border: 2px solid var(--color-border);
-  box-shadow: 0 2px 12px rgba(65,47,107,0.12);
+  border: 2px solid var(--color-border-strong);
+  background: var(--color-surface-alt);
 }
 .creator-card h2 {
   font-family: var(--header-font);
-  font-size: 1.3rem;
-  font-weight: 800;
-  color: var(--color-link);
+  font-size: var(--step-1);
+  font-weight: 700;
+  color: var(--color-heading);
   margin-bottom: 0.3rem;
 }
 .creator-card .role {
   color: var(--color-link);
-  font-size: 1.05em;
+  font-size: 0.98rem;
   font-weight: 600;
-  margin-bottom: 0.7em;
+  line-height: 1.5;
+  margin-bottom: 0.9em;
 }
 .creator-card p {
   color: var(--color-text-muted);
-  font-size: 1.05em;
+  font-size: 1rem;
+  line-height: 1.65;
   margin-bottom: 1.1em;
 }
 .creator-card .social {
-  margin: 1.2rem 0 0.5rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin: 1.2rem 0 0.5rem;
 }
 .creator-card .social a {
-  margin: 0 0.5em;
+  display: inline-flex;
   text-decoration: none;
-  display: inline-block;
+}
+.creator-card .social img {
+  height: 28px;
+  width: auto;
 }
 .creator-card .quote {
   color: var(--color-text-muted);
-  font-size: 0.98em;
+  font-size: 0.95em;
   margin-top: 1.2rem;
   font-style: italic;
-}
-[data-theme="dark"] .creator-card {
-  background: var(--color-surface);
-  color: var(--color-text-main);
-  box-shadow: 0 4px 24px rgba(65,47,107,0.12);
-}
-[data-theme="dark"] .creator-card h2,
-[data-theme="dark"] .creator-card .role {
-  color: var(--color-link);
-}
-[data-theme="dark"] .creator-card .avatar {
-  border: 2px solid var(--color-border);
-  box-shadow: 0 2px 12px rgba(65,47,107,0.12);
-}
-[data-theme="dark"] .creator-card p,
-[data-theme="dark"] .creator-card .quote {
-  color: var(--color-text-muted);
 }
 </style>
 
@@ -79,10 +71,10 @@
     I help organizations bridge the gap between business and technology. With expertise in business analysis, project management, and software quality assurance, I deliver solutions that drive growth and digital transformation.
   </p>
   <div class="social">
-    <a href="https://www.linkedin.com/in/rafayethossain/" target="_blank">
+    <a href="https://www.linkedin.com/in/rafayethossain/" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/-LinkedIn-574A93?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn" loading="lazy">
     </a>
-    <a href="mailto:rafayet13@gmail.com" target="_blank">
+    <a href="mailto:rafayet13@gmail.com" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/-Gmail-c14438?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail" loading="lazy">
     </a>
   </div>

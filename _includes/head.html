@@ -1,6 +1,18 @@
 <head>
   <meta property="fb:pages" content="286087674751097" />
   <meta charset="utf-8">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="title" content="Https://rafayethossain.github.io/">
  <meta name="description" content=" Rafayet Hossain, Rafayet, Business Analyst, SQA, Project Manager, Certified Lean Six Sigma Black Belt, Technical Writer, System Analyst ">
@@ -72,6 +84,9 @@
   {% include google_analytics.html %}
   {% include cloudflare_analytics.html %}
   {% include mathjax.html %}
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   {% if layout.common-ext-css %}
     {% for css in layout.common-ext-css %}
@@ -182,4 +197,3 @@
   {% endif %}
 
 </head>
-<meta property="fb:pages" content="286087674751097" />
