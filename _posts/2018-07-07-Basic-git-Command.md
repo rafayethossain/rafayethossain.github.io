@@ -3,6 +3,7 @@ layout: post
 title: "Basic Git Commands: A Comprehensive Guide for Beginners"
 subtitle: "Master essential Git commands for version control, collaboration, and efficient software development workflows."
 date: 2018-07-07
+last-updated: 2026-12-07
 author: "Rafayet Hossain"
 description: "Master essential Git commands with this beginner-friendly guide. Learn how to initialize repositories, commit changes, manage branches, and collaborate effectively."
 tags: [git, version control, git tutorial, git for beginners, software development]

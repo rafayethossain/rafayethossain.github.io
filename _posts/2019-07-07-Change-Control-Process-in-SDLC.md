@@ -3,6 +3,7 @@ layout: post
 title: "A Developer's Guide to the Change Control Process in SDLC"
 subtitle: "Master the Change Control Process in SDLC: A Developer's Guide to Managing Changes and Impact Analysis in Software Projects"
 date: 2019-07-07
+last-updated: 2026-12-07
 author: "Rafayet Hossain"
 tags:
   [
@@ -188,8 +189,10 @@ Effective change control is not a barrier to innovation but a facilitator of sus
 
 {% include blog-footer.html %}
 
-{: .box-success}
-Enjoy !!!
-**See Yaaa, Next.**
+## Related reads
 
-![Diary](/assets/img/diary.png "Diary")
+- [Requirement Approval Process](/2019-06-06-Requirement-Approval-Process/) — the step before controlled changes.
+- [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — manage scope impact.
+- [Project Monitoring and Control](/project-monitoring-control-guide/) — keep changes visible.
+
+{% include blog-footer.html %}

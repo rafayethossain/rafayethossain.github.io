@@ -11,6 +11,7 @@ cover-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/share-image.png
 permalink: /the-business-analysts-guide-to-agile-methodologies/
+last-updated: 2026-12-07
 canonical_url: https://rafayethossain.github.io/the-business-analysts-guide-to-agile-methodologies/
 meta_keywords: "Business Analyst Agile Methodologies, Agile BA, Agile for Business Analysts, BA in Scrum, Agile Requirements"
 ---
@@ -199,8 +200,10 @@ For Business Analysts, embracing Agile methodologies is a journey of continuous 
 
 {% include blog-footer.html %}
 
-{: .box-success}
-Enjoy !!!
-**See Yaaa, Next.**
+## Related reads
 
-![Diary](/assets/img/diary.png "Diary")
+- [How to Write SMART User Stories and Epics](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/) — practical Agile requirement writing.
+- [Agile Scrum in a Nutshell](/2022-11-11-Agile-Scrum-in-a-Nutshell/) — understand the Scrum context.
+- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — core analysis skills.
+
+{% include blog-footer.html %}

@@ -13,6 +13,7 @@ tags:
     requirements engineering,
     documentation
   ]
+last-updated: 2026-12-07
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
@@ -155,8 +156,10 @@ Requirement specification is a cornerstone of successful software development. B
 
 
 {% include blog-footer.html %}
-{: .box-success}
-Enjoy !!!
-**See Yaaa, Next.**
+## Related reads
 
-![Diary](/assets/img/diary.png "Diary")
+- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — requirement basics.
+- [How to Write an SRS Document That the Team Actually Uses](/2019-05-07-How-to-Write-SRS-Document/) — turn specs into a usable document.
+- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — analyze before you specify.
+
+{% include blog-footer.html %}
