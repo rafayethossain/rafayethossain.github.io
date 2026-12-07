@@ -123,7 +123,7 @@ You can find all the books listed below in [**book Repository**](https://github.
 - Learning Python Application Development [[Download]](https://github.com/rafayet13/Free-Python-Books/blob/master/book/Learning%20Python%20Application%20Development.pdf)
 - Learning Python Design Patterns - Second Edition [[Download]](https://github.com/rafayet13/Free-Python-Books/blob/master/book/Learning%20Python%20Design%20Patterns%20-%20Second%20Edition.pdf)
 - Learning Python for Forensics [[Download]](https://github.com/rafayet13/Free-Python-Books/blob/master/book/Learning%20Python%20for%20Forensics.pdf)
-- Learning Python Network Programming [[Download]](/https://github.com/rafayet13/Free-Python-Books/blob/masterbook/Learning%20Python%20Network%20Programming.pdf)
+- Learning Python Network Programming [[Download]](https://github.com/rafayet13/Free-Python-Books/blob/master/book/Learning%20Python%20Network%20Programming.pdf)
 - Mastering PyCharm [[Download]](/book/Mastering%20PyCharm.pdf)
 - Mastering Python Design Patterns [[Download]](https://github.com/rafayet13/Free-Python-Books/blob/master/book/Mastering%20Python%20Design%20Patterns.pdf)
 - Mastering Python for Finance [[Download]](https://github.com/rafayet13/Free-Python-Books/blob/master/book/Mastering%20Python%20for%20Finance.pdf)
@@ -210,7 +210,7 @@ A: In addition to the books in this collection, there are a number of other grea
 
 *   [10 Actionable Tips for Learning Python in 2025: A Beginner's Guide](/beginner-tips-for-learning-python/)
 *   [How to Install Python on Windows: The Complete Guide for 2025](/how-to-install-python-on-windows/)
-*   [My First Python Selenium Script](/my-first-python-selenium-script/)
+*   [My First Python Selenium Script](/2019-01-09-My-First-Python-Selenium-Script/)
 
 ---
 

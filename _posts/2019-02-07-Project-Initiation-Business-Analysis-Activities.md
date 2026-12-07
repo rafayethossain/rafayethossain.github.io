@@ -78,7 +78,7 @@ For a Business Analyst, the project initiation phase involves several critical a
 
 ### 1. Developing a Business Case
 
-**BA Activity:** The BA plays a pivotal role in articulating the *why* behind the project. This involves collaborating with business stakeholders to define the problem, analyze potential solutions, and quantify the benefits and costs. ([How to Prepare Business Case Business Analyst](/how-to-prepare-business-case-business-analyst/))
+**BA Activity:** The BA plays a pivotal role in articulating the *why* behind the project. This involves collaborating with business stakeholders to define the problem, analyze potential solutions, and quantify the benefits and costs. ([How to Prepare Business Case Business Analyst](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/))
 
 **Deliverable:** A comprehensive **Business Case** document that justifies the project's existence, outlines its strategic alignment, and presents a compelling argument for investment.
 
@@ -104,7 +104,7 @@ For a Business Analyst, the project initiation phase involves several critical a
 
 **BA Activity:** The BA is responsible for identifying all individuals or groups who will be affected by or can influence the project. This involves conducting stakeholder analysis to understand their interests, influence, and potential impact on the project.
 
-**Deliverable:** A **[Stakeholder Register](/stakeholder-management-business-analyst/)** and a **Stakeholder Engagement Plan**. The register lists all identified stakeholders, their roles, interests, and influence. The plan outlines strategies for effective communication and engagement.
+**Deliverable:** A **[Stakeholder Register](/mastering-stakeholder-management-guide/)** and a **Stakeholder Engagement Plan**. The register lists all identified stakeholders, their roles, interests, and influence. The plan outlines strategies for effective communication and engagement.
 
 **Why it's crucial:** Early identification and engagement of stakeholders ensure their needs are considered, fostering buy-in and preventing resistance later in the project.
 
@@ -180,7 +180,7 @@ Project initiation is the bedrock of successful project delivery, and the Busine
 
 - [How to Prepare a Business Case](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/) — justify the project before it starts.
 - [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — identify and align the right people early.
-- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Technique/) — gather early requirements and context.
+- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gather early requirements and context.
 - [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — keep scope clear from the start.
 
 {% include blog-footer.html %}

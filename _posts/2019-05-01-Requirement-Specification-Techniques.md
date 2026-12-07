@@ -21,9 +21,9 @@ share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 ---
 
-After capturing and analyzing requirements, the next critical step in the [Requirements Engineering](/what-is-software-requirements/) process is **Requirement Specification**. This is where you translate the needs of your stakeholders into a clear, detailed, and unambiguous document that will guide the entire development process. This guide covers the essential techniques you need to create a robust Software Requirements Specification (SRS).
+After capturing and analyzing requirements, the next critical step in the [Requirements Engineering](/2019-03-03-What-is-Software-Requirements/) process is **Requirement Specification**. This is where you translate the needs of your stakeholders into a clear, detailed, and unambiguous document that will guide the entire development process. This guide covers the essential techniques you need to create a robust Software Requirements Specification (SRS).
 
-For a foundational understanding of the Business Analysis domain, you can [learn more about Business Analysis here](/introduction-to-business-analysis/).
+For a foundational understanding of the Business Analysis domain, you can [learn more about Business Analysis here](/2019-01-22-Introduction-to-Business-Analysis/).
 
 ## Key Takeaways
 
@@ -113,7 +113,7 @@ Before finalizing your SRS, ensure each requirement is **SMART**:
 
 The way requirements are documented can vary significantly depending on the project methodology, size, and complexity. Here are common types:
 
-*   **Software Requirements Specification (SRS):** A comprehensive document detailing all functional and non-functional requirements of a software system. Typically used in Waterfall or traditional methodologies. ([How to Write SRS Document](/how-to-write-srs-document/))
+*   **Software Requirements Specification (SRS):** A comprehensive document detailing all functional and non-functional requirements of a software system. Typically used in Waterfall or traditional methodologies. ([How to Write SRS Document](/2019-05-07-How-to-Write-SRS-Document/))
 *   **User Stories:** Short, simple descriptions of a feature told from the perspective of the person who desires the new capability. Common in Agile methodologies.
     *   **Format:** "As a [type of user], I want [some goal] so that [some reason]."
 *   **Use Cases:** Detailed descriptions of how a user interacts with a system to achieve a specific goal, outlining steps, alternative flows, and exception flows.
@@ -155,7 +155,7 @@ Requirement specification is a cornerstone of successful software development. B
 **What's your biggest challenge in writing clear and concise requirements? Share your thoughts!**
 
 
-{% include blog-footer.html %}
+
 ## Related reads
 
 - [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — requirement basics.

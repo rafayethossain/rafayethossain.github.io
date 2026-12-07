@@ -57,7 +57,7 @@ BPMN (Business Process Model and Notation) is a standardized graphical language 
 ### **Why Should a Business Analyst Use BPMN?**
 
 *   **Clarity and Communication:** BPMN provides a standardized, unambiguous way to visualize complex processes, bridging the communication gap between business and IT.
-*   **Identify Inefficiencies:** By mapping out a process, you can easily spot bottlenecks, redundancies, and areas for improvement ([Gap Analysis](/requirement-analysis-guidelines/)).
+*   **Identify Inefficiencies:** By mapping out a process, you can easily spot bottlenecks, redundancies, and areas for improvement ([Gap Analysis](/2019-04-04-Requirement-Analysis-Guidelines/)).
 *   **Standardization:** It creates a consistent and accurate design that serves as a single source of truth for how a process works.
 
 ### **The Basic Elements of BPMN 2.0**
@@ -104,7 +104,7 @@ Start with a simple "as-is" process map before trying to model every exception. 
 
 - [How to Write Effective Use Cases](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) — describe user-system interactions in detail.
 - [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — connect process maps to requirements.
-- [SWOT Analysis](/a-deep-dive-into-swot-analysis/) — understand the context around process changes.
+- [SWOT Analysis](/swot-analysis-guide/) — understand the context around process changes.
 - [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/) — the BA role behind process work.
 
 {% include blog-footer.html %}

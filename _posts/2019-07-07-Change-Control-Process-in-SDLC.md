@@ -25,7 +25,7 @@ cover-img: /assets/img/cover.jpg
 ---
 In software projects, change is inevitable. Success hinges on managing it effectively. A robust **Change Control Process** within the Software Development Life Cycle (SDLC) provides the structure to handle modifications without derailing the project. This guide covers the essentials of change control, impact analysis, and their implementation.
 
-For a foundational understanding of Business Analysis, [learn more here](/introduction-to-business-analysis/).
+For a foundational understanding of Business Analysis, [learn more here](/2019-01-22-Introduction-to-Business-Analysis/).
 
 ## Key Takeaways
 
@@ -187,7 +187,7 @@ Effective change control is not a barrier to innovation but a facilitator of sus
 **What's your biggest challenge in managing changes in your projects? Share your thoughts in the comments below!**
 
 
-{% include blog-footer.html %}
+
 
 ## Related reads
 

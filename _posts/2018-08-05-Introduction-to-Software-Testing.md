@@ -93,9 +93,9 @@ The STLC is a structured process that defines the steps involved in software tes
 
 1.  **Requirement Analysis:** Understanding the software requirements to define what needs to be tested.
 2.  **Test Planning:** Developing a test strategy, including scope, objectives, and resources.
-3.  **Test Case Development:** Designing detailed test cases based on requirements. For more on this, see our guide on [How to Write Test Case for Software](/how-to-write-test-case-for-software/).
+3.  **Test Case Development:** Designing detailed test cases based on requirements. For more on this, see our guide on [How to Write Test Case for Software](/how-to-write-test-cases-guide/).
 4.  **Test Environment Setup:** Preparing the necessary hardware and software for testing.
-5.  **Test Execution:** Running the test cases and reporting defects. For more on this, see our guide on [How to Write an Effective Bug Report](/how-to-write-an-effective-bug-report/).
+5.  **Test Execution:** Running the test cases and reporting defects. For more on this, see our guide on [How to Write an Effective Bug Report](/how-to-write-effective-bug-report/).
 6.  **Test Cycle Closure:** Summarizing testing activities and outcomes.
 
 ## Levels of Testing
@@ -134,7 +134,7 @@ Evaluates the software's performance, usability, security, and other non-functio
 *   **Usability Testing:** Assesses how easy and intuitive the software is to use.
 *   **Compatibility Testing:** Verifies the software works across different environments (browsers, devices, OS).
 
-For a more detailed breakdown, see our guide on [Software Testing Types](/software-testing-types/).
+For a more detailed breakdown, see our guide on [Software Testing Types](/software-testing-types-guide/).
 
 ## Common Testing Myths Debunked
 

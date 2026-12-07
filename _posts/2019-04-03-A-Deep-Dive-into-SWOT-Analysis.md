@@ -199,7 +199,7 @@ Run a quick SWOT on a real project or product you know. Keep it to 3-5 points pe
 
 - [How to Prepare a Business Case](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/) — use SWOT findings to support decisions.
 - [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — turn insights into requirements.
-- [Pestle Analysis](/2022-11-21-PESTLE-Analysis/) — scan the wider external environment.
+- [Project Monitoring and Control](/project-monitoring-control-guide/) — track whether your actions worked.
 - [Project Monitoring and Control](/project-monitoring-control-guide/) — track whether your actions worked.
 
 {% include blog-footer.html %}

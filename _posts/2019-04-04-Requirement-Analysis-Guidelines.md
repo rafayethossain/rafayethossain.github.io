@@ -70,11 +70,11 @@ Used early in a project to find out which service or product best meets your nee
 
 ### Stakeholder Map
 
-Used to categorize your stakeholders and understand their roles and influence. ([Stakeholder Management & Stakeholder Analysis](/stakeholder-management-business-analyst/))
+Used to categorize your stakeholders and understand their roles and influence. ([Stakeholder Management & Stakeholder Analysis](/mastering-stakeholder-management-guide/))
 
 ### Use Case Diagram
 
-Helps identify who will use your system and what they will do with it. ([Creating Effective Use Case: A Step-by-Step Guide for Software Developers](/creating-effective-use-case/))
+Helps identify who will use your system and what they will do with it. ([Creating Effective Use Case: A Step-by-Step Guide for Software Developers](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/))
 
 ### Process Flow Diagram
 
@@ -112,8 +112,8 @@ BPMN (Business Process Model and Notation) is a graphical notation style, essent
 ## Related reads
 
 - [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — the foundation before analysis.
-- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Technique/) — gather the raw input.
+- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gather the raw input.
 - [How to Prioritize Requirements with MoSCoW](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) — decide what matters most.
-- [Use Case Diagram](/use-case-diagram-guide/) — model user interactions clearly.
+- [Use Case Diagram](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) — model user interactions clearly.
 
 {% include blog-footer.html %}

@@ -135,8 +135,8 @@ A: Some common mistakes that beginners make when learning Python include not pra
 ## Further Reading
 
 *   [How to Install Python on Windows: The Complete Guide for 2025](/how-to-install-python-on-windows/)
-*   [My First Python Selenium Script](/my-first-python-selenium-script/)
-*   [Python Resource Books and Recipe](/python-resource-books-and-recipe/)
+*   [My First Python Selenium Script](/2019-01-09-My-First-Python-Selenium-Script/)
+*   [Python Resource Books and Recipe](/free-python-books/)
 
 ---
 

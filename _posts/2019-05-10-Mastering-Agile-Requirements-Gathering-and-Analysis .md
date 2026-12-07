@@ -198,7 +198,7 @@ For Business Analysts, embracing Agile methodologies is a journey of continuous 
 **What are your biggest challenges or successes as a Business Analyst in an Agile environment? Share your insights in the comments below!**
 
 
-{% include blog-footer.html %}
+
 
 ## Related reads
 

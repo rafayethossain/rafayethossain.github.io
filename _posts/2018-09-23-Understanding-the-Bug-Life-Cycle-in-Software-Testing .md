@@ -127,7 +127,7 @@ This status is used when the reported issue is not considered a defect but rathe
 To ensure a smooth and efficient bug life cycle, consider implementing these best practices:
 
 *   **Clear Communication:** Foster open and transparent communication between all stakeholders (testers, developers, project managers). Use a centralized bug tracking tool to ensure everyone has access to the latest information.
-*   **Detailed Bug Reports:** As discussed in our guide on [How to Write an Effective Bug Report](/2018/09/20/How-to-Write-an-Effective-Bug-Report.html), provide clear, concise, and reproducible steps, along with expected and actual results, screenshots, and environmental details.
+*   **Detailed Bug Reports:** As discussed in our guide on [How to Write an Effective Bug Report](/how-to-write-effective-bug-report/), provide clear, concise, and reproducible steps, along with expected and actual results, screenshots, and environmental details.
 *   **Prioritization and Severity:** Clearly define and consistently apply severity and priority levels to bugs. This helps the team focus on the most critical issues first.
 *   **Regular Triage Meetings:** Conduct regular bug triage meetings with relevant stakeholders to review new bugs, prioritize them, and assign them to developers.
 *   **Automate Where Possible:** Automate repetitive tasks in the bug life cycle, such as notifications, status updates, and report generation.

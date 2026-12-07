@@ -199,6 +199,6 @@ So those are the five phases that a business analyst can use to build a clear bu
 - [Project Initiation Activities of a Business Analyst](/2019-02-07-Project-Initiation-Business-Analysis-Activities/) — where the business case fits in early project work.
 - [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — get the right people behind the case.
 - [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — what comes after approval.
-- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Technique/) — gather the facts you need for a solid case.
+- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gather the facts you need for a solid case.
 
 {% include blog-footer.html %}

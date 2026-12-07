@@ -177,8 +177,8 @@ Pick one small change on a page or product flow (a button label, form step, or h
 ## Related reads
 
 - [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — define the problem before testing solutions.
-- [SWOT Analysis](/a-deep-dive-into-swot-analysis/) — understand context before choosing what to test.
-- [User Interface Design: Wireframes](/mastering-user-interface-design-a-step-by-step-introduction-to-wireframes/) — prototype ideas before experimenting.
+- [SWOT Analysis](/swot-analysis-guide/) — understand context before choosing what to test.
+- [User Interface Design: Wireframes](/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/) — prototype ideas before experimenting.
 - [How to Develop and Manage a Project Budget](/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/) — plan the cost/impact side of changes.
 
 {% include blog-footer.html %}

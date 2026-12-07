@@ -29,7 +29,7 @@ If you're coming from QA, this pairs well with [How to Transition from QA to Bus
 
 ## What is Business Analysis?
 
-Business analysis is a systematic technique to initiating and managing change in organizations, whether for profit, government, or non-profit. ([Change Control Process in SDLC](/change-control-process-in-sdlc/))
+Business analysis is a systematic technique to initiating and managing change in organizations, whether for profit, government, or non-profit. ([Change Control Process in SDLC](/2019-07-07-Change-Control-Process-in-SDLC/))
 
 Business analysis is the activity of facilitating change in an organization by articulating needs and offering solutions that add value to stakeholders. Business analysis allows a company to communicate its needs and the rationale for change, as well as build and describe solutions that can provide value.
 
@@ -81,7 +81,7 @@ Business analysts are responsible for ensuring that the solutions created and de
 *   Driving change.
 *   Facilitating stakeholder collaboration.
 
-A key part of this role involves understanding and defining what the business needs, which is often captured in the form of [software requirements](/2019/03/03/What-is-Software-Requirements.html).
+A key part of this role involves understanding and defining what the business needs, which is often captured in the form of [software requirements](/2019-03-03-What-is-Software-Requirements/).
 
 ### Business Analyst Responsibilities in Business
 
@@ -145,7 +145,7 @@ Basically, a good business analyst is judged on the following attributes:
 1.  **Analytical Thinking:** Successful business analysts possess strong analytical thinking skills to dissect complex problems, identify patterns, and generate meaningful insights. They can break down requirements into manageable components and develop logical solutions.
     *   **How to develop:** Practice problem-solving puzzles, analyze case studies, and break down complex real-world problems into smaller parts.
 
-2.  **Communication and Collaboration:** Effective communication and collaboration are essential for business analysts. They must be able to interact with stakeholders, elicit requirements, and convey technical information in a clear and concise manner. Collaboration skills facilitate effective teamwork and stakeholder alignment. A crucial aspect of this is [stakeholder management](/2019/02/27/Stakeholder-Management-Business-Analyst.html), which involves identifying, analyzing, and engaging with everyone involved in a project.
+2.  **Communication and Collaboration:** Effective communication and collaboration are essential for business analysts. They must be able to interact with stakeholders, elicit requirements, and convey technical information in a clear and concise manner. Collaboration skills facilitate effective teamwork and stakeholder alignment. A crucial aspect of this is [stakeholder management](/mastering-stakeholder-management-guide/), which involves identifying, analyzing, and engaging with everyone involved in a project.
     *   **How to develop:** Participate in group projects, practice active listening, and seek opportunities to present information clearly to diverse audiences.
 
 3.  **Problem-Solving:** Business analysts should have excellent problem-solving skills to analyze business processes, identify gaps, and propose appropriate solutions. They can think critically, evaluate alternatives, and make data-driven decisions.
@@ -190,7 +190,7 @@ Business analysts leverage a variety of tools to perform their tasks efficiently
 
 ## How to Become a Business Analyst
 
-Starting a career as a business analyst can be an exciting and rewarding journey. If you're interested in this field and wondering how to get started, here is an outline to help you kickstart your career: ([How to Become a Business Analyst](/how-to-become-a-business-analyst/))
+Starting a career as a business analyst can be an exciting and rewarding journey. If you're interested in this field and wondering how to get started, here is an outline to help you kickstart your career: ([How to Become a Business Analyst](/business-analyst-career-path-guide/))
 
 ### Define Your Goals
 

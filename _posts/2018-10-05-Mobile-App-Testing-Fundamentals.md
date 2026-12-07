@@ -51,7 +51,7 @@ Hybrid apps ingeniously combine elements of both native and web applications. Th
 
 **Testing Considerations:** A blend of native and web app testing, focusing on framework compatibility, plugin integration, and performance within the native wrapper.
 
-Understanding these distinctions is paramount for tailoring your [testing strategy](/software-testing-types/). Each type demands a specific focus on performance, compatibility, and user experience to ensure optimal quality. The demand for skilled mobile testing professionals continues to grow, opening up numerous opportunities in this dynamic field.
+Understanding these distinctions is paramount for tailoring your [testing strategy](/software-testing-types-guide/). Each type demands a specific focus on performance, compatibility, and user experience to ensure optimal quality. The demand for skilled mobile testing professionals continues to grow, opening up numerous opportunities in this dynamic field.
 
 ---
 

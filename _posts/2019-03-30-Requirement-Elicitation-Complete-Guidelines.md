@@ -527,6 +527,6 @@ Analyzing Interface Time:
 - [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — the basics before elicitation.
 - [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — know who to talk to and how.
 - [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — what to do after you gather requirements.
-- [Use Case Diagram](/use-case-diagram-guide/) — a useful way to model what you learn.
+- [Use Case Diagram](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) — a useful way to model what you learn.
 
 {% include blog-footer.html %}

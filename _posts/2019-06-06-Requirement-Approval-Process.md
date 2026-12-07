@@ -24,7 +24,7 @@ After weeks of eliciting, analyzing, and documenting requirements, the crucial n
 
 This guide breaks down the critical stages of approval and provides actionable steps for success.
 
-For a foundational understanding of Business Analysis, [learn more here](/introduction-to-business-analysis/).
+For a foundational understanding of Business Analysis, [learn more here](/2019-01-22-Introduction-to-Business-Analysis/).
 
 
 _Qucik Link to Specific Topic:_
@@ -102,7 +102,7 @@ A structured requirement approval process is the bedrock of a successful project
 
 **What are your experiences with requirement approval processes? Share your tips or challenges in the comments below!**
 
-{% include blog-footer.html %}
+
 
 
 

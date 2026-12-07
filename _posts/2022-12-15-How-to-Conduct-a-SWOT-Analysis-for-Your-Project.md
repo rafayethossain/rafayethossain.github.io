@@ -117,7 +117,7 @@ A SWOT analysis is most useful when it leads to decisions. Keep it short, honest
 
 ## Related reads
 
-- [SWOT Analysis: A Practical Guide with Examples](/a-deep-dive-into-swot-analysis/) — the full SWOT guide.
+- [SWOT Analysis: A Practical Guide with Examples](/swot-analysis-guide/) — the full SWOT guide.
 - [The Ultimate Guide to Project Risk Management](/project-risk-management-guide/) — turn threats into risk plans.
 - [How to Prepare a Business Case](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/) — use SWOT in project justification.
 

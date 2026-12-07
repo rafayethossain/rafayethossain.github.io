@@ -58,7 +58,7 @@ The goal is to deliver a flawless user experience by identifying and fixing issu
 
 ## Types of Front-End Testing
 
-To achieve comprehensive coverage, front-end testing typically involves a combination of different [testing types](/software-testing-types/):
+To achieve comprehensive coverage, front-end testing typically involves a combination of different [testing types](/software-testing-types-guide/):
 
 ### 1. Unit Testing
 

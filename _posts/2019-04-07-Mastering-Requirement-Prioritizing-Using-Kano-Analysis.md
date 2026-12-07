@@ -108,7 +108,7 @@ Kano analysis is useful when you need more than a simple high/medium/low list. I
 
 - [How to Prioritize Requirements with the MoSCoW Method](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) — a simpler prioritization approach.
 - [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — the broader analysis process.
-- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Technique/) — gather the customer input Kano needs.
+- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gather the customer input Kano needs.
 - [A/B Testing for Business Analysts](/a-b-testing-for-business-analysts/) — validate feature ideas with real data.
 
 {% include blog-footer.html %}

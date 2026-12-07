@@ -385,9 +385,9 @@ Then business requirement will help you to fulfill that rule. Like _Wearing a wa
 
 ## Related reads
 
-- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Technique/) — how to gather requirements from stakeholders.
+- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — how to gather requirements from stakeholders.
 - [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — analyze and refine what you gathered.
 - [How to Prioritize Requirements with MoSCoW](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) — decide what comes first.
-- [Requirement Traceability Matrix (RTM)](/requirement-traceability-matrix-guide/) — track requirements through delivery.
+- [Requirement Traceability Matrix (RTM)](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) — track requirements through delivery.
 
 {% include blog-footer.html %}

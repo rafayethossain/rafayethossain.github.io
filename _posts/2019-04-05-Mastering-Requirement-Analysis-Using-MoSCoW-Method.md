@@ -99,7 +99,7 @@ MoSCoW works best when the team agrees on the rules before prioritizing. Keep "M
 
 - [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — the broader analysis process.
 - [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — define requirements before prioritizing them.
-- [Requirement Traceability Matrix (RTM)](/requirement-traceability-matrix-guide/) — track prioritized requirements through delivery.
-- [SWOT Analysis](/a-deep-dive-into-swot-analysis/) — another decision-support tool for BAs.
+- [Requirement Traceability Matrix (RTM)](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) — track prioritized requirements through delivery.
+- [SWOT Analysis](/swot-analysis-guide/) — another decision-support tool for BAs.
 
 {% include blog-footer.html %}

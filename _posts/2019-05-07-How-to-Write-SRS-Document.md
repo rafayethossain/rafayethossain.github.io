@@ -191,8 +191,8 @@ If you're starting an SRS, write the scope, assumptions, and 10 key functional r
 ## Related reads
 
 - [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — the building blocks of an SRS.
-- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Technique/) — gather the right input before writing.
+- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gather the right input before writing.
 - [How to Prioritize Requirements with the MoSCoW Method](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) — decide what matters most.
-- [Requirement Traceability Matrix (RTM)](/requirement-traceability-matrix-guide/) — track requirements after the SRS.
+- [Requirement Traceability Matrix (RTM)](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) — track requirements after the SRS.
 
 {% include blog-footer.html %}

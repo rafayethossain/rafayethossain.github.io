@@ -25,7 +25,7 @@ This foundational module introduces you to the world of business analysis. You'l
     -   Essential BA Skills: A look at the analytical, communication, and technical skills required.
 -   **1.2: Key Methodologies and Frameworks**
     -   **BABOK Guide:** An introduction to the Business Analysis Body of Knowledge.
-    -   **Agile vs. Waterfall:** Understanding the core principles of these key [project management methodologies](/agile-vs-waterfall-choosing-the-right-methodology-for-your-project/).
+    -   **Agile vs. Waterfall:** Understanding the core principles of these key [project management methodologies](/2022-11-28-Agile-vs-Waterfall-Choosing-the-Right-Methodology-for-Your-Project/).
     -   Adapting your approach based on project needs.
 
 **Dive Deeper:**
@@ -40,8 +40,8 @@ This is where the core of business analysis lies. This module covers the complet
     -   **Techniques:** Mastering interviews, workshops, surveys, and observation.
     -   **Documentation:** Creating clear and concise use cases, user stories, and process models (BPMN, UML).
 -   **2.2: Analyzing and Prioritizing Requirements**
-    -   **MoSCoW & Kano Analysis:** Practical techniques for prioritizing what's most important. ([Mastering Requirement Analysis Using MoSCoW Method](/mastering-requirement-analysis-using-moscow-method/))
-    -   **Stakeholder Collaboration:** Ensuring everyone is aligned on the project's goals. ([Stakeholder Management Business Analyst](/stakeholder-management-business-analyst/))
+    -   **MoSCoW & Kano Analysis:** Practical techniques for prioritizing what's most important. ([Mastering Requirement Analysis Using MoSCoW Method](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/))
+    -   **Stakeholder Collaboration:** Ensuring everyone is aligned on the project's goals. ([Stakeholder Management Business Analyst](/mastering-stakeholder-management-guide/))
 -   **2.3: Validation and Verification**
     -   **Traceability Matrix:** Managing requirements throughout the project.
     -   **Walkthroughs & Reviews:** Ensuring requirements are complete, consistent, and feasible.

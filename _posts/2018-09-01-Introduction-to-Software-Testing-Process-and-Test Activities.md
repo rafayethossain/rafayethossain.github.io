@@ -59,7 +59,7 @@ graph TD
 
 **Goal:** To design and develop detailed test cases, test scripts, and test data based on the identified requirements and test plan.
 
-**Activities:** Design Test Cases, prioritize Test Cases, develop Test Scripts (for automation), prepare Test Data, review Test Cases and Scripts, update Traceability Matrix. For more on this, see our guide on [How to Write Test Case for Software](/how-to-write-test-case-for-software/).
+**Activities:** Design Test Cases, prioritize Test Cases, develop Test Scripts (for automation), prepare Test Data, review Test Cases and Scripts, update Traceability Matrix. For more on this, see our guide on [How to Write Test Case for Software](/how-to-write-test-cases-guide/).
 
 **Entry Criteria:** Test Planning phase is complete, and the Test Plan document is approved.
 
@@ -79,7 +79,7 @@ graph TD
 
 **Goal:** To systematically execute the designed test cases, record the results, and identify and report any defects found.
 
-**Activities:** Execute Test Cases, Record Test Results, Log Defects, Retest Defects, Perform Regression Testing, Track Defects. For more on this, see our guide on [How to Write an Effective Bug Report](/how-to-write-an-effective-bug-report/).
+**Activities:** Execute Test Cases, Record Test Results, Log Defects, Retest Defects, Perform Regression Testing, Track Defects. For more on this, see our guide on [How to Write an Effective Bug Report](/how-to-write-effective-bug-report/).
 
 **Entry Criteria:** Test Environment set up and stable; test cases and test data ready and approved; AUT deployed and accessible.
 

@@ -22,7 +22,7 @@ This guide covers the common BA career path, the skills that matter, and practic
 
 ## What is a Business Analyst?
 
-A Business Analyst is a professional who works with organizations to help them improve their processes and systems. They act as a bridge between the business stakeholders and the IT team, ensuring that everyone is on the same page and that the solutions being developed meet the needs of the business. For a deeper dive, check out our [Introduction to Business Analysis](/introduction-to-business-analysis/).
+A Business Analyst is a professional who works with organizations to help them improve their processes and systems. They act as a bridge between the business stakeholders and the IT team, ensuring that everyone is on the same page and that the solutions being developed meet the needs of the business. For a deeper dive, check out our [Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/).
 
 ## Key Takeaways
 
@@ -108,7 +108,7 @@ Ready to start your career as a Business Analyst? Here are a few steps you can t
 2.  **Gain Experience:** Look for opportunities to gain practical experience, such as internships, volunteer work, or personal projects.
 3.  **Network:** Connect with other BAs on LinkedIn and attend industry events.
 
-For more tips, check out our guide on [How to Become a Business Analyst](/how-to-become-a-business-analyst/).
+For more tips, check out our guide on [How to Become a Business Analyst](/business-analyst-career-path-guide/).
 
 ---
 
