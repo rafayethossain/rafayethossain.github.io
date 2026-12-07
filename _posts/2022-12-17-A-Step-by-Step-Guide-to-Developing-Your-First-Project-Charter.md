@@ -12,6 +12,7 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+last-updated: 2026-12-07
 ---
 
 As a project manager, your success depends on your ability to plan, execute and deliver projects within scope, budget and timelines. The first step towards achieving this success is developing a comprehensive project charter. In this blog, we will guide you through the process of developing your first project charter.
@@ -224,9 +225,13 @@ The project charter is a living document, and it should be updated regularly to 
 Once the project charter is complete, it should be reviewed and approved by all key stakeholders. This will help ensure that everyone is on the same page and understands the project’s goals, objectives, and scope.
 
 
-In conclusion, developing a project charter is a critical step in ensuring the success of an IT project. A well-written project charter provides a clear roadmap and a foundation for project planning, execution, and delivery. By following the key elements and steps outlined in this blog, and incorporating best practices for preparing a project charter, you can improve.
+A good project charter doesn't need to be long. It needs to make the project's purpose, scope, authority, and success criteria clear.
 
-**[⬆ back to top](#define-the-scope-of-the-project)**
+## Related reads
+
+- [Project Initiation Activities for a Business Analyst](/2019-02-07-Project-Initiation-Business-Analysis-Activities/) — early project work.
+- [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — define scope clearly.
+- [How to Prepare a Business Case](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/) — justify the project.
+- [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — what comes after the charter.
+
 {% include blog-footer.html %}
-
-![Diary](/assets/img/diary.png "Diary")
