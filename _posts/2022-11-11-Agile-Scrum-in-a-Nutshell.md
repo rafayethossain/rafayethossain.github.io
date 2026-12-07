@@ -3,6 +3,7 @@ layout: post
 title: "Agile Scrum in a Nutshell: A Beginner's Guide"
 subtitle: "Your complete guide to the Scrum framework. Learn the roles, events, and artifacts to deliver projects successfully."
 date: 2022-11-11
+last-updated: 2026-12-07
 author: "Rafayet Hossain"
 description: "A comprehensive guide to Agile Scrum for beginners. Learn the core concepts, roles, events, and artifacts of the Scrum framework to ensure your project's success."
 tags:
@@ -305,8 +306,12 @@ Let's say you're working on a software project that involves developing a softwa
 - Component Team — each team is only responsible for the implementation for dedicated components in the system. For example, User Interface, Business Logic and Infrastructure.
 - Feature Team — fully responsible for implementation on of user stories as contained in the Scrum Backlog.
 
-Scrum is a powerful framework for Agile project management that can help software teams deliver high-quality products in shorter timeframes. By focusing on transparency, inspection, and adaptation, and guided by the values of commitment, focus, openness, respect, and courage, Scrum enables teams to collaborate effectively, prioritize work, and deliver value to customers. By understanding the roles, artifacts, and events of Scrum, and how it can be applied in software projects, beginner project managers can begin to master the Scrum framework and deliver successful projects.
+## Related reads
+
+- [Agile Project Management for Beginners](/2022-11-05-Agile-Project-Management-for-Beginners/) — the bigger Agile picture.
+- [How to Write SMART User Stories and Epics](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/) — write better backlog items.
+- [Agile vs. Waterfall](/2022-11-28-Agile-vs-Waterfall-Choosing-the-Right-Methodology-for-Your-Project/) — when Scrum fits.
+- [The Project Manager's Guide to Effective Team Collaboration](/2025-07-30-The-Project-Manager's-Guide-to-Effective-Team-Collaboration/) — make Scrum teamwork work.
 
 {% include blog-footer.html %}
 
-![Diary](/assets/img/diary.png "Diary")
