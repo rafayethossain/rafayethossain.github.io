@@ -48,6 +48,30 @@
     var materialB = new THREE.MeshStandardMaterial({ color: 0xC98A52, roughness: 0.5, metalness: 0.1, transparent: true, opacity: 0.35, wireframe: true });
     var materialC = new THREE.MeshStandardMaterial({ color: 0xEAE1CF, roughness: 0.6, metalness: 0.05, transparent: true, opacity: 0.25, wireframe: true });
 
+    function applyTheme() {
+      var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (dark) {
+        ambient.color.setHex(0xCFC4E8); ambient.intensity = 0.55;
+        key.color.setHex(0xB3A5E8); key.intensity = 0.9;
+        fill.color.setHex(0xD89A63); fill.intensity = 0.2;
+        materialA.color.setHex(0xBEB3D4); materialA.opacity = 0.40;
+        materialB.color.setHex(0xD89A63); materialB.opacity = 0.28;
+        materialC.color.setHex(0x8E7CC2); materialC.opacity = 0.22;
+        pMat.color.setHex(0xD6CDEF); pMat.opacity = 0.45;
+        if (renderer.setClearColor) renderer.setClearColor(0x000000, 0);
+      } else {
+        ambient.color.setHex(0xF4EFE4); ambient.intensity = 0.75;
+        key.color.setHex(0x7A63B8); key.intensity = 0.65;
+        fill.color.setHex(0xC98A52); fill.intensity = 0.22;
+        materialA.color.setHex(0x7A63B8); materialA.opacity = 0.28;
+        materialB.color.setHex(0xB86A3A); materialB.opacity = 0.22;
+        materialC.color.setHex(0x574A93); materialC.opacity = 0.16;
+        pMat.color.setHex(0x6B5A97); pMat.opacity = 0.35;
+        if (renderer.setClearColor) renderer.setClearColor(0x000000, 0);
+      }
+      materialA.needsUpdate = materialB.needsUpdate = materialC.needsUpdate = pMat.needsUpdate = true;
+    }
+
     var shapes = [];
     function addShape(geo, mat, x, y, z, s) {
       var m = new THREE.Mesh(geo, mat);
@@ -82,6 +106,9 @@
     var pMat = new THREE.PointsMaterial({ color: 0xE7DFF6, size: 0.06, transparent: true, opacity: 0.55 });
     var points = new THREE.Points(pGeo, pMat);
     scene.add(points);
+
+    applyTheme();
+    document.addEventListener('themechange', function () { applyTheme(); });
 
     var width = 0, height = 0, raf = null, running = false;
     function resize() {

@@ -42,6 +42,11 @@ layout: null
   --color-button-bg: #412F6B;
   --color-button-bg-hover: #574A93;
   --color-button-text: #FFFFFF;
+  --hero-bg-start: #E6DDF3;
+  --hero-bg-end: #D8C8A8;
+  --hero-text: #1E1934;
+  --hero-text-muted: #4E446D;
+  --hero-dot: #7A63B8;
 
   /* Fluid type scale (min → max, viewport-driven) */
   --step--1: clamp(0.8125rem, 0.79rem + 0.12vw, 0.875rem);
@@ -105,6 +110,11 @@ layout: null
   --color-button-bg: #574A93;
   --color-button-bg-hover: #6B5CB0;
   --color-button-text: #FFFFFF;
+  --hero-bg-start: #3A2D57;
+  --hero-bg-end: #1E1934;
+  --hero-text: #F6F3FB;
+  --hero-text-muted: #D6CDEF;
+  --hero-dot: #C9B9F2;
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3), 0 2px 8px rgba(0, 0, 0, 0.22);
   --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35), 0 2px 8px rgba(0, 0, 0, 0.25);
   --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.45), 0 6px 16px rgba(0, 0, 0, 0.3);
@@ -794,13 +804,7 @@ footer .footer-custom-content {
   position: relative;
 }
 .intro-header.big-img {
-  background: no-repeat center center;
-  background-color: #3E3558;
-  background-blend-mode: multiply;
-  -webkit-background-size: cover;
-  -moz-background-size: cover;
-  background-size: cover;
-  -o-background-size: cover;
+  background: linear-gradient(180deg, var(--hero-bg-start) 0%, var(--hero-bg-end) 100%);
   margin-top: 3.1875rem; /* The small navbar is 50px tall + 1px border */
   margin-bottom: 2.1875rem;
   overflow: hidden;
@@ -831,15 +835,26 @@ footer .footer-custom-content {
 }
 
 .intro-header.big-img h1,
+.intro-header.big-img .page-heading h1,
+.intro-header.big-img .post-heading h1 {
+  color: var(--hero-text);
+}
 .intro-header.big-img .page-subheading,
 .intro-header.big-img .post-subheading,
 .intro-header.big-img .post-meta,
 .intro-header.big-img .post-meta a {
-  color: #FFFFFF;
+  color: var(--hero-text-muted);
+}
+.intro-header.big-img .post-meta a:hover,
+.intro-header.big-img .post-meta a:focus {
+  color: var(--hero-text);
 }
 
 .intro-header.big-img .post-meta .meta-item i {
-  color: #E7DFF6;
+  color: var(--hero-dot);
+}
+.intro-header.big-img hr.small {
+  border-color: var(--hero-dot);
 }
 nav.top-nav-short-permanent ~ header > .intro-header {
   margin-top: 5rem;
