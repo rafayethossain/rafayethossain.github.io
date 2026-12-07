@@ -71,6 +71,32 @@
 
     post.parentNode.insertBefore(details, post);
 
+    // Hide redundant manual in-post TOC blocks when the automatic TOC is shown.
+    // Matches common patterns like "Quick Links..." or "Table of Contents".
+    var manualTocPattern = /quick links?|table of contents|on this page/i;
+    var topNodes = Array.prototype.slice.call(post.children).slice(0, 8);
+    topNodes.forEach(function (node) {
+      if (node.classList && node.classList.contains("post-toc")) return;
+      var text = (node.textContent || "").trim();
+      if (!text || text.length > 60) return;
+      if (!manualTocPattern.test(text)) return;
+      // Hide the label and its adjacent link list, if present.
+      node.style.display = "none";
+      var next = node.nextElementSibling;
+      if (next && (next.tagName === "UL" || next.tagName === "OL")) {
+        // Only hide lists that look like anchor links.
+        var linksInList = next.querySelectorAll('a[href^="#"]');
+        if (linksInList.length >= 2) {
+          next.style.display = "none";
+          // Also hide a trailing HR if it's directly after the list.
+          var after = next.nextElementSibling;
+          if (after && after.tagName === "HR") {
+            after.style.display = "none";
+          }
+        }
+      }
+    });
+
     // Active-section highlighting. Uses the navbar offset as the reading line.
     var links = Array.prototype.slice.call(details.querySelectorAll("a"));
     var byId = {};
