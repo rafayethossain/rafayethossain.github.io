@@ -119,7 +119,7 @@ Write down the kind of BA work that interests you most (process improvement, pro
 
 - [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/) — what the role looks like day to day.
 - [A Practical Business Analysis Curriculum for Beginners](/2019-01-20-A-Comprehensive-Curriculum-for-Beginners-IT-Business-Analysis-Course/) — a learning roadmap.
-- [Business Analyst Job Preparation Tips and Best Practices](/2019-01-26-Business%20Analyst-Job-Preparation-Tips-and-Best-Practices/) — interview and job-search prep.
+- [Business Analyst Job Preparation Tips and Best Practices](/2019-01-26-Business-Analyst-Job-Preparation-Tips-and-Best-Practices/) — interview and job-search prep.
 - [How to Transition from QA to Business Analysis](/qa-to-ba-transition-guide/) — a common path into BA work.
 
 {% include blog-footer.html %}

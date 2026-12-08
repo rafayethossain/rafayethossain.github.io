@@ -116,7 +116,7 @@ By the end of this curriculum, you should have a solid foundation for junior BA 
 
 - [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/) — the role and day-to-day basics.
 - [The Business Analyst Career Path](/business-analyst-career-path-guide/) — roles, growth, and skills.
-- [Business Analyst Job Preparation Tips and Best Practices](/2019-01-26-Business%20Analyst-Job-Preparation-Tips-and-Best-Practices/) — prepare for interviews and applications.
+- [Business Analyst Job Preparation Tips and Best Practices](/2019-01-26-Business-Analyst-Job-Preparation-Tips-and-Best-Practices/) — prepare for interviews and applications.
 - [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — a core BA skill to learn early.
 
 {% include blog-footer.html %}

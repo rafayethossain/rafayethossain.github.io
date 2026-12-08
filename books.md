@@ -126,7 +126,7 @@ description: A curated collection of free programming, software testing, and tec
   </div>
 
   <div class="section-desc">
-    The Ultimate Free eBooks Library for Developers & Testers. Please share and enjoy!
+    A curated collection of free programming and testing books. Please share and enjoy!
   </div>
 
   <div class="disclaimer">
@@ -135,11 +135,11 @@ description: A curated collection of free programming, software testing, and tec
 
   <!-- Original content preserved below -->
 
-## The Ultimate Free eBooks Library for Developers & Testers
+## Free programming and testing books
 
-_Discover 100+ hand-picked technical books that won't cost you a penny—your shortcut to mastering software testing, Python programming, and development skills._
+_Explore hand-picked technical books that won't cost you a penny—covering software testing, Python programming, and development skills._
 
-Learning new tech skills shouldn't break the bank. That's why I've spent countless hours curating this treasure trove of free technical books that have helped thousands of developers and testers level up their careers.
+Learning new tech skills shouldn't break the bank. That's why I've put together a curated list of free technical books for developers and testers.
 
 Whether you're debugging your first Python script or designing comprehensive test strategies, these resources will accelerate your learning journey without the hefty price tag.
 

@@ -46,7 +46,7 @@ Every project progresses through a series of distinct phases, collectively known
 
 2.  **Planning:**
     *   **Purpose:** To develop a detailed roadmap for the project.
-    *   **Activities:** Creating a comprehensive **Project Plan** (including detailed schedule, budget, and resource allocation), defining **Project Scope** and **Requirements**, and formulating a **Risk Management Plan**. For more on this, see our [tips for creating a project management plan that works](/2022/12/14/Tips-for-Creating-a-Project-Management-Plan-that-Works.html).
+    *   **Activities:** Creating a comprehensive **Project Plan** (including detailed schedule, budget, and resource allocation), defining **Project Scope** and **Requirements**, and formulating a **Risk Management Plan**. For more on this, see our [tips for creating a project management plan that works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/).
 
 3.  **Execution:**
     *   **Purpose:** To carry out the work defined in the project plan.
@@ -74,7 +74,7 @@ Project management methodologies provide structured approaches to guide project 
     *   **Approach:** An iterative and flexible approach that emphasizes adaptive planning, continuous feedback, and incremental delivery.
     *   **Best for:** Projects with evolving requirements, high uncertainty, and a need for rapid delivery (e.g., software development).
     *   **Pros:** Flexible, adaptable to change, promotes collaboration and continuous improvement.
-    *   **Cons:** Requires active stakeholder involvement, can be challenging to manage scope creep if not properly controlled. For a deeper dive, check out our [beginner's guide to Agile project management](/2022/11/05/Agile-Project-Management-for-Beginners.html).
+    *   **Cons:** Requires active stakeholder involvement, can be challenging to manage scope creep if not properly controlled. For a deeper dive, check out our [beginner's guide to Agile project management](/2022-11-05-Agile-Project-Management-for-Beginners/).
 
     *   **Scrum:** A popular **Agile framework** that uses short, time-boxed iterations called "sprints" and emphasizes self-organizing teams.
 
