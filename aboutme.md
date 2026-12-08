@@ -6,7 +6,7 @@ permalink: /aboutme
 
 <style>
 .aboutme-modern {
-  max-width: 700px;
+  max-width: 760px;
   margin: 2rem auto;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
@@ -20,8 +20,8 @@ permalink: /aboutme
   margin-bottom: 1.5rem;
 }
 .aboutme-modern .avatar img {
-  width: 110px;
-  height: 110px;
+  width: 120px;
+  height: 120px;
   border-radius: 50%;
   object-fit: cover;
   box-shadow: var(--shadow-sm);
@@ -40,22 +40,19 @@ permalink: /aboutme
 .aboutme-modern .subtitle {
   text-align: center;
   color: var(--color-accent);
-  font-size: 1.15em;
+  font-size: 1.08rem;
   font-weight: 600;
-  margin-bottom: 0.7em;
+  margin-bottom: 1rem;
+  line-height: 1.7;
 }
-.aboutme-modern blockquote {
-  border-left: 4px solid var(--color-accent);
-  background: var(--color-surface-alt);
+.aboutme-modern .lead {
+  font-size: 1.08rem;
+  line-height: 1.8;
   color: var(--color-text-main);
-  font-size: 1.1rem;
-  margin: 1.5rem 0;
-  padding: 1rem 1.5rem;
-  text-align: center;
-  font-style: italic;
+  margin: 0 0 1.25rem;
 }
 .aboutme-modern .section {
-  margin: 2rem 0 1.5rem 0;
+  margin: 1.75rem 0;
 }
 .aboutme-modern .aboutme-heading {
   margin: 0 0 0.75rem;
@@ -66,19 +63,46 @@ permalink: /aboutme
 }
 .aboutme-modern ul {
   margin-left: 1.2rem;
-  margin-bottom: 1.2rem;
+  margin-bottom: 0.75rem;
 }
 .aboutme-modern li {
-  margin-bottom: 0.5rem;
-  line-height: 1.7;
+  margin-bottom: 0.55rem;
+  line-height: 1.75;
 }
 .aboutme-modern .highlight {
   color: var(--color-link);
   font-weight: 600;
 }
+.aboutme-modern .facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1.25rem 0 0;
+}
+.aboutme-modern .fact {
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+}
+.aboutme-modern .fact-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-bottom: 0.2rem;
+}
+.aboutme-modern .fact-value {
+  display: block;
+  color: var(--color-text-main);
+  line-height: 1.6;
+  font-size: 0.96rem;
+}
 .aboutme-modern .social {
   text-align: center;
-  margin: 2.5rem 0 1.5rem 0;
+  margin: 2rem 0 1.5rem 0;
 }
 .aboutme-modern .social a {
   margin: 0 0.5em;
@@ -92,20 +116,43 @@ permalink: /aboutme
   margin-top: 2rem;
 }
 .aboutme-modern .closing p { margin: 0 0 0.75rem; }
-.aboutme-modern .aboutme-contact {
+.aboutme-modern .actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+.aboutme-modern .btn-primary-link,
+.aboutme-modern .btn-secondary-link {
   display: inline-block;
-  padding: 0.7rem 1.2rem;
+  padding: 0.75rem 1.2rem;
   border-radius: var(--radius-sm);
-  background: var(--color-button-bg);
-  color: var(--color-button-text);
   font-weight: 700;
   text-decoration: none;
 }
-.aboutme-modern .aboutme-contact:hover,
-.aboutme-modern .aboutme-contact:focus {
+.aboutme-modern .btn-primary-link {
+  background: var(--color-button-bg);
+  color: var(--color-button-text);
+}
+.aboutme-modern .btn-primary-link:hover,
+.aboutme-modern .btn-primary-link:focus {
   background: var(--color-button-bg-hover);
   color: var(--color-button-text);
   text-decoration: none;
+}
+.aboutme-modern .btn-secondary-link {
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-link);
+  background: transparent;
+}
+.aboutme-modern .btn-secondary-link:hover,
+.aboutme-modern .btn-secondary-link:focus {
+  color: var(--color-link-hover);
+  text-decoration: none;
+}
+@media (max-width: 700px) {
+  .aboutme-modern .facts { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
   .aboutme-modern { padding: 1.25rem 1rem; margin: 1rem auto; }
@@ -117,28 +164,46 @@ permalink: /aboutme
   <div class="avatar">
     <img src="{{ '/assets/img/my-avatar.png' | relative_url }}" alt="Rafayet Hossain" loading="lazy">
   </div>
+
   <h2>Rafayet Hossain</h2>
   <div class="subtitle">
     Business Systems Analyst &nbsp;|&nbsp; Project Manager &nbsp;|&nbsp; SQA Engineer
   </div>
 
-  <blockquote>
-    "Empowering organizations to bridge the gap between business and technology."
-  </blockquote>
+  <p class="lead">I help teams turn business needs into software that people actually use. My work sits in the handoff between business and engineering: understanding the real problem, writing it clearly, and staying close through delivery and rollout.</p>
 
-  <div class="section">
-    I am passionate about driving digital transformation and delivering value through technology. With a strong background in business analysis, project management, and software quality assurance, I help organizations turn ideas into impactful solutions.
-  </div>
+  <p class="lead">I started on the technical side with a degree in Computer Science &amp; Engineering and an early role as a software engineer. Since 2018, I have worked at TechnoVista Limited as a Business Systems Analyst and SQA across garments, government, and broadcast projects. I am also a certified Lean Six Sigma Black Belt and currently pursuing postgraduate study in Computer Science.</p>
 
   <div class="section">
     <h3 class="aboutme-heading">What I do</h3>
     <ul>
-      <li><span class="highlight">Business Analysis</span>: Requirements gathering, process improvement, stakeholder management</li>
-      <li><span class="highlight">Project Management</span>: Agile & Waterfall, planning, risk management, team leadership</li>
-      <li><span class="highlight">Software Quality Assurance</span>: Test planning, automation, defect management</li>
-      <li><span class="highlight">Technical Writing</span>: Documentation, user guides, knowledge sharing</li>
+      <li><span class="highlight">Business Analysis:</span> requirements gathering, process mapping, user stories, wireframes, and acceptance criteria.</li>
+      <li><span class="highlight">Project Management:</span> planning, scope and risk control, UAT coordination, and rollout support across Agile, Waterfall, and hybrid delivery.</li>
+      <li><span class="highlight">Software Quality Assurance:</span> test strategy, test cases, functional and user-acceptance testing, and defect triage.</li>
+      <li><span class="highlight">Consulting &amp; Training:</span> practical mentoring and team support for BA, delivery, and documentation.</li>
     </ul>
-    I believe in continuous learning, collaboration, and making technology accessible to everyone. My approach is rooted in empathy, clear communication, and a drive for excellence.
+  </div>
+
+  <div class="section">
+    <h3 class="aboutme-heading">At a glance</h3>
+    <div class="facts">
+      <div class="fact">
+        <span class="fact-label">Experience</span>
+        <span class="fact-value">8+ years in software delivery</span>
+      </div>
+      <div class="fact">
+        <span class="fact-label">Current focus</span>
+        <span class="fact-value">Business analysis, project delivery, and QA</span>
+      </div>
+      <div class="fact">
+        <span class="fact-label">Domains</span>
+        <span class="fact-value">Garments, government, and broadcast</span>
+      </div>
+      <div class="fact">
+        <span class="fact-label">Based in</span>
+        <span class="fact-value">Dhaka, Bangladesh</span>
+      </div>
+    </div>
   </div>
 
   <div class="social">
@@ -155,6 +220,9 @@ permalink: /aboutme
 
   <div class="closing">
     <p>Open to conversations about business analysis, project delivery, and quality.</p>
-    <p><a class="aboutme-contact" href="mailto:rafayet13@gmail.com">Email me</a></p>
+    <div class="actions">
+      <a class="btn-primary-link" href="mailto:rafayet13@gmail.com">Email me</a>
+      <a class="btn-secondary-link" href="https://rafayethossain.github.io/portfolio/" target="_blank" rel="noopener noreferrer">View portfolio</a>
+    </div>
   </div>
 </div>
