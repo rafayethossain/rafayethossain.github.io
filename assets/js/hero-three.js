@@ -100,12 +100,12 @@
     var oct = new THREE.OctahedronGeometry(1.2, 0);
     var tor = new THREE.TorusGeometry(1.3, 0.28, 10, 28);
 
-    addShape(ico, materialA, -6.5, 1.8, -2, 1.0);
-    addShape(oct, materialB, 6.2, -1.2, -1, 1.1);
-    addShape(tor, materialC, 0.5, 2.8, -4, 1.0);
-    addShape(ico, materialB, 3.8, 2.2, -3, 0.6);
-    addShape(oct, materialA, -2.8, -2.6, -3, 0.75);
-    addShape(tor, materialA, -8.2, -1.5, -5, 0.7);
+    addShape(ico, materialA, -8.8, 1.6, -2, 1.0);
+    addShape(oct, materialB, 8.6, -1.2, -1, 1.05);
+    addShape(tor, materialC, -6.2, -2.4, -4, 0.9);
+    addShape(ico, materialB, 6.8, 2.3, -3, 0.65);
+    addShape(oct, materialA, -10.2, -0.8, -5, 0.72);
+    addShape(tor, materialA, 10.0, 0.8, -5, 0.72);
 
     applyTheme();
     document.addEventListener('themechange', function () { applyTheme(); });

@@ -825,6 +825,8 @@ footer .footer-custom-content {
   height: 100%;
   display: block;
   opacity: var(--hero-canvas-opacity, 0.38);
+  -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.35) 28%, rgba(0,0,0,0.12) 42%, rgba(0,0,0,0.12) 58%, rgba(0,0,0,0.35) 72%, rgba(0,0,0,0.95) 100%);
+  mask-image: linear-gradient(to right, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.35) 28%, rgba(0,0,0,0.12) 42%, rgba(0,0,0,0.12) 58%, rgba(0,0,0,0.35) 72%, rgba(0,0,0,0.95) 100%);
 }
 .intro-header.big-img::after {
   content: "";
