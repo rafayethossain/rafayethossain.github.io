@@ -7,6 +7,34 @@ layout: page
 {% assign posts = paginator.posts | default: site.posts %}
 {% assign date_format = site.date_format | default: "%B %-d, %Y" %}
 
+{% if paginator.page == 1 or paginator == nil %}
+<section class="start-here" aria-labelledby="start-here-title">
+  <div class="start-here-inner">
+    <p class="start-here-eyebrow">Start here</p>
+    <h2 id="start-here-title" class="start-here-title">Practical guides for real project work</h2>
+    <p class="start-here-text">Notes and how-to guides on business analysis, project management, QA, and useful tech skills.</p>
+    <div class="start-here-links">
+      <a class="start-here-card" href="{{ '/2019-01-22-Introduction-to-Business-Analysis/' | relative_url }}">
+        <span class="start-here-card-label">Business Analysis</span>
+        <span class="start-here-card-title">An Introduction to Business Analysis</span>
+      </a>
+      <a class="start-here-card" href="{{ "/2022-10-10-Project-Management-Beginner's-Guide/" | relative_url }}">
+        <span class="start-here-card-label">Project Management</span>
+        <span class="start-here-card-title">Project Management Beginner's Guide</span>
+      </a>
+      <a class="start-here-card" href="{{ '/introduction-to-software-testing-guide/' | relative_url }}">
+        <span class="start-here-card-label">Software Testing</span>
+        <span class="start-here-card-title">Introduction to Software Testing</span>
+      </a>
+      <a class="start-here-card" href="{{ '/beginner-tips-for-learning-python/' | relative_url }}">
+        <span class="start-here-card-label">Python</span>
+        <span class="start-here-card-title">10 Practical Tips for Learning Python</span>
+      </a>
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <!-- role="list" needed so that `list-style: none` in Safari doesn't remove the list semantics -->
 <ul class="posts-list list-unstyled" role="list">
   {% for post in posts %}
