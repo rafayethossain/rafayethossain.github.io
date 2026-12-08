@@ -2421,3 +2421,17 @@ html { scroll-behavior: smooth; }
   .start-here-card { transition: none; }
   .start-here-card:hover, .start-here-card:focus { transform: none; }
 }
+
+/* Home posts section heading */
+.posts-section-header {
+  margin: 0 0 0.9rem;
+}
+.posts-section-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: var(--body-font);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
