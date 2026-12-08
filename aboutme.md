@@ -2,6 +2,7 @@
 layout: page
 title: About Me
 permalink: /aboutme
+description: About Rafayet Hossain, a Business Systems Analyst, Project Manager, and SQA professional based in Dhaka, Bangladesh.
 ---
 
 <style>

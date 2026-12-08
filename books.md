@@ -1,16 +1,18 @@
 ---
 layout: page
-title: "100+ Free Programming & Testing Books: Ultimate Developer Resource Library 2025"
-subtitle: The Ultimate Free eBooks Library for Developers & Testers
+title: "Free Programming and Testing Books"
+subtitle: A curated library of free eBooks for developers and testers
+description: A curated collection of free programming, software testing, and technology eBooks for developers and testers.
 ---
 
 <style>
 .books-modern {
   max-width: 900px;
-  margin: 2.5rem auto 2rem auto;
-  background: var(--color-bg);
-  border-radius: 1.2rem;
-  box-shadow: 0 4px 32px rgba(0,0,0,0.07);
+  margin: 2rem auto;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
   padding: 2.5rem 2rem 2rem 2rem;
   font-family: var(--body-font);
 }
