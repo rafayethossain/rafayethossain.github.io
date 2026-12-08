@@ -7,10 +7,11 @@ permalink: /aboutme
 <style>
 .aboutme-modern {
   max-width: 700px;
-  margin: 2.5rem auto 2rem auto;
-  background: var(--color-bg);
-  border-radius: 1.2rem;
-  box-shadow: 0 4px 32px rgba(0,0,0,0.07);
+  margin: 2rem auto;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
   padding: 2.5rem 2rem 2rem 2rem;
   font-family: var(--body-font);
 }
@@ -54,7 +55,14 @@ permalink: /aboutme
   font-style: italic;
 }
 .aboutme-modern .section {
-  margin: 2.2rem 0 1.5rem 0;
+  margin: 2rem 0 1.5rem 0;
+}
+.aboutme-modern .aboutme-heading {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+  font-family: var(--body-font);
+  font-weight: 700;
+  color: var(--color-heading);
 }
 .aboutme-modern ul {
   margin-left: 1.2rem;
@@ -80,19 +88,34 @@ permalink: /aboutme
 .aboutme-modern .closing {
   text-align: center;
   color: var(--color-text-muted);
-  font-size: 1em;
+  font-size: 1rem;
   margin-top: 2rem;
-  font-style: italic;
+}
+.aboutme-modern .closing p { margin: 0 0 0.75rem; }
+.aboutme-modern .aboutme-contact {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-button-bg);
+  color: var(--color-button-text);
+  font-weight: 700;
+  text-decoration: none;
+}
+.aboutme-modern .aboutme-contact:hover,
+.aboutme-modern .aboutme-contact:focus {
+  background: var(--color-button-bg-hover);
+  color: var(--color-button-text);
+  text-decoration: none;
 }
 @media (max-width: 600px) {
-  .aboutme-modern { padding: 1.2rem 0.5rem; }
-  .aboutme-modern h2 { font-size: 1.5rem; }
+  .aboutme-modern { padding: 1.25rem 1rem; margin: 1rem auto; }
+  .aboutme-modern h2 { font-size: 1.7rem; }
 }
 </style>
 
 <div class="aboutme-modern">
   <div class="avatar">
-    <img src="/assets/img/my-avatar.png" alt="Rafayet Hossain avatar" loading="lazy">
+    <img src="{{ '/assets/img/my-avatar.png' | relative_url }}" alt="Rafayet Hossain" loading="lazy">
   </div>
   <h2>Rafayet Hossain</h2>
   <div class="subtitle">
@@ -108,7 +131,7 @@ permalink: /aboutme
   </div>
 
   <div class="section">
-    <strong>What I Do:</strong>
+    <h3 class="aboutme-heading">What I do</h3>
     <ul>
       <li><span class="highlight">Business Analysis</span>: Requirements gathering, process improvement, stakeholder management</li>
       <li><span class="highlight">Project Management</span>: Agile & Waterfall, planning, risk management, team leadership</li>
@@ -131,6 +154,7 @@ permalink: /aboutme
   </div>
 
   <div class="closing">
-    Let’s work together to improve your business and drive success.
+    <p>Open to conversations about business analysis, project delivery, and quality.</p>
+    <p><a class="aboutme-contact" href="mailto:rafayet13@gmail.com">Email me</a></p>
   </div>
 </div>
