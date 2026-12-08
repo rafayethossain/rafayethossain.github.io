@@ -81,10 +81,10 @@ layout: page
           {% assign excerpt_length = site.excerpt_length | default: 50 %}
           {% assign excerpt = post.excerpt | strip_html | truncatewords: excerpt_length | strip %}
           <div class="post-excerpt">
-            {{ excerpt }}
+            <p class="post-excerpt-text">{{ excerpt }}</p>
             {% assign excerpt_word_count = post.excerpt | number_of_words %}
             {% if post.content != post.excerpt or excerpt_word_count > excerpt_length %}
-              <a href="{{ post.url | absolute_url }}" class="post-read-more" aria-label="Read more about {{ post.title | strip_html }}">[Read&nbsp;More]</a>
+              <a href="{{ post.url | absolute_url }}" class="post-read-more" aria-label="Read more about {{ post.title | strip_html }}">Read more <span aria-hidden="true">→</span></a>
             {% endif %}
           </div>
         {% endif %}

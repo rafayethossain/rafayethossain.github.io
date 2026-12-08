@@ -2223,3 +2223,128 @@ footer a:focus-visible {
   }
 }
 
+
+/* --- UX refinements (2026-12-08) --- */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* Anchor offset for sticky nav / TOC */
+.blog-post h2,
+.blog-post h3,
+.blog-post h4 {
+  scroll-margin-top: calc(var(--nav-height) + 1.25rem);
+}
+
+/* Post list cards */
+.post-preview {
+  padding: 1.25rem 1.25rem 1.1rem;
+}
+.post-preview .post-image {
+  width: 11.5rem;
+  margin: 0 0 0.9rem 1.25rem;
+}
+.post-preview .post-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+.post-preview .post-title {
+  font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.85rem);
+  line-height: 1.25;
+  margin-bottom: 0.35rem;
+}
+.post-preview .post-subtitle {
+  margin: 0 0 0.75rem;
+  line-height: 1.6;
+}
+.post-preview .post-meta {
+  gap: 0.35rem 0.9rem;
+  margin-bottom: 0.85rem;
+  font-size: 0.9rem;
+}
+.post-preview .post-entry {
+  width: 100%;
+}
+.post-excerpt-text {
+  margin: 0;
+  color: var(--color-text-main);
+}
+.post-read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: 0.75rem;
+  font-weight: 700;
+  color: var(--color-link);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+.post-read-more:hover,
+.post-read-more:focus {
+  color: var(--color-link-hover);
+  border-bottom-color: currentColor;
+  text-decoration: none;
+}
+
+/* Tags */
+.blog-tags {
+  margin-top: 1rem;
+  gap: 0.4rem;
+}
+.blog-tags a {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-alt);
+  border: 1px solid transparent;
+  line-height: 1.6;
+}
+.blog-tags a:hover,
+.blog-tags a:focus {
+  background: transparent;
+  border-color: var(--color-link);
+}
+
+/* Post page readability */
+.blog-post {
+  font-size: 1.06rem;
+}
+.blog-post > p:first-child {
+  font-size: 1.1rem;
+}
+.blog-post img {
+  border-radius: var(--radius-sm);
+}
+.header-section.has-img .no-img {
+  margin-top: 0;
+  padding: 1.25rem 0 0.5rem;
+  background: transparent;
+  box-shadow: none;
+}
+.intro-header .post-heading .post-subheading {
+  line-height: 1.6;
+  max-width: 42rem;
+}
+
+/* Pager */
+.blog-pager .page-link {
+  border-radius: var(--radius-sm);
+  min-height: 2.75rem;
+}
+@media (max-width: 767px) {
+  .post-preview {
+    padding: 1rem;
+  }
+  .post-preview .post-image {
+    float: none;
+    width: 100%;
+    margin: 0 0 1rem 0;
+  }
+  .post-preview .post-image img {
+    aspect-ratio: 16 / 9;
+    max-height: none;
+  }
+}
