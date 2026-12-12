@@ -3,7 +3,7 @@ layout: post
 title: "How to Write SMART User Stories and Epics"
 subtitle: "A practical guide to writing clear user stories, epics, and acceptance criteria."
 share-description: "Learn how to write SMART user stories and epics with clear acceptance criteria, examples, and best practices."
-last-updated: 2026-12-07
+last-updated: 2026-12-12
 last_modified_at: 2026-12-12
 tags: [user stories, epics, agile, scrum, requirements, acceptance criteria, smart goals]
 image: /assets/img/diary.png
@@ -13,7 +13,7 @@ share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 ---
 
-User stories and epics are essential components of Agile project management. They help teams define and communicate project requirements and deliverables in a way that is easily understood by all stakeholders. In this blog post, you will learn about the beginner's guide to writing SMART user stories and epics using best practices.
+A good user story is short, but it still needs to be clear enough for a team to estimate, build, and test. This guide shows a practical way to write user stories and epics: state the user's goal, check the story with SMART, and agree on acceptance criteria before planning.
 
 
 
@@ -23,21 +23,15 @@ User stories and epics are essential components of Agile project management. The
 - Keep stories small, clear, and testable, and add acceptance criteria.
 - Break epics into smaller stories and map each story back to its epic.
 
-## What is user story
+## What is a user story?
 
-A user story is a brief, simple statement that represents a feature or requirement from the user's perspective. User stories are used to describe what a user needs to accomplish a specific task, and they help the development team understand the end-user's needs.
+A user story is a short statement of what a user wants to achieve, written from that user's point of view: "As a [user], I want [goal] so that [benefit]." The card is only a starting point. The detail comes from conversation with stakeholders and from acceptance criteria agreed before the work is planned.
 
-A user story is a concise, simple, and easy-to-understand description of a feature or functionality that a user requires to achieve a specific goal. It is typically written in the form of "As a (user), I want (goal) so that (reason)." User stories are used to define the requirements of a product or feature in a way that is understandable to all stakeholders.
+Treat the format as a prompt, not a form to fill mechanically. A clear sentence that names the user, the goal, and the benefit matters more than perfect wording. For the wider requirements context, see [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/).
 
+## What is an epic?
 
-User stories are often written in a specific format and have acceptance criteria that need to be met for the story to be considered done.
-
-## What is Epic?
-
-On the other hand, is a large body of work that can be broken down into smaller, more manageable user stories. Epics are used to represent larger features or functionalities that cannot be easily captured in a single user story.
-
-
-Epics are used to describe a significant feature or requirement that can't be completed within a single iteration. 
+An epic is a larger feature or outcome that is too big for one user story. The team breaks it into smaller user stories, each of which can be planned and delivered in an iteration. If a piece of work already needs several stories to explain it, it is probably still an epic.
 
 
 ## Difference between User Stories and Epics
@@ -52,38 +46,17 @@ Epics represent large, overarching themes or requirements that are broken down i
 
 User stories are used to represent a single feature or requirement that can be completed within an iteration.
 
-## Writing User Stories
+## Writing user stories with SMART
 
-## Importance of SMART framework
+SMART is a useful check, but apply it to the outcome and the plan, not just the sentence. Bill Wake, who coined INVEST for stories, uses SMART for tasks and goals: specific, measurable, achievable, relevant, and time-boxed. For a user story, that means the goal is specific, success can be checked with acceptance criteria, the work is small enough to finish, it supports the product goal, and delivery fits the sprint timebox. See Sources below.
 
-To ensure that user stories are well-written and concise, the SMART framework is often used. The SMART framework ensures that user stories are Specific, Measurable, Achievable, Relevant, and Time-bound. By using the SMART framework, user stories are more likely to be completed within the iteration and meet the customer's needs.
+## Steps to write a SMART user story
 
-## Steps to Write SMART User Stories
-
-- Define the user: 
-Identify the user or persona that the user story will represent.
-- Define the feature: 
-Identify the feature or requirement that the user story will describe.
-- Write the user story: 
-Write a brief, simple statement that describes the feature or requirement from the user's perspective. Use the SMART framework to ensure that the user story is well-written.
-- Add acceptance criteria: 
-Define the acceptance criteria that need to be met for the user story to be considered done.
-
-- Make it specific: 
-Ensure that the user story is specific and focuses on a single feature or functionality.
-
-- Make it measurable: 
-Ensure that the user story can be measured to determine if it has been achieved.
-
-- Make it achievable: 
-Ensure that the user story is achievable and can be completed within a reasonable timeframe.
-
-- Make it relevant: 
-Ensure that the user story is relevant to the project and will contribute to the overall goal.
-
-- Make it time-bound: 
-Ensure that the user story has a clear deadline for completion.
-
+1. **Name the user.** Use a real role (customer, salesperson, support agent), not just "user."
+2. **State the goal and benefit.** "As a [user], I want [goal] so that [benefit]."
+3. **Keep one outcome per story.** If you need "and" to connect two features, split the story.
+4. **Check it with SMART.** Specific goal, measurable success, achievable size, relevant to the product goal, and realistic inside the sprint timebox.
+5. **Add acceptance criteria.** Write the conditions that show the story is done, before estimation and planning.
 
 ## Examples of SMART User Stories
 
@@ -105,6 +78,10 @@ Let's take a look at an example of acceptance criteria for the user story "As a 
 - The user should be able to filter their orders by date, status, or product.
 - The user should be able to view detailed information about each order, including the products ordered and the shipping information.
 
+In Given/When/Then form, the same criteria read:
+
+- **Given** a signed-in customer with previous orders, **when** they open their order history, **then** they can see their orders, filter by date, status, or product, and open an order to see its items and shipping information.
+
 ## Best Practices for Writing User Stories
 
 - Keep it simple and concise.
@@ -112,20 +89,30 @@ Let's take a look at an example of acceptance criteria for the user story "As a 
 - Avoid using technical jargon or complex language.
 - Prioritize user stories based on business value and risk.
 - Write user stories from the user's perspective.
-- Use the SMART framework to ensure that user stories are well-written and concise.
+- Check the goal with SMART and the story quality with INVEST.
 - Collaborate with the customer to ensure that user stories meet their needs.
 - Write acceptance criteria to ensure that the development team and the customer have a shared understanding of what needs to be done.
 - Refine user stories during sprint planning and backlog grooming.
 
 
-## Steps to Writing SMART Epics
+## Check story quality with INVEST
+
+SMART checks the goal and the plan. INVEST checks whether the story itself is ready to plan. Bill Wake's criteria (see Sources) are:
+
+- **Independent:** can be planned and built without overlapping another story.
+- **Negotiable:** the card captures the essence; details are agreed in conversation, not fixed as a contract.
+- **Valuable:** delivers a benefit to the user or customer, not only to the codebase.
+- **Estimable:** the team can size it. If it cannot be estimated yet, refine it or agree on a short investigation first.
+- **Small:** fits comfortably in an iteration. Split it if it behaves like several stories.
+- **Testable:** acceptance criteria (or tests) can show whether it is done.
+
+## Steps to writing SMART epics
 
 - Identify the high-level requirement or feature that the epic will represent.
 - Break down the epic into smaller user stories that can be completed within an iteration.
 - Write user stories using the SMART framework.
 - Define acceptance criteria for each user story.
 - Prioritize user stories based on business value and risk.
-- Best Practices for Mapping User Story with Epics with Example
 
 ## Guide to Map User Stories with Epics
 Mapping user stories with epics is an essential part of Agile development. By breaking down epics into smaller user stories, the development team can work on features and requirements iteratively and incrementally.
@@ -146,15 +133,18 @@ By breaking down the epic into smaller user stories, the development team can fo
 
 ## Tools for Writing User Stories and Epics
 
-*   **Jira:** A leading project management tool widely used by Agile teams, offering robust features for creating, tracking, and managing user stories, epics, and sprints.
-*   **Trello:** A highly visual and intuitive collaboration tool that utilizes Kanban boards, making it excellent for simple backlogs and task management.
-*   **Asana:** Another popular project management tool suitable for tracking tasks, managing workflows, and organizing user stories.
-*   **Azure DevOps:** A comprehensive suite of development tools that includes robust features for Agile planning, work item tracking (including user stories and epics), and reporting.
-*   **Monday.com:** A flexible work operating system that allows teams to build custom workflows for managing projects, including user stories and epics, with visual dashboards.
-*   **ClickUp:** An all-in-one productivity platform that offers extensive features for task management, project planning, and Agile methodologies, including user stories and epics.
-*   **Spreadsheets (Excel/Google Sheets):** Simple, accessible, and effective for smaller projects or initial brainstorming and backlog creation.
+*   **Jira, Azure DevOps, Asana, Trello, Monday.com, ClickUp:** backlog and tracking tools. Choose the one your team already uses well; no tool fixes a vague story.
+*   **Spreadsheets (Excel/Google Sheets):** enough for a small backlog or a first draft.
 
 Good user stories are small, clear, and testable. If a story is vague, the acceptance criteria usually expose the problem.
+
+## Sources
+
+- Schwaber, K. and Sutherland, J. *The Scrum Guide* (2020), official HTML version — Product Backlog items are refined into smaller, more precise items, and the Product Owner is accountable for clear Product Backlog items and a shared Definition of Done. <https://scrumguides.org/scrum-guide.html>
+- Agile Alliance Glossary, "User Story Template" — the "As a… I want… So that…" format and the warning against using it mechanically. <https://agilealliance.org/glossary/user-story/>
+- Wake, B. "INVEST in Good Stories, and SMART Tasks" (XP123, 2003) — INVEST for stories; SMART for tasks and goals. <https://xp123.com/articles/invest-in-good-stories-and-smart-tasks/>
+
+Sources checked on 2026-12-12.
 
 ## Related reads
 
@@ -163,5 +153,6 @@ Good user stories are small, clear, and testable. If a story is vague, the accep
 - [How to Prioritize Requirements with the MoSCoW Method](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) — prioritize the backlog.
 - [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — refine stories before build.
 - [From User Stories to Functional Specifications](/user-stories-to-functional-specifications/) — turn stories into detailed specs.
+- [How to Write Effective Use Cases](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) — compare story detail with a full use case.
 
 {% include blog-footer.html %}
