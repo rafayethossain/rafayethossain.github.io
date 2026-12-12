@@ -2,7 +2,7 @@
 layout: post
 title: "Requirement Traceability Matrix (RTM): A Practical Guide"
 subtitle: "How to create and maintain an RTM that keeps requirements, tests, and delivery aligned."
-last-updated: 2026-12-07
+last-updated: 2026-12-12
 last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis, RTM, traceability matrix, requirements]
 image: /assets/img/diary.png
@@ -19,20 +19,19 @@ This guide shows how to create and maintain an RTM without making it heavier tha
 
 
   
----
 
-### **What is a Requirement Traceability Matrix (RTM)?**
+## What is a Requirement Traceability Matrix (RTM)?
 
-A Requirement Traceability Matrix is a document, typically a table, that links user requirements to their corresponding test cases, design specifications, and other project artifacts. It provides a clear and concise way to ensure that no requirement is overlooked during the development and testing lifecycle.
+Traceability is the ability to establish explicit relationships between related work products (ISTQB Glossary). An RTM is the table that makes those relationships visible for requirements: each requirement linked to its source, design element, and test cases, so gaps and change impact can be seen at a glance.
 
-### **Why is an RTM Crucial for Project Success?**
+## Why is an RTM Crucial for Project Success?
 
-*   **100% Test Coverage:** An RTM ensures that every requirement is linked to a test case, guaranteeing complete test coverage.
+*   **Coverage visibility:** An RTM shows which requirements have no test link yet. A link alone does not guarantee coverage quality — a weak or wrong test still leaves risk, so review adequacy, not only counts.
 *   **Impact Analysis:** It makes it easy to assess the impact of a proposed change. If a requirement changes, the RTM shows you exactly which design elements and test cases will be affected.
 *   **Prevents Scope Creep:** By tracing all work back to a specific requirement, an RTM helps prevent unapproved features from being added to the project.
 *   **Improved Communication:** It provides a single source of truth for all stakeholders, improving communication and reducing misunderstandings.
 
-### **The Core Components of an RTM**
+## The Core Components of an RTM
 
 An effective RTM typically includes:
 
@@ -43,15 +42,15 @@ An effective RTM typically includes:
 *   **Test Case ID:** The ID of the test case that verifies the requirement.
 *   **Test Result:** The status of the test case (e.g., Pass, Fail).
 
-### **Types of Traceability**
+## Types of Traceability
 
 There are three primary types of traceability that an RTM can provide:
 
-1.  **Forward Traceability:** Maps requirements to test cases. This ensures that you are building the product right.
-2.  **Backward Traceability:** Maps test cases back to requirements. This ensures that you are building the right product.
-3.  **Bidirectional Traceability:** A combination of forward and backward traceability, which provides a complete view of the requirement's lifecycle.
+1.  **Forward traceability:** requirement → design → implementation → test. Use it to check nothing requested was dropped.
+2.  **Backward traceability:** test/result → requirement → source/rationale. Use it to check every test and feature has a reason to exist (no orphan work).
+3.  **Bidirectional traceability:** both directions maintained, so change impact can be assessed either way.
 
-### **How to Create an RTM: A Step-by-Step Guide**
+## How to Create an RTM: A Step-by-Step Guide
 
 1.  **Gather Your Documents:** Collect all your requirements documentation (e.g., BRD, functional specifications) and your test case documentation.
 2.  **Create the Matrix:** Set up a spreadsheet (like Excel or Google Sheets) or use a requirements management tool (like Jira).
@@ -59,24 +58,30 @@ There are three primary types of traceability that an RTM can provide:
 4.  **Map to Design and Test Cases:** For each requirement, add the corresponding design specification IDs and test case IDs.
 5.  **Maintain and Update:** The RTM is a living document. It must be updated continuously throughout the project lifecycle.
 
-### **RTM Template and Example**
+## RTM Template and Example
 
 Here is a simple RTM template for an e-commerce website:
 
-| Req ID | Requirement Description | Source | Design ID | Test Case ID | Test Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| UR-01 | User should be able to register for a new account. | BRD 1.1 | DS-01 | TC-01 | Pass |
-| LI-02 | User should be able to log in with email and password. | BRD 1.2 | DS-02 | TC-02 | Pass |
-| SP-03 | User should be able to search for products. | BRD 2.1 | DS-03 | TC-03 | Fail |
+| Req ID | Requirement | Source | Design ID | Test Case ID | Test Status | Defect ID |
+|---|---|---|---|---|---|---|
+| UR-01 | User can register for a new account. | BRD §1.1 | DS-01 | TC-01 | Pass | — |
+| LI-02 | User can log in with email and password. | BRD §1.2 | DS-02 | TC-02 | Pass | — |
+| SP-03 | User can search for products. | BRD §2.1 | DS-03 | TC-03 | Fail | BUG-123 |
 
-### **Best Practices for Maintaining Your RTM**
+Use statuses such as Not run / Pass / Fail / Blocked — a "Fail" without a defect link is an unfinished row.
 
-*   **Keep it Updated:** The RTM should be updated in real-time as changes occur.
+## Best Practices for Maintaining Your RTM
+
+*   **Update at change points:** when a requirement is approved or changed, a test is executed, or a defect is verified — not necessarily "in real time," but never so late that the team plans from a stale matrix.
 *   **Assign Ownership:** Designate a specific person (usually the business analyst or project manager) to be responsible for maintaining the RTM.
 *   **Use Clear and Concise Language:** Ensure that all descriptions are easy to understand.
-*   **Automate Where Possible:** Use tools like **Jira** or other requirements management software to automate the creation and maintenance of your RTM.
+*   **Automate links where possible:** tools such as Jira (with a test-management app) can maintain requirement↔test links automatically. Automation cannot invent missing links — IDs and discipline still come first.
 
 An RTM doesn't need to be fancy. It just needs to be accurate, current, and easy for the team to use.
+
+## A practical next step
+
+Audit 10 requirements from your current project: for each, can you find its source, design link, and executed test result in under a minute? Every missing link is your first RTM fix list.
 
 ## Related reads
 
