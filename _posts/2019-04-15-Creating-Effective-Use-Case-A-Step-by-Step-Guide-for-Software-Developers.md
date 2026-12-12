@@ -3,7 +3,7 @@ layout: post
 title: "How to Write Effective Use Cases"
 subtitle: "A step-by-step guide for clear, useful software use cases."
 share-description: "Learn how to write effective use cases with actors, goals, main and exception flows, plus a simple template and example."
-last-updated: 2026-12-07
+last-updated: 2026-12-12
 last_modified_at: 2026-12-12
 tags: [use case, user stories, requirements gathering, functional requirements, business analysis, system analysis]
 image: /assets/img/diary.png
@@ -28,22 +28,22 @@ This guide walks through the main parts of a good use case, with a simple exampl
 - Keep one goal per use case and write in clear, simple language.
 - Include what can go wrong, not only the happy path.
 
-### **What is a Use Case?**
+## What is a Use Case?
 
 A use case is a detailed description of how a user (or "actor") interacts with a system to achieve a specific goal. It captures the step-by-step sequence of actions and system responses, providing a clear picture of a single piece of functionality from the user's perspective.
 
-### **Use Case vs. User Story: What's the Difference?**
+## Use Case vs. User Story: What's the Difference?
 
 While both are used to capture requirements, they serve different purposes:
 
-*   **User Story:** A short, simple description of a feature from the user's perspective (e.g., "As a user, I want to log in so I can access my account"). They are intentionally brief and are the cornerstone of Agile development.
-*   **Use Case:** A more detailed and structured document that describes the step-by-step interaction to achieve a goal. A single user story might be expanded into several use cases to cover all the details.
+*   **User Story:** A short statement of a feature from the user's perspective (for example, "As a user, I want to log in so that I can access my account"). Stories are deliberately brief — they are placeholders for a conversation, not specifications.
+*   **Use Case:** A structured description of one actor goal's flows (main, alternative, exception). They complement each other: the story points to the conversation; the use case specifies the behavior when the detail matters.
 
-### **The Core Components of an Effective Use Case**
+## The Core Components of an Effective Use Case
 
 A well-written use case contains several key elements:
 
-*   **Actor:** The user or external system that initiates the interaction.
+*   **Actor:** A role played by a person or external system interacting with this system (for example Customer, or Payment Gateway). The *primary* actor initiates the use case; *supporting* actors provide services it needs.
 *   **Goal:** The successful outcome the actor wants to achieve.
 *   **Preconditions:** The conditions that must be true before the use case can start.
 *   **Basic Flow (or Main Success Scenario):** The step-by-step "happy path" where everything goes as planned.
@@ -51,7 +51,7 @@ A well-written use case contains several key elements:
 *   **Exception Flows:** Scenarios that describe what happens when things go wrong (e.g., errors).
 *   **Postconditions:** The state of the system after the use case is successfully completed.
 
-### **A Step-by-Step Guide to Writing a Use Case**
+## A Step-by-Step Guide to Writing a Use Case
 
 1.  **Identify the Actors:** Who will be interacting with your system? (e.g., Customer, Administrator, Payment Gateway).
 2.  **Define Their Goals:** What does each actor want to achieve? Each goal will become a use case (e.g., "Purchase a Product," "Generate a Report").
@@ -59,7 +59,7 @@ A well-written use case contains several key elements:
 4.  **Brainstorm Alternative and Exception Flows:** What else could happen? What could go wrong? Document these as alternative or exception flows that branch off from the basic flow.
 5.  **Define Preconditions and Postconditions:** What must be true before the use case starts, and what will be true after it successfully ends?
 
-### **Use Case Template**
+## Use Case Template
 
 Here is a simple template you can use to structure your use cases:
 
@@ -83,10 +83,10 @@ Here is a simple template you can use to structure your use cases:
 **Exception Flows:**
 *   **2a. [Error condition]:** At step 2 of the basic flow, if the system cannot validate the data, it displays an error message.
 
-**Postconditions:** [What is true after the successful completion of the use case?]
+**Postconditions:** [What is true after successful completion?] Add a failure postcondition too where relevant (for example, "User remains logged out").
 ```
 
-### **Use Case Example: User Login**
+## Use Case Example: User Login
 
 **Use Case Name:** User Login
 
@@ -110,14 +110,16 @@ Here is a simple template you can use to structure your use cases:
 *   **2a. Invalid Credentials:** If the credentials do not match, the system displays an "Invalid email or password" error message. The user remains on the login page.
 
 **Postconditions:**
-*   The user is successfully logged into the system.
+*   Success: the user is logged in and reaches the dashboard.
+*   Failure (invalid credentials): the user remains logged out on the login page.
 
-### **Best Practices for Great Use Cases**
+## Best Practices for Great Use Cases
 
 *   **Focus on the "What," not the "How":** Describe what the user does, not the UI design or technical implementation.
 *   **Use Clear Language:** Write in simple, unambiguous terms that a non-technical stakeholder can understand.
 *   **One Goal per Use Case:** Keep each use case focused on a single, specific goal.
 *   **Collaborate:** Work with both business stakeholders and developers to ensure the use cases are accurate and feasible.
+*   **Make rules explicit:** state validations and limits in the flows (password policy, lockout rules) — sourced from stakeholders/specifications, never invented inside the use case.
 
 Good use cases don't need fancy wording. They need a clear actor, a clear goal, and the main paths (including what can go wrong).
 
