@@ -2,7 +2,7 @@
 layout: post
 title: "What Are Software Requirements?"
 subtitle: "A practical guide to types of requirements, how to write them, and how to manage them."
-last-updated: 2026-12-07
+last-updated: 2026-12-12
 last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis, software requirements, functional requirements, non-functional requirements]
 image: /assets/img/diary.png
@@ -12,7 +12,7 @@ share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 ---
 
-Software requirements play a crucial role in project management, serving as the foundation for successful software development. Understanding and documenting requirements accurately is essential for delivering a product that meets stakeholder expectations. In this blog post, we will explore the importance of software requirements, the role of business analysts in gathering and documenting them, and provide practical insights into the entire requirements management process.
+Software requirements describe what a system must do and how well it must do it. Get them right and the team builds the right thing; get them wrong and even good execution wastes effort. This guide covers requirement types, how to write them well, and how to manage changes and traceability.
 
 
 
@@ -93,20 +93,13 @@ Functional and Data Requirements: Specifies the actions the product must perform
 - The implementation of the product should not disrupt daily business operations.
 - The product should include the availability of the last five years of historical data.
 
-## Category of Software Requirements
+## Categories at a glance
 
-Requirements are categorized as follows: 
-1. Function Requirements:
-	a. Things the product must do.
-	b. Action the product must take. 
-2. Non-Functional Requirements:
-	a. Properties or qualities the product must have.
-	b. How the product will behave. 
-3. Constraints
-	a. Global Requirement:
-		i. Purpose of the project
-		ii. Users of a product
+- **Functional requirements:** things the product must do — actions it takes and data it manipulates.
+- **Non-functional requirements:** properties it must have — performance, security, usability, reliability, and similar quality attributes.
+- **Constraints:** global limits that apply across the product — purpose, users, budget, deadlines, platforms, and regulations.
 
+Most real requirements mix categories. "Checkout must complete in under 3 seconds for 95% of users" is functional (checkout completes) with a performance constraint attached. Classify for clarity, then trace them together.
 
 ## Importance of Software Requirements in Project Management:
 
@@ -118,17 +111,7 @@ Why Do We Need Requirements?
 - Guides the design of the eventual solution.
 - Without correct requirements, you cannot build the correct product.
 
-- **About 60% of project failures originate with the requirements.**
-- **13.1% of project fails because of incpmplete requirements.**
-- **12.4% of project fails because of lack of user involvement.**
-- **10.6% of project fails because of lack of user involvement.**
-- **9.9% of project fails because of unrealistic expectations.**
-- **9.3% of project fails because of lack of executive support.**
-- **8.7% of project fails because of lack of changing requirements and specifications.**
-- **8.1% of project fails because of lack of planning.**
-- **7.5% of project fails because system no longer needed.**
-
-Source: Standish Group survey 1994
+Older industry surveys (the 1994 Standish Group CHAOS report is the one usually quoted) repeatedly surfaced incomplete requirements, weak user involvement, and unrealistic expectations among project difficulties. The exact percentages vary by survey year and method, and the 1994 figures are often copied inaccurately — so this guide does not republish them as current facts. The durable lesson is qualitative: requirements quality and stakeholder involvement deserve attention early, before they become change requests.
 
 ## Role of Business Analysts in Gathering and Documenting Requirements:
 
@@ -138,7 +121,7 @@ Business analysts play a crucial role in the requirements management process. Th
 
 ## The Requirements Gathering Process:
 
-The requirements gathering process involves identifying and engaging key stakeholders to capture their needs and expectations. Business analysts utilize various techniques to elicit requirements, including interviews, workshops, surveys, and prototyping. These techniques facilitate open discussions, brainstorming sessions, and knowledge sharing, ensuring comprehensive requirement gathering. Once requirements are gathered, they must be documented and organized systematically to maintain clarity and aid in decision-making.
+The requirements gathering process involves identifying and engaging key stakeholders to capture their needs and expectations. Business analysts utilize various techniques to elicit requirements, including interviews, workshops, surveys, and prototyping (see the [elicitation guide](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/)). These techniques facilitate open discussions, brainstorming sessions, and knowledge sharing, ensuring comprehensive requirement gathering. Once requirements are gathered, they must be documented and organized systematically to maintain clarity and aid in decision-making.
 
 **Phase of the Requirements Process:**
 
@@ -153,20 +136,13 @@ Analyzing requirements involves understanding their impact, dependencies, and fe
 
 ### What Makes a Good Requirements?
 
-We may create a long list of words such as:
+Common quality criteria for a single requirement: it is clear and unambiguous, complete, consistent with the rest, correct, feasible, necessary, testable (verifiable), traceable to its source, and modifiable without breaking neighbors. Different standards word these lists slightly differently; the test is whether a reader can implement and check the requirement without guessing.
 
-    ✅ Accountable ✅ Understandable, ✅ Attainable, ✅ Modifiable,
-    ✅ Testable, ✅ Traceable, ✅ Measurable, ✅ Feasible,
-    ✅ Allocable, ✅ Concise, ✅ Consistent, ✅ Complete,
-    ✅ Correct, ✅ Feasible, ✅ Design Independent,
-    ✅ Necessary, ✅ Organized, ✅ Unambiguous,
-    ✅ Prioritized, and so on.
+## SMART requirement check
 
-But we will use SMART formula like setting goal.
+As a memory aid, this guide uses a SMART variant tailored to requirements (other teams expand SMART differently — the checks matter more than the letters):
 
-## SMART Requirement
-
-**SMART** = Specific, Measurable, Attainable, Reasonable, Traceable
+**SMART** = Specific, Measurable, Attainable, Reasonable (worth the effort), Traceable
 
 ### What is a SMART Requirement?
 
@@ -261,43 +237,36 @@ Inevitably, changes to requirements occur throughout the software development li
 
 Traceability ensures that each requirement can be traced back to its origin and tracks changes throughout the software development process. It aids in understanding the rationale behind requirements, assessing the impact of changes, and maintaining consistency.
 
-Requirement Traceability Matrices (RTM) help establish traceability links between requirements, design elements, test cases, and other project artifacts. Tools and automation can simplify and streamline traceability management, ensuring accurate tracking and facilitating compliance.
+Requirement Traceability Matrices (RTM) help establish traceability links between requirements, design elements, test cases, and other project artifacts — see the [RTM guide](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) for a worked format. Tools and automation can simplify and streamline traceability management, ensuring accurate tracking and facilitating compliance.
 
 ## Validating and Verifying Software Requirements:
 
-Validating requirements involves confirming their correctness, completeness, and alignment with stakeholders' needs. Techniques such as reviews, walkthroughs, and inspections enable stakeholders to provide feedback and identify any gaps or discrepancies in the requirements. Verification, on the other hand, focuses on ensuring that the implemented software meets the specified requirements. Testing plays a vital role in verifying software requirements, validating that the system functions as intended and meets stakeholder expectations.
+Requirements validation asks whether we captured the right needs: reviews, walkthroughs, and inspections with stakeholders check correctness, completeness, and alignment before build. Verification then checks the built software against those specified requirements, mainly through testing. Reviews can do a little of both — the distinction is the question being asked, not the meeting format.
 
 ### Checklist for Producing Valid Requirement:
 
-- [x] Should use the word shall
-- [x] Only one shall per requirement
-- [x] Written in short, simple sentences
-- [x] Consistent terminology
-- [x] Stated positively
-- [x] Accompanied by notes and comments to support and clarify
-- [x] Stated imperatively
-- [x] Don’t use will and should
+- Should use the word shall
+- Only one shall per requirement
+- Written in short, simple sentences
+- Consistent terminology
+- Stated positively
+- Accompanied by notes and comments to support and clarify
+- Stated imperatively
+- Don’t use will and should
       Tips for Producing Valid Requirement:
-- [x] Or – Select one of the options
-- [x] Can, should – Expresses desire or suggestion instead of requirement
-- [x] Must – 100% reliability
-- [x] Are, is, will – Descriptive part to lead into the requirement
-- [x] Support, and/or – Confusing
-- [x] But not limited to, etc. – Incomplete requirement/thought
-- [x] Shall – dictates specification and functional capability
+- Or – Select one of the options
+- Can, should – Expresses desire or suggestion instead of requirement
+- Must – 100% reliability
+- Are, is, will – Descriptive part to lead into the requirement
+- Support, and/or – Confusing
+- But not limited to, etc. – Incomplete requirement/thought
+- Shall – dictates specification and functional capability
 
 ## Terms to Avoid while writing requirements :
 
-    ❌ Adequate ❌ Approximately ❌ Better than ❌ Comparison
-    ❌ Easy ❌ Maintainable ❌ Maximize ❌ Minimize
-    ❌ Normally ❌ Optimize ❌ Quality product ❌ Quick
-    ❌ Rapid ❌ Substantial ❌ Sufficient ❌ Timely
+Words such as *adequate, approximately, easy, maintainable, maximize/minimize, normally, optimize, quick/rapid, substantial, sufficient,* and *timely* hide a measurable threshold. Replace them with the threshold: "within 2 seconds," "for 95% of users," "by the support lead's definition of maintainable (tasks X–Y)".
 
 ## Business Rules
-
-- What are Business Rules?
-- Business Rules vs Business Requirements
-- Best Practices
 
 ## Business Rules Explained
 
@@ -313,7 +282,7 @@ Rules imply that the system must or must not perform something. There are just t
 - Customers must have a valid driver’s license to rent a vehicle
 - A quote must be completed prior to an invoice being generated
 
-Then business requirement will help you to fulfill that rule. Like _Wearing a watch that alarm before 30 minutes of curfew._
+Then business requirement will help you to fulfill that rule. For the curfew rule, a requirement might be: "The system records entry time and flags arrival after curfew for review."
 
 **Purpose:** Business rules are intended to assert business structure or to control or influence the behavior of the business.
 
@@ -351,15 +320,13 @@ Then business requirement will help you to fulfill that rule. Like _Wearing a wa
 
 ## Business Rules Best Practices:
 
-- [x] When documenting business rules, keep it simple.
-- [x] Business requirements are used to comply with business rules. Keep them both in same document
-- [x] Each business rule may need multiple requirements
-- [x] Business rules should not be changed
-- [x] Changes can cause major constraints down the road
+- When documenting business rules, keep it simple.
+- Business requirements implement business rules. Keep them linked (same document or cross-referenced) so a rule change shows every affected requirement.
+- Each business rule may need multiple requirements
+- Business rules do change (laws, policy, pricing). Treat each change as a controlled decision: assess impact across requirements and processes, and version the rule with its rationale.
 
 
 
----
 
 ## Related reads
 
