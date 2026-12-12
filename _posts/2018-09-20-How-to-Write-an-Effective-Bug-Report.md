@@ -4,6 +4,7 @@ title: "How to Write a Bug Report Developers Will Actually Use"
 subtitle: "A practical guide to writing bug reports that are clear, reproducible, and easy to act on."
 date: 2025-07-27
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 description: "Learn how to write bug reports that help developers reproduce and fix issues faster. Covers the key fields, good examples, and common mistakes to avoid."
 tags: [software testing, bug report, defect report, quality assurance, qa, software development, bug tracking, defect management]

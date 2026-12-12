@@ -4,6 +4,7 @@ title: "A Developer's Guide to the Change Control Process in SDLC"
 subtitle: "Master the Change Control Process in SDLC: A Developer's Guide to Managing Changes and Impact Analysis in Software Projects"
 date: 2019-07-07
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 tags:
   [

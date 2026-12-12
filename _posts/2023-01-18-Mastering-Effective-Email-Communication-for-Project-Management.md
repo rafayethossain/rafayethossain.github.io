@@ -3,6 +3,7 @@ layout: post
 title: Mastering Effective Email Communication for Project Management
 subtitle: Practical email habits for clearer project communication.
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 tags:
   [
        business analysis,
@@ -211,7 +212,7 @@ The choice is yours—will your next email be part of the problem or part of the
 
 - [Communication Skills for Business Analysts in Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/) — the bigger communication picture.
 - [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — tailor messages to stakeholders.
-- [The Project Manager's Guide to Effective Team Collaboration](/2025-07-30-The-Project-Manager's-Guide-to-Effective-Team-Collaboration/) — keep teams aligned.
+- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/) — keep teams aligned.
 - [Project Monitoring and Control](/project-monitoring-control-guide/) — use status updates well.
 
 {% include blog-footer.html %}

@@ -2,7 +2,8 @@
 layout: post
 title: "Communication Skills for Business Analysts in Project Management"
 subtitle: Practical ways to communicate clearly with stakeholders, developers, and project teams.
-last-updated: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 tags: [project management, project manager, business analysis]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -158,7 +159,8 @@ That someone should be you.
 
 - [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — communicate with the right people in the right way.
 - [Mastering Effective Email Communication for Project Management](/2023-01-18-Mastering-Effective-Email-Communication-for-Project-Management/) — write clearer project emails.
-- [The Project Manager's Guide to Effective Team Collaboration](/2025-07-30-The-Project-Manager's-Guide-to-Effective-Team-Collaboration/) — collaboration beyond meetings.
+- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/) — collaboration beyond meetings.
 - [The Power of Collaboration Between Business Analysts and Project Managers](/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/) — make the BA/PM partnership work.
+- [Presentation Techniques for Business Analysts](/2023-01-19-Powerful-Presentation-Techniques-for-Business-Analysts-in-Project-Management/) — present analysis so stakeholders decide.
 
 {% include blog-footer.html %}

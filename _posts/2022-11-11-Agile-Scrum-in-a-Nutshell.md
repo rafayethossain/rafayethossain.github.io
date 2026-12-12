@@ -4,6 +4,7 @@ title: "Agile Scrum in a Nutshell: A Beginner's Guide"
 subtitle: "Your complete guide to the Scrum framework. Learn the roles, events, and artifacts to deliver projects successfully."
 date: 2022-11-11
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A comprehensive guide to Agile Scrum for beginners. Learn the core concepts, roles, events, and artifacts of the Scrum framework to ensure your project's success."
 tags:
@@ -291,7 +292,7 @@ Let's say you're working on a software project that involves developing a softwa
 - [Agile Project Management for Beginners](/2022-11-05-Agile-Project-Management-for-Beginners/) — the bigger Agile picture.
 - [How to Write SMART User Stories and Epics](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/) — write better backlog items.
 - [Agile vs. Waterfall](/2022-11-28-Agile-vs-Waterfall-Choosing-the-Right-Methodology-for-Your-Project/) — when Scrum fits.
-- [The Project Manager's Guide to Effective Team Collaboration](/2025-07-30-The-Project-Manager's-Guide-to-Effective-Team-Collaboration/) — make Scrum teamwork work.
+- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/) — make Scrum teamwork work.
 
 {% include blog-footer.html %}
 

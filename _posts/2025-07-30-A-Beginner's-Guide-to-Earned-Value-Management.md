@@ -3,7 +3,8 @@ layout: post
 title: "A Beginner's Guide to Earned Value Management (EVM)"
 subtitle: "Mastering Project Performance with Integrated Scope, Schedule, and Cost Control"
 date: 2025-07-30
-last-updated: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Learn the fundamentals of Earned Value Management (EVM) with this beginner-friendly guide. Understand key metrics, benefits, and a step-by-step approach to implementing EVM for better project control."
 tags: [project management, EVM, earned value management, project control, project performance, project metrics, project budgeting]
@@ -109,5 +110,6 @@ Try EVM on one active project. Calculate PV, EV, and AC for this week, then chec
 - [How to Develop and Manage a Project Budget](/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/) — budget basics.
 - [How to Develop a Project Schedule](/2023-01-05-How-to-Develop-a-Project-Schedule-as-a-Beginner-Project-Manager/) — schedule basics.
 - [A Deep Dive into the Critical Path Method (CPM)](/critical-path-method-guide/) — understand schedule drivers.
+- [The Role of Data Analysis in Project Management](/2023-01-30-The-Role-of-Data-Analysis-in-Project-Management/) — use project data for decisions.
 
 {% include blog-footer.html %}

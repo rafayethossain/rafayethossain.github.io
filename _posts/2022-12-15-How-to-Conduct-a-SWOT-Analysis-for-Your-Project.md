@@ -13,6 +13,7 @@ thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 As a project manager, you're responsible for leading your team towards project success. However, achieving success requires more than just hard work and dedication. You also need a strategic approach to ensure that your project is on the right track. One tool that can help you achieve this is the SWOT analysis. In this post, we'll guide you through the process of conducting a comprehensive SWOT analysis, and show you how it can benefit your project.

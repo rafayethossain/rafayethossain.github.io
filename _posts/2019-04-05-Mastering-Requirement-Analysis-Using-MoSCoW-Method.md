@@ -2,7 +2,8 @@
 layout: post
 title: "How to Prioritize Requirements with the MoSCoW Method"
 subtitle: "A practical way to sort must-haves, should-haves, could-haves, and won't-haves."
-last-updated: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis, moscow method, requirements prioritization]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -101,5 +102,6 @@ MoSCoW works best when the team agrees on the rules before prioritizing. Keep "M
 - [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — define requirements before prioritizing them.
 - [Requirement Traceability Matrix (RTM)](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) — track prioritized requirements through delivery.
 - [SWOT Analysis](/swot-analysis-guide/) — another decision-support tool for BAs.
+- [Mastering Requirement Prioritizing Using Kano Analysis](/2019-04-07-Mastering-Requirement-Prioritizing-Using-Kano-Analysis/) — another prioritization technique.
 
 {% include blog-footer.html %}

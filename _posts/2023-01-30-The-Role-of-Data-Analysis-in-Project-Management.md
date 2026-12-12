@@ -3,6 +3,7 @@ layout: post
 title: "How Data Analysis Helps Project Managers Make Better Decisions"
 subtitle: Practical ways to use project data for better decisions.
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 tags:
   [
        project management,

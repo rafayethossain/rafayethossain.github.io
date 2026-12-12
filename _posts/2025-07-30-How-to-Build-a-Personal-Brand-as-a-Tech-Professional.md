@@ -4,6 +4,7 @@ title: "How to Build a Personal Brand as a Tech Professional"
 subtitle: "Stand Out, Attract Opportunities, and Accelerate Your Career"
 date: 2025-07-30
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A comprehensive guide for tech professionals on building a strong personal brand. Learn to define your niche, establish online presence, create content, and network effectively."
 tags: [personal brand, tech career, career development, software engineer, professional development, networking, thought leadership]
@@ -98,8 +99,8 @@ Pick one topic you know well and publish one helpful post about it this week. Co
 
 ## Related reads
 
-- [How to Stay Up-to-Date with the Latest Tech Trends](/2025-07-30-How-to-Stay-Up-to-Date-with-the-Latest-Tech-Trends/) — keep learning in public.
-- [The Importance of Soft Skills for Tech Professionals](/2025-07-30-The-Importance-of-Soft-Skills-for-Tech-Professionals/) — skills that support your brand.
-- [The Ultimate Guide to Nailing Your Next Tech Interview](/2025-07-30-The-Ultimate-Guide-to-Nailing-Your-Next-Tech-Interview/) — turn your brand into opportunities.
+- [How to Stay Up-to-Date with the Latest Tech Trends](/stay-up-to-date-tech-trends/) — keep learning in public.
+- [The Importance of Soft Skills for Tech Professionals](/importance-of-soft-skills-tech-professionals/) — skills that support your brand.
+- [The Ultimate Guide to Nailing Your Next Tech Interview](/nail-tech-interview-guide/) — turn your brand into opportunities.
 
 {% include blog-footer.html %}

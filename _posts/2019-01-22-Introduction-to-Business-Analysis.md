@@ -3,6 +3,7 @@ layout: post
 title: "An Introduction to Business Analysis"
 subtitle: "What business analysts do, the skills that matter, and where to start."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 tags: [system analysis, business analysis, business analyst, ba roles, ba skills, business analysis tools, career in business analysis]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif

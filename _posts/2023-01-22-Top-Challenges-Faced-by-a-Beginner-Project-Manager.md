@@ -3,6 +3,7 @@ layout: post
 title: "From Chaos to Control: How I Survived My First Project Management Role"
 subtitle: Practical ways to handle the common challenges of your first project management role.
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 tags: [project management, project manager]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -258,6 +259,6 @@ Pick one challenge you're facing this week (scope, communication, or time). Writ
 - [Project Management Beginner's Guide](/2022-10-10-Project-Management-Beginner's-Guide/) — core PM basics.
 - [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — reduce chaos with a usable plan.
 - [Project Monitoring and Control](/project-monitoring-control-guide/) — catch issues early.
-- [The Project Manager's Guide to Effective Team Collaboration](/2025-07-30-The-Project-Manager's-Guide-to-Effective-Team-Collaboration/) — work better with the team.
+- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/) — work better with the team.
 
 {% include blog-footer.html %}

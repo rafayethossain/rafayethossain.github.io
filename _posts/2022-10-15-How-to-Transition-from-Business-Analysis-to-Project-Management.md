@@ -3,7 +3,8 @@ layout: post
 title: "From Business Analyst to Project Manager: Your Career Transition Guide"
 subtitle: "A comprehensive guide for Business Analysts on how to successfully transition to a Project Manager role. Learn the key skills, certifications, and steps to make the move."
 date: 2022-10-15
-last-updated: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A comprehensive guide for Business Analysts on how to successfully transition to a Project Manager role. Learn the key skills, certifications, and steps to make the move."
 tags:
@@ -66,7 +67,7 @@ Ready to make the move from BA to PM? Here are a few steps you can take:
 3.  **Network with PMs:** Connect with other PMs on LinkedIn and attend industry events. They can be a great resource for advice and job leads.
 4.  **Update your resume:** Highlight your transferable skills and any project management experience you have on your resume.
 
-For more on the collaboration between BAs and PMs, see our article on [The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager](/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager//).
+For more on the collaboration between BAs and PMs, see our article on [The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager](/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/).
 
 ---
 
@@ -96,5 +97,6 @@ Volunteer to own a small project end-to-end: timeline, risks, status updates, an
 - [Project Management Beginner's Guide](/2022-10-10-Project-Management-Beginner's-Guide/) — core PM fundamentals.
 - [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — a key PM skill.
 - [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/) — if you want to compare the roles side by side.
+- [Mastering Project Management as a Business Analyst](/mastering-project-management-for-business-analysts/) — PM skills BAs often own.
 
 {% include blog-footer.html %}

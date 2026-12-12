@@ -4,6 +4,7 @@ title: "A/B Testing for Business Analysts: A Practical Guide"
 subtitle: "A practical guide to planning, running, and reading A/B tests with confidence."
 date: 2019-04-06
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 description: "A practical guide to A/B testing for business analysts: hypotheses, test design, metrics, and how to read results."
 tags: [a/b testing, split testing, business analysis, data-driven decision making, conversion rate optimization]

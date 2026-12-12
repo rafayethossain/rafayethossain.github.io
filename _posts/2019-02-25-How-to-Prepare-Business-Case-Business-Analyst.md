@@ -3,6 +3,7 @@ layout: post
 title: "How to Prepare a Business Case for a Project"
 subtitle: "A practical guide to building a clear, convincing business case."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif

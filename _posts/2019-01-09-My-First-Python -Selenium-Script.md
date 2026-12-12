@@ -3,6 +3,7 @@ layout: post
 title: "Your First Selenium Python Test: A Beginner Walkthrough"
 subtitle: "Write a simple browser test with Selenium and Python."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 tags: [software testing, test automation, python, selenium, webdriver]
 image: /assets/img/selenium-with-python.png
 bigimg: /assets/img/back.gif

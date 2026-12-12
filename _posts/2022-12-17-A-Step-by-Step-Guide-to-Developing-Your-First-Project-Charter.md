@@ -13,6 +13,7 @@ thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 As a project manager, your success depends on your ability to plan, execute and deliver projects within scope, budget and timelines. The first step towards achieving this success is developing a comprehensive project charter. In this blog, we will guide you through the process of developing your first project charter.

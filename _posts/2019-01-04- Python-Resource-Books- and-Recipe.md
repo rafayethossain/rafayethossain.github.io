@@ -4,6 +4,7 @@ title: "Free Python Books: A Curated List for Beginners to Advanced Learners"
 subtitle: "A collection of free Python books for learning, reference, and practice."
 date: 2019-01-04
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A curated list of free Python books for beginners and experienced developers, covering programming basics, web development, data science, and more."
 tags: [Python, Learn Python, Python Books, Free Books, Programming, Data Science, Web Development, Machine Learning, Python Tutorial, eBooks]

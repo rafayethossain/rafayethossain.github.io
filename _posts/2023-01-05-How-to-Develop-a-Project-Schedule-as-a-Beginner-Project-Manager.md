@@ -3,6 +3,7 @@ layout: post
 title: Mastering the Art of Project Scheduling as a Beginner 
 subtitle: A step-by-step guide to building a realistic project schedule.
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 tags:
   [
        project management,

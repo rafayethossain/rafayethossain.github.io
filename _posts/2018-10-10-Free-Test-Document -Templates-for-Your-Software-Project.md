@@ -4,6 +4,7 @@ title: "Free Software Testing Templates for QA Teams"
 subtitle: "Ready-to-use templates for test plans, test cases, bug reports, and more."
 date: 2018-10-10
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 description: "Free software testing templates for QA teams: test plan, test case, bug report, and other useful documents to help you start faster."
 tags: [Software Testing, QA, Documentation, Templates, Test Plan, Test Strategy, Bug Report, Test Cases, Quality Assurance, Test Management, free software testing templates]

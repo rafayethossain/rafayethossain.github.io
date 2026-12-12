@@ -3,6 +3,7 @@ layout: post
 title: "How to Write an SRS Document That the Team Actually Uses"
 subtitle: "A practical guide to writing a clear Software Requirements Specification."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 tags:
   [
     "SRS document",

@@ -13,6 +13,7 @@ thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 As a beginner project manager, you may be wondering how to effectively manage your ecommerce website project from start to finish. One methodology that can help you achieve project success is DMAIC.

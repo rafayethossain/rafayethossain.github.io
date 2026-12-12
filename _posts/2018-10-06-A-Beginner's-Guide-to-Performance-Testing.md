@@ -4,6 +4,7 @@ title: "A Beginner's Guide to Performance Testing"
 subtitle: "How to check whether your app stays fast, stable, and ready for real traffic."
 date: 2018-10-06
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A beginner-friendly guide to performance testing: what it is, why it matters, common test types, key metrics, and practical first steps."
 tags: [performance testing, load testing, stress testing, scalability testing, software testing, QA, web performance, application performance]

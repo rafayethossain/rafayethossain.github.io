@@ -4,6 +4,7 @@ title: "From QA to BA: How to Make the Move Without Starting Over"
 subtitle: "A practical path for testers who want to work closer to the business problem."
 date: 2025-08-05
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 description: "A practical guide for software testers moving into business analysis. Use the QA skills you already have, close the real gaps, and get hands-on BA experience."
 tags: [qa to ba, career transition, business analysis, software testing, business analyst skills, career development]

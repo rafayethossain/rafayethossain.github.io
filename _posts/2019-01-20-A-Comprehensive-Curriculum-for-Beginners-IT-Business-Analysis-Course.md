@@ -3,6 +3,7 @@ layout: post
 title: "A Practical Business Analysis Curriculum for Beginners"
 subtitle: "A step-by-step learning path for aspiring business analysts."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 tags: [business analysis, business analyst, ba course, business analysis fundamentals, requirements gathering]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -83,7 +84,7 @@ Agile is the dominant methodology in modern software development. This module fo
     -   Applying Lean principles to eliminate waste and improve processes.
 
 **Dive Deeper:**
-- [Agile Scrum in a Nutshell](https://rafayethossain.github.io/2022-11-11-Agile-Scrum-in-a-Nutshell/)
+- [Agile Scrum in a Nutshell](https://rafayethossain.github.io/agile-scrum-in-a-nutshell/)
 
 ### **Module 5: Essential BA Toolkit**
 

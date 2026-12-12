@@ -4,6 +4,7 @@ title: "Basic Python Coding for Beginners"
 subtitle: "A small starter page for variables, numbers, booleans, and strings in Python."
 date: 2019-01-05
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A beginner-friendly starter for basic Python coding: variables, numbers, booleans, strings, and a few simple examples."
 tags: [Python, Python for Beginners, Basic Python, Python Programming, Python Tutorial, Coding for Beginners, Variables, Data Types, Operators, Comments, Input, Output]

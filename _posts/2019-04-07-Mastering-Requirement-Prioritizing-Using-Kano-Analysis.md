@@ -3,6 +3,7 @@ layout: post
 title: "Kano Analysis: A Practical Guide to Prioritizing Requirements"
 subtitle: "How to separate must-haves, performance features, and delighters using the Kano model."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis, kano analysis, requirements prioritization]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif

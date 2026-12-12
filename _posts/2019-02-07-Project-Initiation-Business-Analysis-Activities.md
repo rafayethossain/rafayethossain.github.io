@@ -2,7 +2,8 @@
 layout: post
 title: "Project Initiation Activities for a Business Analyst"
 subtitle: "What a BA should clarify before a project gathers speed."
-last-updated: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 tags: [system analysis, business analysis, business analyst, project management, project initiation, business case, feasibility study, project charter, stakeholder management]
 image: /assets/img/diary.png
 bigimg: /assets/img/cover.jpg
@@ -182,5 +183,6 @@ Project initiation is the bedrock of successful project delivery, and the Busine
 - [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — identify and align the right people early.
 - [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gather early requirements and context.
 - [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — keep scope clear from the start.
+- [How to Prepare Your First Project Charter](/2022-12-17-A-Step-by-Step-Guide-to-Developing-Your-First-Project-Charter/) — formalize the project start.
 
 {% include blog-footer.html %}

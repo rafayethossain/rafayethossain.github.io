@@ -3,6 +3,7 @@ layout: post
 title: "Python Snippets: A Small Collection of Useful Tricks"
 subtitle: "Short Python examples for quick reference and practice."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 tags: [software testing, test automation, python]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif

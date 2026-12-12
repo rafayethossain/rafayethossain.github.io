@@ -4,6 +4,7 @@ title: "How to Install Selenium with Python (WebDriver Setup)"
 subtitle: "A step-by-step setup guide for getting Selenium and Python ready for web automation."
 date: 2019-01-08
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 description: "A practical guide to installing Selenium with Python: prerequisites, package install, WebDriver setup, and a quick check that everything works."
 tags: [Selenium, Python, WebDriver, Test Automation, Web Automation, Automated Testing, Selenium Python, Installation Guide, QA, Software Testing]

@@ -3,6 +3,7 @@ layout: post
 title: "What Are Software Requirements?"
 subtitle: "A practical guide to types of requirements, how to write them, and how to manage them."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis, software requirements, functional requirements, non-functional requirements]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif

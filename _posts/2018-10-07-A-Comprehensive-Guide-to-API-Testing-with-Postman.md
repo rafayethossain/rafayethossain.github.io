@@ -4,6 +4,7 @@ title: "API Testing with Postman: A Practical Guide"
 subtitle: "How to validate APIs with clear requests, checks, and repeatable tests."
 date: 2018-10-07
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to API testing with Postman: how to send requests, check responses, organize collections, and cover the basics of reliable API validation."
 tags: [API testing, Postman, software testing, API automation, REST API, QA, API development, testing tools]

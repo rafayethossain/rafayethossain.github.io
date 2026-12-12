@@ -4,6 +4,7 @@ title: "A Deep Dive into the Critical Path Method (CPM)"
 subtitle: "Mastering Project Scheduling for On-Time Delivery"
 date: 2025-07-30
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Explore the Critical Path Method (CPM) in project management. Learn how to identify critical tasks, calculate project duration, and optimize schedules for efficient project delivery."
 tags: [project management, critical path method, CPM, project scheduling, project planning, task dependencies, project timeline]

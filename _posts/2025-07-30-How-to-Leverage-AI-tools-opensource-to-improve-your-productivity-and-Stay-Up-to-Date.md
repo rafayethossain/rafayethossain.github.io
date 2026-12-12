@@ -4,6 +4,7 @@ title: "How to Leverage Open-Source AI Tools to Boost Productivity and Stay Up-t
 subtitle: "A Comprehensive Guide for Tech Professionals"
 date: 2025-07-30
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Discover how open-source AI tools can enhance your productivity and keep you updated with the latest tech trends. Learn about AI-powered coding, MLOps, and continuous learning strategies."
 tags: [AI tools, open source AI, productivity, tech trends, machine learning, software development, career development, AI agents]

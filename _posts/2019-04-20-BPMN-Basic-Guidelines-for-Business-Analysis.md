@@ -3,6 +3,7 @@ layout: post
 title: "BPMN for Business Analysts: A Practical Guide"
 subtitle: "How to use BPMN to map, explain, and improve business processes."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 tags: [bpmn, business process modeling, business analysis, process mapping, workflow analysis]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif

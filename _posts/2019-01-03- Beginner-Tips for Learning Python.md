@@ -3,7 +3,8 @@ layout: post
 title: "10 Practical Tips for Learning Python"
 subtitle: "Small habits that make learning Python easier to stick with."
 date: 2019-01-03
-last-updated: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Practical tips for learning Python: daily practice, small projects, notes, and the right resources for beginners."
 tags: [Python, Learn Python, Python for Beginners, Coding Tips, Programming, Python Tutorial, Online Courses, Books, Communities, How to Learn Python]
@@ -129,5 +130,6 @@ Pick one small project (a calculator, file renamer, or simple scraper) and build
 - [Basic Python Coding for Beginners](/basic-python-coding/) — core syntax and concepts.
 - [Free Python Books](/free-python-books/) — extra learning material.
 - [How to Install Selenium Python WebDriver](/how-to-install-selenium-python-webdriver/) — use Python for test automation.
+- [Python Snippets: A Small Collection of Useful Tricks](/2019-01-07-Python-Easy-Trick-Collected/) — short examples to practice with.
 
 {% include blog-footer.html %}

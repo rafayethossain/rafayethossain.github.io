@@ -4,6 +4,7 @@ title: "How to Create a Test Plan That Actually Helps the Team"
 subtitle: "A practical guide to building a test plan that is clear, useful, and easy to follow."
 date: 2018-09-02
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to writing a software test plan: what to include, how to scope it, and how to make it useful for the whole team."
 tags: [test plan, software testing, QA, quality assurance, test strategy, test management, software quality, testing best practices]

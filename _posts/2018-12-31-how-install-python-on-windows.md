@@ -4,6 +4,7 @@ title: "How to Install Python on Windows"
 subtitle: "A step-by-step setup guide, including PATH, pip, and virtual environments."
 date: 2018-12-31
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 description: "A practical guide to installing Python on Windows: download, install, verify PATH, use pip, and set up a virtual environment."
 tags: [Python, Windows, Installation, Setup, Programming, Development, Coding, Beginners, Tutorial, Guide, Virtual Environments, Pip]

@@ -4,6 +4,7 @@ title: "How to Write Test Cases: A Practical Guide for QA Teams"
 subtitle: "A clear, step-by-step way to write test cases that other people can actually run."
 date: 2025-08-05
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 description: "A practical guide to writing test cases: the essential fields, common design techniques, and simple habits that make your QA work easier to trust and maintain."
 tags: [how to write test cases, effective test cases, test case writing guide, test case elements, test case design techniques, qa best practices]

@@ -4,6 +4,7 @@ title: "The Project Manager's Guide to Effective Team Collaboration"
 subtitle: "Fostering Synergy and Success in Project Teams"
 date: 2025-07-30
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A comprehensive guide for project managers on fostering effective team collaboration, covering strategies, tools, and best practices to enhance communication, trust, and project success."
 tags: [project management, team collaboration, communication, leadership, project success, agile, teamwork]

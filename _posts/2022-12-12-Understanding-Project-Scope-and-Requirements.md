@@ -3,6 +3,7 @@ layout: post
 title: "Understanding Project Scope and Requirements"
 subtitle: "A practical guide for project managers to define scope, manage requirements, and avoid surprises."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 tags:
   [
        project management,

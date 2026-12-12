@@ -4,6 +4,7 @@ title: "Mastering Markdown: A Comprehensive Guide for Beginners and Beyond"
 subtitle: "Your Ultimate Guide to Markdown Syntax, Cheatsheets, and Productivity Tips for Effortless Content Creation"
 date: 2018-07-07
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 description: "Learn the basics of Markdown with this beginner-friendly guide. Master essential syntax for formatting text, creating lists, adding links, and more."
 tags: [Markdown, Markdown Guide, Cheatsheet, Writing, Productivity, Technical Writing, Content Creation, Formatting]
@@ -260,7 +261,7 @@ A: Markdown is a lightweight markup language that is designed to be easy to read
 
 ## Related reads
 
-- [Basic Git Commands](/2018-07-07-Basic-git-Command/) — version control basics for your projects.
+- [Basic Git Commands](/basic-git-commands/) — version control basics for your projects.
 - [How to Write an SRS Document That the Team Actually Uses](/2019-05-07-How-to-Write-SRS-Document/) — a place where clear writing matters.
 
 {% include blog-footer.html %}

@@ -3,7 +3,8 @@ layout: post
 title: "Software Testing Life Cycle (STLC): Phases, Activities, and Deliverables"
 subtitle: "A practical walkthrough of the STLC phases and what each one should produce."
 date: 2025-08-05
-last-updated: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to the Software Testing Life Cycle (STLC): phases, entry/exit criteria, activities, deliverables, and how to use it in real projects."
 tags: [software testing life cycle, stlc phases, software testing process, qa process, test planning, test execution, test cycle closure]
@@ -144,5 +145,6 @@ If your team doesn't have a clear testing process yet, start small: write down t
 - [How to Create a Test Plan That Covers All Your Bases](/create-comprehensive-test-plan/) — the planning phase in detail.
 - [How to Write Test Cases](/how-to-write-test-cases-guide/) — the test design/development phase.
 - [Understanding the Bug Life Cycle in Software Testing](/bug-life-cycle-software-testing/) — what happens after defects are found.
+- [Why Quality Assurance Matters in Project Management](/2023-01-28-The-Importance-of-Quality-Assurance-in-Project-Management/) — where QA fits in delivery.
 
 {% include blog-footer.html %}

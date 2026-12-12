@@ -4,6 +4,7 @@ title: "How to Stay Up-to-Date with the Latest Tech Trends"
 subtitle: "A Comprehensive Guide for Tech Professionals to Remain Relevant and Innovative"
 date: 2025-07-30
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Learn effective strategies for tech professionals to stay current with the latest technology trends, including continuous learning, community engagement, and hands-on experimentation."
 tags: [tech trends, continuous learning, professional development, tech career, innovation, software development, tech news, lifelong learning]
@@ -104,7 +105,7 @@ Choose two reliable sources (one newsletter, one community/channel) and one hand
 ## Related reads
 
 - [How to Leverage Open-Source AI Tools](/leverage-open-source-ai-tools/) — a practical way to keep up with AI.
-- [How to Build a Personal Brand as a Tech Professional](/2025-07-30-How-to-Build-a-Personal-Brand-as-a-Tech-Professional/) — share what you learn.
+- [How to Build a Personal Brand as a Tech Professional](/build-personal-brand-tech-professional/) — share what you learn.
 - [Software Testing Trends Worth Watching](/future-of-software-testing-2025/) — an example of tracking a domain.
 
 {% include blog-footer.html %}

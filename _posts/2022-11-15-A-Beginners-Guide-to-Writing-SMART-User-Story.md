@@ -4,6 +4,7 @@ title: "How to Write SMART User Stories and Epics"
 subtitle: "A practical guide to writing clear user stories, epics, and acceptance criteria."
 share-description: "Learn how to write SMART user stories and epics with clear acceptance criteria, examples, and best practices."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 tags: [user stories, epics, agile, scrum, requirements, acceptance criteria, smart goals]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif

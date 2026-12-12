@@ -3,6 +3,7 @@ layout: post
 title: "Why Quality Assurance Matters in Project Management"
 subtitle: How QA practices help project teams deliver reliable results.
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 
 tags: [project management, project manager]
 image: /assets/img/diary.png

@@ -3,6 +3,7 @@ layout: post
 title: "Mobile App Testing Fundamentals"
 subtitle: "A practical guide to testing mobile apps across devices, networks, and real user conditions."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 tags: [sqa, software testing, mobile testing, mobile app testing, quality assurance, qa, mobile development, android testing, ios testing]
 image: /assets/img/diary.png
 bigimg: /assets/img/cover.jpg

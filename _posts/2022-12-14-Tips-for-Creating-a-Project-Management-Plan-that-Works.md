@@ -3,6 +3,7 @@ layout: post
 title: "5 Practical Tips for a Project Management Plan That Works"
 subtitle: "How to build a project plan that helps the team, not just the paperwork."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 tags:
   [
        project management,
@@ -148,6 +149,6 @@ A good plan won't prevent every problem. But it will help you notice problems ea
 - [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — define what the plan is built on.
 - [How to Create a Work Breakdown Structure (WBS)](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/) — break the work into pieces.
 - [Project Monitoring and Control](/project-monitoring-control-guide/) — keep the plan alive during execution.
-- [The Project Manager's Guide to Effective Team Collaboration](/2025-07-30-The-Project-Manager's-Guide-to-Effective-Team-Collaboration/) — make the plan work in real team settings.
+- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/) — make the plan work in real team settings.
 
 {% include blog-footer.html %}

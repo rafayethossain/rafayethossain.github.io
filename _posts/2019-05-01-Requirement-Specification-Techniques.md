@@ -14,6 +14,7 @@ tags:
     documentation
   ]
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png

@@ -4,6 +4,7 @@ title: "The Ultimate Guide to Project Risk Management"
 subtitle: "Navigating Uncertainties for Project Success"
 date: 2025-07-30
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A comprehensive guide to project risk management, covering identification, analysis, response planning, and monitoring of threats and opportunities for successful project delivery."
 tags: [project management, risk management, project risk, risk identification, risk analysis, risk response, project success]

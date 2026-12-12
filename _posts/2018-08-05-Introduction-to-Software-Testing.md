@@ -4,6 +4,7 @@ title: "Introduction to Software Testing: A Beginner's Guide"
 subtitle: "What software testing is, why it matters, and where to start."
 date: 2025-08-05
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 description: "A beginner-friendly introduction to software testing: what it is, why it matters, the main testing types, and how the testing life cycle fits together."
 tags: [introduction to software testing, what is software testing, software testing basics, types of software testing, software testing life cycle, stlc, qa testing, quality assurance]

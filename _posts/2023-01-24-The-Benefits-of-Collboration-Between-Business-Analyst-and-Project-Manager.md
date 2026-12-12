@@ -3,6 +3,7 @@ layout: post
 title: The Power of Collaboration Between Business Analysts and Project Managers
 subtitle: How BA-PM collaboration improves clarity, delivery, and project outcomes.
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 tags: [project management, project manager]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif

@@ -4,6 +4,7 @@ title: "How to Transition from a Technical Role to a Leadership Position"
 subtitle: "A Guide for Tech Professionals on Shifting from Doing to Leading"
 date: 2025-07-30
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Learn how to successfully transition from a technical role to a leadership position. This guide covers mindset shifts, essential skills, and practical steps for tech professionals."
 tags: [career development, leadership, tech leadership, technical lead, management, career transition, soft skills, professional growth]
@@ -103,8 +104,8 @@ Look for one leadership opportunity in your current role: mentor someone, lead a
 
 ## Related reads
 
-- [The Importance of Soft Skills for Tech Professionals](/2025-07-30-The-Importance-of-Soft-Skills-for-Tech-Professionals/) — the skills this transition depends on.
-- [The Project Manager's Guide to Effective Team Collaboration](/2025-07-30-The-Project-Manager's-Guide-to-Effective-Team-Collaboration/) — lead through collaboration.
+- [The Importance of Soft Skills for Tech Professionals](/importance-of-soft-skills-tech-professionals/) — the skills this transition depends on.
+- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/) — lead through collaboration.
 - [Communication Skills for Business Analysts in Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/) — communicate with clarity.
 
 {% include blog-footer.html %}

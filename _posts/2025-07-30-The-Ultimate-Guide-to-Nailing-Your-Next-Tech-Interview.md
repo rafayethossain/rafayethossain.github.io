@@ -4,6 +4,7 @@ title: "The Ultimate Guide to Nailing Your Next Tech Interview"
 subtitle: "Strategies for Success in Coding, System Design, and Behavioral Rounds"
 date: 2025-07-30
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A comprehensive guide to preparing for and excelling in tech interviews. Covers coding, system design, behavioral questions, and essential soft skills for landing your dream job."
 tags: [tech interview, coding interview, system design, behavioral interview, career development, job search, software engineering, interview tips]
@@ -130,8 +131,8 @@ Do one mock interview this week: 30 minutes coding/problem solving and 10 minute
 
 ## Related reads
 
-- [The Importance of Soft Skills for Tech Professionals](/2025-07-30-The-Importance-of-Soft-Skills-for-Tech-Professionals/) — the non-coding part of interviews.
-- [How to Build a Personal Brand as a Tech Professional](/2025-07-30-How-to-Build-a-Personal-Brand-as-a-Tech-Professional/) — support your job search.
-- [How to Stay Up-to-Date with the Latest Tech Trends](/2025-07-30-How-to-Stay-Up-to-Date-with-the-Latest-Tech-Trends/) — keep your knowledge fresh.
+- [The Importance of Soft Skills for Tech Professionals](/importance-of-soft-skills-tech-professionals/) — the non-coding part of interviews.
+- [How to Build a Personal Brand as a Tech Professional](/build-personal-brand-tech-professional/) — support your job search.
+- [How to Stay Up-to-Date with the Latest Tech Trends](/stay-up-to-date-tech-trends/) — keep your knowledge fresh.
 
 {% include blog-footer.html %}

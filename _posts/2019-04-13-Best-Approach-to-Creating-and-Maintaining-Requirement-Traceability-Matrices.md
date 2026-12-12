@@ -3,6 +3,7 @@ layout: post
 title: "Requirement Traceability Matrix (RTM): A Practical Guide"
 subtitle: "How to create and maintain an RTM that keeps requirements, tests, and delivery aligned."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis, RTM, traceability matrix, requirements]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif

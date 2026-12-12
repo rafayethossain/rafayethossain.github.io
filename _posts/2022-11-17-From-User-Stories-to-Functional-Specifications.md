@@ -4,6 +4,7 @@ title: "From User Stories to Functional Specifications: A Comprehensive Guide"
 subtitle: "Bridging the Gap Between User Needs and Technical Implementation"
 date: 2022-11-17
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 description: "Learn how to effectively translate high-level user stories into detailed functional specifications for successful software development. A step-by-step guide for Business Analysts."
 tags: [user stories, functional specifications, business analysis, software development, agile, requirements engineering]

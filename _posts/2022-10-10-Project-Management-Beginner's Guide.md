@@ -2,7 +2,8 @@
 layout: post
 title: "Project Management Beginner's Guide: Your Essential Roadmap to Success"
 subtitle: "Key concepts, lifecycle phases, and practical tools to get started."
-last-updated: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 tags: [project management, project manager, project lifecycle, project planning, agile, waterfall]
 date: 2022-10-10
 author: "Rafayet Hossain"
@@ -98,5 +99,6 @@ Pick a small project (even a personal one) and write down its goal, scope, timel
 - [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — turn planning into action.
 - [Project Monitoring and Control](/project-monitoring-control-guide/) — keep the project on track.
 - [From Business Analyst to Project Manager](/business-analyst-to-project-manager-transition-guide/) — a common career path.
+- [Top Challenges Faced by a Beginner Project Manager](/2023-01-22-Top-Challenges-Faced-by-a-Beginner-Project-Manager/) — common pitfalls to watch for.
 
 {% include blog-footer.html %}

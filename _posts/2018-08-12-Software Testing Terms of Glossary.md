@@ -4,6 +4,7 @@ title: "Software Testing Glossary: Common QA Terms Explained"
 subtitle: "A plain-English reference for common software testing and QA terms."
 date: 2018-08-12
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 description: "A practical glossary of software testing terms for QA professionals and beginners, with clear definitions for common concepts, testing types, and test artifacts."
 tags: [Software Testing, Software Testing Glossary, QA Terminology, Testing Terms, Quality Assurance, QA, Testing]

@@ -4,6 +4,7 @@ title: "How to Prepare for a Business Analyst Job"
 subtitle: "Practical tips for resumes, interviews, and getting ready for your first (or next) BA role."
 date: 2019-01-26
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 
 tags:

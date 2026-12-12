@@ -4,6 +4,7 @@ title: "Mastering Project Management: A Guide for Business Analysts"
 subtitle: "Enhance your project success by mastering key project management skills. This guide is designed for Business Analysts looking to level up."
 date: 2025-08-05
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A comprehensive guide for Business Analysts on how to master project management. Learn the key skills, best practices, and tools to enhance your project success."
 tags: [project management for business analysts, business analyst project management skills, ba and pm collaboration, requirements management, stakeholder management]

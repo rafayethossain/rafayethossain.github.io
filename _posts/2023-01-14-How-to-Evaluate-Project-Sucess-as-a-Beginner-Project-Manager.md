@@ -3,6 +3,7 @@ layout: post
 title: "How to Measure Project Success: 5 Practical Metrics for New Project Managers" 
 subtitle: Stop guessing whether your projects are truly successful—here's how to measure what actually matters
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 tags:
   [
        project management,

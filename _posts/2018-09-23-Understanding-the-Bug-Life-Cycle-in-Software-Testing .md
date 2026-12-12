@@ -4,6 +4,7 @@ title: "Bug Life Cycle in Software Testing: Stages, Statuses, and What to Do at 
 subtitle: "A practical guide to how defects move from report to closure."
 date: 2025-06-30
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 author: "Rafayet Hossain"
 description: "A practical guide to the bug life cycle in software testing: common statuses, who owns each step, and how to handle defects from discovery to closure."
 tags: [bug life cycle, defect life cycle, software testing, quality assurance, qa, stlc, bug resolution, defect management, software quality, testing process, software development life cycle, sdlc, bug tracking, defect tracking, software quality assurance]

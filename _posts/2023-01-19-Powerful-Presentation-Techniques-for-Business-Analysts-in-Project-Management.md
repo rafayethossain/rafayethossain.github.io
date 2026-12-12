@@ -4,6 +4,7 @@ title: "Presentation Techniques for Business Analysts"
 subtitle: Practical ways to present analysis clearly and get useful decisions.
 share-description: "Learn practical presentation techniques for business analysts, including the STORY framework for turning analysis into decisions."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 tags:
   [
        business analysis,

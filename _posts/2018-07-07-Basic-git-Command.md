@@ -3,7 +3,8 @@ layout: post
 title: "Basic Git Commands: A Comprehensive Guide for Beginners"
 subtitle: "Master essential Git commands for version control, collaboration, and efficient software development workflows."
 date: 2018-07-07
-last-updated: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Master essential Git commands with this beginner-friendly guide. Learn how to initialize repositories, commit changes, manage branches, and collaborate effectively."
 tags: [git, version control, git tutorial, git for beginners, software development]
@@ -378,5 +379,10 @@ Now that you have learned the essential Git commands, it's time to put them into
 If you found this guide helpful, consider sharing it with your fellow developers. Do you have any favorite Git tips or commands that weren't covered? Share them in the comments below or connect with me on [LinkedIn](https://www.linkedin.com/in/rafayethossain/).
 
 Happy coding—and may your commits always be clean!
+
+
+## Related reads
+
+- [Mastering Markdown for Beginners](/mastering-markdown-for-beginners/) — write clear docs and READMEs alongside your commits.
 
 {% include blog-footer.html %}

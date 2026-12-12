@@ -4,6 +4,7 @@ title: "The Importance of Soft Skills for Tech Professionals"
 subtitle: "Beyond Code: Why Interpersonal Skills Drive Success in the Tech Industry"
 date: 2025-07-30
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Explore why soft skills like communication, teamwork, and problem-solving are crucial for tech professionals. Learn how these skills enhance career growth and project success."
 tags: [soft skills, tech career, professional development, communication skills, teamwork, leadership, emotional intelligence, career growth]
@@ -122,8 +123,8 @@ Pick one soft skill to practice this month (clear writing, active listening, or 
 
 ## Related reads
 
-- [How to Transition from a Technical Role to a Leadership Position](/2025-07-30-How-to-Transition-from-a-Technical-Role-to-a-Leadership-Position/) — where soft skills matter most.
+- [How to Transition from a Technical Role to a Leadership Position](/tech-to-leadership-transition/) — where soft skills matter most.
 - [Communication Skills for Business Analysts in Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/) — a key soft skill in action.
-- [The Ultimate Guide to Nailing Your Next Tech Interview](/2025-07-30-The-Ultimate-Guide-to-Nailing-Your-Next-Tech-Interview/) — show soft skills in interviews.
+- [The Ultimate Guide to Nailing Your Next Tech Interview](/nail-tech-interview-guide/) — show soft skills in interviews.
 
 {% include blog-footer.html %}

@@ -9,6 +9,7 @@ thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 Agile project management has become increasingly popular in recent years due to its ability to improve project delivery efficiency and effectiveness. In this blog post, we will discuss how to get started with Agile project management and the different Agile frameworks, including Scrum, Kanban, and Lean. We will also explain the benefits of Agile project management methodologies, the principles and values of Agile, and how to implement Agile project management using the Agile framework. Additionally, we will provide practical advice on how to start using Agile project management and address common challenges that beginner project managers may face.
@@ -124,7 +125,7 @@ To address these challenges, project managers should focus on building a culture
 
 ## Related reads
 
-- [Agile Scrum in a Nutshell](/2022-11-11-Agile-Scrum-in-a-Nutshell/) — the most common Agile framework.
+- [Agile Scrum in a Nutshell](/agile-scrum-in-a-nutshell/) — the most common Agile framework.
 - [Agile vs. Waterfall](/2022-11-28-Agile-vs-Waterfall-Choosing-the-Right-Methodology-for-Your-Project/) — choose the right approach.
 - [How to Write SMART User Stories and Epics](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/) — write better Agile requirements.
 - [The Business Analyst's Guide to Agile Methodologies](/the-business-analysts-guide-to-agile-methodologies/) — the BA angle.

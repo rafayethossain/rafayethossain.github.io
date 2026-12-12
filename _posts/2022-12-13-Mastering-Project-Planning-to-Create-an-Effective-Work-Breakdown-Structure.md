@@ -3,6 +3,7 @@ layout: post
 title: "How to Create a Work Breakdown Structure (WBS)"
 subtitle: "A step-by-step guide to breaking project work into manageable pieces."
 last-updated: 2026-12-07
+last_modified_at: 2026-12-12
 tags:
   [
        project management,

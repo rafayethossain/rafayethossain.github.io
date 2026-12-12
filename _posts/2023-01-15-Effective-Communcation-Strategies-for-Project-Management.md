@@ -13,6 +13,7 @@ thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 last-updated: 2026-12-07
+last_modified_at: 2026-12-07
 ---
 
 Here's what no one tells you about project management: Your technical skills matter, but your communication strategy determines whether you'll succeed or become another cautionary tale.
