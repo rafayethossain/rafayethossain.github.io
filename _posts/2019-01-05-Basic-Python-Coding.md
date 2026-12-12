@@ -3,7 +3,7 @@ layout: post
 title: "Basic Python Coding for Beginners"
 subtitle: "A small starter page for variables, numbers, booleans, and strings in Python."
 date: 2019-01-05
-last-updated: 2026-12-07
+last-updated: 2026-12-12
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A beginner-friendly starter for basic Python coding: variables, numbers, booleans, strings, and a few simple examples."
@@ -25,7 +25,7 @@ If you're just starting with Python, these small examples are a good place to be
 
 This page covers the basics: variables, numbers, booleans, and strings. If you haven't installed Python yet, start with [How to Install Python on Windows](/how-to-install-python-on-windows/).
 
-## Part 1- Variable declaration in Python.
+## Part 1: Variables and reassignment
 
 ```py
 a="dhaka"
@@ -48,15 +48,16 @@ print(c==d)
 print(d is c)
 ```
 
-## Some Variable Declaration Rules:
+Assignment binds a name to a value; rebinding the same name (`a = 123`) points it at a new value. And `d = c` makes `d` another name for the *same* object — that is why `d is c` is `True` here. Use `==` to compare values; reserve `is` for identity checks like `x is None`. (Whether two separately written `"dhaka"` literals are the same object is an implementation detail — do not rely on it.)
 
-- Reserved word (keyword) can not be a variable
-- Start with letter or underscore
-- Don’t start with a number
-- Variable name can contain letters, number, underscore
-- Don’t include special characters in variable names
+## Variable naming rules
 
-## Part 2- Playing with Numbers.
+- A name cannot be a keyword (for example `for`, `class`, or `True`).
+- Start with a letter or underscore — never a digit. Python 3 also allows Unicode identifier characters.
+- After the first character, letters, digits, and underscores are fine.
+- No spaces or special characters such as `-` or `$` in a name.
+
+## Part 2: Numbers and arithmetic
 
 ```py
 int_num = 10
@@ -83,7 +84,9 @@ div_mychoice = b / a
 print(div_mychoice)
 ```
 
-## Part 3- Get to know python Boolean .
+Two division facts beginners trip on: `/` always returns a float in Python 3 (`20 / 10` is `2.0`, not `2`), while `//` is floor division (`7 // 2` is `3`) and `%` gives the remainder (`7 % 2` is `1`).
+
+## Part 3: Booleans
 
 ```py
 a = True
@@ -104,7 +107,9 @@ c = "Some Value"
 print(bool(c))
 ```
 
-## Part 4- String in Python .
+Watch the common trap: *any* non-empty string is truthy — including `"False"` and `"0"`. Parse text into a real boolean/number before testing it.
+
+## Part 4: Strings
 
 ```py
 a = "This is a simple string"
@@ -137,8 +142,8 @@ Type these examples yourself (don't just copy-paste), then change one value at a
 
 ## Related reads
 
-- [How to Install Python on Windows](/how-to-install-python-on-windows/)
-- [10 Practical Tips for Learning Python](/beginner-tips-for-learning-python/)
-- [Free Python Books](/free-python-books/)
+- [How to Install Python on Windows](/how-to-install-python-on-windows/) — setup first, if needed.
+- [10 Practical Tips for Learning Python](/beginner-tips-for-learning-python/) — study habits for these basics.
+- [Python Books Worth Reading](/free-python-books/) — books to deepen each topic.
 
 {% include blog-footer.html %}
