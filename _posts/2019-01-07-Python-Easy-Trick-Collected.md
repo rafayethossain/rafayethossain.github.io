@@ -2,8 +2,8 @@
 layout: post
 title: "Python Snippets: A Small Collection of Useful Tricks"
 subtitle: "Short Python examples for quick reference and practice."
-last-updated: 2026-12-07
-last_modified_at: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 tags: [software testing, test automation, python]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -16,55 +16,20 @@ This is a collection of short Python snippets you can use for quick practice and
 
 If you're new to Python, start with [How to Install Python on Windows](/how-to-install-python-on-windows/) and [Basic Python Coding for Beginners](/basic-python-coding/) before diving into these.
 
-**Note:** The original source for many of these snippets is [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code/).
+**Note:** Many snippets are adapted from [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code/). Examples here were re-checked; prefer the standard-library equivalent where a note says one exists (for example `collections.Counter` or `statistics.mean`).
 
 ### :books: List
 
-<details><summary>View contents</summary> <ul><li><a href = "#bubble_sort"><code>bubble_sort</code></a></li>
-<li><a href = "#chunk"><code>chunk</code></a></li>
-<li><a href = "#compact"><code>compact</code></a></li>
-<li><a href = "#count_by"><code>count_by</code></a></li>
-<li><a href = "#count_occurences"><code>count_occurences</code></a></li>
-<li><a href = "#deep_flatten"><code>deep_flatten</code></a></li>
-<li><a href = "#difference"><code>difference</code></a></li>
-<li><a href = "#difference_by"><code>difference_by</code></a></li>
-<li><a href = "#has_duplicates"><code>has_duplicates</code></a></li>
-<li><a href = "#insertion_sort"><code>insertion_sort</code></a></li>
-<li><a href = "#shuffle"><code>shuffle</code></a></li>
-<li><a href = "#spread"><code>spread</code></a></li>
-<li><a href = "#zip"><code>zip</code></a></li>
-</ul></details>
 
 ### :heavy_division_sign: Math
 
-<details><summary>View contents</summary> <ul><li><a href = "#average"><code>average</code></a></li>
-<li><a href = "#factorial"><code>factorial</code></a></li>
-<li><a href = "#gcd"><code>gcd</code></a></li>
-<li><a href = "#lcm"><code>lcm</code></a></li>
-<li><a href = "#max_n"><code>max_n</code></a></li>
-<li><a href = "#min_n"><code>min_n</code></a></li>
-</ul></details>
 
 ### :card_file_box: Object
 
-<details><summary>View contents</summary> <ul><li><a href = "#all_unique"><code>all_unique</code></a></li>
-<li><a href = "#keys_only"><code>keys_only</code></a></li>
-<li><a href = "#values_only"><code>values_only</code></a></li>
-</ul></details>
 
 ### :scroll: String
 
-<details><summary>View contents</summary> <ul><li><a href = "#byte_size"><code>byte_size</code></a></li>
-<li><a href = "#capitalize"><code>capitalize</code></a></li>
-<li><a href = "#capitalize_every_word"><code>capitalize_every_word</code></a></li>
-<li><a href = "#count_vowels"><code>count_vowels</code></a></li>
-<li><a href = "#decapitalize"><code>decapitalize</code></a></li>
-<li><a href = "#is_lower_case"><code>is_lower_case</code></a></li>
-<li><a href = "#is_upper_case"><code>is_upper_case</code></a></li>
-<li><a href = "#palindrome"><code>palindrome</code></a></li>
-</ul></details>
 
-<hr></hr>
 
 ## :books: List
 
@@ -87,16 +52,15 @@ def bubble_sort(lst):
 ```py
 lst = [54,26,93,17,77,31,44,55,20]
 bubble_sort(lst)
-print("sorted %s" %lst) # [17,20,26,31,44,54,55,77,91]
+print("sorted %s" %lst) # [17, 20, 26, 31, 44, 54, 55, 77, 93]
 ```
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### chunk
 
-Chunks an list into smaller lists of a specified size.
+Chunks a list into smaller lists of a specified size.
 
 Uses `range` to create a list of desired size. Then use `map` on this list and fill it with splices of `lst`.
 
@@ -113,18 +77,17 @@ def chunk(lst, size):
 <details><summary>View Examples</summary>
 
 ```py
-chunk([1,2,3,4,5],2) # [[1,2],[3,4],5]
+chunk([1,2,3,4,5],2) # [[1, 2], [3, 4], [5]]
 ```
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### compact
 
-Removes falsey values from a list.
+Removes falsy values from a list.
 
-Use `filter()` to filter out falsey values (False, None, 0, and "").
+Use `filter()` to filter out falsy values (False, None, 0, and "").
 
 ```py
 def compact(lst):
@@ -139,7 +102,6 @@ compact([0, 1, False, 2, '', 3, 'a', 's', 34]) # [ 1, 2, 3, 'a', 's', 34 ]
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### count_by
 
@@ -168,13 +130,12 @@ count_by(['one', 'two', 'three'], len) # {3: 2, 5: 1}
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
-### count_occurences
+### count_occurrences
 
 :information_source: Already implemented via `list.count()`.
 
-Counts the occurrences of a value in an list.
+Counts the occurrences of a value in a list.
 
 Uses the list comprehension to increment a counter each time you encounter the specific value inside the list.
 
@@ -191,7 +152,6 @@ count_occurrences([1, 1, 2, 1, 2, 3], 1) # 3
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### deep_flatten
 
@@ -225,7 +185,6 @@ deep_flatten([1, [2], [[3], 4], 5]) # [1,2,3,4,5]
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### difference
 
@@ -246,11 +205,10 @@ difference([1, 2, 3], [1, 2, 4]) # [3]
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### difference_by
 
-Returns the difference between two list, after applying the provided function to each list element of both.
+Returns the difference between two lists after applying the provided function to each element of both.
 
 Create a `set` by applying `fn` to each element in `b`, then use list comprehension in combination with fn on a to only keep values not contained in the previously created `set`.
 
@@ -270,7 +228,6 @@ difference_by([{ 'x': 2 }, { 'x': 1 }], [{ 'x': 1 }], lambda v : v['x']) # [ { x
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### has_duplicates
 
@@ -294,7 +251,6 @@ has_duplicates(y) # False
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### insertion_sort
 
@@ -316,19 +272,18 @@ def insertion_sort(lst):
 
 ```py
 lst = [7,4,9,2,6,3]
-insertionsort(lst)
+insertion_sort(lst)
 print('Sorted %s'  %lst) # sorted [2, 3, 4, 6, 7, 9]
 ```
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### shuffle
 
 :information_source: The same algorithm is already implemented via `random.shuffle`.
 
-Randomizes the order of the values of an list, returning a new list.
+Randomizes the order of the values of a list, returning a new list.
 
 Uses the [Fisher-Yates algorithm](https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle) to reorder the elements of the list.
 
@@ -351,16 +306,15 @@ def shuffle(lst):
 
 ```py
 foo = [1,2,3]
-shuffle(foo) # [2,3,1] , foo = [1,2,3]
+shuffle(foo) # example outcome only — order is random; foo unchanged: [1,2,3]
 ```
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### spread
 
-Implements javascript's `[].concat(...arr)`. Flattens the list(non-deep) and returns an list.
+Implements JavaScript's `[].concat(...arr)`. Flattens the list (non-deep) and returns a list.
 
 ```py
 def spread(arg):
@@ -381,7 +335,6 @@ spread([1,2,3,[4,5,6],[7],8,9]) # [1,2,3,4,5,6,7,8,9]
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### zip
 
@@ -397,7 +350,7 @@ def zip(*args, fillvalue=None):
     result = []
     for i in range(max_length):
         result.append([
-            args[k][i] if i < len(args[k]) else None for k in range(len(args))
+            args[k][i] if i < len(args[k]) else fillvalue for k in range(len(args))
         ])
     return result
 ```
@@ -407,12 +360,11 @@ def zip(*args, fillvalue=None):
 ```py
 zip(['a', 'b'], [1, 2], [True, False]) # [['a', 1, True], ['b', 2, False]]
 zip(['a'], [1, 2], [True, False]) # [['a', 1, True], [None, 2, False]]
-zip(['a'], [1, 2], [True, False], fill_value = '_') # [['a', 1, True], ['_', 2, False]]
+zip(['a'], [1, 2], [True, False], fillvalue='_') # [['a', 1, True], ['_', 2, False]]
 ```
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ## :heavy_division_sign: Math
 
@@ -422,7 +374,7 @@ zip(['a'], [1, 2], [True, False], fill_value = '_') # [['a', 1, True], ['_', 2, 
 
 Returns the average of two or more numbers.
 
-Takes the sum of all the `args` and divides it by `len(args)`. The second argument `0.0` in sum is to handle floating point division in `python3`.
+Takes the sum of all the `args` (starting from `0.0` so the result is a float) and divides it by `len(args)`.
 
 ```py
 def average(*args):
@@ -438,11 +390,9 @@ average(1, 2, 3) # 2.0
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### factorial
 
-<
 Calculates the factorial of a number.
 
 Use recursion. If `num` is less than or equal to `1`, return `1`. Otherwise, return the product of `num` and the factorial of `num - 1`. Throws an exception if `num` is a negative or a floating point number.
@@ -463,11 +413,9 @@ factorial(6) # 720
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### gcd
 
-<
 :information_source: `math.gcd` works with only two numbers
 
 Calculates the greatest common divisor between two or more numbers/lists.
@@ -508,7 +456,6 @@ gcd(8,36) # 4
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### lcm
 
@@ -540,7 +487,7 @@ def lcm(*args):
         return x if not y else _gcd(y, x % y)
 
     def _lcm(x, y):
-        return x * y / _gcd(x, y)
+        return x * y // _gcd(x, y)
 
     return reduce((lambda x, y: _lcm(x, y)), numbers)
 ```
@@ -554,13 +501,12 @@ lcm([1, 3, 4], 5) # 60
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### max_n
 
 Returns the `n` maximum elements from the provided list. If `n` is greater than or equal to the provided list's length, then return the original list(sorted in descending order).
 
-Use `list.sort()` combined with the `deepcopy` function from the inbuilt `copy` module to create a shallow clone of the list and sort it in ascending order and then use `list.reverse()` reverse it to make it descending order. Use `[:n]` to get the specified number of elements. Omit the second argument, `n`, to get a one-element list
+Use `sorted()` with `reverse=True`, then take the first `n` elements with `[:n]`. Omit `n` to get a one-element list.
 
 ```py
 def max_n(lst, n=1, reverse=True):
@@ -576,22 +522,16 @@ max_n([1, 2, 3], 2) # [3,2]
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### min_n
 
 Returns the `n` minimum elements from the provided list. If `n` is greater than or equal to the provided list's length, then return the original list(sorted in ascending order).
 
-Use `list.sort()` combined with the `deepcopy` function from the inbuilt `copy` module to create a shallow clone of the list and sort it in ascending order. Use `[:n]` to get the specified number of elements. Omit the second argument, `n`, to get a one-element list
+Use `sorted()`, then take the first `n` elements with `[:n]`. Omit `n` to get a one-element list.
 
 ```py
-from copy import deepcopy
-
-
 def min_n(lst, n=1):
-    numbers = deepcopy(lst)
-    numbers.sort()
-    return numbers[:n]
+    return sorted(lst)[:n]
 ```
 
 <details><summary>View Examples</summary>
@@ -603,7 +543,6 @@ min_n([1, 2, 3], 2) # [1,2]
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ## :card_file_box: Object
 
@@ -629,7 +568,6 @@ all_unique(y) # False
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### keys_only
 
@@ -658,7 +596,6 @@ keys_only(ages) # ['Peter', 'Isabel', 'Anna']
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### values_only
 
@@ -667,9 +604,9 @@ Function which accepts a dictionary of key value pairs and returns a new flat li
 Uses the .items() function with a for loop on the dictionary to track both the key and value of the iteration and returns a new list by appending the values to it. Best used on 1 level-deep key:value pair dictionaries and not nested data-structures.
 
 ```py
-def values_only(dict):
+def values_only(mapping):
     lst = []
-    for k, v in dict.items():
+    for k, v in mapping.items():
         lst.append(v)
     return lst
 ```
@@ -687,7 +624,6 @@ values_only(ages) # [10, 11, 9]
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ## :scroll: String
 
@@ -711,13 +647,12 @@ byte_size('Hello World') # 11
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### capitalize
 
 Capitalizes the first letter of a string.
 
-Capitalizes the fist letter of the sring and then adds it with rest of the string. Omit the `lower_rest` parameter to keep the rest of the string intact, or set it to `true` to convert to lowercase.
+Capitalizes the first letter of the string and adds it to the rest. Omit `lower_rest` to keep the rest intact, or set it to `True` to convert the rest to lowercase.
 
 ```py
 def capitalize(string, lower_rest=False):
@@ -733,13 +668,12 @@ capitalize('fooBar', True) # 'Foobar'
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### capitalize_every_word
 
 Capitalizes the first letter of every word in a string.
 
-Uses `str.title` to capitalize first letter of evry word in the string.
+Uses `str.title()` to capitalize the first letter of every word in the string.
 
 ```py
 def capitalize_every_word(string):
@@ -754,11 +688,10 @@ capitalize_every_word('hello world!') # 'Hello World!'
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### count_vowels
 
-Retuns `number` of vowels in provided `string`.
+Returns the number of vowels in the provided `string`.
 
 Use a regular expression to count the number of vowels `(A, E, I, O, U)` in a string.
 
@@ -767,7 +700,7 @@ import re
 
 
 def count_vowels(str):
-    return len(len(re.findall(r'[aeiou]', str, re.IGNORECASE)))
+    return len(re.findall(r'[aeiou]', str, re.IGNORECASE))
 ```
 
 <details><summary>View Examples</summary>
@@ -779,17 +712,16 @@ count_vowels('gym') # 0
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### decapitalize
 
 Decapitalizes the first letter of a string.
 
-Decapitalizes the fist letter of the sring and then adds it with rest of the string. Omit the `upper_rest` parameter to keep the rest of the string intact, or set it to `true` to convert to uppercase.
+Decapitalizes the first letter of the string and adds it to the rest. Omit `upper_rest` to keep the rest intact, or set it to `True` to convert the rest to uppercase.
 
 ```py
 def decapitalize(string, upper_rest=False):
-    return str[:1].lower() + (str[1:].upper() if upper_rest else str[1:])
+    return string[:1].lower() + (string[1:].upper() if upper_rest else string[1:])
 ```
 
 <details><summary>View Examples</summary>
@@ -801,7 +733,6 @@ decapitalize('FooBar', True) # 'fOOBAR'
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### is_lower_case
 
@@ -824,7 +755,6 @@ is_lower_case('Ab4') # False
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### is_upper_case
 
@@ -847,7 +777,6 @@ is_upper_case('aB4') # False
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 ### palindrome
 
@@ -858,7 +787,7 @@ Convert string `str.lower()` and use `re.sub` to remove non-alphanumeric charact
 ```py
 def palindrome(string):
     from re import sub
-    s = sub('[\W_]', '', string.lower())
+    s = sub(r'[\W_]', '', string.lower())
     return s == s[::-1]
 ```
 
@@ -870,19 +799,18 @@ palindrome('taco cat') # True
 
 </details>
 
-<br><a href = "#table-of-contents">:arrow_up: Back to top</a>
 
 
 
-
-## Related reads
-
-- [Basic Python Coding for Beginners](/basic-python-coding/)
-- [10 Practical Tips for Learning Python](/beginner-tips-for-learning-python/)
-- [Free Python Books](/free-python-books/)
-
-{% include blog-footer.html %}
 
 ## Credits
 
 _Icons made by [Smashicons](https://www.flaticon.com/authors/smashicons) from [www.flaticon.com](https://www.flaticon.com/) is licensed by [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)._
+
+## Related reads
+
+- [Basic Python Coding for Beginners](/basic-python-coding/) — core syntax before these tricks.
+- [10 Practical Tips for Learning Python](/beginner-tips-for-learning-python/) — study habits that make snippets stick.
+- [Python Books Worth Reading](/free-python-books/) — a curated reading list.
+
+{% include blog-footer.html %}
