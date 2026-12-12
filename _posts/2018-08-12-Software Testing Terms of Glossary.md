@@ -3,8 +3,8 @@ layout: post
 title: "Software Testing Glossary: Common QA Terms Explained"
 subtitle: "A plain-English reference for common software testing and QA terms."
 date: 2018-08-12
-last-updated: 2026-12-07
-last_modified_at: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical glossary of software testing terms for QA professionals and beginners, with clear definitions for common concepts, testing types, and test artifacts."
 tags: [Software Testing, Software Testing Glossary, QA Terminology, Testing Terms, Quality Assurance, QA, Testing]
@@ -23,11 +23,10 @@ toc_float: true
 
 Software testing comes with a lot of overlapping terms. This glossary is a quick reference for the ones you'll see most often in QA work, interviews, and project docs.
 
-If you're new to the field, you may want to read [Introduction to Software Testing](/introduction-to-software-testing-guide/) first, then come back here whenever a term feels fuzzy.onclusion](#conclusion)
+If you're new to the field, read [Introduction to Software Testing](/introduction-to-software-testing-guide/) first, then return here whenever a term feels fuzzy. Terms are grouped by topic rather than alphabetically — use your browser's find (Ctrl+F) to jump to a term quickly.
 
 
 
----
 
 ## Core Concepts
 
@@ -35,16 +34,15 @@ These are the fundamental ideas that form the basis of software testing.
 
 | Term | Definition | Example |
 |---|---|---|
-| **Bug** | An error, flaw, or fault in a computer program or system that causes it to produce an incorrect or unexpected result, or to behave in unintended ways. | Clicking the "Save" button erases the user's input instead of saving it. |
-| **Defect** | A variance between the expected and actual result. It is a flaw in the software that can cause it to fail to perform its required function. | The login page is missing a password field. |
-| **Error** | A mistake made by a human, such as a developer or a business analyst, that results in a defect in the software. | A developer misinterprets a requirement and codes a feature incorrectly. |
-| **Failure** | The inability of a software system or component to perform its required functions within specified performance requirements. | The application crashes when a user tries to upload a file. |
-| **Fault** | An incorrect step, process, or data definition in a computer program. | A developer writes a line of code that attempts to divide by zero. |
-| **Quality Assurance (QA)** | A set of activities for ensuring quality in software engineering processes. QA focuses on improving the development process to prevent defects from occurring in the first place. | Implementing a new coding standard to reduce the number of bugs. |
-| **Quality Control (QC)** | A set of activities for ensuring quality in software products. QC focuses on identifying defects in the finished product. | Performing a series of tests to find bugs before the software is released. |
-| **Software Testing** | The process of evaluating a software application to find and fix defects before it goes to live users. | Executing a test case to verify that the login functionality is working correctly. |
+| **Bug** | A common name for a defect. The ISTQB Glossary lists bug, fault, and flaw as synonyms of defect. | A reported defect: clicking "Save" clears the form instead of saving it. |
+| **Defect** | An imperfection in a work product that does not meet its requirements or specification, or that impairs its intended use. | The login page is missing a password field required by the specification. |
+| **Error** | A human action that results in a defect (a mistake). | A developer misreads a requirement and builds the feature incorrectly. |
+| **Failure** | An event during execution where a component or system does not meet its requirements within specified limits. | The application crashes when a user uploads a large file. |
+| **Fault** | A synonym for defect in the ISTQB Glossary; in everyday speech, the underlying cause, often a wrong step in code, process, or data. | Code divides by zero when the quantity field is 0. |
+| **Quality Assurance (QA)** | Activities focused on providing confidence that quality requirements will be fulfilled. QA works on the process to prevent defects. | Adopting review and coding standards to reduce defects escaping into testing. |
+| **Quality Control (QC)** | Activities designed to evaluate the quality of a component or system, such as reviews and testing. | Executing test cases to find defects before release. |
+| **Software Testing** | The process within the development lifecycle that evaluates the quality of a component or system and related work products. Testing identifies defects; fixing them is development work. | Executing a test case to check that login behaves as specified. |
 
----
 
 ## Testing Levels
 
@@ -55,9 +53,8 @@ Testing is typically performed at different levels throughout the software devel
 | **Unit Testing** | A level of software testing where individual units or components of a software are tested. | A developer tests a single function to ensure that it is working correctly. |
 | **Integration Testing** | A level of software testing where individual units are combined and tested as a group. | A tester verifies that the login module is working correctly with the user management module. |
 | **System Testing** | A level of software testing where a complete and integrated software is tested. | A tester verifies that the entire system is working correctly, from the user interface to the database. |
-| **Acceptance Testing** | A level of software testing where a system is tested for acceptability. The purpose of this test is to evaluate the system's compliance with the business requirements and assess whether it is acceptable for delivery. | A client tests the software to ensure that it meets their needs before they sign off on the project. |
+| **Acceptance Testing** | Testing to evaluate whether a system satisfies business requirements and is acceptable for delivery, usually performed by users or business roles. | Users verify key scenarios and sign off before release. |
 
----
 
 ## Testing Types
 
@@ -65,22 +62,21 @@ There are many different types of testing, each with a specific purpose.
 
 | Term | Definition | Example |
 |---|---|---|
-| **Ad-hoc Testing** | A type of testing that is performed without a plan or documentation. The goal of ad-hoc testing is to find bugs that may not be found by other types of testing. | A tester randomly clicks on links and buttons to see if they can break the application. |
-| **Alpha Testing** | A type of acceptance testing that is performed by a team of testers who are internal to the organization. | A team of QA engineers tests the software before it is released to the public. |
-| **Beta Testing** | A type of acceptance testing that is performed by a limited number of end-users before the software is released to the public. | A group of beta testers uses the software and provides feedback to the development team. |
-| **Black-box Testing** | A method of software testing that examines the functionality of an application without peering into its internal structures or workings. | A tester verifies that the login functionality is working correctly without knowing how the code is written. |
+| **Ad-hoc Testing** | Informal testing performed without test analysis and test design. Unlike exploratory testing, ad-hoc testing has little planned learning behind it. | After smoke tests pass, a tester tries a few unplanned paths that look risky. |
+| **Alpha Testing** | Acceptance testing performed in the developer's test environment by roles outside development (for example internal QA or customer representatives). | QA and customer representatives test a near-release build at the developer's office or lab. |
+| **Beta Testing** | Acceptance testing performed at an external site by users outside the development organization, before general release. | A limited group of real customers uses the product and reports problems. |
+| **Black-box Testing** | A specification-based approach: test from the specified behavior of a component or system, without relying on its internal structure. | A tester checks login behavior from the requirement, without reading the code. |
 | **End-to-End Testing** | A methodology used to test whether the flow of an application is performing as designed from start to finish. | A tester simulates a user journey, from creating an account to making a purchase. |
-| **Exploratory Testing** | A type of testing where the tester is free to explore the application and look for bugs. | A tester uses their creativity and intuition to find bugs that may not be found by other types of testing. |
-| **Functional Testing** | A type of testing that verifies that the software is working according to the specified requirements. | A tester verifies that the login functionality is working correctly. |
-| **Non-functional Testing** | A type of testing that verifies that the software is working according to the specified non-functional requirements, such as performance, usability, and security. | A tester verifies that the application can handle a large number of users without crashing. |
-| **Performance Testing** | A type of non-functional testing that is performed to determine how a system performs in terms of responsiveness and stability under a particular workload. | A tester verifies that the application can handle a large number of users without crashing. |
-| **Regression Testing** | A type of testing that is performed to ensure that a change to the software has not adversely affected existing features. | A tester re-runs all the existing test cases after a new feature is added to the software. |
-| **Security Testing** | A type of testing that is performed to identify vulnerabilities in the software and to ensure that the data and resources are protected from unauthorized access. | A tester tries to hack into the system to see if they can gain access to sensitive data. |
-| **Smoke Testing** | A type of testing that is performed to verify that the critical functionalities of the software are working correctly. | A tester performs a quick check of the main features of the software after a new build is deployed. |
-| **Usability Testing** | A type of non-functional testing that is performed to determine how easy it is for users to use the software. | A group of users is asked to perform a series of tasks in the software, and their feedback is collected. |
-| **White-box Testing** | A method of software testing that tests internal structures or workings of an application, as opposed to its functionality. | A developer examines the code to ensure that it is working correctly. |
+| **Exploratory Testing** | A test approach where tests are dynamically designed and executed from the tester's knowledge, exploration, and earlier results. It is planned learning, not random clicking. | With a charter such as "checkout with an expired card," the tester explores, then adapts the next checks from what they learn. |
+| **Functional Testing** | Tests to determine functional suitability: whether functions behave as specified in functional requirements. | A tester verifies that login accepts valid credentials and rejects invalid ones as specified. |
+| **Non-functional Testing** | Tests to evaluate whether a component or system complies with non-functional requirements such as performance, security, and usability. | A tester verifies the application stays responsive at expected peak load. |
+| **Performance Testing** | A non-functional test type to determine performance efficiency (for example response time and stability) under a particular workload. | A tester loads checkout at expected peak orders and measures response times. |
+| **Regression Testing** | Change-related testing to detect whether defects were introduced or uncovered in unchanged areas. Usually a selected subset is re-run, not every test ever written. | After fixing tax calculation, re-run tax, checkout, and nearby order-history tests. |
+| **Security Testing** | A non-functional test type to determine security: whether data and functions are protected as required. Test only with authorization. | An authorized tester probes session handling and reports evidence of a vulnerability. |
+| **Smoke Testing** | A quick test type to gain enough confidence that a build is ready for planned testing. | After a new build, a tester checks that login and the main flows still work before deeper testing. |
+| **Usability Testing** | Testing to evaluate effectiveness, efficiency, and satisfaction for specified users in a specified context of use. | Representative users attempt key tasks while observers note errors and feedback. |
+| **White-box Testing** | An internal-structure-based approach (also called structural or code-based testing): design tests from code structure, branches, or coverage. | A developer uses coverage results to find untested branches in a calculation function. |
 
----
 
 ## Test Artifacts
 
@@ -89,36 +85,34 @@ These are the documents and other items that are created during the testing proc
 | Term | Definition | Example |
 |---|---|---|
 | **Bug Report** | A document that describes a bug that was found during testing. | A tester creates a bug report with a detailed description of the bug, including steps to reproduce it. |
-| **Test Case** | A set of conditions or variables under which a tester will determine whether a system under test satisfies requirements or works correctly. | A tester creates a test case to verify that the login functionality is working correctly. |
+| **Test Case** | A set of preconditions, inputs, actions (where applicable), expected results, and postconditions, developed from test conditions. | A tester verifies that login with a locked account shows the specified message (see the test-case guide for the full format). |
 | **Test Plan** | A document that describes the scope, approach, resources, and schedule of intended test activities. | A test manager creates a test plan that outlines the entire testing process for a new project. |
 | **Test Strategy** | A high-level document that defines the testing approach for a project. | A test architect creates a test strategy that defines the overall testing approach for a new product. |
-| **Traceability Matrix** | A document that traces the requirements from the requirements specification to the test cases. | A business analyst creates a traceability matrix to ensure that all the requirements have been tested. |
+| **Traceability Matrix** | A record that links requirements to test cases and results, so coverage and gaps are visible. The team maintains it as requirements and tests change. | Each requirement row points to its test cases; rows without tests show as gaps. |
 
----
 
 ## Frequently Asked Questions (FAQ)
 
 **Q: What is the difference between a bug, a defect, and an error?**
 
-A: An error is a mistake made by a human, which results in a defect in the software. A bug is a type of defect that causes the software to produce an incorrect or unexpected result.
+A: Think of a chain. An **error** is the human action (a mistake). It can create a **defect** in a work product — ISTQB lists bug, fault, and flaw as synonyms of defect. A **failure** is what you observe at runtime when the system does not meet requirements within limits. Example: a developer misreads a tax rule (error), writes the wrong formula (defect/fault), and checkout shows the wrong total (failure).
 
 **Q: What is the difference between QA and QC?**
 
-A: QA is a proactive process that focuses on preventing defects, while QC is a reactive process that focuses on identifying defects.
+A: QA covers planned, process-level activities that give confidence quality requirements will be met (prevention). QC covers evaluation techniques such as reviews and testing that detect defects (detection). The same team often does both; labels vary by organization.
 
 **Q: What is the difference between black-box testing and white-box testing?**
 
-A: Black-box testing is a method of testing where the tester does not have any knowledge of the internal workings of the software. White-box testing is a method of testing where the tester has full knowledge of the internal workings of the software.
+A: Black-box (specification-based) testing designs tests from specified behavior, without relying on internal structure. White-box (structure-based) testing designs tests from the internal structure, such as code branches and coverage.
 
----
 
-## Further Reading
+## Sources
 
-*   [ISTQB Glossary of Testing Terms](https://glossary.istqb.org/en/search)
-*   [Guru99: Software Testing Dictionary](https://www.guru99.com/software-testing-dictionary.html)
-*   [Atlassian: What is Software Testing?](https://www.atlassian.com/continuous-delivery/software-testing)
+- ISTQB Glossary (glossary.istqb.org), official API definitions checked on 2026-12-12 — defect (bug/fault/flaw synonyms), error, failure, verification, validation, quality assurance, quality control, ad hoc and exploratory testing, regression testing, white-box testing, and test case wording is paraphrased here for beginners. <https://glossary.istqb.org/en/search>
+- Atlassian, "Software testing in continuous delivery" — practical overview of manual/automated testing in a delivery pipeline. <https://www.atlassian.com/continuous-delivery/software-testing>
 
----
+Definitions were simplified for beginners; where exact ISTQB wording matters (exams, audits), use the glossary itself.
+
 
 ## Related reads
 
