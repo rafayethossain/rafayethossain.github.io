@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "Agile Scrum in a Nutshell: A Beginner's Guide"
-subtitle: "Your complete guide to the Scrum framework. Learn the roles, events, and artifacts to deliver projects successfully."
+subtitle: "Roles, events, and artifacts in the 2020 Scrum Guide — and what actually happens in a sprint."
 date: 2022-11-11
-last-updated: 2026-12-07
+last-updated: 2026-12-12
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A comprehensive guide to Agile Scrum for beginners. Learn the core concepts, roles, events, and artifacts of the Scrum framework to ensure your project's success."
@@ -25,13 +25,13 @@ canonical_url: https://rafayethossain.github.io/agile-scrum-in-a-nutshell/
 meta_keywords: "agile scrum, scrum framework, scrum guide, scrum for beginners, project management"
 ---
 
-If you're new to the world of project management, you've probably heard the terms "Agile" and "Scrum" thrown around. But what do they actually mean? This guide will break down the Scrum framework into simple, easy-to-understand concepts. By the end, you'll have a solid understanding of how Scrum can help teams deliver amazing products.
+If you're new to the world of project management, you've probably heard the terms "Agile" and "Scrum" thrown around. But what do they actually mean? This guide breaks down the Scrum framework into its accountabilities, events, and artifacts, using current (2020) Scrum Guide terminology.
 
 ## Key Takeaways
 
 - **Agile is a mindset, Scrum is a framework:** Agile is a set of principles, while Scrum is a specific framework for implementing those principles.
 - **Scrum is about iterative development:** Work is broken down into short cycles called Sprints, allowing for continuous feedback and improvement.
-- **The Scrum Team has three key roles:** The Product Owner, the Scrum Master, and the Development Team.
+- **One Scrum Team, three accountabilities:** Product Owner, Scrum Master, and Developers (the 2020 Guide dropped the separate "Developers" sub-team).
 - **There are five core Scrum events:** The Sprint, Sprint Planning, Daily Scrum, Sprint Review, and Sprint Retrospective.
 - **Scrum uses three main artifacts:** The Product Backlog, the Sprint Backlog, and the Increment.
 
@@ -64,98 +64,40 @@ Agile methodologies, like Scrum, are designed to be flexible and adaptive, allow
 
 The Scrum framework provides a structured approach to Agile project management. The Scrum framework consists of three roles, five events, and three artifacts.
 
-## 03 Scrum Roles and their responsibilites
+## The three accountabilities
 
-1. Product Owner:
-   The Product Owner is responsible for defining and prioritizing the product backlog, ensuring that it reflects the needs of the customer and stakeholders.
+The Scrum Team is one cross-functional, self-managing team (typically 10 or fewer people, with no sub-teams or hierarchies) built around three accountabilities:
 
-2. Scrum Master:
-   The Scrum Master is responsible for ensuring that the Scrum framework is implemented correctly and that the team is following the Agile principles and values.
+1. **Product Owner:** Accountable for maximizing the value of the product and for effective Product Backlog management — developing and communicating the Product Goal, creating and clearly communicating Product Backlog items, ordering them, and keeping the backlog transparent and understood.
+2. **Scrum Master:** Accountable for establishing Scrum as defined in the Guide and for the Scrum Team's effectiveness — coaching on theory/practice, helping remove impediments, and facilitating events so they stay focused and timeboxed.
+3. **Developers:** Accountable for creating the Sprint Backlog plan, instilling quality by adhering to the Definition of Done, adapting the plan daily toward the Sprint Goal, and professional accountability for the Increment.
 
-3. Development Team:
-   The Development Team is responsible for delivering a potentially shippable product increment at the end of each sprint.
+## Accountabilities in practice
 
-**The Scrum Team:**
-A collection of individuals working together to deliver requested and committed product increments. The ideal size is 7 +/- 2 people. The Scrum Team is empowered and self-organizing to define:
+- **Product Owner:** orders the Product Backlog, clarifies items with stakeholders/Developers, and inspects progress toward the Product Goal at review. Release decisions stay empirical — work is not "done" until it meets the Definition of Done.
+- **Scrum Master:** coaches the team and organization, helps remove impediments, and protects event purpose/timeboxes — a facilitator of the framework, not a project administrator or external-request police.
+- **Developers:** select and size Product Backlog items, plan and build the Increment, estimate their own work, and adapt the Sprint Backlog daily. Developers — not the BA or PO — do the sizing.
 
-- What is will commit to deliver at the end of the Sprint?
-- How the expected results have to be broken down into tasks?
-- who will perform the task and in which order they are performed.
-- It is working as autonomous as it is possible.
-- The skills within the Scrum Team are balanced.
-- team is small and has no sub-teams.
-- The people within the Scrum Team work full time in the team.
-
----
-
-## Responsibility of Each Individuals in Scrum
-
-## Responsibilities of the Scrum Product Owner
-
-- Managing the Scrum Product Backlog.
-- Release Management.
-- Stakeholder Management.
-- Work closely with the Scrum Team.
-- Responsible for checking and accepting the Sprint results during the Sprint review session.
-
-## Responsibilities of the Scrum Master
-
-- Guard the Scrum Team from external requests and disruptions.
-- Act as a change agent and adapt processes to maximize productivity of the team.
-- Coach the Scrum Team.
-- remove impediments for the Scrum Team.
-- ensure efficient communication between the Scrum Team and the Scrum Product Owner.
-- facilitate the various Scrum Events
-
-## Responsibilities of the Development team/ Scrum Team
-
-- To breakdown the requirements, create task, estimate and distribute them. Then, write its down to Sprint Backlog.
-- To perform the short Daily Sprint Meeting.
-- To ensure that at the end of the Sprint potentially shippable functionality is delivered.
-- To update the status and the remaining efforts for their tasks to allow creation of a Sprint Burndown Diagram.
-
----
-
-## 05 Scrum Events
+## The five Scrum events
 
 Scrum teams use five events: sprint, sprint planning, daily Scrum, sprint review, and sprint retrospective
 
 1. Sprint:
-   A time-boxed iteration of development work that typically lasts 2-4 weeks.
+   A fixed-length container event of **one month or less** in which planning, daily adaptation, review, and retrospective happen. Shorter sprints create more learning cycles and limit risk.
 
 2. Sprint Planning:
-   A meeting where the team plans the work that will be completed during the upcoming sprint.
+   The whole Scrum Team collaboratively creates the Sprint Backlog. Planning addresses three topics (timeboxed to a maximum of eight hours for a one-month Sprint, usually less for shorter sprints):
 
-- Sprint Planning Meeting includes WHAT-Meeting and HOW-Meeting.
-- WHAT-Meeting the Scrum Team commits to the User Stories from the Scrum Product Backlog and it uses a HOW-Meeting to break the committed User Stories into smaller and concrete tasks. Then implementation begins.
-- Iterative process: Stakeholder requirements > Update Product Backlog -> Sprint Planning Session -> Daily Sprint Meeting -> Sprint Review Session -> Potentially deliverable Product -> Release -> Sprint Retrospective
-
-### WHAT-Meeting
-
-- the Scrum Product Owner defines the Sprint Goal.
-- based on this goal the relevant entries in the Scrum Product Backlog are chosen by the Scrum Product Owner.
-- these entries are updated and broken into smaller stories so that they can be completed within on Sprint.
-- the entries are estimated & prioritized.
-- the team defines their capacity for the upcoming Sprint.
-- define the Sprint Goal in a short description.
-- estimate the team capacity from Sprint to Sprint due to the capacity might change e.g. vacations, public holidays, efforts for Scrum Meetings and time needed for other activities.
-
-### HOW-Meeting
-
-- All WHAT-Meeting selected backlog items will be the input of the HOW-Meeting.
-- identifying the concrete tasks needed for complete implementation of the Scrum Product Backlog entries. Base for this estimation should be person-hours.
-- tasks normally include design, implementation, test and documentation activities.
-- can be down in a separate session after the WHAT-Meeting.
+   - **Why is this Sprint valuable?** The Product Owner proposes how value could increase; the team defines the **Sprint Goal** together.
+   - **What can be Done this Sprint?** Developers select Product Backlog items, refining them through discussion. Forecasts use past performance, capacity, and the Definition of Done.
+   - **How will the chosen work get done?** Developers plan the work to create an Increment meeting the Definition of Done, often decomposing items into smaller tasks (a day or less is common guidance in the Guide).
 
 3. Daily Scrum/ Daily Stand up meeting:
 
 A daily 15-minute meeting where the team members discuss progress and plan their work for the day.
 
 - A short everyday meeting during Sprint, not more than 15 minutes.
-- Each team member should briefly provide the answers of the following three questions:
-  - what has he/she accomplished since the last daily Scrum meeting?
-  - what is he/she is going to accomplish until the next Scrum meeting?
-  - what are the impediments that prevent he/she from accomplishing his/her tasks?
+- The event's purpose is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog. Many teams use three prompts — what was accomplished, what is planned next, and what is blocking — but the format is the Developers' choice, not a status report to management.
   - No issues or concerns raised during the meeting are allowed to be ignored due to the lack of time. Issues or concerns ought to be recorded by the Scrum Master and needs to be specifically handled after the meeting.
 
 4. Sprint Review:
@@ -185,94 +127,44 @@ A daily 15-minute meeting where the team members discuss progress and plan their
 
 ---
 
-## 03 Artifacts of Scrum
+## The three artifacts and their commitments
 
-Scrum teams use three artifacts: the product backlog, the sprint backlog, and the increment.
+Each artifact carries a commitment that makes progress inspectable:
 
-1. Product Backlog:
-   A prioritized list of features and requirements for the product.
+1. **Product Backlog** — an emergent, ordered list of what is needed to improve the product. Commitment: the **Product Goal**, the long-term objective the backlog serves. Refinement adds detail, order, and size; items small enough to be Done within one Sprint can be selected at planning. Developers do the sizing.
+2. **Sprint Backlog** — Sprint Goal + selected Product Backlog items + the plan for delivering them. Commitment: the **Sprint Goal**, the single objective that gives the Sprint focus. It is updated throughout the Sprint as learning occurs; scope may be clarified and renegotiated with the Product Owner without changing the goal.
+3. **Increment** — usable, additive steps toward the Product Goal. Commitment: the **Definition of Done**, the formal quality bar. Work that does not meet it cannot be part of an Increment, released, or presented as done at review — it returns to the Product Backlog.
 
-- List of all things that needs to be done within the project.
-- Each entry in the Scrum Product Backlog must have some kind of customer value. Entries without any customer value are pure waste and should not be present anyway.
-- Should not contain the detailed requirement information.
-- Properties of each Scrum Product Backlog item:
-- an entry in the Scrum Product Backlog always add value for the customer.
-- the entries in the Scrum Product Backlog are prioritized and ordered accordingly.
-- the level of detail depends on the position of the entry within the Scrum Product Backlog.
-- all entries are estimated.
-- the Scrum Product Backlog is a living document.
-- there are no action-items or low-level tasks in the Scrum Product Backlog.
-- includes entries for the exploration of customer needs or various technical options, a description of both functional and nonfunctional requirements, the work necessary to launch the product, and other items as well.
-- added value, costs and risks are the most common factors for prioritization.
-- about 10% of the Scrum Teams total time should be reserved for maintaining the Scrum Product Backlog.
-
-2. Sprint Backlog:
-   A list of tasks that the Development Team plans to complete during the upcoming sprint.
-
-- All entries have to be estimated on a person-hour base in order to track progress and remaining efforts.
-- The Sprint Backlog is a living artifact and is updated on a daily base.
-- At the end fo the day all remaining efforts are updated an this defines how much work is left until the Sprint Goal is reached.
-
-3. Increment:
-   A potentially shippable product that has been developed during the sprint.
-
----
+Burndown charts and person-hour estimates are optional forecasting practices some teams use; they are not required Scrum artifacts.
 
 ## How to Implement Scrum
 
 To implement Scrum, follow these steps:
 
 - Form a Scrum Team:
-  Identify the Product Owner, Scrum Master, and Development Team.
+  Identify the Product Owner, Scrum Master, and Developers.
 
 - Create the Product Backlog:
   The Product Owner works with stakeholders to identify and prioritize the features and requirements for the product.
 
 - Conduct Sprint Planning:
-  The Development Team and Product Owner work together to select the features and requirements that will be completed during the upcoming sprint.
+  The Developers and Product Owner work together to select the features and requirements that will be completed during the upcoming sprint.
 
 - Conduct Daily Scrums:
-  The Development Team meets daily to discuss progress and plan work for the day.
+  The Developers meets daily to discuss progress and plan work for the day.
 
 - Conduct Sprint Review:
-  The Development Team presents the work completed during the sprint to the Product Owner and stakeholders.
+  The Developers presents the work completed during the sprint to the Product Owner and stakeholders.
 
 - Conduct Sprint Retrospective:
   The team reflects on the previous sprint and identifies areas for improvement.
 
-## Examples of Scrum in Software Projects
+## A sprint, walk-through style
 
-Let's say you're working on a software project that involves developing a software project. Here's how Scrum could be used:
-
-- **Sprint 1, Day 0**
-
-- Product Owner presents highest priority items from Product Backlog
-- Development team discusses and clarifies any open questions for each item
-- Team commits to completing selected stories by the end of the sprint
-- Scrum Master guides team in defining details of how committed items will be implemented
-- Tasks are written on cards and placed on Sprint Task board
-- Each member of Development Team selects a task to work on
-
-- **Sprint 1, Day 1**
-
-  - During the Daily Scrum Meeting, the Development Team gives updates on their progress
-  - Team members update the estimated remaining hours for their tasks on the Sprint Task board
-  - Team members share what they plan to work on for the day and any obstacles they may be facing
-  - The Scrum Master updates the Sprint Burndown chart to track progress.
-
-- **Sprint 1, Day 28**
-
-  - Development Team presents current software implementation to Product Owner
-  - Product Owner reviews implementation and documentation for accuracy
-  - Invite outside parties for suggestions and comments (if needed)
-  - Sprint Review Meeting conducted by Scrum Master
-
-- **Sprint 2, Day 1**
-  - The Product Owner updates the Product Backlog with new items from customer meetings
-  - The Development Team reviews and refactors any unfinished user stories from previous Sprint
-  - The Development Team discusses and commits to new stories for the current Sprint under the guidance of the Scrum Master
-  - The team defines the "Definition of Done" (DOD) for the new user stories
-  - The second Sprint begins.
+- **Planning (Day 0):** The Product Owner proposes how this Sprint could increase value; the team agrees a Sprint Goal. Developers select backlog items they forecast they can finish (using past performance, capacity, and the Definition of Done) and plan the work.
+- **During the Sprint:** Developers build toward the goal, adapting the Sprint Backlog daily. No changes should endanger the Sprint Goal; quality must not decrease.
+- **Review:** The Scrum Team and stakeholders inspect the outcome and progress toward the Product Goal, adapting the Product Backlog. Incomplete items return to the backlog — they are not presented as done.
+- **Retrospective:** The team inspects how the Sprint went and agrees improvements for the next one. Then the next Sprint begins immediately.
 
 ## Scrum User Stories
 
