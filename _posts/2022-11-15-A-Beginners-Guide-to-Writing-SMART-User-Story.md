@@ -34,17 +34,11 @@ Treat the format as a prompt, not a form to fill mechanically. A clear sentence 
 An epic is a larger feature or outcome that is too big for one user story. The team breaks it into smaller user stories, each of which can be planned and delivered in an iteration. If a piece of work already needs several stories to explain it, it is probably still an epic.
 
 
-## Difference between User Stories and Epics
+## Stories, epics, and how they fit
 
-User stories and epics are different in terms of scope and level of detail. User stories are focused on a single feature or functionality, while epics represent larger features or functionalities that require multiple user stories to fully define. User stories are typically written in a single sentence, while epics may require multiple sentences to fully describe the feature or functionality.
-
-## Relationship between User Stories and Epics
-
-User stories and epics are interconnected, and they have a hierarchical relationship. 
-
-Epics represent large, overarching themes or requirements that are broken down into smaller user stories that can be completed within an iteration. 
-
-User stories are used to represent a single feature or requirement that can be completed within an iteration.
+- **Epic:** a larger outcome or feature too big for one story (for example, "customers can purchase products online").
+- **User story:** one small slice of that outcome, valuable on its own and completable within an iteration.
+- **Mapping:** keep each story linked to its epic so progress toward the outcome stays visible; an epic is done when its stories are done, not when its first story ships.
 
 ## Writing user stories with SMART
 
@@ -82,18 +76,13 @@ In Given/When/Then form, the same criteria read:
 
 - **Given** a signed-in customer with previous orders, **when** they open their order history, **then** they can see their orders, filter by date, status, or product, and open an order to see its items and shipping information.
 
-## Best Practices for Writing User Stories
+## Best practices (the short version)
 
-- Keep it simple and concise.
-- Focus on the user's needs and goals.
-- Avoid using technical jargon or complex language.
-- Prioritize user stories based on business value and risk.
-- Write user stories from the user's perspective.
-- Check the goal with SMART and the story quality with INVEST.
-- Collaborate with the customer to ensure that user stories meet their needs.
-- Write acceptance criteria to ensure that the development team and the customer have a shared understanding of what needs to be done.
-- Refine user stories during sprint planning and backlog grooming.
+- Keep each story simple and in the user's words; avoid technical jargon in the story statement itself.
+- Collaborate with the customer/product owner while writing — stories are conversation starters, not tickets thrown over a wall.
+- Refine continuously (backlog refinement, sprint planning) rather than polishing stories in isolation.
 
+The checks that matter most are covered above: SMART for the goal and plan, INVEST for story readiness, acceptance criteria for "done."
 
 ## Check story quality with INVEST
 
@@ -119,8 +108,7 @@ Mapping user stories with epics is an essential part of Agile development. By br
 
 Let's take a look at an example of mapping user stories with epics:
 
-- Epic:
-As a customer, I want to be able to purchase products online, so I can easily buy what I need.
+- **Epic:** Customers can purchase products online, from browsing to payment.
 
 - User Stories:
 
