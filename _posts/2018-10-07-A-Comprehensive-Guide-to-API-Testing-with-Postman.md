@@ -3,7 +3,7 @@ layout: post
 title: "API Testing with Postman: A Practical Guide"
 subtitle: "How to validate APIs with clear requests, checks, and repeatable tests."
 date: 2018-10-07
-last-updated: 2026-12-07
+last-updated: 2026-12-12
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to API testing with Postman: how to send requests, check responses, organize collections, and cover the basics of reliable API validation."
@@ -26,17 +26,16 @@ APIs connect the parts of a system that users don't see. When an API fails, the 
 
 Postman is a handy tool for testing APIs by hand and building repeatable checks. This guide covers the basics: how to send requests, what to verify in responses, and how to keep your tests organized.
 
-If you need a refresher on where API testing fits, see [Software Testing Types](/software-testing-types-guide/).tep-by-step approach to leveraging this tool for effective API testing. Whether you're a developer, a QA engineer, or a business analyst, mastering API testing with Postman will empower you to build and deliver higher-quality software with confidence.
+If you need a refresher on where API testing fits, see [Software Testing Types](/software-testing-types-guide/). This guide covers sending requests, verifying responses, organizing collections, and running repeatable checks — whether you do them as a developer, QA engineer, or business analyst.
 
-## Key Takeaways
+## Key takeaways
 
-*   API testing validates the functionality, reliability, performance, and security of APIs, focusing on the business logic layer.
-*   Postman is a versatile platform that simplifies API testing through its intuitive interface and powerful features.
-*   Key Postman features include making various HTTP requests, managing variables and environments, organizing tests in collections, and writing assertions.
-*   Automated testing with Postman's Collection Runner and integration with CI/CD pipelines (via Newman) are crucial for continuous quality.
-*   Best practices involve comprehensive test coverage, data-driven testing, and version control of test artifacts.
+*   API testing checks contract and business logic directly: status codes, response bodies, headers, auth, and error behavior.
+*   Postman combines a request builder, collections, environments, and JavaScript tests in one place.
+*   Organize with collections/folders and variables/environments; assert with `pm.test()` in scripts.
+*   Run collections locally, on a schedule, or in CI (Collection Runner, Postman CLI/Newman) so checks repeat instead of relying on memory.
+*   Keep secrets out of exported collections, use data files for variants, and version-control collections/environments (without secret values).
 
----
 
 
 
@@ -49,19 +48,18 @@ API testing involves testing the functionality, reliability, performance, and se
 *   **Early Bug Detection:** APIs are the backbone of many applications. Testing them early in the development cycle can catch issues before they propagate to the UI, making them cheaper and easier to fix.
 *   **Improved Test Coverage:** It allows for testing of business logic and data layers that might not be easily accessible through the UI.
 *   **Faster Feedback Loop:** API tests are generally faster to execute than UI tests, providing quicker feedback to developers.
-*   **Enhanced Reliability:** Ensures that the communication between different software components is robust and error-free.
+*   **Clearer Contracts:** Explicit status/body checks make expected behavior visible — failures point at the exact clause that broke.
 *   **Easier Automation:** APIs are designed for programmatic interaction, making them ideal for automated testing.
 
 ## Introducing Postman
 
-Postman is an API platform for building and using APIs. It simplifies every step of the API lifecycle, from design and development to testing and monitoring. Its intuitive graphical user interface, combined with powerful features, makes it an excellent choice for API testing for individuals and teams alike.
+Postman is an API client for sending requests and inspecting responses, with collections, environments, and JavaScript scripting for repeatable tests. Interface labels change between versions, so treat the steps below as concepts and check the [official Postman docs](https://learning.postman.com/docs/introduction/overview) for your version's exact labels.
 
 ## Key Steps and Features for API Testing with Postman
 
 ### 1. Setting Up Postman
 
-*   **Download and Install:** Download the Postman desktop application from the official website.
-*   **Create an Account:** While not strictly necessary for basic use, creating a free Postman account allows you to sync your work, collaborate with teams, and use advanced features.
+*   **Download and Install:** Download the Postman desktop application from the official website and sign in if your version requires it. You can also work in the web app or VS Code extension.
 
 ### 2. Making API Requests
 
@@ -71,7 +69,8 @@ Postman allows you to send various types of HTTP requests.
 *   **Select HTTP Method:** Choose the appropriate HTTP method (GET, POST, PUT, DELETE, PATCH, etc.).
     *   **GET:** Retrieve data.
     *   **POST:** Send data to create a new resource.
-    *   **PUT:** Update an existing resource.
+    *   **PUT:** Replace/update a resource (idempotent by design).
+    *   **PATCH:** Partially update a resource.
     *   **DELETE:** Remove a resource.
 *   **Enter Request URL:** Input the API endpoint URL.
 *   **Add Parameters (for GET):** Use the `Params` tab for query parameters.
@@ -104,7 +103,7 @@ Variables enhance reusability and maintainability.
 
 ### 6. Writing Tests (Assertions)
 
-Postman allows you to write JavaScript code in the `Tests` tab to validate responses. These scripts run *after* the response is received.
+Postman lets you write JavaScript in the Scripts area (post-response scripts; older versions called this the Tests tab) to validate responses. These scripts run *after* the response is received.
 
 *   **Accessing Response Data:** `pm.response.json()`, `pm.response.text()`, `pm.response.code`, `pm.response.status`, `pm.response.headers.get('Header-Name')`.
 *   **Assertions using `pm.test()`:**
@@ -113,11 +112,11 @@ Postman allows you to write JavaScript code in the `Tests` tab to validate respo
         pm.response.to.have.status(200);
     });
     pm.test("Response body contains user ID", function () {
-        var jsonData = pm.response.json();
+        const jsonData = pm.response.json();
         pm.expect(jsonData.id).to.eql(123);
     });
     ```
-*   **Pre-request Scripts:** Code in the `Pre-request Script` tab runs *before* the request is sent, useful for setting up data or authentication.
+*   **Pre-request scripts:** Code that runs *before* the request is sent — useful for generating a timestamp, signing a request, or setting up data. See the [Postman docs on scripts](https://learning.postman.com/docs/tests-and-scripts/write-scripts/test-scripts).
 
 ### 7. Running Collections (Collection Runner)
 
@@ -129,11 +128,11 @@ The Collection Runner allows you to run all requests in a collection or folder s
 
 ### 8. Mock Servers (Brief Mention)
 
-Postman allows creating mock servers based on saved requests, useful for frontend development and simulating specific API responses (e.g., error codes).
+Where your plan allows, Postman mock servers can return saved example responses — useful for frontend development and for simulating error codes without a live backend.
 
 ### 9. Monitoring (Brief Mention)
 
-Postman Monitors schedule collection runs from different locations to check API uptime, track performance, and provide alerts.
+Postman Monitors (plan-dependent) can schedule collection runs to check uptime and alert on failures.
 
 ### 10. Integration with CI/CD (Brief Mention)
 
@@ -142,8 +141,9 @@ Postman tests can be integrated into CI/CD pipelines using Newman (its command-l
 ## Best Practices for API Testing with Postman
 
 *   **Organize Collections:** Use logical grouping for requests.
-*   **Use Environments:** Separate configurations for different environments (dev, staging, prod).
-*   **Write Comprehensive Tests:** Cover positive, negative, and edge cases.
+*   **Use Environments — safely:** Separate dev/staging/prod URLs and non-secret variables. Never commit secrets (tokens, passwords) in exported collections; keep them in vault/environment secrets, and never run destructive write tests against production.
+*   **Test authorization negatively:** With User A's token, request User B's object and expect 403/404 — broken access control (see the [OWASP API Security Top 10](https://owasp.org/www-project-api-security/)) is the API flaw teams most often miss.
+*   **Write Comprehensive Tests:** Cover positive, negative, and edge cases — status code, key body fields, error body shape, and auth failures, not only the happy path.
 *   **Data-Driven Testing:** Utilize data files with the Collection Runner for varied test scenarios.
 *   **Automate with Newman:** Integrate tests into your CI/CD pipeline for continuous testing.
 *   **Version Control:** Export collections and environments and store them in a version control system (like Git).
