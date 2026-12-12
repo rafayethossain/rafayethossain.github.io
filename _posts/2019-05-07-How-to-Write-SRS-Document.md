@@ -26,28 +26,6 @@ This guide walks through how to write an SRS that people can actually use.
 
 
 
-- [What Makes an SRS Document Essential?](#what-makes-an-srs-document-essential)
-  - [Why Your Project Will Fail Without a Solid SRS](#why-your-project-will-fail-without-a-solid-srs)
-- [Who Should Write Your SRS Document?](#who-should-write-your-srs-document)
-- [The Anatomy of a Winning SRS Document](#the-anatomy-of-a-winning-srs-document)
-  - [1. Introduction Section](#1-introduction-section)
-  - [2. Overall Description](#2-overall-description)
-  - [3. System Features and Requirements](#3-system-features-and-requirements)
-  - [4. Data Requirements](#4-data-requirements)
-- [5 Best Practices That Transform Average SRS Documents](#5-best-practices-that-transform-average-srs-documents)
-  - [Involve All Stakeholders Early and Often](#involve-all-stakeholders-early-and-often)
-  - [Write Like a Human, Not a Robot](#write-like-a-human-not-a-robot)
-  - [Stick to Proven Templates](#stick-to-proven-templates)
-  - [Prioritize Ruthlessly](#prioritize-ruthlessly)
-  - [Treat Your SRS as a Living Document](#treat-your-srs-as-a-living-document)
-- [Writing Requirements That Actually Make Sense](#writing-requirements-that-actually-make-sense)
-  - [Use Simple, Direct Language](#use-simple-direct-language)
-  - [Eliminate Ambiguity](#eliminate-ambiguity)
-  - [Write in Active Voice](#write-in-active-voice)
-  - [Break Complex Requirements Down](#break-complex-requirements-down)
-  - [Include Clear Acceptance Criteria](#include-clear-acceptance-criteria)
-- [Your SRS Quality Checklist](#your-srs-quality-checklist)
-- [Your Next Steps to SRS Success](#your-next-steps-to-srs-success)
 
 
 

@@ -3,6 +3,7 @@ layout: page
 title: "Free Programming and Testing Books"
 subtitle: A curated library of free eBooks for developers and testers
 description: A curated collection of free programming, software testing, and technology eBooks for developers and testers.
+share-description: "Explore free programming, Python, and software testing books curated for developers and testers."
 ---
 
 <style>

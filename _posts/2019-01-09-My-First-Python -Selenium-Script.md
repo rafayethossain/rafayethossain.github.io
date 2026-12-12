@@ -19,23 +19,7 @@ Before you start, make sure your setup is ready: [How to Install Selenium with P
 
 ---
 
-- [Why Selenium Python Matters for Modern Testing](#why-selenium-python-matters-for-modern-testing)
-- [Prerequisites: Getting Your Environment Ready](#prerequisites-getting-your-environment-ready)
-- [Your First Selenium Test: Step by Step](#your-first-selenium-test-step-by-step)
-- [Breaking Down Each Line (The Magic Explained)](#breaking-down-each-line-the-magic-explained)
-  - [Importing the Tools](#importing-the-tools)
-  - [Launching Your Browser](#launching-your-browser)
-  - [Navigating to a Website](#navigating-to-a-website)
-  - [Verifying You're in the Right Place](#verifying-youre-in-the-right-place)
-  - [Finding Elements on the Page](#finding-elements-on-the-page)
-  - [Performing the Search](#performing-the-search)
-  - [Checking the Results](#checking-the-results)
-  - [Closing the Browser](#closing-the-browser)
-- [Common Beginner Mistakes (And How to Avoid Them)](#common-beginner-mistakes-and-how-to-avoid-them)
-- [Taking Your Skills Further](#taking-your-skills-further)
-- [Your Next Steps in Test Automation](#your-next-steps-in-test-automation)
 
----
 
 ## Why Selenium Python Matters for Modern Testing
 

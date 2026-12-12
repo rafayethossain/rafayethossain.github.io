@@ -35,20 +35,7 @@ This comprehensive guide will equip you with a deep understanding of project ris
 
 ---
 
-- [Introduction](#introduction)
-- [Key Takeaways](#key-takeaways)
-- [What is Project Risk?](#what-is-project-risk)
-- [The Project Risk Management Process](#the-project-risk-management-process)
-    - [Step 1: Risk Identification](#step-1-risk-identification)
-    - [Step 2: Risk Analysis](#step-2-risk-analysis)
-    - [Step 3: Risk Evaluation & Prioritization](#step-3-risk-evaluation--prioritization)
-    - [Step 4: Risk Response Planning](#step-4-risk-response-planning)
-    - [Step 5: Risk Monitoring & Control](#step-5-risk-monitoring--control)
-- [Types of Project Risks](#types-of-project-risks)
-- [Best Practices in Project Risk Management](#best-practices-in-project-risk-management)
-- [Conclusion](#conclusion)
 
----
 
 ## What is Project Risk?
 

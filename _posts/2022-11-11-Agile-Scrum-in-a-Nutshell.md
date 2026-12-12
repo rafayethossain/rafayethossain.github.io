@@ -36,7 +36,7 @@ If you're new to the world of project management, you've probably heard the term
 
 ---
 
-# What is Agile?
+## What is Agile?
 
 **Agile** is a mindset and a set of principles for software development that values:
 
@@ -49,7 +49,7 @@ Agile methodologies, like Scrum, are designed to be flexible and adaptive, allow
 
 ---
 
-# What is Scrum?
+## What is Scrum?
 
 **Scrum** is a lightweight framework for developing and sustaining complex products. It provides a structure for teams to collaborate, learn from experience, self-organize, and continuously improve. Scrum is built on three pillars:
 
@@ -59,7 +59,7 @@ Agile methodologies, like Scrum, are designed to be flexible and adaptive, allow
 
 ---
 
-# Main components of Scrum Framework
+## Main components of Scrum Framework
 
 The Scrum framework provides a structured approach to Agile project management. The Scrum framework consists of three roles, five events, and three artifacts.
 
@@ -87,7 +87,7 @@ A collection of individuals working together to deliver requested and committed 
 
 ---
 
-# Responsibility of Each Individuals in Scrum
+## Responsibility of Each Individuals in Scrum
 
 ## Responsibilities of the Scrum Product Owner
 
@@ -115,7 +115,7 @@ A collection of individuals working together to deliver requested and committed 
 
 ---
 
-# 05 Scrum Events
+## 05 Scrum Events
 
 Scrum teams use five events: sprint, sprint planning, daily Scrum, sprint review, and sprint retrospective
 
@@ -184,7 +184,7 @@ A daily 15-minute meeting where the team members discuss progress and plan their
 
 ---
 
-# 03 Artifacts of Scrum
+## 03 Artifacts of Scrum
 
 Scrum teams use three artifacts: the product backlog, the sprint backlog, and the increment.
 
@@ -217,7 +217,7 @@ Scrum teams use three artifacts: the product backlog, the sprint backlog, and th
 
 ---
 
-# How to Implement Scrum
+## How to Implement Scrum
 
 To implement Scrum, follow these steps:
 
@@ -239,7 +239,7 @@ To implement Scrum, follow these steps:
 - Conduct Sprint Retrospective:
   The team reflects on the previous sprint and identifies areas for improvement.
 
-# Examples of Scrum in Software Projects
+## Examples of Scrum in Software Projects
 
 Let's say you're working on a software project that involves developing a software project. Here's how Scrum could be used:
 

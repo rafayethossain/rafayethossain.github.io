@@ -19,14 +19,14 @@ As a project manager, your success depends on your ability to plan, execute and 
 
 
 
-# What is a Project Charter?
+## What is a Project Charter?
 
 A project charter is a formal document that authorizes the start of a project and provides a high-level overview of the project's goals, objectives and parameters. It outlines the project scope, objectives, assumptions, risks, timelines, budget, and more. 
 
 The project charter serves as a roadmap and a contract between the project sponsor, stakeholders and the project team. A well-written project charter establishes a foundation for project planning and helps align everyone's expectations and understanding of the project goals. It also serves as a reference document throughout the project's life cycle, ensuring everyone is on the same page and the project stays on track.
 
 
-# Importance of Project Charter
+## Importance of Project Charter
 
 The project charter serves as a communication tool for everyone involved in the project. It outlines the project's purpose, scope, and objectives, which helps align the project team and stakeholders. It also helps identify potential risks, challenges, and unknown factors that may impact the project's success. 
 
@@ -34,7 +34,7 @@ By defining the project's scope, objectives, timelines, budget, and team, the pr
 
 
 
-# Key Elements of a Project Charter
+## Key Elements of a Project Charter
 
 To develop a comprehensive project charter, it is essential to include the following key elements:
 
@@ -65,7 +65,7 @@ The key stakeholders section outlines the stakeholders involved in the project a
 
 Depending on the purpose and organizational practices, key elements can be changed. 
 
-# How to Prepare a Project Charter
+## How to Prepare a Project Charter
 Now that you have an understanding of the importance of a project charter, let's dive into the steps to develop your first IT project charter.
 
 
@@ -163,7 +163,7 @@ During this step, you should also identify any training or development needs of 
 
 
 
-# Best Practices for Preparing a Project Charter
+## Best Practices for Preparing a Project Charter
 
 
 Creating a successful project charter is critical to the success of any project. Here are some tips to keep in mind when creating a project charter:

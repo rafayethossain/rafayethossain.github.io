@@ -2,6 +2,7 @@
 layout: post
 title: "Presentation Techniques for Business Analysts"
 subtitle: Practical ways to present analysis clearly and get useful decisions.
+share-description: "Learn practical presentation techniques for business analysts, including the STORY framework for turning analysis into decisions."
 last-updated: 2026-12-07
 tags:
   [
@@ -15,6 +16,13 @@ thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 ---
+
+## Key takeaways
+
+- Start with the situation and tension your stakeholders care about.
+- Present the options, then make a clear recommendation.
+- Close with the expected outcome so stakeholders can decide.
+
 
 Sarah walked into the boardroom with sweaty palms and a PowerPoint deck that would make or break her career.
 
@@ -283,5 +291,6 @@ It's the ability to transform complex analysis into compelling stories that driv
 - [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — know your audience.
 - [Communication Skills for Business Analysts in Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/) — communicate beyond slides.
 - [How to Prepare a Business Case](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/) — structure a persuasive argument.
+- [Effective Communication Strategies for Project Management](/2023-01-15-Effective-Communcation-Strategies-for-Project-Management/) — plan project communication.
 
 {% include blog-footer.html %}

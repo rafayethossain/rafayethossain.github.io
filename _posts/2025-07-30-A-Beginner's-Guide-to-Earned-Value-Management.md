@@ -35,18 +35,7 @@ This guide is designed for beginners, offering a clear and concise introduction 
 
 ---
 
-- [Introduction](#introduction)
-- [Key Takeaways](#key-takeaways)
-- [Key Concepts and Metrics](#key-concepts-and-metrics)
-    - [Planned Value (PV)](#planned-value-pv)
-    - [Earned Value (EV)](#earned-value-ev)
-    - [Actual Cost (AC)](#actual-cost-ac)
-    - [Derived Performance Indicators](#derived-performance-indicators)
-- [Benefits of EVM](#benefits-of-evm)
-- [Implementing EVM: A Step-by-Step Approach](#implementing-evm-a-step-by-step-approach)
-- [Conclusion](#conclusion)
 
----
 
 ## Key Concepts and Metrics
 

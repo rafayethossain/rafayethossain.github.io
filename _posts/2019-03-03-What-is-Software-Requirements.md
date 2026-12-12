@@ -14,33 +14,10 @@ cover-img: /assets/img/cover.jpg
 Software requirements play a crucial role in project management, serving as the foundation for successful software development. Understanding and documenting requirements accurately is essential for delivering a product that meets stakeholder expectations. In this blog post, we will explore the importance of software requirements, the role of business analysts in gathering and documenting them, and provide practical insights into the entire requirements management process.
 
 
-- [What is Software Requirement?](#what-is-software-requirement)
-	- [Relationship between different types of requirements and project success:](#relationship-between-different-types-of-requirements-and-project-success)
-		- [Functional Requirements:](#functional-requirements)
-		- [Non-Functional Requirements:](#non-functional-requirements)
-			- [Product Constraints:](#product-constraints)
-	- [Category of Software Requirements](#category-of-software-requirements)
-	- [Importance of Software Requirements in Project Management:](#importance-of-software-requirements-in-project-management)
-	- [Role of Business Analysts in Gathering and Documenting Requirements:](#role-of-business-analysts-in-gathering-and-documenting-requirements)
-	- [The Requirements Gathering Process:](#the-requirements-gathering-process)
-	- [Analyzing and Prioritizing Requirements:](#analyzing-and-prioritizing-requirements)
-		- [What Makes a Good Requirements?](#what-makes-a-good-requirements)
-	- [SMART Requirement](#smart-requirement)
-		- [What is a SMART Requirement?](#what-is-a-smart-requirement)
-	- [Documenting Software Requirements:](#documenting-software-requirements)
-	- [Managing Changes in Software Requirements:](#managing-changes-in-software-requirements)
-	- [Ensuring Traceability in Software Requirements:](#ensuring-traceability-in-software-requirements)
-	- [Validating and Verifying Software Requirements:](#validating-and-verifying-software-requirements)
-		- [Checklist for Producing Valid Requirement:](#checklist-for-producing-valid-requirement)
-- [Terms to Avoid while writing requirements :](#terms-to-avoid-while-writing-requirements-)
-- [Business Rules](#business-rules)
-	- [Business Rules Explained](#business-rules-explained)
-	- [Business Rules Vs Business Requirement](#business-rules-vs-business-requirement)
-	- [Business Rules Best Practices:](#business-rules-best-practices)
 
 
 
-# What is Software Requirement?
+## What is Software Requirement?
 
 Software requirements serve as detailed descriptions of the services that software must provide. They can vary in complexity, ranging from high-level abstract declarations of user needs to comprehensive mathematical functional requirement specifications.
 
@@ -308,14 +285,14 @@ Validating requirements involves confirming their correctness, completeness, and
 - [x] But not limited to, etc. – Incomplete requirement/thought
 - [x] Shall – dictates specification and functional capability
 
-# Terms to Avoid while writing requirements :
+## Terms to Avoid while writing requirements :
 
     ❌ Adequate ❌ Approximately ❌ Better than ❌ Comparison
     ❌ Easy ❌ Maintainable ❌ Maximize ❌ Minimize
     ❌ Normally ❌ Optimize ❌ Quality product ❌ Quick
     ❌ Rapid ❌ Substantial ❌ Sufficient ❌ Timely
 
-# Business Rules
+## Business Rules
 
 - What are Business Rules?
 - Business Rules vs Business Requirements

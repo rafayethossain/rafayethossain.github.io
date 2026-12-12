@@ -16,38 +16,6 @@ As a business analyst, you are constantly tasked with understanding, explaining,
 For BA basics, see [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/).
 
 
-- [What is BPMN?](#what-is-bpmn)
-- [Why is BPMN important?](#why-is-bpmn-important)
-	- [Visualize complex processes:](#visualize-complex-processes)
-	- [Identify areas for improvement:](#identify-areas-for-improvement)
-	- [Communicate more effectively:](#communicate-more-effectively)
-- [Benefits of Using BPMN:](#benefits-of-using-bpmn)
-- [Basic Elements of BPMN:](#basic-elements-of-bpmn)
-	- [Tasks:](#tasks)
-	- [Events:](#events)
-	- [Gateways:](#gateways)
-	- [Flows:](#flows)
-	- [Artifacts:](#artifacts)
-	- [Pools and Lanes:](#pools-and-lanes)
-- [Brief on BPMN Components:](#brief-on-bpmn-components)
-	- [Activity:](#activity)
-	- [Service Task](#service-task)
-	- [Send Task](#send-task)
-	- [Receive Task](#receive-task)
-	- [User Task](#user-task)
-	- [Manual Task](#manual-task)
-	- [Business Rule Task](#business-rule-task)
-	- [Script Task](#script-task)
-	- [BPMN Sub-Processes](#bpmn-sub-processes)
-	- [Loop](#loop)
-	- [BPMN Call Activities](#bpmn-call-activities)
-- [Exploring Different BPMN Models:](#exploring-different-bpmn-models)
-- [How to implement BPMN in your next project](#how-to-implement-bpmn-in-your-next-project)
-	- [Understand Your Project Goals and Scope:](#understand-your-project-goals-and-scope)
-	- [Identify Key Stakeholders and Collaborate:](#identify-key-stakeholders-and-collaborate)
-	- [Map and Analyze Existing Processes:](#map-and-analyze-existing-processes)
-	- [Design and Implement BPMN Models:](#design-and-implement-bpmn-models)
-	- [Test and Validate the BPMN Models:](#test-and-validate-the-bpmn-models)
 
 
 ### **What is BPMN?**

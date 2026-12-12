@@ -19,17 +19,10 @@ Effective project planning is crucial for achieving successful project outcomes.
 
 
 
-    - [Sub-Tasks:](#sub-tasks)
-  - [Best Practices for Developing a Work Breakdown Structure](#best-practices-for-developing-a-work-breakdown-structure)
-    - [Involve Key Stakeholders:](#involve-key-stakeholders)
-    - [Break Down the Project Scope:](#break-down-the-project-scope)
-    - [Consider Dependencies between Tasks:](#consider-dependencies-between-tasks)
-    - [Use a Top-Down Approach:](#use-a-top-down-approach)
-  - [Real-Life Example of Creating a Work Breakdown Structure](#real-life-example-of-creating-a-work-breakdown-structure)
  
 
 
-# Definition and Purpose of a Work Breakdown Structure
+## Definition and Purpose of a Work Breakdown Structure
 
 A Work Breakdown Structure (WBS) is a visual representation of project tasks arranged in a hierarchical structure. It breaks down the project scope into smaller, manageable components, enabling project managers and team members to understand the work required to complete the project. The primary purpose of a WBS is to organize project tasks and facilitate effective communication among stakeholders.
 

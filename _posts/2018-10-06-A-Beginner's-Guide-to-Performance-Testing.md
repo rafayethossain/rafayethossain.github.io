@@ -38,17 +38,7 @@ If you're mapping out where this fits in your QA process, see [Software Testing 
 
 ---
 
-- [Key Takeaways](#key-takeaways)
-- [What is Performance Testing?](#what-is-performance-testing)
-- [Why is Performance Testing Important?](#why-is-performance-testing-important)
-- [Key Performance Metrics](#key-performance-metrics)
-- [Types of Performance Testing](#types-of-performance-testing)
-- [Performance Testing Process (Simplified)](#performance-testing-process-simplified)
-- [Popular Performance Testing Tools](#popular-performance-testing-tools)
-- [Best Practices for Beginners](#best-practices-for-beginners)
-  - [Conclusion](#conclusion)
 
----
 
 ## What is Performance Testing?
 

@@ -20,7 +20,7 @@ As a beginner project manager, developing a project schedule can be a daunting t
 
 
 
-# Scenario: 
+## Scenario: 
 You have been assigned as the project manager for a new software development project. The project involves developing a new web application that will allow users to create and share digital art. The project has a duration of six months, and you have a team of four developers working on the project. Your project sponsor has asked you to develop a project schedule that outlines the major milestones of the project and the timeline for each milestone.
 
 ## Step 1: Define the project scope and deliverables
@@ -43,7 +43,7 @@ Once you have determined the task dependencies, the next step is to estimate the
 
 After estimating the duration of each task, the next step is to create the project schedule. The project schedule is a timeline that outlines the start and end dates for each task. It also includes the duration of each task and the dependencies between tasks. In our scenario, the project schedule includes the start and end dates for each task, as well as the dependencies between tasks.
 
-# Best practices for developing a project schedule:
+## Best practices for developing a project schedule:
 
 - ✅ Involve the project team in the schedule development process
 - ✅ Use project management software to create the schedule
@@ -51,7 +51,7 @@ After estimating the duration of each task, the next step is to create the proje
 - ✅ Account for unexpected delays and issues in the schedule
 - ✅ Communicate the schedule to stakeholders regularly
 
-# Benefits of developing a project schedule:
+## Benefits of developing a project schedule:
 
 - ✅ Provides a clear roadmap for the project
 - ✅ Helps to ensure that the project is completed on time

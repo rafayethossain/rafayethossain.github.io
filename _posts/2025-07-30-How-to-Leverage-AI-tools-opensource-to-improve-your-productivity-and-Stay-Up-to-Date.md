@@ -35,24 +35,7 @@ This comprehensive guide will explore how you can effectively leverage a range o
 
 ---
 
-- [Introduction](#introduction)
-- [Key Takeaways](#key-takeaways)
-- [Leveraging Open-Source AI Tools for Productivity](#leveraging-open-source-ai-tools-for-productivity)
-    - [Code Generation and Assistance](#code-generation-and-assistance)
-    - [Testing and Debugging](#testing-and-debugging)
-    - [MLOps and Workflow Management](#mlops-and-workflow-management)
-    - [Enhanced Notebooks](#enhanced-notebooks)
-    - [Self-Hosted LLM UIs](#self-hosted-llm-uis)
-    - [AI Agents](#ai-agents)
-    - [Documentation and Code Review](#documentation-and-code-review)
-- [Strategies to Stay Up-to-Date in AI](#strategies-to-stay-up-to-date-in-ai)
-    - [Curated Content Consumption](#curated-content-consumption)
-    - [Hands-on Experimentation](#hands-on-experimentation)
-    - [Community Engagement](#community-engagement)
-    - [Structured Learning](#structured-learning)
-- [Conclusion](#conclusion)
 
----
 
 ## Leveraging Open-Source AI Tools for Productivity
 

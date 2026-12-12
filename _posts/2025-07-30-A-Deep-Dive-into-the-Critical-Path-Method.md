@@ -35,17 +35,7 @@ This comprehensive guide will take you on a deep dive into the Critical Path Met
 
 ---
 
-- [Introduction](#introduction)
-- [Key Takeaways](#key-takeaways)
-- [What is the Critical Path Method (CPM)?](#what-is-the-critical-path-method-cpm)
-- [Key Concepts and Terminology](#key-concepts-and-terminology)
-- [How to Calculate the Critical Path (Steps)](#how-to-calculate-the-critical-path-steps)
-- [Advantages of CPM](#advantages-of-cpm)
-- [Disadvantages of CPM](#disadvantages-of-cpm)
-- [CPM vs. PERT vs. Gantt Charts](#cpm-vs-pert-vs-gantt-charts)
-- [Conclusion](#conclusion)
 
----
 
 ## What is the Critical Path Method (CPM)?
 

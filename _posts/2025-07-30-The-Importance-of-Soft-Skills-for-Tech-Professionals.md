@@ -36,21 +36,7 @@ This guide will delve into why soft skills are not just "nice-to-haves" but esse
 
 ---
 
-- [Introduction](#introduction)
-- [Key Takeaways](#key-takeaways)
-- [What are Soft Skills?](#what-are-soft-skills)
-- [Why are Soft Skills Crucial for Tech Professionals?](#why-are-soft-skills-crucial-for-tech-professionals)
-    - [1. Effective Communication](#1-effective-communication)
-    - [2. Teamwork and Collaboration](#2-teamwork-and-collaboration)
-    - [3. Problem-Solving and Critical Thinking](#3-problem-solving-and-critical-thinking)
-    - [4. Adaptability and Continuous Learning](#4-adaptability-and-continuous-learning)
-    - [5. Leadership and Mentorship](#5-leadership-and-mentorship)
-    - [6. Client and Stakeholder Management](#6-client-and-stakeholder-management)
-    - [7. Time Management and Organization](#7-time-management-and-organization)
-    - [8. Emotional Intelligence](#8-emotional-intelligence)
-- [Conclusion](#conclusion)
 
----
 
 ## What are Soft Skills?
 

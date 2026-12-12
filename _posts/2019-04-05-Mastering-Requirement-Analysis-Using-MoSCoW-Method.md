@@ -14,7 +14,7 @@ cover-img: /assets/img/cover.jpg
 As a business analyst or IT professional, understanding the needs of your stakeholders is crucial to the success of any project. This is where requirement analysis and prioritization come into play. By prioritizing requirements, you can ensure that the most critical needs are met first, and the project is aligned with stakeholder expectations. In this blog, we will explore the MoSCoW method, a popular technique for prioritizing project requirements.
 
 
-# Definition of MoSCoW Method
+## Definition of MoSCoW Method
 
 The MoSCoW method is a prioritization technique used in project management and software development. It stands for "Must have," "Should have," "Could have," and "Won't have." The technique was developed in the 1990s by Dai Clegg of Oracle UK to prioritize requirements in software development projects.
 

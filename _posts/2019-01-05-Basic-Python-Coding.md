@@ -24,7 +24,7 @@ If you're just starting with Python, these small examples are a good place to be
 
 This page covers the basics: variables, numbers, booleans, and strings. If you haven't installed Python yet, start with [How to Install Python on Windows](/how-to-install-python-on-windows/).
 
-# Part 1- Variable declaration in Python.
+## Part 1- Variable declaration in Python.
 
 ```py
 a="dhaka"
@@ -55,7 +55,7 @@ print(d is c)
 - Variable name can contain letters, number, underscore
 - Don’t include special characters in variable names
 
-# Part 2- Playing with Numbers.
+## Part 2- Playing with Numbers.
 
 ```py
 int_num = 10
@@ -82,7 +82,7 @@ div_mychoice = b / a
 print(div_mychoice)
 ```
 
-# Part 3- Get to know python Boolean .
+## Part 3- Get to know python Boolean .
 
 ```py
 a = True
@@ -103,7 +103,7 @@ c = "Some Value"
 print(bool(c))
 ```
 
-# Part 4- String in Python .
+## Part 4- String in Python .
 
 ```py
 a = "This is a simple string"

@@ -35,22 +35,7 @@ This comprehensive guide is designed to help technical professionals navigate th
 
 ---
 
-- [Introduction](#introduction)
-- [Key Takeaways](#key-takeaways)
-- [1. Embrace a Leadership Mindset](#1-embrace-a-leadership-mindset)
-- [2. Develop Essential Leadership Skills](#2-develop-essential-leadership-skills)
-    - [Communication](#communication)
-    - [Emotional Intelligence (EI)](#emotional-intelligence-ei)
-    - [Team Management & Mentoring](#team-management--mentoring)
-    - [Problem-Solving](#problem-solving)
-    - [Decision-Making](#decision-making)
-    - [Adaptability](#adaptability)
-    - [Business Acumen](#business-acumen)
-- [3. Practical Steps to Gain Leadership Experience](#3-practical-steps-to-gain-leadership-experience)
-- [Challenges to Anticipate](#challenges-to-anticipate)
-- [Conclusion](#conclusion)
 
----
 
 ## 1. Embrace a Leadership Mindset
 

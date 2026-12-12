@@ -17,27 +17,6 @@ This guide shows how to create and maintain an RTM without making it heavier tha
 
 
 
-- [Importance of Requirement Traceability](#importance-of-requirement-traceability)
-  - [Understanding RTMs](#understanding-rtms)
-  - [Types of RTMs](#types-of-rtms)
-  - [Benefits of Using RTMs in Business Analysis](#benefits-of-using-rtms-in-business-analysis)
-  - [Key Components of an Effective RTM](#key-components-of-an-effective-rtm)
-  - [Creating Effective Requirement Documentation](#creating-effective-requirement-documentation)
-  - [Best Practices for Creating RTM Documentation](#best-practices-for-creating-rtm-documentation)
-  - [Step-by-Step Guide to Creating RTMs](#step-by-step-guide-to-creating-rtms)
-  - [Tips for Ensuring Accuracy and Completeness of RTMs](#tips-for-ensuring-accuracy-and-completeness-of-rtms)
-  - [Real-Life Example: E-commerce Website Development](#real-life-example-e-commerce-website-development)
-    - [Benefits of Mapping Requirements in the RTM:](#benefits-of-mapping-requirements-in-the-rtm)
-  - [Tools and Resources for Creating RTMs](#tools-and-resources-for-creating-rtms)
-  - [Best practices for maintaining and using RTMs](#best-practices-for-maintaining-and-using-rtms)
-    - [Regularly updating the RTM:](#regularly-updating-the-rtm)
-    - [Ensuring accuracy and completeness:](#ensuring-accuracy-and-completeness)
-    - [Establishing ownership and responsibility:](#establishing-ownership-and-responsibility)
-    - [Communicating changes and updates:](#communicating-changes-and-updates)
-  - [Common challenges in using RTMs and how to overcome them](#common-challenges-in-using-rtms-and-how-to-overcome-them)
-    - [Difficulty in keeping the RTM up-to-date:](#difficulty-in-keeping-the-rtm-up-to-date)
-    - [Lack of stakeholder engagement:](#lack-of-stakeholder-engagement)
-    - [Complexity and size of the RTM:](#complexity-and-size-of-the-rtm)
   
 ---
 

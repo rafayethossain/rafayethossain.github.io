@@ -15,7 +15,7 @@ As a business analyst, one of your most important tasks is prioritizing requirem
 
 
 
-# What is Kano Analysis?
+## What is Kano Analysis?
 
 Kano Analysis is a technique for requirement prioritization developed by Japanese researcher Noriaki Kano in the 1980s. It is based on the idea that not all requirements are created equal - some requirements are essential, while others are simply nice to have. The Kano model categorizes requirements into five categories: must-have requirements, performance requirements, attractive requirements, indifferent requirements, and reverse requirements. Each category represents a different level of importance, and understanding these categories can help you make better decisions about which requirements to prioritize.
 

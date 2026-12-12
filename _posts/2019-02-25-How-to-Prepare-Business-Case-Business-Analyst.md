@@ -17,19 +17,6 @@ You have a brilliant idea. You want to assemble an expert team and demonstrate t
 
 Before your idea gets approved, you need to show why it's worth doing, what it will cost, and what happens if you do nothing. That's what a business case is for. (Related: [Project Initiation Activities of a Business Analyst](/2019-02-07-Project-Initiation-Business-Analysis-Activities/))
 
-- [Understanding Business Objective](#understanding-business-objective)
-- [03 Questions to Ask Yourself](#03-questions-to-ask-yourself)
-- [What is a Business Case?](#what-is-a-business-case)
-- [What is the purpose of creating a business case?](#what-is-the-purpose-of-creating-a-business-case)
-- [When is Business Case Used?](#when-is-business-case-used)
-  - [A business case is often prepared to discover the following answers:](#a-business-case-is-often-prepared-to-discover-the-following-answers)
-- [Who creates a business case?](#who-creates-a-business-case)
-- [05 Phases of Developing an Effective Business Case](#05-phases-of-developing-an-effective-business-case)
-  - [Initial Analysis: Phase 01](#initial-analysis-phase-01)
-  - [Identifying Potential Solutions: Phase 02](#identifying-potential-solutions-phase-02)
-  - [Write the Business Case: Phase 03](#write-the-business-case-phase-03)
-  - [Review Business Case: Phase 04](#review-business-case-phase-04)
-  - [Present the Business Case: Phase 05](#present-the-business-case-phase-05)
 
 **Pre-Project Activities**
 

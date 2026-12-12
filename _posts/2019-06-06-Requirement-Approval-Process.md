@@ -36,7 +36,7 @@ _Qucik Link to Specific Topic:_
 
 
 
-# **The Three Pillars of Requirement Approval**
+## **The Three Pillars of Requirement Approval**
 
 To ensure a project is set up for success, you need approval from three distinct groups:
 

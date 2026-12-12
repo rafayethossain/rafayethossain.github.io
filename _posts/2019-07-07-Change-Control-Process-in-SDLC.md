@@ -40,17 +40,6 @@ For a foundational understanding of Business Analysis, [learn more here](/2019-0
 
 _Qucik Link to Specific Topic:_
 
-- [Key Takeaways](#key-takeaways)
-- [What is Change Control and Why is it Crucial?](#what-is-change-control-and-why-is-it-crucial)
-  - [Why Your Project Needs Robust Change Control:](#why-your-project-needs-robust-change-control)
-- [The Core Components of Change Control](#the-core-components-of-change-control)
-- [The Change Control Process: A Step-by-Step Flow](#the-change-control-process-a-step-by-step-flow)
-- [Change Management vs. Change Control: What's the Difference?](#change-management-vs-change-control-whats-the-difference)
-- [Deep Dive: Impact Analysis](#deep-dive-impact-analysis)
-- [Tools for Change Control Management](#tools-for-change-control-management)
-- [Integrating Change Control in Agile and DevOps Environments](#integrating-change-control-in-agile-and-devops-environments)
-- [Practical Exercise: Analyze a Change Request](#practical-exercise-analyze-a-change-request)
-- [Conclusion](#conclusion)
 
 
 ## What is Change Control and Why is it Crucial?

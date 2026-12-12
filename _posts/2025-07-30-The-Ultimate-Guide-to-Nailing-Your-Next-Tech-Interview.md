@@ -36,28 +36,7 @@ This comprehensive guide is your roadmap to navigating the complexities of tech 
 
 ---
 
-- [Introduction](#introduction)
-- [Key Takeaways](#key-takeaways)
-- [Phase 1: Pre-Interview Preparation](#phase-1-pre-interview-preparation)
-    - [Resume & Portfolio](#resume--portfolio)
-    - [Company Research](#company-research)
-    - [Job Description Deep Dive](#job-description-deep-dive)
-    - [Skill Refreshers](#skill-refreshers)
-- [Phase 2: The Technical Interview](#phase-2-the-technical-interview)
-    - [Coding Interview](#coding-interview)
-    - [System Design Interview](#system-design-interview)
-    - [Behavioral Interview](#behavioral-interview)
-- [Phase 3: Non-Technical Aspects & Soft Skills](#phase-3-non-technical-aspects--soft-skills)
-    - [Communication](#communication)
-    - [Problem-Solving Approach](#problem-solving-approach)
-    - [Asking Questions](#asking-questions)
-- [Phase 4: Post-Interview](#phase-4-post-interview)
-    - [Follow-up Email](#follow-up-email)
-    - [Self-Reflection](#self-reflection)
-- [Resources & Further Learning](#resources--further-learning)
-- [Conclusion](#conclusion)
 
----
 
 ## Phase 1: Pre-Interview Preparation
 

@@ -36,23 +36,7 @@ This comprehensive guide is designed to equip project managers with the strategi
 
 ---
 
-- [Introduction](#introduction)
-- [Key Takeaways](#key-takeaways)
-- [What is Team Collaboration in Project Management?](#what-is-team-collaboration-in-project-management)
-- [Importance of Project Monitoring and Control](#importance-of-project-monitoring-and-control)
-- [Challenges to Team Collaboration](#challenges-to-team-collaboration)
-- [Strategies for Effective Team Collaboration](#strategies-for-effective-team-collaboration)
-    - [Establish Clear Goals and Roles](#establish-clear-goals-and-roles)
-    - [Foster Open Communication](#foster-open-communication)
-    - [Build Trust and Psychological Safety](#build-trust-and-psychological-safety)
-    - [Leverage Collaboration Tools](#leverage-collaboration-tools)
-    - [Manage Conflict Constructively](#manage-conflict-constructively)
-    - [Promote Cross-Functional Interaction](#promote-cross-functional-interaction)
-    - [Provide Training and Support](#provide-training-and-support)
-- [Role of the Project Manager in Fostering Collaboration](#role-of-the-project-manager-in-fostering-collaboration)
-- [Conclusion](#conclusion)
 
----
 
 ## What is Team Collaboration in Project Management?
 
