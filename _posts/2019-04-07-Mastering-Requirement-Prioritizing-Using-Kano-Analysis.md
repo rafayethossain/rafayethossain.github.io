@@ -2,7 +2,7 @@
 layout: post
 title: "Kano Analysis: A Practical Guide to Prioritizing Requirements"
 subtitle: "How to separate must-haves, performance features, and delighters using the Kano model."
-last-updated: 2026-12-07
+last-updated: 2026-12-12
 last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis, kano analysis, requirements prioritization]
 image: /assets/img/diary.png
@@ -22,20 +22,20 @@ Kano Analysis is a technique for requirement prioritization developed by Japanes
 
 ## Why is Kano Analysis important for business analysis?
 
-Kano Analysis is important because it can help you make more informed decisions about which requirements to prioritize. By categorizing requirements into different levels of importance, you can ensure that you're allocating resources to meet the most critical requirements first. This can help you achieve better project outcomes and increase stakeholder satisfaction.
+It separates "users expect this" from "users would love this" — a distinction MoSCoW alone cannot make. That prevents two errors: gold-plating basics while missing expected table stakes, and dismissing delighters that competitors already treat as normal.
 
 ## Understanding the Kano Model
 
 The Kano model categorizes requirements into five categories:
 
-**Must-Have Requirements:** These are requirements that are essential to the success of the project. If these requirements are not met, the project will fail.
+**Must-be requirements:** Expected basics. Present and working, users are merely neutral; absent or broken, they are very dissatisfied. (Call them "must-be," not "must-have," to avoid confusion with MoSCoW Musts.)
 
-**Performance Requirements:** These are requirements that improve the performance of the project. They may not be essential, but they are important.
+**One-dimensional (performance) requirements:** Satisfaction rises with fulfillment and falls without it — the more, the better (up to a point).
 
-**Attractive Requirements:** These are requirements that go above and beyond what is expected. They are not essential, but they can provide a competitive advantage.
+**Attractive requirements:** Unexpected delights. Present, users are pleased; absent, they are not dissatisfied — because they never expected them.
 **Indifferent Requirements:** These are requirements that have little or no impact on the project. They are neither good nor bad.
 
-**Reverse Requirements:** These are requirements that, if met, would actually detract from the project. They are best avoided.
+**Reverse requirements:** For at least one segment, having the feature *reduces* satisfaction (some users dislike what others love). Handle by segmenting or gating — do not ship universally on majority vote alone.
 
 ## Benefits of Using Kano Analysis
 
@@ -43,43 +43,42 @@ One of the key benefits of using Kano Analysis is that it can help you make bett
 
 Another benefit of Kano Analysis is that it can help you identify which requirements are essential, and which are simply nice to have. This can help you avoid over-investing in requirements that are not critical to the success of the project, and instead focus on those that will make the biggest impact.
 
-## Step-by-Step Guide to Implementing Kano Analysis in Requirement Prioritization
+## Step-by-step: running a Kano study
 
-Now that we've discussed the Kano model and its importance in requirement prioritization, let's go through a step-by-step guide on how to implement Kano analysis in your business analysis:
+Kano classification comes from **paired questions**, not a 1–5 importance rating. For each candidate feature, ask both:
 
-### Identify customer needs and requirements
+- **Functional:** "How would you feel if the product *had* this feature?"
+- **Dysfunctional:** "How would you feel if the product *did not* have this feature?"
 
-First, identify the needs and requirements of your customers through surveys, interviews, or other feedback channels. It's crucial to understand their needs and expectations to ensure that the product or service will meet their expectations.
+Each question offers five answers: *I like it / I expect it / I am neutral / I can tolerate it / I dislike it.* (Weaker variants shorten the scale — keep the wording consistent within a study.)
 
-### Categorize requirements using the Kano model
+1. **List candidate features** from research and elicitation (see [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/)). One feature per pair — compound features ("fast and pretty") corrupt the answers.
+2. **Ask both questions** for every feature (online survey or interview). Expect the questionnaire to roughly double in length — that is the method's cost.
+3. **Classify each response pair** with the evaluation table. Common patterns:
 
-Once you have identified customer needs and requirements, use the Kano model to categorize them into the three categories: Must-haves, Performance, and Delighters. This will help you prioritize requirements based on their importance and impact on customer satisfaction.
+| Functional | Dysfunctional | Category |
+|---|---|---|
+| I expect it | I dislike it | Must-be |
+| I like it | I dislike it | One-dimensional |
+| I like it | I am neutral | Attractive |
+| I am neutral | I am neutral | Indifferent |
+| I dislike it | I expect it | Reverse |
 
-### Analyze data and prioritize requirements
+Illogical pairs (for example "I like it" both ways) are **Questionable** — discard or re-ask; they usually signal a misunderstood feature.
 
-After categorizing the requirements, analyze the data to prioritize them. Use techniques such as frequency analysis to identify the most common and essential requirements. Then, use the Kano model to prioritize the requirements based on their category.
+4. **Aggregate per feature** (most frequent category). Check segment differences before averaging them away: a feature that is Attractive for one segment and Reverse for another needs segmentation, not a global vote.
+5. **Prioritize with the categories:** secure Must-bes first (entry-level expectations), then One-dimensional items by value/effort, then Attractive items as differentiators within capacity. Indifferent items are deprioritization candidates. Kano tells you *satisfaction dynamics*; it does not estimate effort — combine with [MoSCoW](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) or cost/benefit analysis for sequencing.
+6. **Validate and revisit:** walk the classification past stakeholders, and re-run periodically — categories drift as expectations rise (today's delighter becomes tomorrow's baseline).
 
-### Develop a prioritized requirements list
+## Worked example (hypothetical)
 
-Based on the analysis and prioritization, develop a list of prioritized requirements. Ensure that the must-haves are included in the product or service, followed by performance requirements, and delighters are included if there's any room.
+For a support-ticket app, the team surveys the paired questions for candidate features:
 
-### Validate the requirements with stakeholders
+- **"Office-hours notifications off"** — Functional: like; Dysfunctional: dislike → **One-dimensional** for support leads, **Reverse** for night-shift staff. Decision: ship with a per-user toggle, not a global default.
+- **"Auto-suggest a reply summary"** — Functional: like; Dysfunctional: neutral → **Attractive**. Decision: pilot it after Must-bes; absence will not anger users yet.
+- **"Dark mode"** — Functional: neutral; Dysfunctional: neutral → **Indifferent** for this audience. Decision: deprioritize despite internal enthusiasm.
 
-Once you have developed the prioritized requirements list, validate it with stakeholders to ensure that it aligns with their expectations and needs. Communication is key in this step to avoid any misunderstandings or misinterpretations.
-
-## Real-Life Examples of Kano Analysis
-
-Let's look at a real-life examples of how Kano analysis has been used in requirement prioritization:
-
-How a software development company used Kano analysis to prioritize features for a new software product:
-
-- A mid-sized software development firm was approached by a client who wanted them to develop a new software product that would streamline their workflow and improve productivity.
-- The development team knew that they couldn't possibly implement all the client's requirements in the initial release and needed a way to prioritize them.
-- The team used Kano analysis by creating a survey that asked the stakeholders to rate each requirement on a scale of 1 to 5 based on how satisfied they would be if the requirement was included in the software.
-- Based on the survey results, the team classified the requirements into must-haves, performance attributes, and delighters.
-- The team created a priority matrix that listed each requirement and its classification to determine which ones were must-haves, which ones were performance attributes, and which ones were delighters.
-- The priority matrix helped the team to allocate time and resources to each requirement, with must-haves given the highest priority, performance attributes given a lower priority, and delighters given the lowest priority.
-- Using Kano analysis, the development team was able to effectively prioritize the requirements for the software product and deliver a product that met their client's needs.
+No real company is claimed here; the point is the paired answers, not the ratings.
 
 ### Best Practices for Successful Kano Analysis
 
@@ -101,7 +100,7 @@ To ensure successful implementation of Kano analysis in requirement prioritizati
 
 One of the main challenges of using Kano Analysis is that it can be difficult to categorize requirements accurately. It's important to understand the different categories and what they represent, and to work closely with stakeholders to ensure that their needs are being accurately represented.
 
-Another challenge is that Kano Analysis can be time-consuming, especially if you have a large number of requirements to analyze. However, the benefits of using Kano Analysis can outweigh the time and effort required.
+Another challenge is cost: paired questions double item count, so long feature lists need sampling or splitting across respondents. Categories also drift as competitors normalize yesterday's delights — a Kano result has a shelf life. None of this makes Kano wrong; it means budget for a focused study (few, well-defined features) instead of rating your entire backlog.
 
 Kano analysis is useful when you need more than a simple high/medium/low list. It helps the team see which features are basic expectations, which improve satisfaction linearly, and which can pleasantly surprise users.
 
