@@ -2,8 +2,8 @@
 layout: post
 title: "A Practical Business Analysis Curriculum for Beginners"
 subtitle: "A step-by-step learning path for aspiring business analysts."
-last-updated: 2026-12-07
-last_modified_at: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 tags: [business analysis, business analyst, ba course, business analysis fundamentals, requirements gathering]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -14,9 +14,9 @@ cover-img: /assets/img/cover.jpg
 
 If you're trying to break into business analysis, it helps to have a clear learning path. This curriculum lays out the core topics in a sensible order, from the basics to the skills you'll use on real projects.
 
-You don't need to learn everything at once. Use it as a roadmap and build depth as you practice.
+You don't need to learn everything at once. Use it as a roadmap and build depth as you practice. For each module, produce one small artifact before moving on — a process map, a set of user stories with acceptance criteria, or a traceability excerpt. Artifacts, not highlighted text, are what junior BA portfolios are judged on.
 
-### **Module 1: Foundations of Business Analysis**
+## Module 1: Foundations of Business Analysis
 
 This foundational module introduces you to the world of business analysis. You'll learn about the crucial role BAs play in an organization, the core competencies you need to succeed, and the career path that lies ahead.
 
@@ -30,10 +30,10 @@ This foundational module introduces you to the world of business analysis. You'l
     -   Adapting your approach based on project needs.
 
 **Dive Deeper:**
-- [An Introduction to Business Analysis and the Business Analyst](https://rafayethossain.github.io/2019-01-22-Introduction-to-Business-Analysis/)
-- [Transitioning from Software Testing to Business Analysis](https://rafayethossain.github.io/2019-01-15-How-to-Tranisition-to-Business-Analysis-from-Software-Testing/)
+- [An Introduction to Business Analysis and the Business Analyst](/2019-01-22-Introduction-to-Business-Analysis/)
+- [Transitioning from Software Testing to Business Analysis](/qa-to-ba-transition-guide/)
 
-### **Module 2: The Requirement Lifecycle**
+## Module 2: The Requirement Lifecycle
 
 This is where the core of business analysis lies. This module covers the complete lifecycle of requirements, from initial discovery to final validation.
 
@@ -48,11 +48,11 @@ This is where the core of business analysis lies. This module covers the complet
     -   **Walkthroughs & Reviews:** Ensuring requirements are complete, consistent, and feasible.
 
 **Dive Deeper:**
-- [Everything You Need to Know About Software Requirements](https://rafayethossain.github.io/2019-03-03-What-is-Software-Requirements/)
-- [Mastering Requirement Elicitation Techniques](https://rafayethossain.github.io/2019-03-30-Requirement-Elicitation-Complete-Guidelines/)
-- [How a Pro BA Analyzes Software Requirements](https://rafayethossain.github.io/2019-04-04-Requirement-Analysis-Guidelines/)
+- [Everything You Need to Know About Software Requirements](/2019-03-03-What-is-Software-Requirements/)
+- [Mastering Requirement Elicitation Techniques](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/)
+- [How a Pro BA Analyzes Software Requirements](/2019-04-04-Requirement-Analysis-Guidelines/)
 
-### **Module 3: The BA's Role in Project Management**
+## Module 3: The BA's Role in Project Management
 
 A great Business Analyst is also a strong partner in project management. This module explores the intersection of these two critical roles.
 
@@ -67,16 +67,16 @@ A great Business Analyst is also a strong partner in project management. This mo
     -   Conducting feasibility studies and cost-benefit analysis.
 
 **Dive Deeper:**
-- [How to Prepare a Business Case for Your Project](https://rafayethossain.github.io/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/)
-- [Mastering Stakeholder Management with the RACI Matrix](https://rafayethossain.github.io/2019-02-27-Stakeholder-Management-Business-Analyst/)
+- [How to Prepare a Business Case for Your Project](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/)
+- [Mastering Stakeholder Management with the RACI Matrix](/mastering-stakeholder-management-guide/)
 
-### **Module 4: Agile Business Analysis**
+## Module 4: Agile Business Analysis
 
-Agile is the dominant methodology in modern software development. This module focuses on how a Business Analyst thrives in an Agile environment.
+Agile ways of working are now common in software delivery. This module focuses on how a Business Analyst works effectively in an Agile team.
 
 -   **4.1: Agile Fundamentals**
     -   **Scrum & Kanban:** Understanding the most popular Agile frameworks.
-    -   The BA's role in an Agile team (e.g., as a Product Owner proxy).
+    -   The BA's role in an Agile team: supporting analysis and refinement. In Scrum the Product Owner remains accountable for backlog ordering and value — a BA may do much of the analysis work, but should not silently absorb PO decisions.
 -   **4.2: Agile Requirements in Practice**
     -   Writing effective user stories and acceptance criteria.
     -   Managing the product backlog and sprint planning.
@@ -84,23 +84,23 @@ Agile is the dominant methodology in modern software development. This module fo
     -   Applying Lean principles to eliminate waste and improve processes.
 
 **Dive Deeper:**
-- [Agile Scrum in a Nutshell](https://rafayethossain.github.io/agile-scrum-in-a-nutshell/)
+- [Agile Scrum in a Nutshell](/agile-scrum-in-a-nutshell/)
 
-### **Module 5: Essential BA Toolkit**
+## Module 5: Essential BA Toolkit
 
 This module covers the practical tools and techniques that every Business Analyst should have in their arsenal.
 
 -   **5.1: Core BA Tools**
     -   **Jira & Trello:** For tracking user stories and managing workflows.
-    -   **Figma & Sketch:** For creating wireframes and prototypes.
+    -   **Figma (browser-based; Sketch is macOS-only):** For creating wireframes and prototypes. Learn prototyping concepts in one tool; employers differ.
     -   **Lucidchart & Visio:** For process modeling (BPMN) and diagramming (UML).
 -   **5.2: Data Analysis and Visualization**
     -   **Excel, Python, or R:** For data collection, cleaning, and analysis.
     -   **Tableau or Power BI:** For creating insightful data visualizations and dashboards.
 
-### **Module 6: Your BA Career Launchpad**
+## Module 6: Your BA Career Launchpad
 
-This final module is all about getting you job-ready. We'll cover everything from crafting the perfect resume to acing your interviews.
+This final module is about getting job-ready: evidence-based resumes and interview stories drawn from your practical work.
 
 -   **6.1: Building Your BA Resume**
     -   Highlighting your skills and experience effectively.
