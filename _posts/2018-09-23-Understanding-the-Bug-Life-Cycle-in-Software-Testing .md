@@ -3,8 +3,8 @@ layout: post
 title: "Bug Life Cycle in Software Testing: Stages, Statuses, and What to Do at Each Step"
 subtitle: "A practical guide to how defects move from report to closure."
 date: 2025-06-30
-last-updated: 2026-12-07
-last_modified_at: 2026-12-07
+last-updated: 2026-12-12
+last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to the bug life cycle in software testing: common statuses, who owns each step, and how to handle defects from discovery to closure."
 tags: [bug life cycle, defect life cycle, software testing, quality assurance, qa, stlc, bug resolution, defect management, software quality, testing process, software development life cycle, sdlc, bug tracking, defect tracking, software quality assurance]
@@ -25,41 +25,33 @@ That's what the **bug life cycle** (also called the defect life cycle) is for. I
 
 If you haven't already, read [How to Write a Bug Report Developers Will Actually Use](/how-to-write-effective-bug-report/). A clear report is what makes the rest of this cycle go smoothly.
 
-## Key Takeaways
+## Key takeaways
 
 *   **Systematic Process:** The Bug Life Cycle is a structured workflow that tracks a defect from its discovery to its closure.
 *   **Improved Communication:** It provides a common language and framework for testers, developers, and project managers to communicate about bugs.
 *   **Enhanced Efficiency:** A well-managed life cycle streamlines the bug resolution process, reducing delays and rework.
-*   **Higher Quality Software:** By ensuring defects are properly managed and verified, it directly contributes to the overall quality and reliability of the software product.
+*   **Quality still depends on the work:** A clear life cycle helps track whether fixes actually work; quality also depends on testing and fixing well.
 
----
 
 ## The Stages of the Bug Life Cycle
 
 Let's have a look at the various stages of a bug's life cycle:
 
-```mermaid
-graph TD
-    A[New] --> B{Assigned?}
-    B -- Yes --> C[Assigned]
-    B -- No --> A
-    C --> D[In Progress/Fixed]
-    D --> E[Retest/Verify]
-    E -- Fixed --> F[Closed]
-    E -- Not Fixed --> G[Reopen]
-    G --> C
-    A --> H[Deferred]
-    A --> I[Rejected/Dropped]
-    A --> J[Duplicate]
-    A --> K[Not a Bug/Enhancement]
+Status names vary by tracker (Jira, Bugzilla, Azure DevOps, and others label them differently). One common path is:
+
 ```
+New → Triage → Assigned / In progress → Fixed → Retest → Closed
+                          ↑________ Reopen ________|
+```
+
+At triage — or later, when discovered — a defect can also exit as **Duplicate** (link to the original), **Deferred** (owner + review date recorded), or **Not a bug / Enhancement** (reclassified).
 
 ### New/Open Status
 
 This is the initial stage in the Bug Life Cycle. It begins when a test engineer or end-user discovers a defect and logs it into a bug tracking system (e.g., Jira, Bugzilla, Azure DevOps). At this point, the bug is typically given a 'New' status. Key actions in this stage include:
 
 *   **Bug Discovery & Reporting**: The tester identifies an anomaly, gathers relevant information (steps to reproduce, expected vs. actual results, environment details, screenshots/videos), and creates a detailed bug report.
-*   **Initial Review & Validation**: A QA lead or project manager reviews the newly reported bug to ensure it's a legitimate defect, not a user error or a duplicate. They might also assess its initial severity and priority.
+*   **Initial Review & Validation**: Triage — usually the tester, a developer or team lead, and the product owner together — confirms it is a defect (not a duplicate or misunderstanding) and sets initial severity and priority.
 *   **Status Transition**: If validated, the bug's status transitions to 'Open' or 'Active,' signifying that it's a confirmed issue ready for further action. It's now in the queue for a developer to investigate and resolve. At this point, it might also be assigned to a specific developer or development team, or remain unassigned until a team lead allocates it.
 
 ### Assigned Status
@@ -76,7 +68,7 @@ Once a bug is assigned, the developer begins working on its resolution. During t
 
 ### Retest/Verify Status
 
-After the developer marks a bug as 'Fixed', it moves to the 'Retest/Verify' stage. Here, the QA tester re-examines the functionality to confirm that the bug has indeed been resolved and that no new issues (regressions) have been introduced. This involves executing the original test case that identified the bug, along with any related test cases. If the bug is no longer reproducible and the functionality works as expected, the bug can proceed to the 'Closed' stage. If the bug is still present, it will be reopened and sent back to the developer.
+After the developer marks a bug as 'Fixed', it moves to the 'Retest/Verify' stage. Here, the QA tester re-examines the functionality to confirm that the bug has indeed been resolved and that no new issues (regressions) have been introduced. This involves executing the original test case that identified the bug, along with any related test cases. If the expected behavior now passes in the same setup, the bug can proceed to the 'Closed' stage. "Cannot reproduce today" in a different setup is not enough — note the build and conditions you tested. If the bug is still present, it will be reopened and sent back to the developer.
 
 ### Reopen Status
 
@@ -84,7 +76,7 @@ If, during the 'Retest/Verify' stage, the QA tester finds that the bug has not b
 
 ### Deferred Status
 
-If a bug is identified but not fixed immediately, its status is marked as 'Deferred'. This means the bug will be addressed in a future release or iteration of the software. Common reasons for deferring a bug include:
+If a bug is identified but not fixed immediately, its status is marked as 'Deferred'. This means the bug will be addressed in a future release or iteration of the software. Deferred is not closed: record the decision owner, any workaround, and a review trigger (date or release). Common reasons for deferring a bug include:
 
 *   **Lower Priority**: The bug's impact is minimal, and higher-priority issues need immediate attention.
 *   **Time Constraints**: There isn't enough time to fix the bug before the current release deadline.
@@ -98,21 +90,21 @@ A bug is marked as 'Dropped' or 'Rejected' when the development team determines 
 *   **Not a Bug**: The reported issue is actually intended functionality or a misunderstanding of the system's behavior.
 *   **Cannot Reproduce**: The developer is unable to consistently reproduce the bug, even after following the provided steps.
 *   **Out of Scope**: The issue falls outside the current project's scope or requirements.
-*   **Low Priority/Impact**: The bug's impact is so negligible that fixing it is not justified given the effort required.
+*   **Needs information:** Steps are missing, or the bug cannot be reproduced after agreed attempts. Ask the reporter for details first; teams differ on whether to close or park these, so agree the rule in advance.
 
 When a bug is rejected, the developer should provide a clear explanation for the decision, which is then communicated back to the tester.
 
 ### Duplicate Status
 
-A bug is marked as 'Duplicate' when it is found to be identical to an issue that has already been reported and is either active, fixed, or closed. This often happens in larger projects with multiple testers or when different users encounter the same problem independently. When a bug is marked as duplicate, it is typically linked to the original bug report, and no further action is taken on the duplicate. This helps in maintaining a clean bug tracking system and avoids redundant efforts.
+A bug is marked as 'Duplicate' when it is found to be identical to an issue that has already been reported and is either active, fixed, or closed. This often happens in larger projects with multiple testers or when different users encounter the same problem independently. When a bug is marked as duplicate, link it to the original report instead of working it separately — and add any new symptoms or evidence to the original, so nothing is lost. This helps in maintaining a clean bug tracking system and avoids redundant efforts.
 
 ### Closed Status
 
 The 'Closed' status signifies the successful completion of the Bug Life Cycle for a particular defect. This stage is reached after the QA tester has thoroughly verified the fix and confirmed that the bug is no longer reproducible and that the affected functionality works as expected. Key aspects of this stage include:
 
-*   **Final Verification**: The tester performs a comprehensive retest, ensuring the original issue is resolved and no new regressions have been introduced.
+*   **Final Verification**: The tester re-runs the original test case plus a selected, risk-based set of related regression tests, confirming the expected behavior now passes.
 *   **Confirmation**: Once satisfied, the tester updates the bug's status to 'Closed'.
-*   **Documentation**: The bug report is archived, serving as a record of the issue and its resolution. This historical data can be valuable for future analysis, knowledge sharing, and process improvement.
+*   **Documentation**: The tracker retains the report and its history as a record of the issue and resolution, useful for later analysis and knowledge sharing.
 
 ### Not a Bug / Enhancement Status
 
@@ -121,7 +113,8 @@ This status is used when the reported issue is not considered a defect but rathe
 *   **Not a Bug**: If the reported behavior is actually the intended functionality.
 *   **Enhancement**: If the request is for a new feature or an improvement that goes beyond fixing a defect. These are often moved to a separate backlog for future consideration and development.
 
----
+Choose one convention and use it consistently: either keep these as defect statuses, or reclassify the issue as a task/story. Using both for the same issue creates duplicate records.
+
 
 ## Best Practices for Effective Bug Life Cycle Management
 
@@ -130,15 +123,31 @@ To ensure a smooth and efficient bug life cycle, consider implementing these bes
 *   **Clear Communication:** Foster open and transparent communication between all stakeholders (testers, developers, project managers). Use a centralized bug tracking tool to ensure everyone has access to the latest information.
 *   **Detailed Bug Reports:** As discussed in our guide on [How to Write an Effective Bug Report](/how-to-write-effective-bug-report/), provide clear, concise, and reproducible steps, along with expected and actual results, screenshots, and environmental details.
 *   **Prioritization and Severity:** Clearly define and consistently apply severity and priority levels to bugs. This helps the team focus on the most critical issues first.
-*   **Regular Triage Meetings:** Conduct regular bug triage meetings with relevant stakeholders to review new bugs, prioritize them, and assign them to developers.
+*   **Short, regular triage:** Hold a brief triage at a cadence the team will actually keep (a daily stand-up slot or a weekly session) to review new bugs, set priority, and assign owners.
 *   **Automate Where Possible:** Automate repetitive tasks in the bug life cycle, such as notifications, status updates, and report generation.
 *   **Continuous Improvement:** Regularly review your bug life cycle process to identify bottlenecks, areas for improvement, and opportunities to streamline the workflow.
 
----
+
+## Measure the cycle, gently
+
+Track trends to improve the process — not to blame individuals:
+
+*   **Reopen rate:** defects reopened divided by defects closed in the period. A rising rate often means fixes were verified too narrowly or the root cause was missed.
+*   **Aging / work in progress:** how long bugs sit in New or Assigned. Long queues usually point to a triage or assignment bottleneck.
+*   **Escaped defects:** defects found in production. Review patterns (area, test gap, similar symptoms) at closure or in a post-incident review.
+
+Review these monthly with the team and change one bottleneck at a time.
 
 ## A practical next step
 
 Check the bug statuses in your current tracker. If the team uses different words for the same thing (or the same word for different things), agree on a small, clear set of statuses and what each one means.
+
+## Sources
+
+- ISTQB Glossary (official API, glossary.istqb.org), checked on 2026-12-12 — defect management (recognizing, recording, classifying, investigating, fixing, and disposing of defects), defect report, and failure definitions are paraphrased here. <https://glossary.istqb.org/en/search>
+- Atlassian, "Software testing in continuous delivery" — how defect fixes and regression checks run inside a delivery pipeline. <https://www.atlassian.com/continuous-delivery/software-testing>
+
+Status names and workflows vary by organization; this post describes one common model, not a mandated one.
 
 ## Related reads
 
