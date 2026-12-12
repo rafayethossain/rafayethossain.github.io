@@ -8,11 +8,11 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
-last-updated: 2026-12-07
+last-updated: 2026-12-12
 last_modified_at: 2026-12-12
 ---
 
-Agile project management has become increasingly popular in recent years due to its ability to improve project delivery efficiency and effectiveness. In this blog post, we will discuss how to get started with Agile project management and the different Agile frameworks, including Scrum, Kanban, and Lean. We will also explain the benefits of Agile project management methodologies, the principles and values of Agile, and how to implement Agile project management using the Agile framework. Additionally, we will provide practical advice on how to start using Agile project management and address common challenges that beginner project managers may face.
+Agile project management means delivering in small increments, getting feedback, and adapting — instead of freezing a full plan up front. This guide explains the Manifesto values and principles, the main frameworks (Scrum, Kanban, Lean), a beginner roadmap, and the challenges teams actually hit.
 
 
 
@@ -24,25 +24,25 @@ Agile is an iterative approach to project management that focuses on delivering 
 
 Agile project management offers several benefits for software development projects, including:
 
-## Faster time-to-market:
+### Faster time-to-market:
 
-Agile methodologies allow teams to deliver working software in shorter time frames, resulting in faster time-to-market.
+Delivering small increments early *can* shorten time to first value — if scope, feedback, and release mechanics are ready. It is not automatic.
 
-## Improved quality:
+### Improved quality:
 
-The iterative approach of Agile project management allows for continuous testing and feedback, which leads to improved quality.
+Frequent increments create more chances to test and collect feedback. Quality still depends on testing practices and engineering discipline, not on iteration alone.
 
-## Flexibility:
+### Flexibility:
 
 Agile methodologies are designed to be flexible and adaptable to changing requirements and customer needs.
 
-## Transparency:
+### Transparency:
 
 Agile project management promotes transparency by encouraging regular communication and collaboration between team members and stakeholders.
 
-## Customer satisfaction:
+### Customer satisfaction:
 
-By delivering working software frequently, Agile methodologies ensure that customer feedback is incorporated into the development process, resulting in higher customer satisfaction.
+By delivering working software frequently, teams can incorporate customer feedback into the next increment. Whether satisfaction rises depends on what the feedback says and what the team does with it.
 
 ## The Core Values and Principles of Agile
 
@@ -59,6 +59,8 @@ Agile project management is based on a set of principles and values that guide i
 
 4. Responding to change over following a plan:
    Agile project management is designed to be flexible and adaptable to changing requirements and customer needs, rather than following a rigid plan.
+
+Read the values as preferences, not absolutes: the Manifesto says there *is* value in the items on the right; it values the left more.
 
 ## Agile Principles:
 
@@ -82,8 +84,8 @@ The 12 principles of Agile project management, as outlined in the Agile Manifest
 There are several Agile frameworks that project managers can use to implement Agile methodologies, including Scrum, Kanban, and Lean. Each framework has its own unique characteristics and advantages.
 
 1.  **Scrum:**
-    *   **Overview:** The most popular Agile framework, Scrum is an iterative approach that uses short, time-boxed cycles called **sprints** (typically 1-4 weeks) to deliver increments of working software.
-    *   **Key Elements:** Defined roles (Product Owner, Scrum Master, Development Team), specific events (Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective), and artifacts (Product Backlog, Sprint Backlog, Increment).
+    *   **Overview:** Scrum is an iterative framework that uses fixed-length sprints (one month or less) to deliver increments of working software. See the [official Scrum Guide](https://scrumguides.org/scrum-guide.html).
+    *   **Key Elements:** Accountabilities (Product Owner, Scrum Master, Developers — one Scrum Team, no sub-teams), events (Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective), and artifacts with commitments (Product Backlog/Product Goal, Sprint Backlog/Sprint Goal, Increment/Definition of Done).
 
 2.  **Kanban:**
     *   **Overview:** A visual system for managing work that emphasizes continuous flow and limiting work in progress. It uses a **Kanban board** to visualize tasks and their progress.
@@ -99,7 +101,7 @@ There are several Agile frameworks that project managers can use to implement Ag
 
 1.  **Start Small:** Don't try to implement Agile across your entire organization overnight. Begin with a small, low-risk project or a single team to gain experience.
 2.  **Educate Your Team:** Provide training on Agile principles and the chosen framework. A shift in mindset is crucial for success.
-3.  **Define Roles Clearly:** Ensure everyone understands their responsibilities within the Agile framework (e.g., Product Owner, Scrum Master, Development Team).
+3.  **Define Roles Clearly:** Ensure everyone understands their responsibilities within the Agile framework (for Scrum: Product Owner, Scrum Master, Developers).
 4.  **Create a Product Backlog:** Work with stakeholders to identify and prioritize all features and requirements for your product. This is a living document that evolves over time.
 5.  **Conduct Regular Ceremonies:** Implement the core events of your chosen framework (e.g., Daily Scrums, Sprint Reviews, Retrospectives for Scrum).
 6.  **Embrace Feedback and Adapt:** Agile thrives on continuous feedback. Regularly inspect your process and adapt based on what you learn.
@@ -122,6 +124,10 @@ Agile methodologies can lead to increased productivity and faster time-to-market
 Effective communication and collaboration are critical to the success of Agile project management. If team members are not communicating effectively, it can lead to misunderstandings and delays.
 
 To address these challenges, project managers should focus on building a culture of trust and collaboration, communicating the benefits of Agile methodologies to stakeholders, and using data and metrics to prioritize requirements.
+
+## A practical next step
+
+Pick one small team effort, write a short product backlog in user-story form with acceptance criteria (see [SMART user stories](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/)), and run one sprint planning session. One real increment teaches more than reading about frameworks.
 
 ## Related reads
 
