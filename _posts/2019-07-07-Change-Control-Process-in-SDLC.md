@@ -167,6 +167,26 @@ Imagine you are a Business Analyst working on an e-commerce website. A new chang
 This exercise will help you think critically about the implications of changes in a real-world scenario.
 
 
+<figure style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 680 300" width="680" role="img" aria-label="Change control flow: Request to Impact analysis to Decision. Accept proceeds to Implement and Test, then Update records. Defer and Reject are side exits from the decision." style="max-width:100%;height:auto">
+<defs><marker id="ccArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker>
+<marker id="ccArrowD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs>
+<line x1="125" y1="72" x2="157" y2="72" stroke-width="2.5" marker-end="url(#ccArrow)" style="stroke:var(--color-text-muted)"/>
+<line x1="260" y1="72" x2="292" y2="72" stroke-width="2.5" marker-end="url(#ccArrow)" style="stroke:var(--color-text-muted)"/>
+<line x1="395" y1="72" x2="427" y2="72" stroke-width="2.5" marker-end="url(#ccArrow)" style="stroke:var(--color-accent)"/>
+<line x1="530" y1="72" x2="562" y2="72" stroke-width="2.5" marker-end="url(#ccArrow)" style="stroke:var(--color-text-muted)"/>
+<path d="M343,116 L343,150 L290,150 L290,188" fill="none" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ccArrowD)" style="stroke:var(--color-text-muted)"/>
+<path d="M343,116 L343,150 L440,150 L440,188" fill="none" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ccArrowD)" style="stroke:var(--color-text-muted)"/>
+<rect x="10" y="50" width="115" height="44" rx="8" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="67.5" y="70" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Request</text><text x="67.5" y="87" text-anchor="middle" font-size="11" style="fill:var(--color-text-muted)">what + why</text>
+<rect x="143" y="50" width="115" height="44" rx="8" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="200.5" y="70" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Impact</text><text x="200.5" y="87" text-anchor="middle" font-size="11" style="fill:var(--color-text-muted)">analysis</text>
+<rect x="276" y="50" width="120" height="44" rx="8" stroke-width="2.5" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/><text x="336.0" y="70" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Decision</text><text x="336.0" y="87" text-anchor="middle" font-size="11" style="fill:var(--color-text-muted)">accept?</text>
+<rect x="409" y="50" width="120" height="44" rx="8" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="469.0" y="70" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Implement</text><text x="469.0" y="87" text-anchor="middle" font-size="11" style="fill:var(--color-text-muted)">+ Test</text>
+<rect x="542" y="50" width="120" height="44" rx="8" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="602.0" y="70" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Update</text><text x="602.0" y="87" text-anchor="middle" font-size="11" style="fill:var(--color-text-muted)">records</text>
+<rect x="230" y="192" width="120" height="44" rx="8" stroke-width="2" stroke-dasharray="5 4" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="290.0" y="212" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Defer</text><text x="290.0" y="229" text-anchor="middle" font-size="11" style="fill:var(--color-text-muted)">next release</text>
+<rect x="380" y="192" width="120" height="44" rx="8" stroke-width="2" stroke-dasharray="5 4" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="440.0" y="212" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Reject</text><text x="440.0" y="229" text-anchor="middle" font-size="11" style="fill:var(--color-text-muted)">with reason</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Change control flow: no decision before impact analysis; accepted changes are implemented, tested against the approved change, and recorded into updated baselines. (Defects against the approved baseline bypass this flow and follow the bug life cycle instead.)</figcaption>
+</figure>
 ## Try it on your project (30 minutes)
 
 Process one mock change end to end on paper (label it "CR-A"; generic descriptions only, no real system names or figures). First classify it honestly: a *defect* against already-approved requirements is not a change request -- it follows the bug life cycle. Only proceed below if it truly changes approved scope or behavior.
