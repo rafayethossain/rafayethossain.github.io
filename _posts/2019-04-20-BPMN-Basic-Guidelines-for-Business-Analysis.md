@@ -2,7 +2,7 @@
 layout: post
 title: "BPMN for Business Analysts: A Practical Guide"
 subtitle: "How to use BPMN to map, explain, and improve business processes."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [bpmn, business process modeling, business analysis, process mapping, workflow analysis]
 image: /assets/img/diary.png
@@ -72,6 +72,27 @@ Other task types exist (send, receive, script). Learn the four above first; add 
 5.  **Validate the Model:** Walk stakeholders through the model token-by-token (follow one case through main and exception paths) to check accuracy and completeness.
 
 Start with a simple "as-is" process map before trying to model every exception. A clear basic flow is more useful than a crowded diagram nobody reads.
+
+## Try it on your project (35 minutes)
+
+Model one approval flow from your own work (generic labels: "Requester," "Approver," "System" -- no real organization or tool names) and validate it by walking tokens:
+
+1. Draw two pools (requester side, approver side) with lanes inside each. Connect steps *within* a pool with sequence flows; connect the hand-off between pools with a message flow.
+2. Use gateways deliberately: exclusive (XOR) where exactly one path is taken, parallel (AND) where all branches must complete. Write beside each gateway which type it is and why.
+3. Token-walk three scenarios -- approval, rejection, and timeout/no-response -- and log every point where a token gets stuck (no outgoing flow, missing event, gateway with no exit).
+
+| Scenario | Path taken | Stuck point found | Fix applied to the drawing |
+|---|---|---|---|
+| Approved | | | |
+| Rejected | | | |
+| Timeout | | | |
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Flow-type correctness | Cross-pool connections using message flow / total cross-pool connections | 100% -- any sequence arrow crossing a pool boundary is redrawn |
+| Walkthrough closure | Scenarios reaching an end event / 3 walked | 3/3 after fixes; stuck points logged, not silently patched |
+
+**Insight:** in BPMN, sequence flow orders work inside one pool; message flow carries communication between pools. The boundary rule sounds pedantic until you count hand-offs: cross-pool sequence arrows hide exactly where requests wait, get lost, or bounce -- the points a process improvement most needs to see.
 
 ## Related reads
 
