@@ -52,6 +52,18 @@ Send a pull request if you want to suggest additions. Please suggest only resour
 **Rights note**: Download only copies the rights holder offers freely. When in doubt, buy, borrow, or use a library copy.
 
 
+## Legally free editions — read or download free from the author
+
+These titles from the list below are offered free by their authors or publishers. Download/read them from these official pages:
+
+- **Automate the Boring Stuff with Python** by Al Sweigart — free to read online under a Creative Commons licence, with a free ebook from the publisher page: [automatetheboringstuff.com](https://automatetheboringstuff.com/)
+- **Cracking Codes with Python** by Al Sweigart — likewise free to read online under a Creative Commons licence via the author's free-books portal: [inventwithpython.com](https://inventwithpython.com/)
+- **A Byte of Python** by Swaroop C. H. — free online notes: [swaroopch.com/notes/python](https://www.swaroopch.com/notes/python/)
+- **Python for Everybody** by Charles Severance — free book with exercises: [py4e.com/book.php](https://www.py4e.com/book.php)
+- **Think Python** (2nd edition) by Allen Downey — free PDF from the publisher: [greenteapress.com/wp/think-python](https://greenteapress.com/wp/think-python/)
+
+Everything else in the list below is a bibliography recommendation — commercial books to buy, borrow, or read via a library, not free downloads.
+
 ## How to Choose the Right Python Book for You
 
 With such a vast collection, selecting the right book can feel overwhelming. Consider these factors to make an informed choice:
