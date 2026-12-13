@@ -113,9 +113,25 @@ Efficiently managing tasks, prioritizing work, and meeting deadlines are vital f
 *   Empathy: Understanding and sharing the feelings of others.
 *   Social skills: Building rapport and navigating social complexities.
 
-## A practical next step
+## Try it on your project (one month)
 
-Pick one soft skill to practice this month (clear writing, active listening, or giving better status updates). Ask for feedback after you use it.
+Pick *one* behavior from this post to practice deliberately this month -- clear writing, active listening (paraphrasing back), constructive feedback, or giving status others can act on. Log each practice attempt with observable behavior, not trait judgments (roles only; no real names or confidential content):
+
+| Date | Behavior practiced (what I actually did/said/wrote) | Context (generic) | Feedback received (specific words, paraphrased) | One adjustment |
+|---|---|---|---|---|
+| Week 1 | | | | |
+| Week 2 | | | | |
+| Week 3 | | | | |
+| Week 4 | | | | |
+
+Ask for feedback explicitly at least twice ("what could I have explained more clearly?") and record the specific behavior they name. Judge yourself -- and others -- on behaviors with evidence; trait labels ("not a team player") are where bias enters performance judgments, including interview scoring.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Practice attempts | Logged attempts with observable behavior / 4 weeks | Attempts happening weekly; a week with no attempt is logged honestly, not skipped silently |
+| Feedback obtained | Specific feedback instances received / 2 requested | At least the 2 requested; vague praise ("fine") counts as no data -- ask one follow-up |
+
+**Insight:** "emotional intelligence" is a popular but contested label; the usable content underneath it is observable behaviors -- self-awareness of your triggers, regulating before responding, empathy shown by accurate paraphrase, social skill shown by repairing misunderstandings quickly. Practice the behaviors, collect specific feedback, and let trait language go.
 
 ## Related reads
 
