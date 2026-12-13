@@ -2,7 +2,7 @@
 layout: post
 title: "Project Management Beginner's Guide: Your Essential Roadmap to Success"
 subtitle: "Key concepts, lifecycle phases, and practical tools to get started."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [project management, project manager, project lifecycle, project planning, agile, waterfall]
 date: 2022-10-10
@@ -88,9 +88,24 @@ Project managers utilize various tools and techniques to plan, execute, and moni
 *   **Project Management Software:** Tools like Jira, Asana, Trello, and Microsoft Project help streamline planning, task tracking, and collaboration.
 *   **Work Breakdown Structure (WBS):** A hierarchical decomposition of the total scope of work to be carried out by the project team.
 
-## A practical next step
+## Try it on your project (30 minutes)
 
-Pick a small project (even a personal one) and write down its goal, scope, timeline, and risks. Then map it to the five lifecycle phases. That exercise makes the concepts stick.
+Map your current project's phases onto the five process groups. For each phase (label them Phase 1, 2, 3 -- no real project names), mark which groups are active and write the artifact that proves monitoring/controlling is happening *throughout*, not just at gates:
+
+| Phase | Initiating | Planning | Executing | Monitoring & Controlling (artifact + cadence) | Closing |
+|---|---|---|---|---|---|
+| Phase 1 | | | | | |
+| Phase 2 | | | | | |
+| Phase 3 | | | | | |
+
+Two checks while you fill it: (1) initiating belongs in the map -- the charter authorizes before planning spends money; (2) in Agile delivery the groups repeat per increment, so draw the columns per increment inside Phase 2/3 rather than once for the whole project.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Phase coverage | Phases with a named M&C artifact and cadence / total phases | 100% -- a phase with no M&C artifact is flying blind by design |
+| Authorization order | Planning spend that began before charter approval (count from your project) | 0, or each exception risk-accepted in writing by the sponsor |
+
+**Insight:** process groups are not a ladder you climb once. Initiating through controlling loop per phase (and per Agile increment), with closing releasing each phase's obligations. Teams that treat "planning done, now executing" as a one-way door discover variances at closing -- the most expensive possible moment to learn them.
 
 ## Related reads
 
