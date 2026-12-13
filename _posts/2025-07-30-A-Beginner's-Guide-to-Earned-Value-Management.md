@@ -103,9 +103,24 @@ Implementing Earned Value Management typically involves several steps:
 - SPI trends to 1.0 at completion even on late projects, so track schedule slip against baseline dates as well.
 - Small projects may not repay the reporting overhead; scale the cadence to project size.
 
-## A practical next step
+## Try it on your project (40 minutes)
 
-Try EVM on one active project. Calculate PV, EV, and AC for this week, then check CPI and SPI -- and check how percent-complete was estimated before trusting either.
+Compute EVM for one active week of your current project (label it "Project A"; index costs to a neutral scale or use proportions if real figures are confidential -- the ratios are what matter). You need a baselined WBS/schedule/budget first; without PV the indices are fiction.
+
+| Input | Your value | How obtained |
+|---|---|---|
+| Planned Value (PV) for this week | | From baseline budget of work scheduled |
+| Earned Value (EV) | | Budgeted value of work actually completed (state your percent-complete rule: 0/100, 50/50, weighted milestones) |
+| Actual Cost (AC) | | Actual spend for that completed work |
+
+Then compute and interpret, showing arithmetic: CV = EV - AC; SV = EV - PV; CPI = EV / AC; SPI = EV / PV. Forecast: EAC = BAC / CPI *only under the stated assumption* that future cost efficiency equals past efficiency -- if remaining work differs (new team, new technology), use AC + a fresh bottom-up estimate instead and say so. Realism check: TCPI = (BAC - EV) / (BAC - AC) is the cost efficiency the remaining work must achieve to hit the original BAC; compare it with your CPI to date.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Formula verification | Each index recomputed from PV/EV/AC and cross-checked (CV/SV signs match CPI/SPI sides of 1.0) | Internally consistent before any interpretation is quoted |
+| Forecast honesty | EAC assumption written in one sentence beside the number | Assumption stated; TCPI-vs-CPI gap named, so an unrealistic BAC is flagged early |
+
+**Insight:** EVM is only as honest as its baseline and its percent-complete rule -- EV estimated by feel produces precise-looking fiction. Prefer objective completion rules, and remember SPI converges to 1.0 at completion even on late projects: track schedule slip against baseline dates alongside SPI.
 
 ## Related reads
 
