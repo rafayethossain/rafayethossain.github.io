@@ -27,6 +27,7 @@ related_posts:
     note: "Pair reading with executed basics"
   - url: "/2019-01-07-Python-Easy-Trick-Collected/"
     note: "Snippets to try while you read"
+topic: "Python & Tools"
 ---
 
 If you learn well by reading, a good Python book can be a solid companion to practice.

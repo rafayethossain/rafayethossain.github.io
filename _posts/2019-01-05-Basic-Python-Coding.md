@@ -26,6 +26,7 @@ related_posts:
     note: "study habits for these basics."
   - url: "/free-python-books/"
     note: "books to deepen each topic."
+topic: "Python & Tools"
 ---
 
 If you're just starting with Python, these small examples are a good place to begin.

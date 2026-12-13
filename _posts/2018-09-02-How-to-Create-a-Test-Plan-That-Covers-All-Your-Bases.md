@@ -27,6 +27,7 @@ related_posts:
     note: "choose the right mix of tests."
   - url: "/free-test-document-templates-for-your-software-project/"
     note: "starter formats you can adapt."
+topic: "Software Testing"
 ---
 
 ### Introduction

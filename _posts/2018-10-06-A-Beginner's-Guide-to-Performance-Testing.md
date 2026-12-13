@@ -27,6 +27,7 @@ related_posts:
     note: "UI-side performance and responsiveness."
   - url: "/project-monitoring-control-guide/"
     note: "tracking performance and risk after release planning."
+topic: "Software Testing"
 ---
 
 ### Introduction

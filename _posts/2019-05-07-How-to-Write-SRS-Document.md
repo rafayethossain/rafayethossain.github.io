@@ -26,6 +26,7 @@ related_posts:
     note: "decide what matters most."
   - url: "/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/"
     note: "track requirements after the SRS."
+topic: "Business Analysis"
 ---
 A lot of project confusion comes from one simple problem: people think they agreed on the requirements, but they didn't.
 

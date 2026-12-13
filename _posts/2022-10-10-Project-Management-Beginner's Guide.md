@@ -23,6 +23,7 @@ related_posts:
     note: "a common career path."
   - url: "/2023-01-22-Top-Challenges-Faced-by-a-Beginner-Project-Manager/"
     note: "common pitfalls to watch for."
+topic: "Project Management"
 ---
 
 

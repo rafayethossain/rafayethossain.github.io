@@ -30,6 +30,7 @@ related_posts:
     note: "manage scope impact."
   - url: "/project-monitoring-control-guide/"
     note: "keep changes visible."
+topic: "Business Analysis"
 ---
 In software projects, change is inevitable. Success hinges on managing it effectively. A robust **Change Control Process** within the Software Development Life Cycle (SDLC) provides the structure to handle modifications without derailing the project. This guide covers the essentials of change control, impact analysis, and their implementation.
 

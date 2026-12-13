@@ -19,6 +19,7 @@ related_posts:
     note: "decide what comes first."
   - url: "/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/"
     note: "track requirements through delivery."
+topic: "Business Analysis"
 ---
 
 Software requirements describe what a system must do and how well it must do it. Get them right and the team builds the right thing; get them wrong and even good execution wastes effort. This guide covers requirement types, how to write them well, and how to manage changes and traceability.

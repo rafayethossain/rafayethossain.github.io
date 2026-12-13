@@ -27,6 +27,7 @@ related_posts:
     note: "Testing levels your wireframes feed"
   - url: "/webapp-testing-guide/"
     note: "From wireframe to layered web testing"
+topic: "Software Testing"
 ---
 
 A wireframe fixes layout, hierarchy, and flow before visual design and code make changes expensive. This guide covers fidelity levels, common UI controls, reusable patterns, accessibility basics, and a validation step with users -- with tool names as examples, not endorsements.

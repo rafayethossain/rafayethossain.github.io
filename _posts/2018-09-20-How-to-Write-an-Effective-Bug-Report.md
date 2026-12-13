@@ -27,6 +27,7 @@ related_posts:
     note: "where defect reporting fits in the process."
   - url: "/the-ultimate-software-testing-glossary/"
     note: "quick definitions for common QA terms."
+topic: "Software Testing"
 ---
 
 You find a serious bug, log it quickly, and wait. Then the developer asks, "Can you share the steps?" or "I can't reproduce this."

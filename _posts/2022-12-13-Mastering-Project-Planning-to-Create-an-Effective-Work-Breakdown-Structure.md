@@ -23,6 +23,7 @@ related_posts:
     note: "plan dependencies and timing."
   - url: "/2022-10-10-Project-Management-Beginner's-Guide/"
     note: "core PM basics."
+topic: "Project Management"
 ---
 A Work Breakdown Structure (WBS) turns project scope into deliverables and work packages people can estimate, assign, and track. This guide defines the WBS precisely (it is not a task list), walks through building one top-down, and shows a small worked example.
  

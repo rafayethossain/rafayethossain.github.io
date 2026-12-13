@@ -25,6 +25,7 @@ related_posts:
     note: "- stateful user journeys across layers."
   - url: "/software-reviews-defect-amplification-guide/"
     note: "- review the state model before you test it."
+topic: "Software Testing"
 ---
 
 Some software is best understood as a machine with states: an order is New, Paid, Shipped, Delivered, Cancelled -- and most defects hide not in the states but in the *transitions* between them (what happens if Cancel arrives after Shipped? if payment succeeds twice?). State-based testing designs cases to cover states, transitions, and risky sequences. Object-oriented (OO) software adds a second twist: its structure (classes, inheritance, polymorphism) changes what "unit" and "integration" even mean. This guide covers both.

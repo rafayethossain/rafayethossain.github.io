@@ -23,6 +23,7 @@ related_posts:
     note: "catch scope drift early."
   - url: "/mastering-stakeholder-management-guide/"
     note: "align people on what's in and out."
+topic: "Project Management"
 ---
 
 

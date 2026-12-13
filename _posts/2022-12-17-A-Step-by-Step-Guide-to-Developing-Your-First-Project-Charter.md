@@ -23,6 +23,7 @@ related_posts:
     note: "justify the project."
   - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
     note: "what comes after the charter."
+topic: "Project Management"
 ---
 
 A project charter is the short authorizing document that formally starts a project: why it exists, what success looks like, who is accountable, and how much authority and funding the project manager has. It is deliberately brief — detailed plans come after authorization. This guide walks through each charter section with one worked example.

@@ -21,6 +21,7 @@ related_posts:
     note: "make the BA/PM partnership work."
   - url: "/2023-01-19-Powerful-Presentation-Techniques-for-Business-Analysts-in-Project-Management/"
     note: "present analysis so stakeholders decide."
+topic: "Project Management"
 ---
 
 Most project problems show up as communication problems first: unclear expectations, missed context, or people talking past each other.

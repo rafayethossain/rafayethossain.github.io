@@ -25,6 +25,7 @@ related_posts:
     note: "- step 9 done properly."
   - url: "/software-reviews-defect-amplification-guide/"
     note: "- steps 1-3 are reviews; here is why they pay."
+topic: "Software Testing"
 ---
 
 A web application is not one program -- it is a chain of programs on different machines, under different control, changing at different rates. That is why web testing needs its own strategy: errors surface in browsers you do not control, trace across layers you do not own, and arrive from configurations multiplying faster than any hardware lab. This guide covers the three ideas that organize the work: which errors hurt most, which layers to test, and in what order.

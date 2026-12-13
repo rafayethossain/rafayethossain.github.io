@@ -27,6 +27,7 @@ related_posts:
     note: "track whether your actions worked."
   - url: "/2022-12-15-How-to-Conduct-a-SWOT-Analysis-for-Your-Project/"
     note: "apply SWOT to a real project."
+topic: "Business Analysis"
 ---
 
 ### Introduction

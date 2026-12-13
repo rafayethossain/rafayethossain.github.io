@@ -24,6 +24,7 @@ related_posts:
     note: "keep teams aligned."
   - url: "/project-monitoring-control-guide/"
     note: "use status updates well."
+topic: "Project Management"
 ---
 A vague project email can create confusion fast: missed actions, wrong assumptions, and long reply chains.
 

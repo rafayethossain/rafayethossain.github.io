@@ -18,6 +18,7 @@ related_posts:
     note: "the QA process behind the scenes."
   - url: "/2023-01-14-How-to-Evaluate-Project-Sucess-as-a-Beginner-Project-Manager/"
     note: "include quality in success metrics."
+topic: "Software Testing"
 ---
 
 Quality assurance is how a project earns trust in its deliverables: requirements checked before build, testing throughout delivery, acceptance agreed with stakeholders, and monitoring after launch. This guide explains each part and why late defect-finding is usually the expensive option.

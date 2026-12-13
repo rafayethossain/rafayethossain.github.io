@@ -26,6 +26,7 @@ related_posts:
     note: "report issues clearly when tests fail."
   - url: "/the-ultimate-software-testing-glossary/"
     note: "common QA terms in one place."
+topic: "Software Testing"
 ---
 
 A bug in production is annoying when it's a typo. It's a much bigger problem when it breaks checkout, leaks data, or blocks users from doing their job.

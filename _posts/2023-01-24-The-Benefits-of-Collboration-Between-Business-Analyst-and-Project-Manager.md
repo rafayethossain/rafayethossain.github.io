@@ -19,6 +19,7 @@ related_posts:
     note: "improve day-to-day collaboration."
   - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
     note: "turn alignment into an executable plan."
+topic: "Project Management"
 ---
 
 It's common to see a business analyst define requirements carefully and a project manager deliver the plan on time, yet the final product still misses the mark.

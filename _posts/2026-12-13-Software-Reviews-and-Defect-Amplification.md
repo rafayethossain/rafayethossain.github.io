@@ -25,6 +25,7 @@ related_posts:
     note: "- what happens to defects reviews and testing find."
   - url: "/introduction-to-software-testing-guide/"
     note: "- verification versus validation, where reviews belong."
+topic: "Software Testing"
 ---
 
 Testing finds defects after code exists. Reviews find them in the document where they start -- requirements, designs, code listings -- where fixing is cheapest. This guide covers formal technical reviews (FTRs), how reviews differ from audits, the metrics that make review effort visible, and the defect amplification model: a small arithmetic model of how errors carried into later steps multiply, and why catching them early changes the release count.

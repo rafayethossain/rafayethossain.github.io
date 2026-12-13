@@ -19,6 +19,7 @@ related_posts:
     note: "refine requirements before tracing them."
   - url: "/project-monitoring-control-guide/"
     note: "keep delivery aligned with scope."
+topic: "Business Analysis"
 ---
 In any complex project, it's easy to lose track of what was requested, what was built, and what was tested. A **Requirement Traceability Matrix (RTM)** helps connect those dots.
 

@@ -21,6 +21,7 @@ related_posts:
     note: "another decision-support tool for BAs."
   - url: "/2019-04-07-Mastering-Requirement-Prioritizing-Using-Kano-Analysis/"
     note: "another prioritization technique."
+topic: "Business Analysis"
 ---
 
 As a business analyst or IT professional, understanding the needs of your stakeholders is crucial to the success of any project. This is where requirement analysis and prioritization come into play. By prioritizing requirements, you can ensure that the most critical needs are met first, and the project is aligned with stakeholder expectations. In this blog, we will explore the MoSCoW method, a popular technique for prioritizing project requirements.

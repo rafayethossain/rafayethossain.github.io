@@ -19,6 +19,7 @@ related_posts:
     note: "gather the customer input Kano needs."
   - url: "/a-b-testing-for-business-analysts/"
     note: "validate feature ideas with real data."
+topic: "Business Analysis"
 ---
 
 As a business analyst, one of your most important tasks is prioritizing requirements. This process involves identifying the most critical requirements for a project and then allocating resources to meet those requirements. Requirement prioritization is a complex process, and there are many methods you can use to accomplish it. In this guide, we will introduce you to Kano Analysis, a powerful method for requirement prioritization that can help you make better decisions and achieve better project outcomes. For the basics, see [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/). You can also compare this with the [MoSCoW Method](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/).

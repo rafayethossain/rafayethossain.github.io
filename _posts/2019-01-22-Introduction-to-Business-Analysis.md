@@ -19,6 +19,7 @@ related_posts:
     note: "a core day-to-day skill."
   - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
     note: "turning needs into clear requirements."
+topic: "Business Analysis"
 ---
 
 Business analysis is a practical role. Some days you'll be clarifying requirements. Other days you'll be in meetings, sorting out conflicting feedback, or helping the team decide what to build next.

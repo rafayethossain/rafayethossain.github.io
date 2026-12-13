@@ -25,6 +25,7 @@ related_posts:
     note: "a key soft skill in action."
   - url: "/nail-tech-interview-guide/"
     note: "show soft skills in interviews."
+topic: "Career & Productivity"
 ---
 
 "Soft skills" is a loose label for observable work behaviors -- explaining clearly, listening, giving usable feedback, adapting when plans change. Technical skill gets work done; these behaviors decide whether a team can coordinate, recover from mistakes, and trust each other's work. This guide defines the main behaviors and how to practice them. One caution throughout: judging "soft skills" in hiring and reviews is subjective and bias-prone, so anchor judgments in specific observed behavior.

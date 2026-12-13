@@ -28,6 +28,7 @@ related_posts:
     note: "next step for automation."
   - url: "/2019-01-09-My-First-Python-Selenium-Script/"
     note: "run your first browser test."
+topic: "Python & Tools"
 ---
 
 Installing Python on Windows is usually easy. The frustrating part is the small setup details: PATH, pip, multiple Python versions, and virtual environments.

@@ -21,6 +21,7 @@ related_posts:
     note: "turn data into action."
   - url: "/earned-value-management-guide/"
     note: "a structured way to analyze project performance."
+topic: "Project Management"
 ---
 
 Many projects discover trouble late because status is reported in impressions ("mostly on track") rather than measured against a baseline. Data analysis -- choosing a few meaningful metrics, checking they are trustworthy, and reviewing trends -- is how a PM spots drift while correction is still cheap. This guide covers five techniques, their limits, and a four-week way to start.

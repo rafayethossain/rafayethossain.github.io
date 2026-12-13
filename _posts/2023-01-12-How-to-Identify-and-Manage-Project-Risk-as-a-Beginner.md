@@ -23,6 +23,7 @@ related_posts:
     note: "include risk planning in the plan."
   - url: "/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/"
     note: "manage cost-related risks."
+topic: "Project Management"
 ---
 
 Risk management is a repeatable loop, not a prediction machine: identify possible events, assess probability and impact, agree a response and an owner, then review as facts change. This guide uses one running hypothetical — building an e-commerce website — to show each step. For the deeper framework, see the [full risk management guide](/project-risk-management-guide/).

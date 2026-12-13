@@ -24,6 +24,7 @@ related_posts:
     note: "the next step after stakeholder input."
   - url: "/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/"
     note: "how BA/PM partnership supports stakeholder alignment."
+topic: "Business Analysis"
 ---
 
 If a project feels like it's being pulled in ten directions, the problem is often people, not the plan. Different stakeholders want different things, and if you don't spot that early, the confusion shows up later as scope changes, delays, and painful meetings.

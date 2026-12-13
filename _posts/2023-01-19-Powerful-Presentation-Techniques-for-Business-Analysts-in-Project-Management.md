@@ -25,6 +25,7 @@ related_posts:
     note: "structure a persuasive argument."
   - url: "/2023-01-15-Effective-Communcation-Strategies-for-Project-Management/"
     note: "plan project communication."
+topic: "Project Management"
 ---
 
 ## Key takeaways

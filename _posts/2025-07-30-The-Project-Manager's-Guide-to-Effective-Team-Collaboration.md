@@ -27,6 +27,7 @@ related_posts:
     note: "align BA and PM roles."
   - url: "/project-monitoring-control-guide/"
     note: "keep team work visible."
+topic: "Project Management"
 ---
 
 Collaboration is not a mood; it is working conditions: shared goals and roles, channels people actually use, trust that speaking up is safe, and tools matched to the work. This guide covers how a project manager sets those conditions, the common obstacles, and the trade-off to watch -- collaboration done badly (too many meetings, unclear ownership) costs more time than it saves.

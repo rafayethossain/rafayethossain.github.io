@@ -27,6 +27,7 @@ related_posts:
     note: "report API defects with request/response details."
   - url: "/performance-testing-guide/"
     note: "when you need to test API load, not just correctness."
+topic: "Software Testing"
 ---
 
 ### Introduction

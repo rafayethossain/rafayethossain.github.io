@@ -31,6 +31,7 @@ related_posts:
     note: "to prevent scope creep before it starts."
   - url: "/2022-12-01-Achieving-Project-Success-with-DMAIC-Methodology/"
     note: "improve a process with evidence."
+topic: "Project Management"
 ---
 
 Most projects don't go off track all at once. They drift a little at a time: a missed milestone here, a quiet scope change there, a budget line that no one checks until it's too late.

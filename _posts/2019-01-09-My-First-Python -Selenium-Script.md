@@ -19,6 +19,7 @@ related_posts:
     note: "turn manual checks into automation candidates."
   - url: "/software-testing-life-cycle-guide/"
     note: "where automation fits in the QA process."
+topic: "Python & Tools"
 ---
 
 If Selenium feels intimidating at first, start small. You don't need a big framework to learn the basics.

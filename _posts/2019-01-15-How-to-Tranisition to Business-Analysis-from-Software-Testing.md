@@ -24,6 +24,7 @@ related_posts:
     note: "Your testing foundation, reframed for BA work"
   - url: "/mastering-stakeholder-management-guide/"
     note: "The stakeholder work that dominates BA days"
+topic: "Business Analysis"
 ---
 
 Are you a tester who keeps asking, "Why are we building this?" That question is a good sign. It means you're already thinking past the test case and toward the business problem.

@@ -21,6 +21,7 @@ related_posts:
     note: "test the UI you design."
   - url: "/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
     note: "define user flows first."
+topic: "Software Testing"
 ---
 UI design decides whether users can complete their tasks without friction. This guide walks through the process end to end: research and personas, planning, wireframes and prototypes, usability testing, consistency and accessibility, developer handoff, and ongoing iteration.
 

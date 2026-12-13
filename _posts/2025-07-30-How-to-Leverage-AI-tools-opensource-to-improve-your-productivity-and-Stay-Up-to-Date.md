@@ -27,6 +27,7 @@ related_posts:
     note: "a good candidate for careful AI assistance."
   - url: "/2022-10-10-Project-Management-Beginner's-Guide/"
     note: "use tools in support of good process."
+topic: "Career & Productivity"
 ---
 
 Open-source AI tools can help with coding, testing, MLOps, documentation, and local chat with open models. Their appeal is inspectability, self-hosting, and community development -- but tool lists age fast. This guide names current examples by category, explains how to verify a tool before adopting it (maintenance, license, security, output quality), and covers staying current without chasing every release.

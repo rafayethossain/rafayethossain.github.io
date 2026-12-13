@@ -32,6 +32,7 @@ related_posts:
     note: "when Scrum fits."
   - url: "/project-manager-team-collaboration-guide/"
     note: "make Scrum teamwork work."
+topic: "Project Management"
 ---
 
 If you're new to the world of project management, you've probably heard the terms "Agile" and "Scrum" thrown around. But what do they actually mean? This guide breaks down the Scrum framework into its accountabilities, events, and artifacts, using current (2020) Scrum Guide terminology.

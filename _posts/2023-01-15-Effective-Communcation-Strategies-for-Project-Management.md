@@ -21,6 +21,7 @@ related_posts:
     note: "write better project emails."
   - url: "/mastering-stakeholder-management-guide/"
     note: "tailor communication to stakeholders."
+topic: "Project Management"
 ---
 
 A project communication strategy answers four questions for each audience: what information they need, when, through which channel, and who sends it. This guide builds that strategy in five steps — goals, stakeholder mapping, channel choice, a recurring calendar, and feedback — using a small e-commerce launch as the running example.

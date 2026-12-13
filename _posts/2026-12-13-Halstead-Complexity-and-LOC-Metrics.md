@@ -23,6 +23,7 @@ related_posts:
     note: "- measure/metric/indicator and defect removal efficiency."
   - url: "/introduction-to-software-testing-guide/"
     note: "- where metrics sit in the wider quality picture."
+topic: "Software Testing"
 ---
 
 Control-flow complexity (cyclomatic complexity, covered in [How to Write Test Cases](/how-to-write-test-cases-guide/)) counts decisions. **Halstead complexity** counts something else entirely: the operators and operands in the code itself. This guide works one example all the way through with an explicitly stated counting convention, then puts LOC-based size metrics in their proper, limited place.

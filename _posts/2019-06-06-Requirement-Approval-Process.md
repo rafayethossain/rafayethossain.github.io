@@ -26,6 +26,7 @@ related_posts:
     note: "get the right approvals."
   - url: "/2019-07-07-Change-Control-Process-in-SDLC/"
     note: "what happens after approval."
+topic: "Business Analysis"
 ---
 
 After eliciting, analyzing, and documenting requirements, the next step is **requirement approval**: formal sign-off that turns a draft into the agreed baseline. Sign-off records agreement — it does not by itself create understanding, so these reviews must surface disagreements *before* anyone signs.

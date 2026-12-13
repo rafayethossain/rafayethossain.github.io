@@ -25,6 +25,7 @@ related_posts:
     note: "share what you learn."
   - url: "/future-of-software-testing-2025/"
     note: "an example of tracking a domain."
+topic: "Career & Productivity"
 ---
 
 You cannot (and need not) follow everything. Staying current means a small routine: a few primary sources in your domain, community discussion to filter hype, and occasional hands-on trials to separate signal from marketing. This guide sets up that routine and warns about its failure modes -- vendor hype, paywalled enterprise reports you cannot verify, and tools that shut down.

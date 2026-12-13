@@ -26,6 +26,7 @@ related_posts:
     note: "what happens after defects are found."
   - url: "/2023-01-28-The-Importance-of-Quality-Assurance-in-Project-Management/"
     note: "where QA fits in delivery."
+topic: "Software Testing"
 ---
 
 Good testing doesn't start when someone clicks "Run." It starts much earlier, when requirements are still being discussed.

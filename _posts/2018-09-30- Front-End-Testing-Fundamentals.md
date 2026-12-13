@@ -37,6 +37,7 @@ related_posts:
     note: "report UI issues clearly."
   - url: "/the-ultimate-software-testing-glossary/"
     note: "precise meanings for GUI, component, and E2E terms."
+topic: "Software Testing"
 ---
 The front end is where users feel your product. If a button doesn't work, a layout breaks on mobile, or a page feels slow, people don't care how clean the backend is.
 

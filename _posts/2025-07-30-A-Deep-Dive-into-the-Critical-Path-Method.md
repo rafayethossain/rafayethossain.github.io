@@ -27,6 +27,7 @@ related_posts:
     note: "watch critical tasks during execution."
   - url: "/project-risk-management-guide/"
     note: "manage risks on critical tasks."
+topic: "Project Management"
 ---
 
 The Critical Path Method (CPM) schedules a project from its network of activities and dependencies: the longest path through that network sets the earliest finish, and activities on it have zero float. This guide defines the terms, walks the forward/backward passes, and adds a small worked example with numbers you can check.

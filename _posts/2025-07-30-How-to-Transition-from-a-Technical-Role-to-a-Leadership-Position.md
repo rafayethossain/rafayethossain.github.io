@@ -25,6 +25,7 @@ related_posts:
     note: "lead through collaboration."
   - url: "/2023-01-17-Mastering-Effective-Communication-for-Project-Management/"
     note: "communicate with clarity."
+topic: "Career & Productivity"
 ---
 
 Moving from a technical role toward leadership changes what "good work" means: less time producing, more time enabling others, deciding under uncertainty, and being accountable for outcomes beyond your own output. Note there are two distinct paths -- technical leadership (tech lead, architect, principal -- still hands-on and influential) and people management (recruiting, performance, budgets). This guide mainly covers shared ground, and flags where they diverge.

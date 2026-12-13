@@ -23,6 +23,7 @@ related_posts:
     note: "plan for budget risks early."
   - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
     note: "include budget in the full plan."
+topic: "Project Management"
 ---
 
 A project budget is more than a total: it is costed line items, a funding profile over time, and a control loop (compare planned vs actual, act on variance). This guide covers estimating, allocating contingency from risk, and tracking — with the common beginner mistake of treating a flat percentage as a contingency plan called out.

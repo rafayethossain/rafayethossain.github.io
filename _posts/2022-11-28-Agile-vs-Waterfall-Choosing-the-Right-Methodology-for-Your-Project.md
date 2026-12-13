@@ -23,6 +23,7 @@ related_posts:
     note: "core PM basics."
   - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
     note: "plan for either approach."
+topic: "Project Management"
 ---
 
 Project management methodologies are the frameworks that guide project managers and their teams in planning, executing, and delivering projects. Agile and waterfall are two of the most popular methodologies used in the industry today. Neither is universally better. The choice is mainly about how much uncertainty you must absorb — and when you need feedback.

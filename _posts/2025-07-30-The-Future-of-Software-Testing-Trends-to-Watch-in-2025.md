@@ -27,6 +27,7 @@ related_posts:
     note: "still one of the most useful QA skills."
   - url: "/leverage-open-source-ai-tools/"
     note: "a related look at practical AI tool use."
+topic: "Software Testing"
 ---
 
 Software testing keeps changing because delivery keeps changing: faster releases, AI-assisted development, cloud systems, and rising security risk. This post reviews trends worth evaluating -- AI-assisted testing, shift-left/shift-right, security testing, cloud and API testing, low-code automation, and accessibility -- with the caveat that each needs evidence on your own codebase before adoption.

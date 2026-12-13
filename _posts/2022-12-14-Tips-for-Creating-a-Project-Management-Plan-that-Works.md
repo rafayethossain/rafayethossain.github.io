@@ -23,6 +23,7 @@ related_posts:
     note: "keep the plan alive during execution."
   - url: "/project-manager-team-collaboration-guide/"
     note: "make the plan work in real team settings."
+topic: "Project Management"
 ---
 
 A project plan is useful when it helps people make decisions during the project, not just when it looks good at kickoff.

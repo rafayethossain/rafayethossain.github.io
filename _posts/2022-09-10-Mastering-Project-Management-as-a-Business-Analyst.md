@@ -24,6 +24,7 @@ related_posts:
     note: "PM fundamentals."
   - url: "/mastering-stakeholder-management-guide/"
     note: "a key shared skill."
+topic: "Project Management"
 ---
 
 

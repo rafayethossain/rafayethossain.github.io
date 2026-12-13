@@ -24,6 +24,7 @@ related_posts:
     note: "prototype ideas before experimenting."
   - url: "/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/"
     note: "plan the cost/impact side of changes."
+topic: "Business Analysis"
 ---
 
 ## Introduction

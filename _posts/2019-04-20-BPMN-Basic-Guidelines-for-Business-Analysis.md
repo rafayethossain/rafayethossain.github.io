@@ -19,6 +19,7 @@ related_posts:
     note: "understand the context around process changes."
   - url: "/2019-01-22-Introduction-to-Business-Analysis/"
     note: "the BA role behind process work."
+topic: "Business Analysis"
 ---
 
 As a business analyst, much of your work is understanding, explaining, and improving business processes. **Business Process Model and Notation (BPMN)** gives those processes a shared visual notation. This guide covers the core elements and a practical way to use them when mapping real processes.

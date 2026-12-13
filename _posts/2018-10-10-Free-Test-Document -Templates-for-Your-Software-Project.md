@@ -25,6 +25,7 @@ related_posts:
     note: "[Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/)"
   - url: "/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/"
     note: "link requirements to tests."
+topic: "Software Testing"
 ---
 
 Good test documentation saves you when the project gets busy, people change, or someone needs to pick up work quickly.

@@ -17,6 +17,7 @@ related_posts:
     note: "study habits that make snippets stick."
   - url: "/free-python-books/"
     note: "a curated reading list."
+topic: "Python & Tools"
 ---
 
 This is a collection of short Python snippets you can use for quick practice and reference.

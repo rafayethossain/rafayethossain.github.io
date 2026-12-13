@@ -19,6 +19,7 @@ related_posts:
     note: "prepare for interviews and applications."
   - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
     note: "a core BA skill to learn early."
+topic: "Business Analysis"
 ---
 
 If you're trying to break into business analysis, it helps to have a clear learning path. This curriculum lays out the core topics in a sensible order, from the basics to the skills you'll use on real projects.

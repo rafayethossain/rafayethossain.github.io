@@ -29,6 +29,7 @@ related_posts:
     note: "model user interactions clearly."
   - url: "/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/"
     note: "process notation in depth."
+topic: "Business Analysis"
 ---
 After [elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) comes analysis: turning raw stakeholder input into requirements the team can build and test. Analysis is where vague wishes become precise, prioritized, and traceable needs.
 

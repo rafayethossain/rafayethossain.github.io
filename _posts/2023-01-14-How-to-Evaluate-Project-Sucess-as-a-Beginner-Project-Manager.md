@@ -23,6 +23,7 @@ related_posts:
     note: "reduce surprises that hurt outcomes."
   - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
     note: "set success criteria early."
+topic: "Project Management"
 ---
 
 

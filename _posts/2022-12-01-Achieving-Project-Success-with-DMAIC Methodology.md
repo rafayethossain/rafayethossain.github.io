@@ -23,6 +23,7 @@ related_posts:
     note: "manage risks during process changes."
   - url: "/2022-10-10-Project-Management-Beginner's-Guide/"
     note: "PM fundamentals."
+topic: "Project Management"
 ---
 
 DMAIC is a Six Sigma improvement methodology — Define, Measure, Analyze, Improve, Control — for fixing an *existing* process whose results disappoint. It is not a general lifecycle for building a new website from scratch: use project management to launch, then DMAIC when a launched process (checkout conversion, ticket handling, returns) underperforms and you need evidence before changing it.

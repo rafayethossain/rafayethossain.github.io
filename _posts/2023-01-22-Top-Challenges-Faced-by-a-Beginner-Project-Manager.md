@@ -19,6 +19,7 @@ related_posts:
     note: "catch issues early."
   - url: "/project-manager-team-collaboration-guide/"
     note: "work better with the team."
+topic: "Project Management"
 ---
 
 Your first project management role can feel messy fast. People expect answers, the scope keeps moving, and you're still learning how the team works.

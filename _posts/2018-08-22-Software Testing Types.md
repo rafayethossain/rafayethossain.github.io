@@ -26,6 +26,7 @@ related_posts:
     note: "a deeper look at one key non-functional type."
   - url: "/the-ultimate-software-testing-glossary/"
     note: "precise meanings for bug, defect, error, and failure."
+topic: "Software Testing"
 ---
 
 "Software testing" covers a lot of ground. Unit tests, integration tests, performance tests, usability checks — they all matter, but they answer different questions.

@@ -26,6 +26,7 @@ related_posts:
     note: "how defects move from report to closure."
   - url: "/free-test-document-templates-for-your-software-project/"
     note: "starter formats you can adapt."
+topic: "Software Testing"
 ---
 
 A requirement says "the login should work." Simple enough, until you have to test it.

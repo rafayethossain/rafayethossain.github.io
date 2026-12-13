@@ -27,6 +27,7 @@ related_posts:
     note: "turn specs into a usable document."
   - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
     note: "analyze before you specify."
+topic: "Business Analysis"
 ---
 
 After capturing and analyzing requirements, the next step in [requirements work](/2019-03-03-What-is-Software-Requirements/) is **specification**: translating stakeholder needs into clear, detailed, checkable statements the team can build and test against. This guide covers the core techniques for producing a usable Software Requirements Specification (SRS) — or its Agile equivalents.

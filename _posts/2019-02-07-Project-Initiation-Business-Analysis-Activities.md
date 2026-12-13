@@ -21,6 +21,7 @@ related_posts:
     note: "keep scope clear from the start."
   - url: "/2022-12-17-A-Step-by-Step-Guide-to-Developing-Your-First-Project-Charter/"
     note: "formalize the project start."
+topic: "Business Analysis"
 ---
 
 Project initiation is where a project is justified and authorized before significant resources are committed. For a Business Analyst (BA), this phase means understanding the core problem, defining a high-level solution direction, and aligning stakeholders.

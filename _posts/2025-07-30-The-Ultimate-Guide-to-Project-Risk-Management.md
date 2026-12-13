@@ -27,6 +27,7 @@ related_posts:
     note: "plan for cost risk."
   - url: "/critical-path-method-guide/"
     note: "protect schedule-critical work."
+topic: "Project Management"
 ---
 
 Project risk management is a lifecycle process: identify uncertain events, analyze likelihood and impact, plan responses with owners, and review as facts change. It covers threats and opportunities. Done lightly (one register, reviewed regularly) it prevents surprises; done as paperwork theater it prevents nothing. This guide gives the full process in proportionate form.

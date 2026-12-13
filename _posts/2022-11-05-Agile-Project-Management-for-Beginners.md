@@ -19,6 +19,7 @@ related_posts:
     note: "write better Agile requirements."
   - url: "/the-business-analysts-guide-to-agile-methodologies/"
     note: "the BA angle."
+topic: "Project Management"
 ---
 
 Agile project management means delivering in small increments, getting feedback, and adapting — instead of freezing a full plan up front. This guide explains the Manifesto values and principles, the main frameworks (Scrum, Kanban, Lean), a beginner roadmap, and the challenges teams actually hit.

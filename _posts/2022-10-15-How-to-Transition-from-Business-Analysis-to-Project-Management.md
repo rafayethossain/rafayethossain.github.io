@@ -33,6 +33,7 @@ related_posts:
     note: "if you want to compare the roles side by side."
   - url: "/mastering-project-management-for-business-analysts/"
     note: "PM skills BAs often own."
+topic: "Project Management"
 ---
 
 Many BAs consider project management as a adjacent move: same project, wider accountability for delivery. This guide compares the roles honestly, maps which BA skills transfer, and suggests a low-risk way to test PM work before changing titles.

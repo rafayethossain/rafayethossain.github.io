@@ -28,6 +28,7 @@ related_posts:
     note: "common test artifacts in practice."
   - url: "/how-to-write-effective-bug-report/"
     note: "how defect terms show up in real reports."
+topic: "Software Testing"
 ---
 
 Software testing comes with a lot of overlapping terms. This glossary is a quick reference for the ones you'll see most often in QA work, interviews, and project docs.

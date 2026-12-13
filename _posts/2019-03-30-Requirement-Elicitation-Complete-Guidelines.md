@@ -29,6 +29,7 @@ related_posts:
     note: "a useful way to model what you learn."
   - url: "/2019-05-01-Requirement-Specification-Techniques/"
     note: "turn gathered needs into a clear spec."
+topic: "Business Analysis"
 ---
 
 Requirement elicitation is how a BA discovers what stakeholders actually need — often more than they can state directly. This guide introduces the main techniques (brainstorming, workshops, interviews, surveys, observation, document review, prototyping, and interface analysis), when each helps, and where each misleads. Background: [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/).

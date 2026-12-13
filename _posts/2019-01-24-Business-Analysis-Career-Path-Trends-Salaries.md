@@ -24,6 +24,7 @@ related_posts:
     note: "interview and job-search prep."
   - url: "/qa-to-ba-transition-guide/"
     note: "a common path into BA work."
+topic: "Business Analysis"
 ---
 
 Thinking about a career as a Business Analyst? It's a role with a lot of room to grow, especially if you like solving problems and working between business and technology.

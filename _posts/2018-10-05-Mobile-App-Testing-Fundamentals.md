@@ -19,6 +19,7 @@ related_posts:
     note: "structure your mobile test scenarios."
   - url: "/how-to-write-effective-bug-report/"
     note: "capture device/network details clearly."
+topic: "Software Testing"
 ---
 
 People use mobile apps in messy real-world conditions: weak networks, old devices, incoming calls, low battery, and constant interruptions. That's why mobile testing needs more than a quick "it works on my phone" check.

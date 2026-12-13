@@ -30,6 +30,7 @@ related_posts:
     note: "use Python for test automation."
   - url: "/2019-01-07-Python-Easy-Trick-Collected/"
     note: "short examples to practice with."
+topic: "Python & Tools"
 ---
 
 Python is a good first language because you can start small and still build useful things with it.

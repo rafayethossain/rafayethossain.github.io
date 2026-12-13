@@ -26,6 +26,7 @@ related_posts:
     note: "the bigger QA process around defect management."
   - url: "/the-ultimate-software-testing-glossary/"
     note: "common defect and QA terms."
+topic: "Software Testing"
 ---
 
 Finding a bug is only the start. What happens next - who owns it, what status it moves to, when it gets fixed, and how it gets closed - matters just as much.

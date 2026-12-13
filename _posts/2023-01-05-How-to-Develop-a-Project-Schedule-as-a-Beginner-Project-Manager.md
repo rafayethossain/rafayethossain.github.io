@@ -23,6 +23,7 @@ related_posts:
     note: "track schedule drift."
   - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
     note: "fit the schedule into the full plan."
+topic: "Project Management"
 ---
 
 A project schedule turns the approved scope into dated, sequenced work. This guide builds one step by step with a small scenario: define deliverables, break them into tasks (see [WBS](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/)), sequence and estimate them, add resources and calendars, then baseline and maintain the schedule.

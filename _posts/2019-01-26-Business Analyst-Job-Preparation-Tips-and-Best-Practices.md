@@ -28,6 +28,7 @@ related_posts:
     note: "core BA concepts."
   - url: "/qa-to-ba-transition-guide/"
     note: "if you're moving from testing."
+topic: "Business Analysis"
 ---
 
 Some BA candidates get interviews but struggle to turn them into offers. Often the gap isn't knowledge. It's preparation: how clearly you explain your thinking, how you tell project stories, and how well you connect your skills to the role.

@@ -19,6 +19,7 @@ related_posts:
     note: "what comes after approval."
   - url: "/2019-03-30-Requirement-Elicitation-Complete-Guidelines/"
     note: "gather the facts you need for a solid case."
+topic: "Business Analysis"
 ---
 
 You have a brilliant idea. You want to assemble an expert team and demonstrate to stakeholders that your idea is viable.

@@ -25,6 +25,7 @@ related_posts:
     note: "support your job search."
   - url: "/stay-up-to-date-tech-trends/"
     note: "keep your knowledge fresh."
+topic: "Career & Productivity"
 ---
 
 Tech interviews typically assess coding/problem-solving, system design (for mid/senior roles), and behavioral evidence -- plus communication throughout. No preparation guarantees an offer: roles, interviewer judgment, and luck all play a part. What preparation does is remove avoidable failures: unclear reasoning, untested code, and stories you cannot support. This guide walks preparation, each round, and follow-up.

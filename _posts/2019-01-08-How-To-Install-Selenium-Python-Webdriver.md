@@ -26,6 +26,7 @@ related_posts:
     note: "[How to Write Test Cases](/how-to-write-test-cases-guide/) — useful when you turn manual checks into automation."
   - url: "/2018-09-30-Front-End-Testing-Fundamentals/"
     note: "Where browser tests fit in front-end testing"
+topic: "Python & Tools"
 ---
 
 If you want to automate browser tests with Python, Selenium is a good place to start. The setup is simple once you know the order: install Python, install the Selenium package, and make sure a browser driver is available.

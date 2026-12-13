@@ -22,6 +22,7 @@ related_posts:
     note: "understand the Scrum context."
   - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
     note: "core analysis skills."
+topic: "Business Analysis"
 ---
 
 

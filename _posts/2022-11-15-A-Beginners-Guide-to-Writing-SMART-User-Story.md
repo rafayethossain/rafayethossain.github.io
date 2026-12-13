@@ -24,6 +24,7 @@ related_posts:
     note: "turn stories into detailed specs."
   - url: "/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
     note: "compare story detail with a full use case."
+topic: "Project Management"
 ---
 
 A good user story is short, but it still needs to be clear enough for a team to estimate, build, and test. This guide shows a practical way to write user stories and epics: state the user's goal, check the story with SMART, and agree on acceptance criteria before planning.

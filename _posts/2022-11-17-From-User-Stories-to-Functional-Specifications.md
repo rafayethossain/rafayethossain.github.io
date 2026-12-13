@@ -27,6 +27,7 @@ related_posts:
     note: "requirement fundamentals."
   - url: "/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
     note: "another way to detail behavior."
+topic: "Project Management"
 ---
 
 User stories capture the who, what, and why in one short statement. That brevity is their strength in conversation — and their limit when a team needs buildable, testable detail. A functional specification supplies that detail: behaviors, rules, data, interfaces, and quality constraints, stated precisely enough to implement and verify.

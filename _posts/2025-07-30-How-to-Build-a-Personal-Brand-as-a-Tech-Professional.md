@@ -25,6 +25,7 @@ related_posts:
     note: "skills that support your brand."
   - url: "/nail-tech-interview-guide/"
     note: "turn your brand into opportunities."
+topic: "Career & Productivity"
 ---
 
 A personal brand is the reputation people form from your visible work and conduct -- not a logo or a follower count. For tech professionals it grows from demonstrating competence in a defined niche, sharing useful work, and being consistent over time. This guide covers those steps, plus guardrails: never invent credentials, endorsements, or results, and never share an employer's confidential information to build visibility.

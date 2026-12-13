@@ -22,6 +22,7 @@ related_posts:
     note: "map the process around the use case."
   - url: "/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/"
     note: "compare stories with use cases."
+topic: "Business Analysis"
 ---
 
 

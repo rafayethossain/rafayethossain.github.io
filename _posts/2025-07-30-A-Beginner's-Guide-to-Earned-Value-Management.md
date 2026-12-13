@@ -29,6 +29,7 @@ related_posts:
     note: "understand schedule drivers."
   - url: "/2023-01-30-The-Role-of-Data-Analysis-in-Project-Management/"
     note: "use project data for decisions."
+topic: "Project Management"
 ---
 
 Earned Value Management (EVM) integrates scope, schedule, and cost so progress is measured in budget terms: how much work was planned, how much was actually completed, and what it actually cost. This beginner guide defines PV/EV/AC and the derived indicators, shows the formulas, and states the limits -- EVM is only as honest as its baseline and its percent-complete estimates.
