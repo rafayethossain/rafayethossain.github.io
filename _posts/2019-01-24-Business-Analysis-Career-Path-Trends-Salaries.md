@@ -2,7 +2,7 @@
 layout: post
 title: "The Business Analyst Career Path: Roles, Skills, and Growth"
 subtitle: "A practical guide to BA roles, skills, and how the career can grow over time."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 date: 2025-08-05
 author: "Rafayet Hossain"
@@ -109,9 +109,24 @@ A2: There is no single average worth quoting without a source, date, and country
 A3: The career path for a BA can vary, but it often leads to senior BA roles, project management, or product management.
 
 
-## A practical next step
+## Try it on your project (30 minutes)
 
-Write down the kind of BA work that interests you most (process improvement, product, data, or domain-focused). Then compare that with the skills in your current role and pick one gap to work on this month.
+Salary figures are only comparable when their definitions match. Build your own comparison table from three dated sources you access yourself (official statistics where available, reputable salary surveys, or current job postings in your market) -- this post deliberately cites no wage figure, because an undated number from another market misleads more than it helps:
+
+| Source (name + accessed date) | Geography/market | Role level matched | Figure (exact quote or range) | What it includes (base / total comp / median vs mean) |
+|---|---|---|---|---|
+| 1. | | | | |
+| 2. | | | | |
+| 3. | | | | |
+
+For each row, write one line on why you trust or distrust that source (sample, date, who published it). Only then compare: figures describing different geographies, levels, or pay definitions belong in separate rows, not in an average.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Source-quality check | Rows with date + geography + level + definition all filled / 3 | 3/3 complete before any conclusion is drawn |
+| Comparability | Figures actually comparable to each other (same definition set) | At least 2 directly comparable, or an honest "not yet comparable -- more research needed" |
+
+**Insight:** the useful salary question is never "what do BAs earn?" but "what does *this level, in this market, on this pay definition* earn, according to a dated source I can re-check?" Career-path decisions (domain switch, certification, location) made on a single undated number are decisions made on noise.
 
 ## Related reads
 
