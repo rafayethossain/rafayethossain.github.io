@@ -3,7 +3,7 @@ layout: post
 title: "How to Create a Test Plan That Actually Helps the Team"
 subtitle: "A practical guide to building a test plan that is clear, useful, and easy to follow."
 date: 2018-09-02
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to writing a software test plan: what to include, how to scope it, and how to make it useful for the whole team."
@@ -147,9 +147,31 @@ Involve end users or business stakeholders in acceptance testing against busines
 Have a plan for unexpected issues. What if a critical bug is found late in the cycle? What if there are significant delays? How will you handle scope changes?
 
 
-## A practical next step
+## Try it on your project (40 minutes)
 
-If you need a quick start, write a one-page test plan for your next feature: scope (in and out), top risks, test types, owners, entry/exit criteria, and pause/resume triggers. Review it with the team, then expand only the sections that earned their length.
+Draft a one-page test plan for your next real release (call it "Release A" -- anonymize names, dates, and links). One line per field is enough:
+
+| Field | Your entry |
+|---|---|
+| Release scope (features in / out) | |
+| Test approach (levels, types, automation/manual split) | |
+| Environment and test data needed | |
+| Entry criteria (what must exist before execution starts) | |
+| Suspension criteria (when testing pauses) | |
+| Resumption criteria (what must be true to restart) | |
+| Exit criteria (what "done testing" means) | |
+| Resources and owners (people, devices, environments) | |
+| Top 3 risks with mitigation owner | |
+| Deliverables and review cadence | |
+
+Then apply the suspension rule for real: write down in advance the condition that would pause testing (for example, "more than 2 severity-1 blockers open" -- use your own threshold, agreed with the team) and what must happen before resuming.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Plan completeness | Fields filled with an owner / 10 fields | 10/10; no field left to "TBD" without an owner and date |
+| Unresolved risks | Risks with mitigation owner and date / total top risks | 3/3 owned |
+
+**Insight:** a test *strategy* is the organization-wide approach; a test *plan* is that strategy applied to one release, with dates, owners, and suspension/resumption triggers. Agile teams still need the plan's decisions -- they live in the backlog, test approach, and definition of done rather than in a separate document. What cannot be cut is making entry, suspension, and exit criteria explicit before execution starts.
 
 ## Sources
 
