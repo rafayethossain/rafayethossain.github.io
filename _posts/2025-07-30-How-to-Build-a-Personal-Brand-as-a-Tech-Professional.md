@@ -89,9 +89,25 @@ The tech industry is constantly evolving, so your personal brand must reflect yo
 *   **Be Patient:** Reputation compounds slowly. Judge progress by real outcomes -- conversations, collaborations, opportunities that fit your niche -- not follower counts alone.
 *   **Seek Feedback:** Ask trusted mentors or peers for feedback on your personal brand. Are you perceived the way you intend?
 
-## A practical next step
+## Try it on your project (45 minutes, then 30 days)
 
-Pick one topic you know well and publish one helpful post about it this week. Consistency matters more than a perfect brand strategy.
+Run an evidence audit before publishing anything new. List every public claim you currently make (profile headline, bio lines, project descriptions -- paraphrase generically here; never reproduce confidential employer material):
+
+| Claim you publish | Public evidence supporting it (link/post/repo -- generic description) | Verifiable by a stranger? (y/n) | Action (keep / soften / remove) |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+
+Guardrails while auditing: no invented credentials, endorsements, or results; no employer's confidential information, internal names, or figures; credit collaborators and open-source authors accurately. Then pick your niche sentence ("I help [audience] with [problem] using [skills]") and plan 30 days of content drawn only from work you can share: write-ups of problems solved (anonymized), tutorials, learning notes, community answers.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Evidence ratio | Claims with public evidence / claims audited | 100% -- or the claim is softened/removed the same day |
+| Real outcomes (30 days) | Inquiries, collaborations, or opportunities that fit your niche and trace to your visible work (your count) | Any honest count beats follower growth; zero is data too -- adjust niche/content, not honesty |
+
+**Insight:** a personal brand is the reputation formed from visible work and conduct, not a follower count. Sustained, accurate contribution builds it slowly; inflated claims build it briefly. Judge progress by conversations and collaborations that fit your niche -- and by whether a stranger can verify what you claim.
 
 ## Related reads
 
