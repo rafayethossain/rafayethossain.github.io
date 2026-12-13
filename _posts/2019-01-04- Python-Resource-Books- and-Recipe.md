@@ -23,6 +23,10 @@ related_posts:
   - url: "/beginner-tips-for-learning-python/"
     note: "[Basic Python Coding for Beginners](/basic-python-coding/)"
   - url: "/how-to-install-selenium-python-webdriver/"
+  - url: "/basic-python-coding/"
+    note: "Pair reading with executed basics"
+  - url: "/2019-01-07-Python-Easy-Trick-Collected/"
+    note: "Snippets to try while you read"
 ---
 
 If you learn well by reading, a good Python book can be a solid companion to practice.
