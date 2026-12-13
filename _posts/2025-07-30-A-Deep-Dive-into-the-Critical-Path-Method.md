@@ -59,15 +59,36 @@ To understand CPM, it's essential to grasp several key terms:
 *   **Duration:** The estimated time required to complete an activity.
 *   **Network Diagram:** A visual representation of tasks and their dependencies, often using nodes for tasks and arrows for relationships.
 
-    ```mermaid
-    graph TD
-        A[Task A] --> B[Task B];
-        A --> C[Task C];
-        B --> D[Task D];
-        C --> D;
-        D --> E[Task E];
-    ```
-    *Example of a simple network diagram.*
+    <figure style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 640 220" width="640" role="img" aria-label="Network diagram: Task A leads to Tasks B and C; both lead to Task D, then Task E. The highlighted path A-B-D-E totals 11, the other path A-C-D-E totals 9." style="max-width:100%;height:auto">
+<defs>
+<marker id="cpmArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker>
+<marker id="cpmArrowAcc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-accent)"/></marker>
+</defs>
+<line x1="86" y1="110" x2="194" y2="55" stroke-width="3" marker-end="url(#cpmArrowAcc)" style="stroke:var(--color-accent)"/>
+<line x1="314" y1="55" x2="374" y2="110" stroke-width="3" marker-end="url(#cpmArrowAcc)" style="stroke:var(--color-accent)"/>
+<line x1="86" y1="110" x2="194" y2="165" stroke-width="2" marker-end="url(#cpmArrow)" style="stroke:var(--color-text-muted)"/>
+<line x1="314" y1="165" x2="374" y2="110" stroke-width="2" marker-end="url(#cpmArrow)" style="stroke:var(--color-text-muted)"/>
+<line x1="426" y1="110" x2="534" y2="110" stroke-width="3" marker-end="url(#cpmArrowAcc)" style="stroke:var(--color-accent)"/>
+<circle cx="60" cy="110" r="26" stroke-width="2.5" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
+<circle cx="220" cy="55" r="26" stroke-width="2.5" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
+<circle cx="400" cy="110" r="26" stroke-width="2.5" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
+<circle cx="560" cy="110" r="26" stroke-width="2.5" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
+<circle cx="220" cy="165" r="26" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
+<text x="60" y="106" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--color-heading)">A</text>
+<text x="60" y="126" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)">2</text>
+<text x="220" y="51" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--color-heading)">B</text>
+<text x="220" y="71" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)">3</text>
+<text x="400" y="106" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--color-heading)">D</text>
+<text x="400" y="126" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)">4</text>
+<text x="560" y="106" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--color-heading)">E</text>
+<text x="560" y="126" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)">2</text>
+<text x="220" y="161" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--color-heading)">C</text>
+<text x="220" y="181" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)">1</text>
+<text x="320" y="205" text-anchor="middle" font-size="14" style="fill:var(--color-text-muted)">Highlighted path A-B-D-E = 11 (critical, zero float) · A-C-D-E = 9 (C has 2 float)</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Simple network diagram with the worked-example durations. The longest path sets the project duration.</figcaption>
+</figure>
 
 *   **Early Start (ES):** The earliest time an activity can begin.
 *   **Early Finish (EF):** The earliest time an activity can be completed (ES + Duration).
