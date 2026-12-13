@@ -3,7 +3,7 @@ layout: post
 title: "From Business Analyst to Project Manager: Your Career Transition Guide"
 subtitle: "Transferable BA skills, real PM gaps to close, and a practical way to test the fit."
 date: 2022-10-15
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "How business analysts can move into project management: transferable skills, gaps to close, certifications in perspective, and a small-project trial."
@@ -82,9 +82,25 @@ A2: There is no single PM average worth quoting without a source, date, and coun
 A3: The career path for a PM can vary, but it often leads to senior PM roles, program management, or portfolio management.
 
 
-## A practical next step
+## Try it on your project (45 minutes)
 
-Volunteer to own a small project end-to-end: timeline, risks, status updates, and stakeholder communication. That's the fastest way to test whether PM work fits you.
+Run an eligibility-and-evidence audit instead of a motivation inventory. Two columns: what a PMP/CAPM-track role formally requires (check the *current* PMI pages yourself -- criteria change; this post links the official pages but eligibility is verified at application time, not from a blog) versus evidence you already hold (charters you contributed to, plans, risk registers, status reports -- described by type, anonymized, never confidential documents).
+
+| Requirement element (from PMI's current page, with access date) | Evidence I hold (artifact type) | Gap? | 90-day evidence plan (artifact to produce, by when) |
+|---|---|---|---|
+| 1. | | | |
+| 2. | | | |
+| 3. | | | |
+| 4. | | | |
+
+For salary or demand claims, use the research method from the career-path post: dated source, market, level, and pay definition per figure -- or do not quote a number at all.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Evidence coverage | Requirement elements with held evidence / elements listed | Honest fraction recorded; gaps each converted into a dated artifact plan |
+| Artifact production | Planned artifacts produced in 90 days / planned | 100% of a *small* plan beats 20% of a heroic one |
+
+**Insight:** frame credentials by eligibility evidence, not by stand-out promises. The transition asset is a portable trail of PM-shaped artifacts from BA work (initiations you informed, risks you tracked, plans you shaped) -- employers and PMI both read artifacts. Build the trail first; the title follows the evidence.
 
 ## Related reads
 
