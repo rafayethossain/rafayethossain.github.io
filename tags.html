@@ -125,7 +125,8 @@ description: Browse Rafayet Hossain's blog posts by topic, including business an
           {{- tag -}}&nbsp;({{site.tags[tag].size}})
         </h2>
         <div class="post-list">
-          {%- for post in site.tags[tag] -%}
+          {%- assign tag_posts = site.tags[tag] | sort: "date" -%}
+          {%- for post in tag_posts -%}
             <div class="tag-entry">
               <a href="{{ post.url | relative_url }}">{{- post.title | strip_html -}}</a>
               <div class="entry-date">
