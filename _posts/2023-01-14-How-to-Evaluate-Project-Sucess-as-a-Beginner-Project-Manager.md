@@ -158,6 +158,12 @@ Measuring project success isn't about perfect metrics—it's about asking better
 
 **Your next step:** Pick one current project and apply these five metrics. You'll be amazed at what you discover.
 
+<figure style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 680 305" width="680" role="img" aria-label="Schematic scorecard bars for completion, quality, stakeholder satisfaction, resource use and business value, labeled as discussion prompts not measured data." style="max-width:100%;height:auto">
+<defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><text x="180" y="60" text-anchor="end" font-size="12" style="fill:var(--color-text-main)">Completion</text><rect x="190" y="45" width="306" height="22" style="fill:var(--color-accent);fill-opacity:0.8"/><text x="180" y="102" text-anchor="end" font-size="12" style="fill:var(--color-text-main)">Quality</text><rect x="190" y="87" width="238" height="22" style="fill:var(--color-accent);fill-opacity:0.8"/><text x="180" y="144" text-anchor="end" font-size="12" style="fill:var(--color-text-main)">Satisfaction</text><rect x="190" y="129" width="204" height="22" style="fill:var(--color-accent);fill-opacity:0.8"/><text x="180" y="186" text-anchor="end" font-size="12" style="fill:var(--color-text-main)">Resource use</text><rect x="190" y="171" width="255" height="22" style="fill:var(--color-accent);fill-opacity:0.8"/><text x="180" y="228" text-anchor="end" font-size="12" style="fill:var(--color-text-main)">Business value</text><rect x="190" y="213" width="221" height="22" style="fill:var(--color-accent);fill-opacity:0.8"/><text x="190" y="290" font-size="11" style="fill:var(--color-text-muted)">Schematic discussion lengths only -- score from your evidence, not this picture</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Scorecard prompt (schematic): evidence per measure first, verdict second; gaps get owners.</figcaption>
+</figure>
 ## Try it on your project (40 minutes)
 
 Score your most recently completed project (label it "Project A"; counts and periods only, no names or financial actuals you cannot share -- index money to 100 if needed) on the five measures from this post. Every score needs its evidence: source, period, and definition. A score without evidence is an opinion with a label.
