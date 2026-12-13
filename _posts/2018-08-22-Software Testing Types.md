@@ -3,7 +3,7 @@ layout: post
 title: "Software Testing Types: A Practical Guide"
 subtitle: "A clear map of the main testing types, when to use them, and what each one is good for."
 date: 2025-08-05
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to software testing types: functional and non-functional testing, unit to acceptance testing, and how to choose the right mix for your project."
@@ -146,9 +146,29 @@ A2: A QA engineer helps ensure quality by planning tests by risk, designing and 
 A3: Start from requirements and risk: what must work, what could fail dangerously, and where users will feel pain first. Then choose levels and types to cover those risks within your lifecycle and budget — the testing pyramid helps balance fast low-level checks against slower end-to-end ones. Use the practical next step below to brief your approach.
 
 
-## A practical next step
+## Try it on your project (25 minutes)
 
-Pick one feature in your current project and list which test types apply to it. At minimum, think about one functional check, one negative case, and one non-functional risk (performance, security, or usability).
+Pick one feature from your current work (call it "Feature A" -- no real names) and build its test-type map. For each type below, mark whether it applies, and if so, write the entry evidence (what must exist before it starts) and exit evidence (what proves it is done).
+
+| Test type | Applies? | Entry evidence | Exit evidence |
+|---|---|---|---|
+| Functional | | | |
+| Smoke | | | |
+| Sanity | | | |
+| Regression (selective/full) | | | |
+| Load / performance | | | |
+| Security | | | |
+| Usability / accessibility | | | |
+| Compatibility (browsers/devices) | | | |
+
+Run one row end to end this week: for example, define the smoke scope for your next build -- the small set of critical checks that decides whether deeper testing is worth starting at all.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Map coverage | Types assessed as applicable or deliberately not applicable / 8 types | 8/8 assessed; "not applicable" always carries a reason |
+| Smoke efficiency | Smoke failures caught before full test execution (count per release) | Smoke suite small, fast, and actually gating -- grows only when a missed defect proves a gap |
+
+**Insight:** smoke and sanity are both narrow, but they answer different questions. Smoke asks "is this build stable enough to test at all?" and runs *before* detailed testing; sanity asks "does this specific fix behave as intended?" and runs *after* a change. Swapping them wastes the very time they exist to save. Likewise, choose regression scope (full vs selective) from change impact and risk -- not from habit.
 
 ## Sources
 
