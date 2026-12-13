@@ -125,9 +125,27 @@ If you need adjusted format (extra time, written questions, assistive tech), ask
 *   **Books:** "Cracking the Coding Interview" by Gayle Laakmann McDowell, "Designing Data-Intensive Applications" by Martin Kleppmann.
 *   **Communities:** Join online forums, Discord servers, or local meetups to practice and learn from others.
 
-## A practical next step
+## Try it on your project (one mock interview this week)
 
-Do one mock interview this week: 30 minutes coding/problem solving and 10 minutes behavioral questions. Practice out loud, not just in your head.
+Run a recorded mock with a peer or by yourself (practice problems only -- never a real employer's questions or confidential material). Structure: 30 minutes coding while thinking aloud, 10 minutes of behavioral questions using STAR with *your own real examples* (anonymized when you retell them), then score with the rubric below:
+
+| Rubric item (0 = missing, 1 = partial, 2 = solid) | Coding score | Behavioral score | Evidence from the recording (timestamp) |
+|---|---|---|---|
+| Clarified the problem before solving | | | |
+| Explained approach and alternatives aloud | | | |
+| Edge cases considered and tested | | | |
+| Complexity stated correctly | | | |
+| Story structure (Situation-Task-Action-Result) with your specific contribution | | | |
+| Honest limits ("I don't know -- here's how I'd find out") | | | |
+
+Interview formats measure timed performance, not just ability -- practice under time pressure regardless of your real work style, and if you need accommodations (extra time, written questions, assistive technology), ask the recruiter before the interview; legitimate employers handle this routinely. A brief thank-you afterward is courtesy, not a lever -- some structured processes ignore follow-up entirely.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Rubric total | Sum of the 12 cells (max 24) | A baseline recorded; the lowest item becomes next week's practice target |
+| Practice-out-loud ratio | Minutes solving aloud / total mock minutes | Near 100% -- silent solving is the most common mock failure and the easiest to fix |
+
+**Insight:** "cultural fit" should mean behaviors (how you collaborate, take feedback, own outcomes), not resembling the interviewer -- share concrete behaviors, and evaluate fit in their direction too, because you are choosing as well. And never fabricate a STAR story: interviewers probe details, and an invented result collapses under the second follow-up question.
 
 ## Related reads
 
