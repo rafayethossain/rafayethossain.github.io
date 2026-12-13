@@ -344,6 +344,12 @@ They research their target market, analyze what hiring managers want, develop hy
 
 Most importantly, treat rejection as feedback. Each interview shows you something about your stories, your gaps, or the role fit.
 
+<figure style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 680 245" width="680" role="img" aria-label="Resume audit funnel narrowing from all bullets to action plus artifact, defensible result, and interview-ready claims." style="max-width:100%;height:auto">
+<defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><polygon points="90,25 590,25 560,67 120,67" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.90;stroke:var(--color-border)"/><text x="340" y="45" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">All bullets</text><polygon points="130,77 550,77 520,119 160,119" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.70;stroke:var(--color-border)"/><text x="340" y="97" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Action + artifact</text><polygon points="170,129 510,129 480,171 200,171" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.50;stroke:var(--color-border)"/><text x="340" y="149" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Defensible result</text><polygon points="210,181 470,181 440,223 240,223" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.30;stroke:var(--color-border)"/><text x="340" y="201" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Interview-ready</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Resume funnel: every bullet must survive action, artifact, and defensible-result checks.</figcaption>
+</figure>
 ## Try it on your project (45 minutes)
 
 Audit your current resume bullet by bullet. For each experience bullet, check three things: a clear **action** verb describing *your* contribution, the **artifact** it produced (described generically -- "requirements workshop notes," never a confidential document or another organization's name), and a **verifiable result** you could defend in an interview (a count, a timeframe, a before/after you genuinely measured -- or an honest qualitative outcome if no number exists).
