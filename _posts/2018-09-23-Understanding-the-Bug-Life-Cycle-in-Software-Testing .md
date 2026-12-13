@@ -138,6 +138,18 @@ Track trends to improve the process — not to blame individuals:
 
 Review these monthly with the team and change one bottleneck at a time.
 
+## One defect, three names: error, fault, failure
+
+The life-cycle statuses above track a defect's journey, but the vocabulary underneath them follows a causal chain worth keeping straight:
+
+| Term | Meaning | Where it lives |
+|---|---|---|
+| Error (mistake) | A human action that produces something incorrect -- e.g., misreading a requirement | In a person's reasoning |
+| Fault (defect) | The incorrect step, instruction, or data that results -- e.g., code that checks `qty > 100` when the rule says "100 or more" | In the work product (code, design, document) |
+| Failure | The visible deviation when the fault executes -- e.g., an order of exactly 100 gets no discount | In running software, seen by user or tester |
+
+Worked chain (invented illustration): the requirement says "discount for orders of 100 or more." A developer misreads it as "more than 100" (error), writes `if (qty > 100)` (fault), and an order of exactly 100 is charged full price (failure). Bug reports then enter the life cycle above at New. Two practical corollaries: fixing the *failure* without the *fault* (patching the symptom) guarantees recurrence; and root-cause work aims at the *error* (why was it misread -- ambiguous requirement? missing example?), which is where prevention lives. Note that textbooks vary in how they label these terms -- this blog follows the glossary definitions in [Software Testing Glossary: Common QA Terms Explained](/the-ultimate-software-testing-glossary/); align your team's tracker vocabulary to one consistent set and write it down.
+
 ## Try it on your project (30 minutes)
 
 **Part A -- simulate one defect.** On paper, walk a single defect (call it "DEF-1" -- invented for the exercise) through every status your team uses, from New to Closed, and write at each transition: who acts, what evidence moves it forward, and what makes it bounce back (for example, failed retest sends it to Reopened, not back to New).
