@@ -3,7 +3,7 @@ layout: post
 title: "How to Write SMART User Stories and Epics"
 subtitle: "A practical guide to writing clear user stories, epics, and acceptance criteria."
 share-description: "Learn how to write SMART user stories and epics with clear acceptance criteria, examples, and best practices."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [user stories, epics, agile, scrum, requirements, acceptance criteria, smart goals]
 image: /assets/img/diary.png
@@ -125,6 +125,25 @@ By breaking down the epic into smaller user stories, the development team can fo
 *   **Spreadsheets (Excel/Google Sheets):** enough for a small backlog or a first draft.
 
 Good user stories are small, clear, and testable. If a story is vague, the acceptance criteria usually expose the problem.
+
+## Try it on your project (35 minutes)
+
+Rewrite three weak stories from your current backlog (paraphrased; generic roles like "customer" or "support agent" -- no real product names). For each, apply both checks from this post and add acceptance criteria in Given/When/Then form:
+
+| # | Original story (weak) | SMART check: specific goal? measurable? achievable? relevant? time-bound where it matters? | INVEST check: independent, negotiable, valuable, estimable, small, testable | Rewritten story + Given/When/Then criteria |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+
+Then hand each rewritten story to someone who was not in the refinement conversation. If they could not test it without asking you anything, the story is ready; every question they ask marks a criterion to sharpen.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Checklist score | Stories passing SMART + INVEST (each criterion named, not assumed) / 3 | 3/3 with failures written as fixes, not waived |
+| Stranger-test questions | Questions the fresh reader still needed answered (count per story) | 0 after one revision round |
+
+**Insight:** SMART and INVEST do different jobs -- SMART disciplines the goal and plan (specific, measurable, achievable, relevant, time-bound), INVEST disciplines story readiness (independent, negotiable, valuable, estimable, small, testable). A story can be SMART and still untestable; run both checks because they catch different defects. And keep epics phrased as outcomes ("customers can purchase products online"), with stories as the slices that deliver them.
 
 ## Sources
 
