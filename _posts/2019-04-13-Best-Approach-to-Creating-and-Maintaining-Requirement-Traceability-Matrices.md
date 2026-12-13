@@ -2,7 +2,7 @@
 layout: post
 title: "Requirement Traceability Matrix (RTM): A Practical Guide"
 subtitle: "How to create and maintain an RTM that keeps requirements, tests, and delivery aligned."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis, RTM, traceability matrix, requirements]
 image: /assets/img/diary.png
@@ -79,9 +79,27 @@ Use statuses such as Not run / Pass / Fail / Blocked — a "Fail" without a defe
 
 An RTM doesn't need to be fancy. It just needs to be accurate, current, and easy for the team to use.
 
-## A practical next step
+## Try it on your project (35 minutes)
 
-Audit 10 requirements from your current project: for each, can you find its source, design link, and executed test result in under a minute? Every missing link is your first RTM fix list.
+Build an RTM slice for five requirements from your current work (anonymized as REQ-1...REQ-5, with generic test/defect IDs):
+
+| Req ID | Requirement (short, anonymized) | Design/component link | Test case link | Defect link (if any) | Status |
+|---|---|---|---|---|---|
+| REQ-1 | | | | | |
+| REQ-2 | | | | | |
+| REQ-3 | | | | | |
+| REQ-4 | | | | | |
+| REQ-5 | | | | | |
+
+Then audit adequacy, not just presence: for each linked test, ask "does this test actually verify *this* requirement (its condition, behavior, and measure), or is it merely nearby?" Mark links pass/fail on adequacy. Any requirement changed since the matrix was last touched gets re-verified the same day -- traceability maintained in batches is traceability abandoned.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Orphan requirements | Requirements with no linked test / 5 in your slice | 0 -- or a dated coverage task per orphan |
+| Link adequacy | Links passing the "actually verifies this requirement" check / total links | 100% adequate; inadequate links rewritten or removed, not left as decoration |
+| Update lag | Days between a requirement change and its RTM update (track your next 5 changes) | Same-day updates at change points |
+
+**Insight:** a link is not coverage. RTMs fail quietly when links accumulate faster than verification -- every row filled, nothing actually checked. The adequacy column is the difference between a traceability matrix and a very organized rumor.
 
 ## Related reads
 
