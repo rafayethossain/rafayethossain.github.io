@@ -2,7 +2,7 @@
 layout: post
 title: "Kano Analysis: A Practical Guide to Prioritizing Requirements"
 subtitle: "How to separate must-haves, performance features, and delighters using the Kano model."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis, kano analysis, requirements prioritization]
 image: /assets/img/diary.png
@@ -103,6 +103,32 @@ One of the main challenges of using Kano Analysis is that it can be difficult to
 Another challenge is cost: paired questions double item count, so long feature lists need sampling or splitting across respondents. Categories also drift as competitors normalize yesterday's delights — a Kano result has a shelf life. None of this makes Kano wrong; it means budget for a focused study (few, well-defined features) instead of rating your entire backlog.
 
 Kano analysis is useful when you need more than a simple high/medium/low list. It helps the team see which features are basic expectations, which improve satisfaction linearly, and which can pleasantly surprise users.
+
+## Try it on your project (40 minutes)
+
+Run a miniature Kano study on five features of your own product area (label features F1-F5; respondents described by segment only -- "new users," "support staff" -- no real names or organizations):
+
+For each feature, ask the paired questions with these five answer options (I like it / I expect it / I am neutral / I can tolerate it / I dislike it):
+
+- **Functional:** "If this feature were present, how would you feel?"
+- **Dysfunctional:** "If this feature were absent, how would you feel?"
+
+Record each respondent's pair, then classify each feature using the standard Kano evaluation table (for example: like + dislike = Attractive; expect + tolerate = Must-be; neutral + dislike = One-dimensional; like + like or expect + expect patterns land in Questionable when contradictory -- use the table in this post to classify, do not eyeball it).
+
+| Feature | Functional answers (tally by segment) | Dysfunctional answers (tally by segment) | Kano category per segment | Action |
+|---|---|---|---|---|
+| F1 | | | | |
+| F2 | | | | |
+| F3 | | | | |
+| F4 | | | | |
+| F5 | | | | |
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Classification groundedness | Features with a category derived from the evaluation table / 5 | 5/5 table-derived, per segment -- a feature that is Must-be for one segment and Attractive for another stays split, never averaged |
+| Drift check | Date of this study; re-run date set (Kano categories drift as expectations rise) | Re-run scheduled; last study's categories compared, movers explained |
+
+**Insight:** Kano's counter-intuitive core is that absence and presence are asymmetric -- the same feature can delight when present and enrage when absent (One-dimensional), or delight when present and barely register when absent (Attractive). A single "how important is this feature, 1-5?" question cannot see that asymmetry, which is why the paired questions exist.
 
 ## Related reads
 
