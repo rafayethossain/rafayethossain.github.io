@@ -13,7 +13,7 @@ tags:
     requirements engineering,
     documentation
   ]
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -129,6 +129,25 @@ Choose a simple feature from an application you use daily (e.g., adding a new co
 
 This exercise will help you apply the concepts of requirement specification in a practical context. Review your draft with a colleague and revise the vaguest requirement until they can test it without asking you what you meant.
 
+
+## Try it on your project (30 minutes)
+
+Take three vague specifications from your current work (paraphrase them; use "the system" and generic actors -- no real product names or figures) and rewrite each in this pattern: **When** [condition], **the system shall** [behavior], **within** [measure: threshold + percentile/window where relevant], **verified by** [test/review/analysis].
+
+| # | Original (vague) | Rewritten (pattern applied) | Threshold agreed with whom? |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+
+Rules while rewriting: numbers must be either (a) agreed with the stakeholder who owns the outcome, or (b) explicitly marked *provisional -- to be baselined after first measurement*. A threshold copied from another product or this blog is neither. For security requirements, specify the mechanism property correctly (for example, passwords stored as strong salted hashes -- never "encrypted passwords").
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Pattern completeness | Rewrites containing all four elements / 3 | 3/3; missing measure = open question with owner, not a silent pass |
+| Threshold provenance | Thresholds agreed or marked provisional / total thresholds | 100% provenance-stated; zero borrowed numbers presented as requirements |
+
+**Insight:** specification quality is decided at the measure blank. "Fast," "secure," and "user-friendly" cannot be tested, estimated, or accepted -- each becomes a different argument at delivery time. Percentile + window + verification method turns adjectives into agreements a tester can actually execute.
 
 ## Conclusion
 
