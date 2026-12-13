@@ -3,7 +3,7 @@ layout: post
 title: "Requirements Elicitation: Practical Techniques and Guidelines"
 subtitle: "How to gather real requirements from stakeholders without guessing."
 share-description: "Learn practical requirement elicitation techniques, key steps, and best practices to gather real requirements from stakeholders."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags:
   [
@@ -470,6 +470,25 @@ Analyzing Interface Time:
 - Map every input, output, and handoff — including manual steps and people, not only software interfaces.
 - Agree interface standards and constraints early with both customer and developer reviewers.
 - Treat interface analysis as a complement to modeling, not a replacement: it finds missing connections, then modeling describes them.
+
+## Try it on your project (40 minutes)
+
+Plan one real elicitation session before you hold it. Fill this plan for your next session (roles only -- "Ops lead," "End-user rep" -- no real names or organizations):
+
+| Information you still need | Technique chosen (interview / workshop / observation / document review / interface analysis) | Why this technique fits (tacit knowledge needs watching people work; explicit facts live in documents) | Output artifact and where it will be stored |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+
+Prepare 5-7 questions per information need -- a mix of open ("walk me through what happens when…") and confirming ("so the rule is…, is that right?"). After the session, log every unanswered question in an assumptions/open-questions list with an owner and a due date; unlogged unknowns are how requirements drift after sign-off.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Session yield | Questions answered in-session / questions asked | High yield with the remainder logged -- not silently dropped |
+| Open-question aging | Open questions past their due date (count) | 0 overdue without a renewed date and owner |
+
+**Insight:** technique choice is a fit decision, not a preference. Interviews surface reasoning and priorities; observation surfaces the steps people no longer notice they take; document and interface analysis surface what the current system actually enforces. Using only interviews for tacit work is the classic elicitation failure -- you collect what people *say* they do, polished, instead of what they do.
 
 ## Related reads
 
