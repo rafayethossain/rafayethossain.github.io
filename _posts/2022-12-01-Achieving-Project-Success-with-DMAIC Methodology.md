@@ -93,6 +93,28 @@ The final step is to control and monitor the progress of the ecommerce website p
 **Key Activities:** Develop a plan to sustain the improvements, monitor and control the process
 **Popular Tools and Techniques:** Control plan (metric, owner, frequency, reaction limits), run/control charts for the metric over time, training plan, updated standard work/documentation
 
+## DMADV: designing a new process or product that does not exist yet
+
+DMAIC assumes a process already exists and disappoints. When there is nothing to measure yet -- a new product, service, or workflow being created -- the path after Analyze is **Design** and **Verify** (DMADV):
+
+1. **Define** -- as in DMAIC: customer requirements translated into Critical-to-Quality (CTQ) characteristics with measurable targets, project charter, and scope.
+2. **Measure** -- establish the measurement system for those CTQs and benchmark what comparable existing solutions achieve (your target must come from customer evidence and benchmarks, not aspiration).
+3. **Analyze** -- generate and evaluate design concepts against the CTQs; assess risks (failure modes, technical feasibility) before committing to one concept.
+4. **Design** -- develop the detailed design, then simulate, prototype, or pilot it at small scale; iterate on the design where the pilot misses CTQ targets.
+5. **Verify** -- demonstrate at pilot or production scale that the design meets its CTQ targets with capable measurements, then hand over a control plan (the Control discipline from DMAIC takes over from here).
+
+| | DMAIC | DMADV |
+|---|---|---|
+| Starting point | An existing process with a measured baseline | A new process/product to be created |
+| Core question | Why does this process produce defects, and how do we remove the causes? | What design will meet the customer's CTQs the first time? |
+| Middle added steps | Improve (remove root causes), Control (hold gains) | Design (prevent root causes by design), Verify (prove CTQ capability) |
+| Ending state | Improved process under statistical control | Verified design launched with a control plan |
+| Typical failure if misapplied | Redesigning around a process nobody has measured | "Improving" a process that was never baselined to begin with |
+
+*Hypothetical illustration:* a company designing a brand-new digital onboarding flow (nothing to DMAIC yet) would define completion-time and error-rate CTQs from customer research, benchmark comparable flows, analyze concept risks, design and pilot the flow on a small cohort, and verify completion/error targets in the pilot before full launch. Any numbers in such a pilot are the company's own measurements -- set targets from its CTQs and benchmarks, never from a blog's example.
+
+**Choosing between them:** if you can measure a current process's output, you are in DMAIC territory. If the honest answer to "what is the current defect rate?" is "there is no current process," you are in DMADV territory -- and skipping Define/Measure/Analyze because they feel slow is how new designs launch unverified.
+
 ## Worked example (hypothetical)
 
 Suppose the (fictional) store's checkout conversion has stalled. Here is how DMAIC would structure the improvement — numbers below are illustrative, not reported results:
