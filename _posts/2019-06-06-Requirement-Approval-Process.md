@@ -3,7 +3,7 @@ layout: post
 title: "Requirement Approval: Business, Technical, and Sponsor Sign-Off"
 subtitle: "How business, technical, and sponsor approvals turn draft requirements into a committed baseline."
 date: 2019-06-06
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 tags:
@@ -105,6 +105,29 @@ A signature without this record invites relitigating the same decisions at the n
 
 
 
+
+## Try it on your project (25 minutes)
+
+Draft one complete approval record for a requirement from your current work (generic IDs only -- "REQ-101" style placeholders, role names instead of people's names, no real document links):
+
+| Field | Your entry |
+|---|---|
+| Requirement ID(s) and version approved | |
+| Business approver (role) and date | |
+| Technical approver (role) and date | |
+| Sponsor approver (role, if required by your process) and date | |
+| Conditions attached to approval (what must still be clarified/verified) | |
+| Deferred items explicitly *not* approved | |
+| Change path if this is later amended (who must re-approve) | |
+
+Now audit your last three approvals against this template. Any approval that exists only as a meeting memory or a chat message is, for audit purposes, unapproved -- recreate its record from notes and mark it "reconstructed" with the date.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Record completeness | Fields filled / 7 fields (conditions may honestly read "none") | 7/7 on new approvals; gaps in old ones listed as remediation tasks |
+| Condition closure | Conditions from past approvals still open past their agreed date (count) | 0 overdue without a renewed date -- conditions are commitments, not footnotes |
+
+**Insight:** sign-off records agreement; it does not verify correctness. Testing still proves the build matches the approved requirement -- conflating the two is how "approved" becomes a shield against a failed acceptance test. The conditions/deferred fields are where approval earns its value: they make "yes, if…" and "not this" explicit while everyone still remembers what they meant.
 
 ## Related reads
 
