@@ -3,7 +3,7 @@ layout: post
 title: "How to Write a Bug Report Developers Will Actually Use"
 subtitle: "A practical guide to writing bug reports that are clear, reproducible, and easy to act on."
 date: 2025-07-27
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Learn how to write bug reports that help developers reproduce and fix issues faster. Covers the key fields, good examples, and common mistakes to avoid."
@@ -210,9 +210,31 @@ Choose a bug you've recently encountered in any software application (a website,
 Share your bug report with a colleague or a mentor for feedback. The more you practice, the clearer your reports become.
 
 
-## A practical next step
+## Try it on your project (25 minutes)
 
-Before you submit your next bug, read the report once as if you were the developer seeing it for the first time. If you can't reproduce the issue from your own steps, add what's missing.
+Take the weakest bug report currently in your tracker (anonymize: remove project names, user names, internal links, client data -- keep only the technical facts) and rewrite it using these fields, filling each from the evidence available. Where evidence is missing, write what is missing instead of guessing:
+
+| Field | Your rewritten entry |
+|---|---|
+| Summary (one line: component + observed failure) | |
+| Steps to reproduce (numbered, exact inputs) | |
+| Expected result | |
+| Actual result | |
+| Frequency (always / sometimes -- how often, out of how many tries?) | |
+| Environment (version, browser/device, account type -- anonymized) | |
+| Evidence (screenshot, log excerpt, request/response -- redacted) | |
+| Regression range (first known good / first known bad version, if known) | |
+| Severity with rationale (per your organization's definitions) | |
+| Priority with rationale (business urgency, separate from severity) | |
+
+Now hand the rewritten report to a colleague (or re-read it as the developer). Every question they must ask you is a field that was still vague -- fix it in the report, not in a chat thread.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Report completeness | Fields adequately filled / 10 fields | 10/10, with missing evidence explicitly flagged (not invented) |
+| Clarification round-trips | Developer questions needed after reading / per report | Trending to 0; track it for your next 10 reports as your baseline |
+
+**Insight:** severity and priority are different judgments. Severity is technical impact (how bad is the failure, per definitions your organization sets); priority is business urgency (how soon it must be fixed). A severe defect can be low priority if nobody is affected yet, and a cosmetic defect can be critical the week before launch. Writing both rationales separately stops the most common triage argument before it starts.
 
 ## Sources
 
