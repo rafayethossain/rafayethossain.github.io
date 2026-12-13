@@ -12,7 +12,7 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 ---
 
@@ -156,6 +156,26 @@ Before launching your strategy, ensure you've covered these bases:
 ## Starting point
 
 Draft the stakeholder map and calendar for your current project in one page. Ask two stakeholders whether the cadence and format fit — then adjust. A communication plan nobody was consulted on rarely survives first contact.
+
+## Try it on your project (35 minutes)
+
+Draft the one-page communication plan for your current project (audiences as roles only -- "Sponsor," "Dev team," "Support lead" -- no real names or organizations). Columns come straight from the four questions in the introduction:
+
+| Audience (role) | Information they need | Channel matched to purpose | Cadence | Sender (role) | Escalation path if urgent |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+
+Channel discipline while you fill it: task boards/records for assignments and decisions (chat is for questions; decisions taken in chat get written back to the record the same day), email/video for formal updates and complex discussion, shared dashboard for status visibility. Then ask two stakeholders whether the cadence and format fit their needs -- a plan nobody was consulted on rarely survives first contact.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Audience coverage | Audiences mapped / stakeholders identified in your stakeholder list | 100% mapped; unmapped audiences get a row or a conscious "monitor only" note |
+| Decision-recording habit | Decisions taken in chat this week that were written back to the record / total chat decisions (your count next week) | Trending to 100% -- the audit trail is the point |
+
+**Insight:** communication failure is usually mismatch, not volume -- flooding people with low-value updates buries what matters, while withholding decision-relevant information forces guessing. Mapping need -> channel -> cadence -> sender resolves the apparent over/under-communication contradiction audience by audience.
 
 ## Related reads
 
