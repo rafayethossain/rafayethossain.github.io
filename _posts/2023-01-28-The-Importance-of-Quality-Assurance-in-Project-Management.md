@@ -131,6 +131,29 @@ Build quality into the process from day one: validated requirements, testable ac
 
 Quality is ultimately a reputation signal: deliverables that work as promised, defects handled openly, and metrics stakeholders can check.
 
+## Try it on your project (40 minutes)
+
+Apply this QA checklist to your current release (generic labels only -- "Release A," feature names paraphrased, counts instead of confidential details):
+
+| QA practice | Present this release? (y/n) | Evidence (where a reviewer can check it) |
+|---|---|---|
+| Requirements validated before build (testable criteria agreed with stakeholders) | | |
+| Traceability: each requirement -> test evidence | | |
+| Testing spread across the cycle (not only at the end) | | |
+| Acceptance criteria defined *with* stakeholders, testable as written | | |
+| Defect tracking with severity rationale and triage routine | | |
+| Post-launch monitoring defined (metrics, alerts, owners) before release | | |
+
+Then take the one practice marked "no" and write the smallest version you can adopt this release (for example, "acceptance criteria checklist on the next 3 requirements" rather than a new QA department).
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Practice coverage | Practices present / 6 rows | Rising release over release; every "no" has a dated small step |
+| Defect escape rate | Post-release defects found by users / features released (your counts, per release) | Your own trend line -- the direction that matters is *your* escapes falling, not a borrowed benchmark |
+| Rework share | Rework hours / total delivery hours in the release (your tracking) | Visible and falling after the adopted practice lands |
+
+**Insight:** defects found late generally cost more to fix than defects found early -- that direction is reliable, but fixed multipliers ("10x," "100x") are heuristics from specific studies, not laws. Measure your own escape rate and rework, and QA investment argues for itself with your numbers.
+
 ## Related reads
 
 - [Project Monitoring and Control](/project-monitoring-control-guide/) — keep quality visible during delivery.
