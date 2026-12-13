@@ -75,6 +75,36 @@ Tests the interactions between two or more integrated modules. This level catche
 
 *   **Example:** Testing how a login module interacts with a user database.
 
+#### Integration, done stepwise (not "big bang")
+
+Integration testing builds the architecture while testing the interfaces between modules -- combining everything at once ("big bang") should be the last resort, because a failure then has fifty suspects. Two disciplined orders:
+
+**Top-down** (main control first, stubs below):
+1. Use the main control module as the test driver; substitute *stubs* (dummy placeholders) for everything directly below it.
+2. Replace stubs one at a time with real components (depth-first or breadth-first).
+3. Test after each integration.
+4. When a set passes, replace the next stub.
+5. Run regression tests after each step to catch newly introduced errors.
+
+**Bottom-up** (leaves first, drivers above):
+1. Combine low-level components into *clusters* (builds) performing one sub-function.
+2. Write a *driver* (dummy caller) to coordinate each cluster's test input/output.
+3. Test the cluster.
+4. Remove drivers and combine clusters upward.
+
+Top-down finds major control/design flaws early and yields a working skeleton quickly, at the cost of stub effort and late low-level testing. Bottom-up needs no stubs and tests utilities thoroughly, but the whole program does not exist until the final integration. Either way: add one piece, test, then regress.
+
+#### Alpha, beta, and smoke testing
+
+| | Alpha | Beta |
+|---|---|---|
+| Where | At the developer's site | At customer sites, in real use |
+| Who | A representative group of end users, developer present and recording problems | End users in their own environment, reporting problems back |
+| Control | Controlled environment | Uncontrolled, real-world conditions |
+| Purpose | Find errors and usage problems before wider release | Find remaining errors in real use, then fix and prepare for general release |
+
+**Smoke testing** is the frequent (often daily) check of the newest build for *showstopper* errors: integrate the build, run the critical-function tests, and reject the build if they fail. Benefits: integration risk surfaces daily instead of at the end, errors are found while the newest changes are still the suspects (diagnosis is simpler), and progress is assessable day by day. Limitations: it is shallow -- it checks only critical functions, does not replace full testing, needs a working automated daily build, and a pass can breed false confidence. (Keep smoke distinct from sanity testing above: smoke gates a build *before* detailed testing; sanity re-checks a specific fix *after* a change.)
+
 ### System Testing
 
 Tests the complete and integrated software system against the specified requirements, including non-functional checks at system level.
