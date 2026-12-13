@@ -113,9 +113,25 @@ Practical experience is crucial for understanding new tools and concepts.
 
 Generated code, docs, and analysis are drafts. Run tests, check licenses (model and tool licenses restrict commercial use differently), and keep a human accountable for anything shipped.
 
-## A practical next step
+## Try it on your project (60 minutes)
 
-Pick one repetitive task in your week (notes, code review checklist, or research summary) and test one open-source AI tool on it. Keep what saves time; drop what adds noise.
+Trial one tool properly using the verification gate from this post -- on a repetitive, low-risk task from your own week (generic description only; no real code, data, or project names pasted into any tool). First, screen the tool itself:
+
+| Gate check | Your finding (with where you verified it) |
+|---|---|
+| Maintenance: recent releases/commits? (dates) | |
+| License: tool license + model license, commercial use allowed? | |
+| Data handling: what leaves your machine, what is logged/retained? | |
+| Permissions: read-only/draft mode available? Cost controls? | |
+
+Then run the before/after trial: do the same bounded task manually (time it), then with the tool (time it, including review/fix time), and count defects or rework the tool introduced that you had to correct.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Net time saved | Manual time - (tool time + review/fix time), same task, your timings | Positive on *your* task, recorded honestly -- a negative result is a successful trial too (it saved you adoption) |
+| Output defect count | Errors/rework spots you corrected / outputs produced | Every defect logged with its type (wrong API, stale knowledge, style); repeated same-type defects = do not adopt for that task class |
+
+**Insight:** generated code, docs, and analysis are drafts. Run tests, check both licenses, and keep a human accountable for anything shipped -- and remember self-hosting reduces data leaving your network but does not automatically guarantee privacy (configuration, logging, and extensions still decide). Evaluate by capability and permissions model, not brand lists, because tool names in this category change quickly.
 
 ## Related reads
 
