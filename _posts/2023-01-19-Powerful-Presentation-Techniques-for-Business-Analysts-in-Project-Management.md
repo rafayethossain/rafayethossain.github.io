@@ -267,6 +267,27 @@ Track these metrics to improve over time:
 
 A good presentation does not prove how smart you are; it helps the audience decide well.
 
+## Try it on your project (45 minutes)
+
+Build a 7-slide STORY outline for one real decision you need (label the project generically -- "Decision A"; every figure must be *your* measured number with its source and period, or a bracketed placeholder like `[baseline support calls, last quarter]` -- never a copied percentage):
+
+| Slide | STORY element | Your one-line content | Figure + source (or placeholder) |
+|---|---|---|---|
+| 1 | Situation (shared goal, in their words) | | |
+| 2-3 | Tension (what the evidence shows, visualized) | | |
+| 4-5 | Options (2-3, each with cost/time/risk trade-off) | | |
+| 6 | Recommendation (one, with the reason tied to impact) | | |
+| 7 | Yield (expected outcome + how/when it will be measured) | | |
+
+Apply the "so what?" test to every slide: after each slide's content, write the sentence it must make a stakeholder think. Any slide failing the test gets cut or rewritten before you polish visuals. Time the spoken run-through; if slides 2-3 (tension) take longer than 4-6 combined, the problem is still being described, not decided.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Decision readiness | Recommendation + expected outcome + measurement plan all present (yes/no each) | 3/3 before you present -- a deck without a measurable yield cannot succeed, only end |
+| Placeholder discipline | Bracketed placeholders remaining at rehearsal / total figures | 0 at presentation time; placeholders are planning aids, presenting one is announcing unfinished work |
+
+**Insight:** a presentation succeeds when the audience can decide, not when the slides impress. The fictional illustration in this post (with placeholder figures) exists to show format -- your numbers, sources, and baselines are what make the same format trustworthy in your room.
+
 ## Related reads
 
 - [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — know your audience.
