@@ -135,7 +135,7 @@ Why bother drawing the V? Four payoffs, especially where failure is expensive: t
 <circle cx="100" cy="50" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
 <circle cx="180" cy="130" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
 <circle cx="260" cy="210" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
-<circle cx="320" cy="290" r="24" stroke-width=" accent" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
+<circle cx="320" cy="290" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
 <circle cx="360" cy="290" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
 <circle cx="420" cy="210" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
 <circle cx="500" cy="130" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
