@@ -2,7 +2,7 @@
 layout: post
 title: "How to Create a Work Breakdown Structure (WBS)"
 subtitle: "A step-by-step guide to breaking project work into manageable pieces."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags:
   [
@@ -82,6 +82,28 @@ By breaking down the project scope into these work packages and sub-tasks, the t
 In this hypothetical, each work package now has an owner a planner can estimate and assign, and progress can be rolled up to the deliverable level. (Outcomes in a real project still depend on estimates, staffing, and execution — the WBS makes that work visible, it does not guarantee success.)
 
 A good WBS makes the project easier to estimate, assign, and track. If a task still feels fuzzy, break it down one more level.
+
+## Try it on your project (40 minutes)
+
+Build a three-level WBS for one deliverable of your current project (label it "Deliverable A"; generic element names only). Number every element (1.0 project, 1.1 deliverable, 1.1.1 work package) and write a one-line dictionary entry per work package: description, deliverable output, owner role, assumptions/exclusions.
+
+| Code | Element (generic name) | Dictionary note (one line) |
+|---|---|---|
+| 1.0 | Project A | |
+| 1.1 | Deliverable A | |
+| 1.1.1 | | |
+| 1.1.2 | | |
+| 1.1.3 | | |
+| 1.2 | Deliverable B | |
+
+Then audit with the 100% rule: do the children of each element sum to exactly the parent's scope -- nothing missing, nothing extra? A child that is really a scheduled *activity* ("hold workshop Tuesday") belongs in the schedule, not the WBS; move it and note the move.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| 100% rule check | Elements whose children exactly cover the parent (pass/fail per element) | All pass; gaps/excesses listed as scope questions with owners |
+| Work-package size | Lowest-level elements a planner can estimate and assign to one owner (count vs total lowest-level) | 100% estimable/assignable -- anything larger gets decomposed or flagged |
+
+**Insight:** the WBS shows *what* scope exists; the schedule shows *when and in what order* activities happen. Mixing the two produces a task list with no scope guarantee -- dependencies and dates belong to the schedule/CPM side, coverage completeness belongs here.
 
 ## Related reads
 
