@@ -207,6 +207,12 @@ To ensure a robust and high-quality front-end, consider these best practices:
 *   **Collaborate:** Foster strong communication between developers, designers, and QA engineers.
 
 
+<figure style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 680 191" width="680" role="img" aria-label="Stacked diagram of front-end testing layers: component, browser, accessibility." style="max-width:100%;height:auto">
+<defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="80" y="25" width="520" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.25;stroke:var(--color-border)"/><text x="340" y="45" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Accessibility</text><text x="340" y="61" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">keyboard + contrast</text><rect x="107" y="77" width="465" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.55;stroke:var(--color-border)"/><text x="340" y="97" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Browser</text><text x="340" y="113" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">real engine</text><rect x="135" y="129" width="410" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.85;stroke:var(--color-border)"/><text x="340" y="149" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Component</text><text x="340" y="165" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">fast, focused</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Front-end testing layers: fast component tests at the base, browser tests above, accessibility checks across.</figcaption>
+</figure>
 ## Try it on your project (40 minutes)
 
 On a small practice page or a safe test page of your own (never a production system with real user data):
