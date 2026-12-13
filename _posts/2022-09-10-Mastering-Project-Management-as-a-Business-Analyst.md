@@ -3,7 +3,7 @@ layout: post
 title: "Project Management for Business Analysts: Where BA Work Meets Delivery"
 subtitle: "How BA work supports scope, schedule, risk, quality, and stakeholder alignment — without taking over the PM's job."
 date: 2025-08-05
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "How business analysts support project management: scoping, requirements, stakeholder engagement, quality, monitoring, and lessons learned."
@@ -133,6 +133,27 @@ Business analysts should establish feedback loops to gather feedback from stakeh
 Business analysts should encourage a culture of continuous learning and growth within the project team. By promoting knowledge sharing, providing opportunities for professional development, and embracing new methodologies and tools, business analysts contribute to the ongoing improvement of project management practices.
 
 The BA contribution to project management is clarity where it matters most: a defensible scope, testable requirements, visible risks, engaged stakeholders, and honest progress reporting. Done consistently, that support lets the Project Manager manage delivery while the BA protects business value.
+
+## Try it on your project (30 minutes)
+
+Draw the BA/PM responsibility chart for your current project (roles only -- "BA," "PM," "PO," "Dev lead," "QA lead" -- no people's names). For each phase, name who *inputs*, who *decides*, and who *hands off to whom*:
+
+| Phase | BA inputs (clarified requirements, acceptance criteria) | PM owns/decides (plan, schedule, budget, risks) | Hand-off (artifact + receiver role) |
+|---|---|---|---|
+| Initiation | | | |
+| Planning | | | |
+| Execution / sprints | | | |
+| Monitoring & acceptance | | | |
+| Closure | | | |
+
+Rules to encode while you draw: Developers size their own work (the BA/PM clarify value and constraints, they do not estimate); testing is QA-owned, with the BA supporting acceptance criteria and UAT readiness; the PM is accountable for delivery management even where the BA shapes content decisions.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Hand-off coverage | Hand-offs naming both giver role and receiver role / total hand-offs listed | 100% named -- an unnamed receiver is a dropped ball scheduled for later |
+| Ownerless items | Decisions/artifacts with no accountable role (count) | 0; assign or explicitly accept each one in the chart |
+
+**Insight:** most BA/PM friction is not personality -- it is uncharted hand-offs discovered mid-phase. The chart's value is making the seams visible while they are still pencil lines: who clarifies, who decides, who estimates, and who accepts are four different verbs, and projects suffer when one role silently absorbs all four.
 
 ## Related reads
 
