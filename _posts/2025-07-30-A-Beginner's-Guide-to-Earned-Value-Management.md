@@ -82,6 +82,23 @@ From these core metrics, several key performance indicators (KPIs) and variances
 *   **Estimate at Completion (EAC):** Forecast total cost. The common EAC = BAC / CPI assumes future cost efficiency equals past efficiency -- state that assumption, and use a different formula (for example AC + bottom-up re-estimate) when the future work differs from the past.
 *   **To-Complete Performance Index (TCPI):** Cost efficiency required on remaining work to hit a target budget: TCPI = (BAC - EV) / (BAC - AC) for the original BAC. A TCPI far above past CPI means the target is unrealistic.
 
+<figure style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 680 330" width="680" role="img" aria-label="Schematic earned value chart: Planned Value rises to the budget at completion; Earned Value lags below it (behind schedule); Actual Cost runs above Earned Value (over budget)." style="max-width:100%;height:auto">
+<line x1="90" y1="60" x2="560" y2="60" stroke-width="1.5" stroke-dasharray="6 5" style="stroke:var(--color-border)"/>
+<line x1="90" y1="40" x2="90" y2="280" stroke-width="1.5" style="stroke:var(--color-border)"/>
+<line x1="90" y1="280" x2="560" y2="280" stroke-width="1.5" style="stroke:var(--color-border)"/>
+<polyline points="90,280 200,240 320,190 440,120 560,60" fill="none" stroke-width="3" style="stroke:var(--color-text-muted)"/>
+<polyline points="90,280 200,248 320,218 440,162 560,100" fill="none" stroke-width="3" style="stroke:var(--color-accent)"/>
+<polyline points="90,280 200,255 320,230 440,175 560,110" fill="none" stroke-width="3" style="stroke:var(--color-heading)"/>
+<text x="570" y="65" font-size="14" font-weight="700" style="fill:var(--color-text-muted)">PV</text>
+<text x="570" y="105" font-size="14" font-weight="700" style="fill:var(--color-accent)">AC</text>
+<text x="570" y="115" font-size="14" font-weight="700" style="fill:var(--color-heading)">EV</text>
+<text x="95" y="52" font-size="12" style="fill:var(--color-text-muted)">BAC (total budget)</text>
+<text x="90" y="305" font-size="12" style="fill:var(--color-text-muted)">Time -&gt;</text>
+<text x="325" y="305" text-anchor="middle" font-size="13" style="fill:var(--color-text-main)">EV below PV = behind schedule · AC above EV = over budget</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Illustrative shape only (not project data): how the three curves separate when a project is both late and over budget. BAC = Budget at Completion.</figcaption>
+</figure>
 ## Benefits of EVM
 
 Implementing EVM offers numerous benefits for project managers and stakeholders:
