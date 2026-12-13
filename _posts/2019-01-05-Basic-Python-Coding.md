@@ -3,7 +3,7 @@ layout: post
 title: "Basic Python Coding for Beginners"
 subtitle: "A small starter page for variables, numbers, booleans, and strings in Python."
 date: 2019-01-05
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A beginner-friendly starter for basic Python coding: variables, numbers, booleans, strings, and a few simple examples."
@@ -129,9 +129,26 @@ a = "This is a single\
 print(a)
 ```
 
-## A practical next step
+## Try it on your project (20 minutes)
 
-Type these examples yourself (don't just copy-paste), then change one value at a time and see what happens. That small habit builds confidence fast.
+Predict-then-run drills. For each snippet, write your predicted output *before* running it. These have fixed answers -- check yourself honestly:
+
+| # | Snippet | Your prediction | Actual output |
+|---|---|---|---|
+| 1 | `print(7 / 2, 7 // 2, 7 % 2)` | | |
+| 2 | `print(bool("False"), bool(""))` | | |
+| 3 | `a = 5; b = a; b += 1; print(a, b)` | | |
+| 4 | `l1 = [1, 2]; l2 = l1; l2.append(3); print(l1)` | | |
+| 5 | `print([1, 2] == [1, 2], [1, 2] is [1, 2])` | | |
+
+**Answers:** 1) `3.5 3 1` -- `/` divides, `//` floors, `%` remainders. 2) `True False` -- any non-empty string is truthy, even the word "False". 3) `5 6` -- numbers are immutable, so rebinding `b` does not touch `a`. 4) `[1, 2, 3]` -- lists are mutable and `l2` names the *same* list. 5) `True False` -- equal values, different objects; `==` compares values, `is` compares identity.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Prediction accuracy | Correct predictions / 5 on first attempt | 4-5/5; every miss gets a one-line explanation in your own words |
+| Trap list | Which traps (truthiness, aliasing, identity) caught you | Re-drill those specific traps in a week; they are the ones that bite in real code |
+
+**Insight:** `bool("False")` being `True` and a copied list changing under its original name are not Python trivia -- they are the two beginner bugs that survive code review because the code "looks right." Predicting output before running is the cheapest debugger you own.
 
 ## Practice resources
 
