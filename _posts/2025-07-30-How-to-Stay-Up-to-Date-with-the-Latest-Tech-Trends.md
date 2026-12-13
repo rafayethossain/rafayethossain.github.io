@@ -98,9 +98,25 @@ Automate your trend monitoring to save time and ensure you don't miss important 
 
 Ask of any new source or trend: Does it affect my current stack or next role? Is there a primary source or data behind the claim? Who benefits if I believe it? Two yeses earn a trial; hype alone earns none.
 
-## A practical next step
+## Try it on your project (45 minutes to set up, then quarterly)
 
-Choose two reliable sources (one newsletter, one community/channel) and one hands-on practice project. A small routine beats trying to follow everything.
+Build your source diet deliberately instead of accumulating subscriptions. For each candidate source, answer the three triage questions from this post (affects my stack/next role? primary source or data behind claims? who benefits if I believe it?) -- two yeses earn a trial, hype alone earns none:
+
+| Source (name + type: primary/newsletter/community) | Triage answers (3 questions) | Decision (keep / trial 1 quarter / drop) | Exportable? (can I leave with my list/data?) |
+|---|---|---|---|
+| Primary source 1 (vendor engineering blog / standards body) | | | |
+| Primary source 2 | | | |
+| Community channel (one, not five) | | | |
+| Hands-on trial this quarter (one technology, tied to real work) | | | |
+
+Prefer exportable formats (RSS/opml, plain lists) over single-service lock-in -- Pocket's 2025 shutdown is the standing lesson that reading lists die with services. Treat paywalled analyst summaries as claims to verify, and judge secondary coverage against primary sources (release notes, specs, engineering blogs).
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Triage discipline | Sources passing triage and kept / total sources subscribed | A short list (roughly 2 primary + 1 community) actually read -- measure kept÷subscribed each quarter and prune |
+| Trial conversion | Hands-on trials completed per quarter (built/tested something, however small) | At least 1 per quarter; reading about a technology twice without touching it counts as 0 |
+
+**Insight:** staying current is triage under abundance. A small routine -- few primary sources, one-filter community, quarterly hands-on trial -- beats total coverage attempts, because the goal is judgment about your own stack, not awareness of everything.
 
 ## Related reads
 
