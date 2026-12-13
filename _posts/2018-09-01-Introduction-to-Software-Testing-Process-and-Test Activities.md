@@ -94,6 +94,19 @@ ISTQB names similar work differently, which is why guides do not always match wo
 **Exit Criteria:** Test Summary Report prepared, reviewed, and approved; all test artifacts archived; lessons learned documented and shared; release decision and any deferred defects recorded.
 
 
+## The V-model view: every build phase has a test partner
+
+Read the six phases above as the right side of a V. On the left (development) sits requirements, then system design, architecture design, module design. Each left-side level has a test level on the right that verifies it:
+
+| Development level (left) | Test partner (right) | What is checked |
+|---|---|---|
+| Requirements | Acceptance / user acceptance testing | Does the delivered system meet the business need? Users decide: accept or reject |
+| System design | System testing | Does the whole software match the system design in its real environment? |
+| Architecture / module design | Integration testing | Do the assembled modules interface as designed? |
+| Module design | Unit testing | Does each module do what its design specifies? |
+
+Why bother drawing the V? Four payoffs, especially where failure is expensive: test planning starts at requirements time (not after code); verification happens at every level, not only at the end; traceability runs down one side and up the other (requirement -> acceptance test is a straight line); and entry/exit criteria per level become concrete ("no integration testing until module tests pass their exit criteria"). UAT itself differs from earlier levels in who decides (customers/end users, against business requirements and real scenarios, in a realistic environment) -- unit through system testing ask "does it work as built?", UAT asks "is it what we asked for, and can we accept it?"
+
 ## Benefits of STLC
 
 Implementing the STLC offers significant advantages:
