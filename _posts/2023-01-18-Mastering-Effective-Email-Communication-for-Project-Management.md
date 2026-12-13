@@ -201,6 +201,26 @@ Then gradually implement the other strategies.
 
 ---
 
+## Try it on your project (25 minutes)
+
+Take one real email you recently sent that generated confusion or follow-up (anonymize completely: generic names/project label, no quotes from real threads, no links or figures). Rewrite it with the six-part structure from this post -- purpose in the subject/first line, needed context only, scannable structure, explicit action with owner and date (or an explicit "no action needed"):
+
+| Audit question (before sending) | Original email | Your rewrite |
+|---|---|---|
+| Would a reader who knows nothing about the project understand why this was sent? | | |
+| Is the action crystal clear -- who does what by when, or "no action needed"? | | |
+| Can the key points be scanned in 30 seconds (subject line states purpose, bullets/white space)? | | |
+| Does the subject line tell the whole story ("[Project] Status: one blocker needs Thursday decision" beats "Update")? | | |
+
+Score both versions, then send only the rewrite pattern forward -- keep the original private (do not publish either version).
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Audit pass | Questions answered yes / 4, per version | Rewrite 4/4; original scored honestly for contrast |
+| Clarification load (following week) | "What do you mean?" replies + clarification meetings caused by your project emails (your count) | Trending down as the pattern sticks; each clarification traces to a missing element you can name |
+
+**Insight:** follow up once with reference ("following up on Tuesday's note on X -- need your input on questions 2 and 4 by Friday"), then escalate the *channel* (short call, loop in the owner) rather than resending louder. And only attribute a project delay to email when you can trace that specific delay to that specific misunderstanding -- everything else is guesswork.
+
 ## Related reads
 
 - [Communication Skills for Business Analysts in Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/) — the bigger communication picture.
