@@ -2,7 +2,7 @@
 layout: post
 title: "Mobile App Testing Fundamentals"
 subtitle: "A practical guide to testing mobile apps across devices, networks, and real user conditions."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [sqa, software testing, mobile testing, mobile app testing, quality assurance, qa, mobile development, android testing, ios testing]
 image: /assets/img/diary.png
@@ -140,9 +140,24 @@ Choose a mobile app you use frequently (for example a social, note-taking, or ga
 Document your observations and any bugs you find. This hands-on exercise will help you understand the practical application of mobile testing fundamentals.
 
 
-## A practical next step
+## Try it on your project (30 minutes)
 
-Test one critical flow on two different devices and two network conditions (for example, Wi-Fi and poor mobile data). You'll usually find issues that a single-device test misses.
+Build the device/OS matrix your testing actually needs, from your own analytics (aggregate percentages only -- no user data, no internal links, no product names beyond generic labels like "App A"):
+
+| Device class / OS version | Share of your active users (%) | Tested this release? (y/n) | Failure cost if broken (low/med/high) |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+
+Now rank the rows by *share × failure cost*. Your test devices and emulators should cover the top of that ranking first. If a top-row combination is untested, that is your next test investment -- write it down as a risk with an owner.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Matrix coverage | Active-user share covered by tested combinations / total active-user share | Top combinations covering the large majority of users tested every release; long tail consciously accepted |
+| Untested top-risk cells | Rows in your top rank marked untested | 0 -- or an explicit risk acceptance with owner and date |
+
+**Insight:** you cannot test every device/OS combination, and trying spreads effort evenly over unequal risk. The matrix turns "test on everything" into a defensible allocation: most coverage where most users and most failure cost are, and a written decision for everything else. Emulators and cloud device farms then fill the gaps you chose -- in that order.
 
 ## Related reads
 
