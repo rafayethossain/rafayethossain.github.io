@@ -140,6 +140,15 @@ Choose a mobile app you use frequently (for example a social, note-taking, or ga
 Document your observations and any bugs you find. This hands-on exercise will help you understand the practical application of mobile testing fundamentals.
 
 
+## The compatibility-matrix procedure
+
+The matrix in the exercise below follows a standard four-step procedure -- worth naming explicitly because "test on many devices" without it degenerates into testing whatever is on the desk:
+
+1. **List probable configurations** -- combinations of browser/OS/device/connection your analytics say users actually run.
+2. **Build a compatibility matrix** characterising each combination (this post's exercise table is that matrix, weighted by user share and failure cost).
+3. **Derive tests** that exercise your key features in each selected combination -- probable combinations, deliberately *not* every possible one.
+4. **Run, record deviations, fix or document** -- differences that remain become known-issue notes with owners, not silent surprises for the next release.
+
 ## Try it on your project (30 minutes)
 
 Build the device/OS matrix your testing actually needs, from your own analytics (aggregate percentages only -- no user data, no internal links, no product names beyond generic labels like "App A"):
