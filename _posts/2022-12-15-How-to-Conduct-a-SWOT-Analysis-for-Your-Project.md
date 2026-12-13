@@ -14,7 +14,7 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 ---
 
@@ -94,6 +94,26 @@ Once you've completed your SWOT analysis, prioritize findings against the object
 Use the insights from your SWOT analysis to inform your decision-making and create a roadmap for success.
 
 A SWOT analysis is most useful when it leads to decisions. Keep it short, honest, and tied to actions.
+
+## Try it on your project (45-minute workshop)
+
+Run this project-applied SWOT in one workshop. First write the objective in one sentence ("Decide whether ____ can be delivered by ____ with acceptable risk" -- yours, anonymized). Strengths/weaknesses are internal to the project; opportunities/threats are external. Every item needs evidence -- a source you can point to, not an adjective ("two specialists confirmed available" beats "strong team").
+
+| Quadrant | Item (specific) | Evidence + date | Impact on the objective (high/med/low + why) |
+|---|---|---|---|
+| Strength (internal) | | | |
+| Weakness (internal) | | | |
+| Opportunity (external) | | | |
+| Threat (external) | | | |
+
+Rank by impact x evidence strength, keep only the top few per quadrant for action planning, and park the rest visibly. Convert the top items into actions: each action gets an owner role and a date. Then classify each action: does it use a strength on an opportunity (SO), fix a weakness via an opportunity (WO), use a strength against a threat (ST), or defend a weakness against a threat (WT)?
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Evidence ratio | Items with dated evidence / total items on the board | 100% -- unevidenced items leave the board or get an evidence task with owner |
+| Action conversion | Top findings converted to owned, dated actions | At most 3 live actions; the parked list is reviewed at the next gate, not forgotten |
+
+**Insight:** the list itself decides nothing -- prioritized, evidence-backed findings converted into actions do. And run the internal/external check out loud per item: most workshop errors are classification errors (an external vendor threat filed as a weakness), and they are cheapest to fix with a marker while the room is still there.
 
 ## Related reads
 
