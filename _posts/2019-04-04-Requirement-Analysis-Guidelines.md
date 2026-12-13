@@ -2,7 +2,7 @@
 layout: post
 title: "Requirements Analysis: A Practical Guide for Business Analysts"
 subtitle: "How to analyze, model, and refine software requirements so the team builds the right thing."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags:
   [
@@ -112,9 +112,24 @@ BPMN (Business Process Model and Notation, maintained by OMG) is a flowchart-bas
 **BPMN or UML?** Choose by question and audience. BPMN answers "how does this business process flow, step by step, and who does each step?" UML answers broader software questions (actors and use cases, classes and data, sequences and states). Many BA toolkits use both: BPMN for the business process, use-case/ERD/state models for the system that supports it.
 
 
-## A practical next step
+## Try it on your project (35 minutes)
 
-Pick one real process (leave request, order approval, support ticket). Draw the current flow with pools/lanes, one event, activities in verb-noun form, and one gateway. The awkward boxes you cannot place are exactly the requirements questions to ask next.
+Draw one current process at BPMN-lite level -- pool (one--two lanes), tasks, and one gateway -- using only generic labels ("Submit request," "Manager review," "System check"; no real organization or system names). Then token-walk three scenarios through your drawing and log every stuck point:
+
+| Scenario | Path taken (task names in order) | Stuck / missing path found | Fix to drawing |
+|---|---|---|---|
+| Happy path | | | |
+| Rejection at review | | | |
+| Timeout / no response | | | |
+
+A stuck token means a missing branch: no rejection path, no timeout exit, or an event with no flow. Fix the drawing until all three tokens reach an end state.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Walkthrough exceptions | Stuck points found across 3 scenarios (count) | Every exception fixed in the drawing; re-walk clean |
+| Model fitness | Each element answers the one question this model was drawn for (yes/no per element -- delete elements that don't) | No decorative elements survive |
+
+**Insight:** sequence flow lives inside a pool; message flow crosses pool boundaries. Drawing an approval that spans teams with sequence arrows alone hides exactly the hand-off where delays and lost requests occur. The token walk is how you catch that on paper instead of in production.
 
 ## Related reads
 
