@@ -2,7 +2,7 @@
 layout: post
 title: A Beginner’s Guide to Developing and Managing an Effective Project Budget
 subtitle: Practical tips for planning, tracking, and controlling a project budget.
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags:
   [
@@ -52,9 +52,26 @@ To ensure effective budget management, you need to follow some best practices. T
 - Communicating regularly with stakeholders about the project’s financial status
 - Re-forecasting remaining cost when scope or rates change, instead of defending the original number
 - Keeping a simple sheet: estimated cost, actual cost, variance, and owner per line item
-### A practical next step
+## Try it on your project (40 minutes)
 
-Start with a simple budget sheet: estimated cost, actual cost, variance, and owner for each major line item. Review it on a fixed schedule, not just when something goes wrong.
+Build a budget sheet for a real project -- with figures indexed or rounded if confidentiality requires (line items labelled generically: "Developer time," "Licences," "Infrastructure" -- no real vendor contracts or salary data). Columns: line item, estimated cost *with basis*, contingency assigned, actual cost to date, variance, owner.
+
+Size contingency from your risk list, not a flat percentage: for each top risk write probability x impact in cost terms and hold contingency against those; keep a separate management reserve under sponsor control for unknown-unknowns. Then review on a fixed cadence (write the dates in) -- variances found late have fewer remedies than variances found while replanning is still cheap.
+
+| Line item | Estimate + basis | Contingency (risk-linked) | Actual | Variance (est - actual) | Owner |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+| | | | | | |
+
+When scope or rates change, re-forecast remaining cost from current performance instead of defending the original number (earned value formalizes this -- see the EVM guide).
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Contingency traceability | Contingency amount tied to sized risks / total contingency | 100% traced; any remainder labelled management reserve with sponsor owner |
+| Variance review discipline | Reviews held on scheduled dates / reviews scheduled | 100% held; every material variance has a cause note + action |
+
+**Insight:** a copied flat percentage is a guess wearing a suit. Risk-sized contingency forces the useful conversation (which risks, how big, whose?), and the forecast habit -- re-estimating remaining cost when facts change -- is what separates a control tool from a kickoff decoration.
 
 ## Related reads
 
