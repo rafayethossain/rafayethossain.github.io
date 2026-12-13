@@ -2,7 +2,7 @@
 layout: post
 title: "A Practical Business Analysis Curriculum for Beginners"
 subtitle: "A step-by-step learning path for aspiring business analysts."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [business analysis, business analyst, ba course, business analysis fundamentals, requirements gathering]
 image: /assets/img/diary.png
@@ -112,6 +112,26 @@ This final module is about getting job-ready: evidence-based resumes and intervi
     -   Leveraging LinkedIn and industry events to connect with other professionals.
 
 By the end of this curriculum, you should have a solid foundation for junior BA work and a clearer idea of what to practice next.
+
+## Try it on your project (45 minutes to plan, 4 weeks to run)
+
+Turn the curriculum into a four-week study plan. For each week pick exactly one module from this post, and define three things before you start: the **artifact** you will produce (one page maximum), the **timebox** (total minutes), and the **finish check** (how you will know the artifact is good enough -- use the module's own key outputs).
+
+| Week | Module | Artifact to produce (anonymized practice version) | Timebox | Finish check |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+
+Use practice data ("Project A", invented requirements) for every artifact -- never copy a real employer's documents.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Artifacts produced | Finished artifacts / 4 planned | 4/4; a skipped week reschedules the artifact, it does not silently delete it |
+| Module discipline | New resources started before finishing the current module's artifact (count) | 0 -- finish one module's artifact before opening the next resource |
+
+**Insight:** curricula fail at the seams, not inside modules. The artifact-per-module rule is the seam: it converts "I studied elicitation" (uncheckable) into "here is my one-page elicitation plan for Practice Project A" (checkable). If a week produces no artifact, you did not study that module -- you browsed it. Plan the next four weeks accordingly.
 
 ## Related reads
 
