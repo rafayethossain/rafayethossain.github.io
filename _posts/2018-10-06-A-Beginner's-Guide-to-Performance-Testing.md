@@ -125,6 +125,22 @@ Different types of performance tests serve specific purposes:
 *   **Understand Your Application:** A good understanding of your application's architecture, critical business flows, and potential bottlenecks will help you design more effective tests.
 *   **Don't Forget the Database:** Databases are often a major bottleneck. Monitor database performance metrics (e.g., query times, connection pools, locks) during tests.
 
+<figure style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 680 320" width="680" role="img" aria-label="Schematic chart: p95 response time stays near flat then rises sharply as load passes the knee; a horizontal line marks the objective threshold. Averages hide the tail." style="max-width:100%;height:auto">
+<defs><marker id="perfArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs>
+<rect x="380" y="40" width="210" height="110" style="fill:var(--color-accent);fill-opacity:0.12"/>
+<line x1="90" y1="30" x2="90" y2="250" stroke-width="1.5" style="stroke:var(--color-border)"/>
+<line x1="90" y1="250" x2="590" y2="250" stroke-width="1.5" style="stroke:var(--color-border)"/>
+<line x1="90" y1="150" x2="590" y2="150" stroke-width="2" stroke-dasharray="6 5" style="stroke:var(--color-accent)"/>
+<polyline points="90,235 180,228 270,215 360,185 430,140 500,85 570,45" fill="none" stroke-width="3" marker-end="url(#perfArrow)" style="stroke:var(--color-heading)"/>
+<text x="595" y="154" font-size="12" font-weight="700" style="fill:var(--color-accent)">Objective</text>
+<text x="400" y="70" font-size="12" style="fill:var(--color-text-muted)">above objective: breach zone</text>
+<text x="360" y="200" font-size="13" font-weight="700" style="fill:var(--color-heading)">p95 response time</text>
+<text x="340" y="278" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)">Load increases -&gt;</text>
+<text x="35" y="145" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)" transform="rotate(-90 35 145)">Response time</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Schematic percentile behaviour (not measured data): flat near the origin, then a sharp rise past the knee. Objectives are written at p95/p99 with a measurement window -- averages hide the tail users feel.</figcaption>
+</figure>
 ## Try it on your project (45 minutes)
 
 Design one performance scenario for a safe test environment (never production with real user data; anonymize system names):
