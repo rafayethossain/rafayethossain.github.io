@@ -3,7 +3,7 @@ layout: post
 title: "How to Prepare for a Business Analyst Job"
 subtitle: "Practical tips for resumes, interviews, and getting ready for your first (or next) BA role."
 date: 2019-01-26
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 
@@ -334,9 +334,26 @@ They research their target market, analyze what hiring managers want, develop hy
 
 Most importantly, treat rejection as feedback. Each interview shows you something about your stories, your gaps, or the role fit.
 
-## A practical next step
+## Try it on your project (45 minutes)
 
-Pick one project from your experience and practice explaining it in two minutes: the problem, your role, the decision, and the result. That's a strong start for BA interviews.
+Audit your current resume bullet by bullet. For each experience bullet, check three things: a clear **action** verb describing *your* contribution, the **artifact** it produced (described generically -- "requirements workshop notes," never a confidential document or another organization's name), and a **verifiable result** you could defend in an interview (a count, a timeframe, a before/after you genuinely measured -- or an honest qualitative outcome if no number exists).
+
+| # | Your bullet (shortened) | Action? | Artifact? | Defensible result? | Rewrite |
+|---|---|---|---|---|---|
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+| 4 | | | | | |
+| 5 | | | | | |
+
+Rewrite the three weakest bullets using the pattern: *Action + artifact + result* ("Ran three elicitation workshops; produced a prioritized requirements list adopted for the next release cycle"). Delete any bullet whose result you cannot explain when questioned.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Bullet quality | Bullets passing all three checks / bullets audited | 5/5 in your audit sample; then run the same check over the full resume |
+| Defensibility | Claims you could *not* explain if asked (count) | 0 -- every number on the resume must survive "how was that measured?" |
+
+**Insight:** resumes fail interviews on defensibility, not formatting. A modest, provable claim ("cut clarification meetings by holding one weekly requirements review" -- where you can describe the before/after) beats an inflated percentage you invented under pressure. In interviews, use STAR for stories; a resume is an index of evidence, not the evidence itself.
 
 ## Related reads
 
