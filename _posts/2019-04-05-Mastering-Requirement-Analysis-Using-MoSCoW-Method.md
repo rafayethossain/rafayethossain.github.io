@@ -2,7 +2,7 @@
 layout: post
 title: "How to Prioritize Requirements with the MoSCoW Method"
 subtitle: "A practical way to sort must-haves, should-haves, could-haves, and won't-haves."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis, moscow method, requirements prioritization]
 image: /assets/img/diary.png
@@ -91,6 +91,26 @@ The development team used the MoSCoW method to develop a roadmap for the project
 Limits: MoSCoW sorts *within* a release — it does not estimate effort, sequence dependencies, or validate that a "Must" is truly testable. Pair it with analysis, estimation, and traceability.
 
 MoSCoW works best when the team agrees on the rules before prioritizing. Keep "Must" truly non-negotiable, and be honest about what can wait.
+
+## Try it on your project (30 minutes)
+
+Prioritize a real slice of your backlog -- 10 to 15 items, anonymized as "Item 1…15" with one-line descriptions. For every item you mark **Must**, write the test it must pass: *without this, the release fails its stated objective, and there is no workaround.* If a workaround exists, it is not a Must (it is a Should at best). Mark **Won't (this time)** explicitly with the release it is deferred to -- Won't never means never.
+
+| Item | Category (M/S/C/W) | One-line rationale | Workaround exists? (for Musts) |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| … | | | |
+
+Then run the inflation check with the team: read only the Must list aloud. If deadlines cannot absorb all Musts, demote the weakest Musts until the set fits -- MoSCoW's value is the forced conversation, not the labels.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Must test pass rate | Musts with a stated failure consequence and no workaround / total Musts | 100% -- every demotion is recorded with its reason |
+| Must load vs capacity | Must items vs what the team can actually deliver this cycle (their own estimate) | Musts fit capacity; overflow moved to Should/Won't *before* planning, not discovered during it |
+
+**Insight:** Must-inflation is MoSCoW's signature failure: everything stakeholders want becomes Must, the category stops meaning "no workaround," and the plan fails anyway -- just later and angrier. The workaround question, asked item by item in the room, is the entire cure.
 
 ## Related reads
 
