@@ -137,6 +137,54 @@ Beyond the basic elements, black-box design techniques help you choose test cond
 
 **Application**: For an age validation field (0-120), you might test one value from: negative numbers (invalid), 0-17 (minor), 18-65 (adult), 66-120 (senior), and >120 (invalid). This reduces redundant testing.
 
+### Equivalence partitioning guidelines, concretely
+
+Partitioning works fastest with explicit class rules:
+
+| If the input condition is... | Define |
+|---|---|
+| A range (e.g., 1 to 100) | 1 valid class + 2 invalid (below range, above range) |
+| A specific value | 1 valid (that value) + 2 invalid (below, above) |
+| A member of a set | 1 valid (in set) + 1 invalid (not in set) |
+| A boolean | 1 valid + 1 invalid |
+
+Then test **one representative per class** -- values inside a class should make the program behave the same way, so testing every value wastes effort. Boundary value analysis is the companion: errors cluster at edges, so test each bound with bound-1, bound, bound+1.
+
+**Worked example -- prime checker for an inclusive range 1 to 100** (input must be rejected outside the range; inside, report prime or not prime):
+
+| Input | Why this value | Expected result |
+|---|---|---|
+| 0 | Just below lower bound (invalid class) | Rejected: out of range |
+| 1 | Lower bound; 1 is not prime | Not prime |
+| 2 | Just above lower bound; smallest prime | Prime |
+| 53 | Typical valid prime (equivalence representative) | Prime |
+| 98 | Even composite near the top | Not prime |
+| 97 | Largest prime at or below 100 | Prime |
+| 99 | Just below upper bound; 9 x 11 | Not prime |
+| 100 | Upper bound; 10 x 10 | Not prime |
+| 101 | Just above upper bound (invalid class -- range check must reject it even though 101 is prime by value) | Rejected: out of range |
+
+Notice the last row: boundary testing checks the *range rule*, not just primality. Add invalid-type cases (negative, non-integer) where your input contract allows them.
+
+### Basis path testing: white-box coverage you can count
+
+Black-box techniques above use requirements only. White-box basis path testing uses the code's control flow: draw the flow graph (nodes = statements/decisions, edges = transfers), then derive a set of linearly independent paths -- every statement executes at least once across the set. Cyclomatic complexity counts how many paths the basis needs, three equivalent ways:
+
+- **V(G) = E - N + 2** (E = edges, N = nodes)
+- **V(G) = P + 1** (P = predicate nodes: decisions with two or more exits)
+- **V(G) = number of regions** in the graph (including the outside region)
+
+Worked example -- "largest of three" (`read a,b,c; if a>b ... else ...; if a>c ...` nested decisions, print max). Its flow graph has N=9 nodes, E=11 edges, P=3 predicates, so V(G) = 11-9+2 = 4 = 3+1 = 4 regions. The 4 basis paths, with test data:
+
+| Path | Route | Test input (a, b, c) | Expected |
+|---|---|---|---|
+| P1 | 1-2-3-4-9 | 9, 5, 3 | max = 9 |
+| P2 | 1-2-3-5-9 | 5, 3, 9 | max = 9 |
+| P3 | 1-2-6-7-9 | 3, 9, 5 | max = 9 |
+| P4 | 1-2-6-8-9 | 3, 5, 9 | max = 9 |
+
+A **graph matrix** (square table, 1 where an edge runs from the row node to the column node) cross-checks the count: sum (connections per row - 1) over rows that have connections, then add 1: here (0+1+1+0+0+1+0+0) + 1 = 4 -- matching E-N+2. Use all three formulas on your own graphs; agreement is your arithmetic check. As a rough reading aid only (commonly quoted bands, not a standard): 1-10 simple/low risk, 11-20 moderate, 21-50 complex/high, over 50 effectively untestable without refactoring -- judge by your codebase's coverage data, not the band alone.
+
 ### Decision Table Testing
 
 **Concept**: Ideal for testing complex logic where multiple conditions lead to different actions. A decision table maps all possible combinations of conditions to their corresponding outcomes.
