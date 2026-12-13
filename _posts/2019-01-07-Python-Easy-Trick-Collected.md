@@ -2,7 +2,7 @@
 layout: post
 title: "Python Snippets: A Small Collection of Useful Tricks"
 subtitle: "Short Python examples for quick reference and practice."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [software testing, test automation, python]
 image: /assets/img/diary.png
@@ -802,6 +802,25 @@ palindrome('taco cat') # True
 
 
 
+
+## Try it on your project (30 minutes)
+
+Do not collect snippets you have never run. Pick any three from this post, adapt each to your own small input, and execute it. For every adapted snippet, test three inputs: the normal case, an empty/degenerate case (empty list, empty string, zero), and one surprising case you invent (duplicates, negatives, very large value).
+
+| Snippet chosen | Your input (normal) | Output (ran it: y/n) | Empty/degenerate result | Surprising case + result |
+|---|---|---|---|---|
+| 1. | | | | |
+| 2. | | | | |
+| 3. | | | | |
+
+If a snippet crashes or its output differs from any comment beside it, you have found exactly why this step exists -- record the difference and fix your copy.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Executed adaptations | Snippets run successfully with your own input / 3 chosen | 3/3 executed; "reads correctly" does not count |
+| Edge cases tested | Degenerate + surprising cases run / 6 planned (2 per snippet) | 6/6, with crashes recorded as findings, not hidden |
+
+**Insight:** a snippet copied from anywhere -- including this page -- is a claim, not a fact. The adapt-and-execute habit (your input, your edge cases, recorded output) is what turns a collection of tricks into a personal toolkit you can trust under deadline pressure.
 
 ## Credits
 
