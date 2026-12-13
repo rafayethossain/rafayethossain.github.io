@@ -15,6 +15,15 @@ share-img: /assets/img/share-image.png
 permalink: /qa-to-ba-transition-guide/
 canonical_url: https://rafayethossain.github.io/qa-to-ba-transition-guide/
 meta_keywords: "qa to ba transition, software tester to business analyst, career change ba, business analysis career path, transferable qa skills"
+related_posts:
+  - url: "/2019-01-22-Introduction-to-Business-Analysis/"
+    note: "The BA role you are moving toward, defined"
+  - url: "/2019-01-20-A-Comprehensive-Curriculum-for-Beginners-IT-Business-Analysis-Course/"
+    note: "A study plan built from transferable QA skills"
+  - url: "/introduction-to-software-testing-guide/"
+    note: "Your testing foundation, reframed for BA work"
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "The stakeholder work that dominates BA days"
 ---
 
 Are you a tester who keeps asking, "Why are we building this?" That question is a good sign. It means you're already thinking past the test case and toward the business problem.
