@@ -24,6 +24,8 @@ related_posts:
     note: "version control basics for your projects."
   - url: "/2019-05-07-How-to-Write-SRS-Document/"
     note: "a place where clear writing matters."
+  - url: "/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
+    note: "Structure a document the way a use case structures a goal"
 ---
 
 Markdown is a way to format plain text with simple punctuation, so the source stays readable and converts cleanly to HTML. It is used for notes, documentation, README files, and blog posts. If you keep those files in Git, see [Basic Git Commands](/basic-git-commands/) for the workflow that goes with them.
