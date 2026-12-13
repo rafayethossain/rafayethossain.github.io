@@ -3,7 +3,7 @@ layout: post
 title: "Python Books Worth Reading: A Curated List"
 subtitle: "Beginner to advanced titles, with notes on editions and legal free editions."
 date: 2019-01-04
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A curated list of Python books for beginners and experienced developers, covering basics, web development, and data science — with edition and rights notes."
@@ -199,9 +199,25 @@ Links may move over time; the repository folder above is the stable entry point.
 *   [My First Python Selenium Script](/2019-01-09-My-First-Python-Selenium-Script/)
 
 
-## A practical next step
+## Try it on your project (one sitting, then weekly)
 
-Choose one book and one small project. Read a chapter, then apply it the same day. That keeps the reading from turning into passive scrolling.
+Turn this bibliography into a plan instead of a wish list:
+
+1. **Pick one book for one job.** Write the job in one sentence: "This book will help me ______ in my current work." If you cannot finish the sentence, you do not need the book yet -- park it.
+2. **Source it legitimately:** publisher, bookstore, or library. (This site intentionally does not link book downloads; rights in commercial titles belong to their authors and publishers.)
+3. **Schedule application, not just reading:** for each chapter, name the small task, snippet, or note you will produce from it, and the date.
+
+| Chapter/range | Pages read | Artifact produced (snippet, note, applied change) | Date |
+|---|---|---|---|
+| | | | |
+| | | | |
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Chapters applied | Chapters with an artifact / chapters read | Artifacts keep pace with reading; a chapter read with no artifact goes on the re-do list |
+| Job check (monthly) | Can you point to where the book changed your work? (yes + example, or no) | "No" twice in a row means switch books -- the list above is long for a reason |
+
+**Insight:** a book you finished but never applied is entertainment, not training. One book tied to a real job, read with a pen and a practice folder open, outperforms five skimmed titles -- and tells you exactly which title on this list to buy next, if any.
 
 ## Related reads
 
