@@ -218,6 +218,7 @@ layout: page
 <section class="topic-groups" aria-labelledby="topic-groups-title">
   <h2 id="topic-groups-title">Browse by topic</h2>
   <p class="topic-intro">All posts grouped by subject, in reading order within each group. Newest posts also appear under Latest posts above.</p>
+  {% assign topic_order = "Business Analysis|Project Management|Software Testing|Python & Tools|Career & Productivity" | split: "|" %}
   <nav class="topic-chips" aria-label="Jump to topic group">
     {% for topic in topic_order %}{% assign topic_posts_chips = site.posts | where: "topic", topic %}<a class="topic-chip" href="#topic-{{ topic | slugify }}">{{ topic }} ({{ topic_posts_chips.size }})</a>{% endfor %}
   </nav>
