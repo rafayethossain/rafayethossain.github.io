@@ -3,7 +3,7 @@ layout: post
 title: "How to Write Test Cases: A Practical Guide for QA Teams"
 subtitle: "A clear, step-by-step way to write test cases that other people can actually run."
 date: 2025-08-05
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to writing test cases: the essential fields, common design techniques, and simple habits that make your QA work easier to trust and maintain."
@@ -242,11 +242,28 @@ Now it's your turn! Choose a simple feature from an application you use daily (e
 Share your test case in the comments below or discuss it with a colleague. The best way to learn is by doing!
 
 
-## A practical next step
+## Try it on your project (30 minutes)
 
-Pick one feature you know well and write one test case using the eight fields above. Then ask a teammate to run it without extra explanation. If they get stuck, the test case needs more clarity.
+Pick one function or field from your current work (call it "input X" -- no real system names) that accepts a numeric or text input with a stated valid range. Write three test cases:
 
-That small feedback loop will improve your writing faster than any template.
+1. **Equivalence partition:** one value from a valid class and one from each invalid class you can identify.
+2. **Boundary values:** for each limit, test just below, at, and just above it (for example, limits 1 and 100 give: 0, 1, 2, 99, 100, 101 -- pick the subset your risk justifies and say why).
+3. **Decision-table fragment:** if the outcome depends on two conditions, write the condition combinations as rows and mark which combinations you will test.
+
+For each case, write the expected result *before* you run it, then execute and record pass/fail:
+
+| Case ID | Input / conditions | Expected result (written first) | Actual result | Pass? |
+|---|---|---|---|---|
+| TC-1 | | | | |
+| TC-2 | | | | |
+| TC-3 | | | | |
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Partition/boundary coverage | Classes and boundary points covered / identified | Every identified class hit at least once; each limit tested on/below/above or consciously skipped with a reason |
+| Oracle discipline | Expected results written before execution / total cases | 100% -- an expectation edited after seeing output is not a test, it is a transcription |
+
+**Insight:** equivalence partitioning controls *how many* cases you need (one per class); boundary value analysis controls *where* along the edges defects cluster. Teams that use only happy-path examples are not testing less carefully -- they are testing a different, smaller claim than they think.
 
 ## Sources
 
