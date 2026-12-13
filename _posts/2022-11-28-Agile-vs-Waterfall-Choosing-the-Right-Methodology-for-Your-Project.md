@@ -12,7 +12,7 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 ---
 
@@ -54,9 +54,26 @@ Agile needs a cross-functional, self-organizing team that talks to stakeholders 
 ### Project risk 
 Agile is better suited for projects with high levels of uncertainty and risk, while waterfall is better for projects with low levels of risk and a well-defined scope.
 
-## A practical next step
+## Try it on your project (30 minutes)
 
-Before choosing a methodology, answer three questions: how stable are the requirements, how often do stakeholders need to see progress, and how risky is late change? Your answers usually point to the right fit.
+Score your current project (label it "Project A" -- no real names) on the five considerations from this post. Every score needs an evidence note; a score without evidence is a guess wearing a number.
+
+| Consideration | Your score (plan-driven <-> iterative) | Evidence (one line: what you observed) |
+|---|---|---|
+| Requirements stability (how much will scope change after planning?) | | |
+| Feedback cadence needed (how soon must users see working increments?) | | |
+| Distribution (co-located vs many time zones; dependency structure) | | |
+| Timeline shape (single bounded delivery vs long-lived product releasing often) | | |
+| Risk profile (cost of late discovery vs cost of re-planning) | | |
+
+Place the project on the spectrum and write the hybrid you will actually run if it lands mid-way -- for example, plan-driven governance and milestones outside, iterative delivery inside, with the boundary named (what is frozen up front, what is re-planned each increment).
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Evidence completeness | Considerations with an evidence note / 5 | 5/5 -- an unevidenced score gets re-scored or marked unknown |
+| Placement defensibility | One-paragraph justification a skeptic could audit (scores + evidence + boundary) | Written and dated; revisit trigger named (e.g., scope churn exceeds the rate assumed) |
+
+**Insight:** size alone never decides this choice -- large programs run Agile with multiple teams, and small fixed-scope work can be plan-driven. Distribution, dependency structure, and how often users must see increments to correct course matter more than headcount. The honest output of this exercise is often a deliberate hybrid with a named boundary, not a pure label.
 
 ## Related reads
 
