@@ -144,9 +144,26 @@ Designing engaging software systems is iterative: research, prototype, test with
 
 
 
-## A practical next step
+## Try it on your project (40 minutes)
 
-Pick one screen in your product and sketch a low-fidelity version before touching design tools. Focus on layout, hierarchy, and the user's main action.
+Sketch one screen of your own product at low fidelity on paper (label the product generically -- "App A" -- and describe users by role, never real names or client data). Focus only on layout, hierarchy, and the user's main action:
+
+| Sketch element | Your entry |
+|---|---|
+| User role + their goal on this screen (one sentence) | |
+| Primary action (exactly one, visually dominant) | |
+| Information hierarchy (what the eye hits first, second, third) | |
+| Navigation in/out (where users arrive from, where they go next) | |
+| Persona evidence behind this design (research source + date -- or "assumption, to validate") | |
+
+Then run the 3-user check: give the sketch (or a clickable low-fi version) to three people matching that role, ask them to complete the main task without coaching, and record successes, time, and every hesitation point.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Task success | Users completing the main task unaided / 3 | 3/3 unaided on the primary action; every assist/hesitation logged with its location |
+| Evidence grounding | Design decisions tied to research (source+date) vs assumption (count) | Assumptions visibly listed with a validation owner -- personas built on stereotypes mislead design |
+
+**Insight:** ground every persona trait in observed data (interviews, analytics, support records) and revisit as evidence changes. And separate the claims: a clean UI removes friction from tasks users value -- validate retention or conversion effects by measuring them in your product, not by assuming aesthetics caused them.
 
 ## Related reads
 
