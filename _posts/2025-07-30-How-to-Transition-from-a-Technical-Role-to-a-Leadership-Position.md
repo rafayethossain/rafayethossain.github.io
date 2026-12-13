@@ -18,6 +18,13 @@ bigimg: /assets/img/cover.jpg
 permalink: /tech-to-leadership-transition/
 canonical_url: https://rafayethossain.github.io/tech-to-leadership-transition/
 meta_keywords: "technical to leadership, tech leadership skills, career path tech, software engineering leadership, how to become a tech lead, management transition tech"
+related_posts:
+  - url: "/importance-of-soft-skills-tech-professionals/"
+    note: "the skills this transition depends on."
+  - url: "/project-manager-team-collaboration-guide/"
+    note: "lead through collaboration."
+  - url: "/2023-01-17-Mastering-Effective-Communication-for-Project-Management/"
+    note: "communicate with clarity."
 ---
 
 Moving from a technical role toward leadership changes what "good work" means: less time producing, more time enabling others, deciding under uncertainty, and being accountable for outcomes beyond your own output. Note there are two distinct paths -- technical leadership (tech lead, architect, principal -- still hands-on and influential) and people management (recruiting, performance, budgets). This guide mainly covers shared ground, and flags where they diverge.
@@ -116,11 +123,5 @@ Technical leadership (tech lead / staff / principal -- still hands-on and influe
 | Rep completion | Planned leadership reps completed with feedback received / planned | Reps done *and* feedback collected -- doing management work informally without agreed scope, authority, or recognition is the trap to avoid |
 
 **Insight:** leadership starts before the title, but responsibility without agreed authority burns people out. Expand scope deliberately: volunteer, mentor, lead something small -- with the scope written down and a manager who knows. Influence is the asset; the title is bookkeeping.
-
-## Related reads
-
-- [The Importance of Soft Skills for Tech Professionals](/importance-of-soft-skills-tech-professionals/) — the skills this transition depends on.
-- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/) — lead through collaboration.
-- [Communication Skills for Business Analysts in Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/) — communicate with clarity.
 
 {% include blog-footer.html %}

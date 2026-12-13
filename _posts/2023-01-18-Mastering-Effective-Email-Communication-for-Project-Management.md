@@ -15,6 +15,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2023-01-17-Mastering-Effective-Communication-for-Project-Management/"
+    note: "the bigger communication picture."
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "tailor messages to stakeholders."
+  - url: "/project-manager-team-collaboration-guide/"
+    note: "keep teams aligned."
+  - url: "/project-monitoring-control-guide/"
+    note: "use status updates well."
 ---
 A vague project email can create confusion fast: missed actions, wrong assumptions, and long reply chains.
 
@@ -220,12 +229,5 @@ Score both versions, then send only the rewrite pattern forward -- keep the orig
 | Clarification load (following week) | "What do you mean?" replies + clarification meetings caused by your project emails (your count) | Trending down as the pattern sticks; each clarification traces to a missing element you can name |
 
 **Insight:** follow up once with reference ("following up on Tuesday's note on X -- need your input on questions 2 and 4 by Friday"), then escalate the *channel* (short call, loop in the owner) rather than resending louder. And only attribute a project delay to email when you can trace that specific delay to that specific misunderstanding -- everything else is guesswork.
-
-## Related reads
-
-- [Communication Skills for Business Analysts in Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/) — the bigger communication picture.
-- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — tailor messages to stakeholders.
-- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/) — keep teams aligned.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — use status updates well.
 
 {% include blog-footer.html %}

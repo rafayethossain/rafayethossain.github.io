@@ -16,6 +16,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "know your audience."
+  - url: "/2023-01-17-Mastering-Effective-Communication-for-Project-Management/"
+    note: "communicate beyond slides."
+  - url: "/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/"
+    note: "structure a persuasive argument."
+  - url: "/2023-01-15-Effective-Communcation-Strategies-for-Project-Management/"
+    note: "plan project communication."
 ---
 
 ## Key takeaways
@@ -287,12 +296,5 @@ Apply the "so what?" test to every slide: after each slide's content, write the 
 | Placeholder discipline | Bracketed placeholders remaining at rehearsal / total figures | 0 at presentation time; placeholders are planning aids, presenting one is announcing unfinished work |
 
 **Insight:** a presentation succeeds when the audience can decide, not when the slides impress. The fictional illustration in this post (with placeholder figures) exists to show format -- your numbers, sources, and baselines are what make the same format trustworthy in your room.
-
-## Related reads
-
-- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — know your audience.
-- [Communication Skills for Business Analysts in Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/) — communicate beyond slides.
-- [How to Prepare a Business Case](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/) — structure a persuasive argument.
-- [Effective Communication Strategies for Project Management](/2023-01-15-Effective-Communcation-Strategies-for-Project-Management/) — plan project communication.
 
 {% include blog-footer.html %}

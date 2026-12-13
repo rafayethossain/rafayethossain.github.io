@@ -16,6 +16,15 @@ image: /assets/img/cover.jpg
 bigimg: /assets/img/cover.jpg
 permalink: /state-based-oo-testing-guide/
 canonical_url: https://rafayethossain.github.io/state-based-oo-testing-guide/
+related_posts:
+  - url: "/how-to-write-test-cases-guide/"
+    note: "- transition tests are test cases; design them there."
+  - url: "/software-testing-types-guide/"
+    note: "- integration orders and levels this post refines for OO code."
+  - url: "/webapp-testing-guide/"
+    note: "- stateful user journeys across layers."
+  - url: "/software-reviews-defect-amplification-guide/"
+    note: "- review the state model before you test it."
 ---
 
 Some software is best understood as a machine with states: an order is New, Paid, Shipped, Delivered, Cancelled -- and most defects hide not in the states but in the *transitions* between them (what happens if Cancel arrives after Shipped? if payment succeeds twice?). State-based testing designs cases to cover states, transitions, and risky sequences. Object-oriented (OO) software adds a second twist: its structure (classes, inheritance, polymorphism) changes what "unit" and "integration" even mean. This guide covers both.
@@ -67,12 +76,5 @@ If Component A is class-based, add one OO check: name the class-level unit, and 
 | Sequence risk | Riskiest sequences (loops, cancel-after-ship style orderings) with a test each | Every named risky sequence has a case; "users won't do that" is a finding to test, not a reason |
 
 **Insight:** state coverage alone is a weak claim -- visiting every state proves nothing about the roads between them, which is where stateful defects live. Transition coverage is the practical target, sequence coverage is where the expensive surprises hide, and in OO code the class (with its state) replaces the function as the smallest honest unit.
-
-## Related reads
-
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) -- transition tests are test cases; design them there.
-- [Software Testing Types](/software-testing-types-guide/) -- integration orders and levels this post refines for OO code.
-- [WebApp Testing Essentials](/webapp-testing-guide/) -- stateful user journeys across layers.
-- [Software Reviews and Defect Amplification](/software-reviews-defect-amplification-guide/) -- review the state model before you test it.
 
 {% include blog-footer.html %}

@@ -18,6 +18,15 @@ bigimg: /assets/img/cover.jpg
 permalink: /project-manager-team-collaboration-guide/
 canonical_url: https://rafayethossain.github.io/project-manager-team-collaboration-guide/
 meta_keywords: "project team collaboration, effective teamwork, project manager guide, communication strategies, building trust in teams, project management tools"
+related_posts:
+  - url: "/2023-01-17-Mastering-Effective-Communication-for-Project-Management/"
+    note: "improve day-to-day clarity."
+  - url: "/2023-01-18-Mastering-Effective-Email-Communication-for-Project-Management/"
+    note: "reduce email confusion."
+  - url: "/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/"
+    note: "align BA and PM roles."
+  - url: "/project-monitoring-control-guide/"
+    note: "keep team work visible."
 ---
 
 Collaboration is not a mood; it is working conditions: shared goals and roles, channels people actually use, trust that speaking up is safe, and tools matched to the work. This guide covers how a project manager sets those conditions, the common obstacles, and the trade-off to watch -- collaboration done badly (too many meetings, unclear ownership) costs more time than it saves.
@@ -146,12 +155,5 @@ Collaboration done badly costs more than it saves -- too many meetings, unclear 
 | Agreement adherence | Instances the new agreement was followed / instances it applied (your tally) | Rising adherence; violations treated as process defects, not personal failures |
 
 **Insight:** small improvements in how the team works usually beat adding more process. Change one working agreement at a time, measure the same way before and after, and keep what demonstrably helps.
-
-## Related reads
-
-- [Communication Skills for Business Analysts in Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/) — improve day-to-day clarity.
-- [Mastering Effective Email Communication for Project Management](/2023-01-18-Mastering-Effective-Email-Communication-for-Project-Management/) — reduce email confusion.
-- [The Power of Collaboration Between Business Analysts and Project Managers](/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/) — align BA and PM roles.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — keep team work visible.
 
 {% include blog-footer.html %}

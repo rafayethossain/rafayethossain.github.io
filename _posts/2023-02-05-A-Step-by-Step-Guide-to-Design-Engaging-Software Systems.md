@@ -14,6 +14,13 @@ share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
+related_posts:
+  - url: "/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/"
+    note: "go deeper into wireframes."
+  - url: "/2018-09-30-Front-End-Testing-Fundamentals/"
+    note: "test the UI you design."
+  - url: "/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
+    note: "define user flows first."
 ---
 UI design decides whether users can complete their tasks without friction. This guide walks through the process end to end: research and personas, planning, wireframes and prototypes, usability testing, consistency and accessibility, developer handoff, and ongoing iteration.
 
@@ -164,11 +171,5 @@ Then run the 3-user check: give the sketch (or a clickable low-fi version) to th
 | Evidence grounding | Design decisions tied to research (source+date) vs assumption (count) | Assumptions visibly listed with a validation owner -- personas built on stereotypes mislead design |
 
 **Insight:** ground every persona trait in observed data (interviews, analytics, support records) and revisit as evidence changes. And separate the claims: a clean UI removes friction from tasks users value -- validate retention or conversion effects by measuring them in your product, not by assuming aesthetics caused them.
-
-## Related reads
-
-- [Master Wireframing for UI Design](/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/) — go deeper into wireframes.
-- [Front-End Testing Fundamentals](/2018-09-30-Front-End-Testing-Fundamentals/) — test the UI you design.
-- [How to Write Effective Use Cases](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) — define user flows first.
 
 {% include blog-footer.html %}

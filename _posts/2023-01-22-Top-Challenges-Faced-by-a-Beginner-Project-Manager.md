@@ -10,6 +10,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2022-10-10-Project-Management-Beginner's-Guide/"
+    note: "core PM basics."
+  - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
+    note: "reduce chaos with a usable plan."
+  - url: "/project-monitoring-control-guide/"
+    note: "catch issues early."
+  - url: "/project-manager-team-collaboration-guide/"
+    note: "work better with the team."
 ---
 
 Your first project management role can feel messy fast. People expect answers, the scope keeps moving, and you're still learning how the team works.
@@ -261,12 +270,5 @@ Pick the challenge from this post that matches your log (knowledge gap, resource
 | Estimate calibration (week 1) | Per task: estimated vs actual (ratio per task) | A personal baseline accumulating -- after several weeks your buffer comes from this column, not from borrowed rules |
 
 **Insight:** tackle one challenge at a time and build momentum through small, consistent wins. Buffers and change allowances must be sized from your own estimate-vs-actual history and risk -- any generic percentage (including ones in earlier drafts of posts like this) is a placeholder until your log replaces it.
-
-## Related reads
-
-- [Project Management Beginner's Guide](/2022-10-10-Project-Management-Beginner's-Guide/) — core PM basics.
-- [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — reduce chaos with a usable plan.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — catch issues early.
-- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/) — work better with the team.
 
 {% include blog-footer.html %}

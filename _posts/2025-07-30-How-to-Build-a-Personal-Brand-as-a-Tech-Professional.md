@@ -18,6 +18,13 @@ bigimg: /assets/img/cover.jpg
 permalink: /build-personal-brand-tech-professional/
 canonical_url: https://rafayethossain.github.io/build-personal-brand-tech-professional/
 meta_keywords: "personal branding for tech, tech professional brand, career growth tech, software engineer personal brand, how to build tech brand, tech industry networking"
+related_posts:
+  - url: "/stay-up-to-date-tech-trends/"
+    note: "keep learning in public."
+  - url: "/importance-of-soft-skills-tech-professionals/"
+    note: "skills that support your brand."
+  - url: "/nail-tech-interview-guide/"
+    note: "turn your brand into opportunities."
 ---
 
 A personal brand is the reputation people form from your visible work and conduct -- not a logo or a follower count. For tech professionals it grows from demonstrating competence in a defined niche, sharing useful work, and being consistent over time. This guide covers those steps, plus guardrails: never invent credentials, endorsements, or results, and never share an employer's confidential information to build visibility.
@@ -108,11 +115,5 @@ Guardrails while auditing: no invented credentials, endorsements, or results; no
 | Real outcomes (30 days) | Inquiries, collaborations, or opportunities that fit your niche and trace to your visible work (your count) | Any honest count beats follower growth; zero is data too -- adjust niche/content, not honesty |
 
 **Insight:** a personal brand is the reputation formed from visible work and conduct, not a follower count. Sustained, accurate contribution builds it slowly; inflated claims build it briefly. Judge progress by conversations and collaborations that fit your niche -- and by whether a stranger can verify what you claim.
-
-## Related reads
-
-- [How to Stay Up-to-Date with the Latest Tech Trends](/stay-up-to-date-tech-trends/) — keep learning in public.
-- [The Importance of Soft Skills for Tech Professionals](/importance-of-soft-skills-tech-professionals/) — skills that support your brand.
-- [The Ultimate Guide to Nailing Your Next Tech Interview](/nail-tech-interview-guide/) — turn your brand into opportunities.
 
 {% include blog-footer.html %}

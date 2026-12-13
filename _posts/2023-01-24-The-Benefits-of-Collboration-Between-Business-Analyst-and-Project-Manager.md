@@ -10,6 +10,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/business-analyst-to-project-manager-transition-guide/"
+    note: "understand both roles."
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "keep stakeholders aligned."
+  - url: "/2023-01-17-Mastering-Effective-Communication-for-Project-Management/"
+    note: "improve day-to-day collaboration."
+  - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
+    note: "turn alignment into an executable plan."
 ---
 
 It's common to see a business analyst define requirements carefully and a project manager deliver the plan on time, yet the final product still misses the mark.
@@ -170,12 +179,5 @@ Agree the shared metrics list in week one: pick 2-3 business-side measures (BA-o
 | Joint decisions | Scope changes decided jointly with written output / scope changes raised | Trending to 100%; unilateral scope accepts are logged as process defects, not blamed |
 
 **Insight:** collaboration is joint ownership of two questions, asked continuously. The BA protects "right thing" (evidence: user feedback, outcome metrics); the PM protects "deliverable" (evidence: capacity, dependencies, burndown of remaining work). When either question goes unasked for weeks, the project optimizes one at the expense of the other.
-
-## Related reads
-
-- [From Business Analyst to Project Manager](/business-analyst-to-project-manager-transition-guide/) — understand both roles.
-- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — keep stakeholders aligned.
-- [Communication Skills for Business Analysts in Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/) — improve day-to-day collaboration.
-- [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — turn alignment into an executable plan.
 
 {% include blog-footer.html %}

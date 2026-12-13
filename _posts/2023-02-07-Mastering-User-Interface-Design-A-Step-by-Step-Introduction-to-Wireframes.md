@@ -18,6 +18,9 @@ author: Rafayet Hossain
 canonical_url: https://rafayethossain.github.io/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/
 last-updated: 2026-12-13
 last_modified_at: 2026-12-13
+related_posts:
+  - url: "/2023-02-05-A-Step-by-Step-Guide-to-Design-Engaging-Software-Systems/"
+    note: "broader UI design basics."
 ---
 
 A wireframe fixes layout, hierarchy, and flow before visual design and code make changes expensive. This guide covers fidelity levels, common UI controls, reusable patterns, accessibility basics, and a validation step with users -- with tool names as examples, not endorsements.
@@ -236,12 +239,6 @@ Wireframe one flow at low fidelity before touching visual design (generic labels
 | State coverage | Controls with loading/error/empty states annotated / total controls | Every interactive control annotated -- happy-path-only wireframes fail this by design |
 
 **Insight:** fidelity follows the question you are answering. Low-fi asks "is the flow and hierarchy right?" -- answering it with pixel-polished screens invites feedback about colors instead of structure, which is the most expensive feedback to get. Validate structure cheaply first; spend fidelity only where the question requires it.
-
-## Related reads
-
-- [A Step-by-Step Guide to Design Engaging Software Systems](/2023-02-05-A-Step-by-Step-Guide-to-Design-Engaging-Software-Systems/) — broader UI design basics.
-
-
 
 {% include blog-footer.html %}
 

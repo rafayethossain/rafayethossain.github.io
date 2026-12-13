@@ -14,6 +14,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/project-monitoring-control-guide/"
+    note: "track budget and schedule together."
+  - url: "/earned-value-management-guide/"
+    note: "measure cost and schedule performance."
+  - url: "/project-risk-management-guide/"
+    note: "plan for budget risks early."
+  - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
+    note: "include budget in the full plan."
 ---
 
 A project budget is more than a total: it is costed line items, a funding profile over time, and a control loop (compare planned vs actual, act on variance). This guide covers estimating, allocating contingency from risk, and tracking — with the common beginner mistake of treating a flat percentage as a contingency plan called out.
@@ -72,12 +81,5 @@ When scope or rates change, re-forecast remaining cost from current performance 
 | Variance review discipline | Reviews held on scheduled dates / reviews scheduled | 100% held; every material variance has a cause note + action |
 
 **Insight:** a copied flat percentage is a guess wearing a suit. Risk-sized contingency forces the useful conversation (which risks, how big, whose?), and the forecast habit -- re-estimating remaining cost when facts change -- is what separates a control tool from a kickoff decoration.
-
-## Related reads
-
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — track budget and schedule together.
-- [Earned Value Management (EVM)](/earned-value-management-guide/) — measure cost and schedule performance.
-- [The Ultimate Guide to Project Risk Management](/project-risk-management-guide/) — plan for budget risks early.
-- [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — include budget in the full plan.
 
 {% include blog-footer.html %}

@@ -18,6 +18,17 @@ bigimg: /assets/img/cover.jpg
 permalink: /earned-value-management-guide/
 canonical_url: https://rafayethossain.github.io/earned-value-management-guide/
 meta_keywords: "earned value management, EVM guide, project performance measurement, project cost control, project schedule control, project management for beginners"
+related_posts:
+  - url: "/project-monitoring-control-guide/"
+    note: "use EVM inside a wider control process."
+  - url: "/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/"
+    note: "budget basics."
+  - url: "/2023-01-05-How-to-Develop-a-Project-Schedule-as-a-Beginner-Project-Manager/"
+    note: "schedule basics."
+  - url: "/critical-path-method-guide/"
+    note: "understand schedule drivers."
+  - url: "/2023-01-30-The-Role-of-Data-Analysis-in-Project-Management/"
+    note: "use project data for decisions."
 ---
 
 Earned Value Management (EVM) integrates scope, schedule, and cost so progress is measured in budget terms: how much work was planned, how much was actually completed, and what it actually cost. This beginner guide defines PV/EV/AC and the derived indicators, shows the formulas, and states the limits -- EVM is only as honest as its baseline and its percent-complete estimates.
@@ -121,13 +132,5 @@ Then compute and interpret, showing arithmetic: CV = EV - AC; SV = EV - PV; CPI 
 | Forecast honesty | EAC assumption written in one sentence beside the number | Assumption stated; TCPI-vs-CPI gap named, so an unrealistic BAC is flagged early |
 
 **Insight:** EVM is only as honest as its baseline and its percent-complete rule -- EV estimated by feel produces precise-looking fiction. Prefer objective completion rules, and remember SPI converges to 1.0 at completion even on late projects: track schedule slip against baseline dates alongside SPI.
-
-## Related reads
-
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — use EVM inside a wider control process.
-- [How to Develop and Manage a Project Budget](/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/) — budget basics.
-- [How to Develop a Project Schedule](/2023-01-05-How-to-Develop-a-Project-Schedule-as-a-Beginner-Project-Manager/) — schedule basics.
-- [A Deep Dive into the Critical Path Method (CPM)](/critical-path-method-guide/) — understand schedule drivers.
-- [The Role of Data Analysis in Project Management](/2023-01-30-The-Role-of-Data-Analysis-in-Project-Management/) — use project data for decisions.
 
 {% include blog-footer.html %}

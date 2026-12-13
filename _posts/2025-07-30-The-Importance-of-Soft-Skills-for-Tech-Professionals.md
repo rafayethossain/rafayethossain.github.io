@@ -18,6 +18,13 @@ bigimg: /assets/img/cover.jpg
 permalink: /importance-of-soft-skills-tech-professionals/
 canonical_url: https://rafayethossain.github.io/importance-of-soft-skills-tech-professionals/
 meta_keywords: "soft skills for tech, tech professional soft skills, communication in tech, teamwork tech industry, leadership tech, emotional intelligence tech, career development tech"
+related_posts:
+  - url: "/tech-to-leadership-transition/"
+    note: "where soft skills matter most."
+  - url: "/2023-01-17-Mastering-Effective-Communication-for-Project-Management/"
+    note: "a key soft skill in action."
+  - url: "/nail-tech-interview-guide/"
+    note: "show soft skills in interviews."
 ---
 
 "Soft skills" is a loose label for observable work behaviors -- explaining clearly, listening, giving usable feedback, adapting when plans change. Technical skill gets work done; these behaviors decide whether a team can coordinate, recover from mistakes, and trust each other's work. This guide defines the main behaviors and how to practice them. One caution throughout: judging "soft skills" in hiring and reviews is subjective and bias-prone, so anchor judgments in specific observed behavior.
@@ -132,11 +139,5 @@ Ask for feedback explicitly at least twice ("what could I have explained more cl
 | Feedback obtained | Specific feedback instances received / 2 requested | At least the 2 requested; vague praise ("fine") counts as no data -- ask one follow-up |
 
 **Insight:** "emotional intelligence" is a popular but contested label; the usable content underneath it is observable behaviors -- self-awareness of your triggers, regulating before responding, empathy shown by accurate paraphrase, social skill shown by repairing misunderstandings quickly. Practice the behaviors, collect specific feedback, and let trait language go.
-
-## Related reads
-
-- [How to Transition from a Technical Role to a Leadership Position](/tech-to-leadership-transition/) — where soft skills matter most.
-- [Communication Skills for Business Analysts in Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/) — a key soft skill in action.
-- [The Ultimate Guide to Nailing Your Next Tech Interview](/nail-tech-interview-guide/) — show soft skills in interviews.
 
 {% include blog-footer.html %}

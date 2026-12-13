@@ -14,6 +14,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/project-monitoring-control-guide/"
+    note: "track progress during delivery."
+  - url: "/earned-value-management-guide/"
+    note: "measure schedule and cost performance."
+  - url: "/project-risk-management-guide/"
+    note: "reduce surprises that hurt outcomes."
+  - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
+    note: "set success criteria early."
 ---
 
 
@@ -168,12 +177,5 @@ Use the tiers from this post as discussion prompts, not a validated score: a pro
 | Gap ownership | Weak/mixed measures with a follow-up owner + date / total weak-or-mixed | 100% owned -- an unowned gap is a repeated lesson |
 
 **Insight:** on-time/on-budget is the baseline verdict, never the whole verdict. The two questions that widen it cheapest: "is it being used as intended?" (quality/adoption evidence) and "who would choose to work with this team again, and why?" (stakeholder evidence per group). If your evidence column cannot answer either, that gap in measurement is itself the finding.
-
-## Related reads
-
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — track progress during delivery.
-- [Earned Value Management (EVM)](/earned-value-management-guide/) — measure schedule and cost performance.
-- [The Ultimate Guide to Project Risk Management](/project-risk-management-guide/) — reduce surprises that hurt outcomes.
-- [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — set success criteria early.
 
 {% include blog-footer.html %}

@@ -14,6 +14,13 @@ share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
+related_posts:
+  - url: "/2023-01-17-Mastering-Effective-Communication-for-Project-Management/"
+    note: "practical communication habits."
+  - url: "/2023-01-18-Mastering-Effective-Email-Communication-for-Project-Management/"
+    note: "write better project emails."
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "tailor communication to stakeholders."
 ---
 
 A project communication strategy answers four questions for each audience: what information they need, when, through which channel, and who sends it. This guide builds that strategy in five steps — goals, stakeholder mapping, channel choice, a recurring calendar, and feedback — using a small e-commerce launch as the running example.
@@ -176,11 +183,5 @@ Channel discipline while you fill it: task boards/records for assignments and de
 | Decision-recording habit | Decisions taken in chat this week that were written back to the record / total chat decisions (your count next week) | Trending to 100% -- the audit trail is the point |
 
 **Insight:** communication failure is usually mismatch, not volume -- flooding people with low-value updates buries what matters, while withholding decision-relevant information forces guessing. Mapping need -> channel -> cadence -> sender resolves the apparent over/under-communication contradiction audience by audience.
-
-## Related reads
-
-- [Communication Skills for Business Analysts in Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/) — practical communication habits.
-- [Mastering Effective Email Communication for Project Management](/2023-01-18-Mastering-Effective-Email-Communication-for-Project-Management/) — write better project emails.
-- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — tailor communication to stakeholders.
 
 {% include blog-footer.html %}

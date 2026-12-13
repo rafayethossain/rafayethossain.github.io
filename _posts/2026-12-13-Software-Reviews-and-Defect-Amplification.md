@@ -16,6 +16,15 @@ image: /assets/img/cover.jpg
 bigimg: /assets/img/cover.jpg
 permalink: /software-reviews-defect-amplification-guide/
 canonical_url: https://rafayethossain.github.io/software-reviews-defect-amplification-guide/
+related_posts:
+  - url: "/software-testing-life-cycle-guide/"
+    note: "- where reviews sit in the test process."
+  - url: "/how-to-write-test-cases-guide/"
+    note: "- the documents reviews examine."
+  - url: "/bug-life-cycle-software-testing/"
+    note: "- what happens to defects reviews and testing find."
+  - url: "/introduction-to-software-testing-guide/"
+    note: "- verification versus validation, where reviews belong."
 ---
 
 Testing finds defects after code exists. Reviews find them in the document where they start -- requirements, designs, code listings -- where fixing is cheapest. This guide covers formal technical reviews (FTRs), how reviews differ from audits, the metrics that make review effort visible, and the defect amplification model: a small arithmetic model of how errors carried into later steps multiply, and why catching them early changes the release count.
@@ -84,12 +93,5 @@ Same project, same test phases: early reviews cut field escapes roughly five-fol
 | Review yield | Errors found by review / (errors found by review + errors found later in testing/production for the same items) | Your own ratio, trending toward earlier detection |
 
 **Insight:** reviews are a filter placed where errors are cheapest to remove. The amplification model quantifies the intuition every experienced reviewer has -- an error removed at design costs one fix; the same error, amplified through code and tests, arrives in production as several. Measure your detection efficiency per phase and the model stops being an illustration and becomes a planning input.
-
-## Related reads
-
-- [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/) -- where reviews sit in the test process.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) -- the documents reviews examine.
-- [Bug Life Cycle in Software Testing](/bug-life-cycle-software-testing/) -- what happens to defects reviews and testing find.
-- [Introduction to Software Testing](/introduction-to-software-testing-guide/) -- verification versus validation, where reviews belong.
 
 {% include blog-footer.html %}

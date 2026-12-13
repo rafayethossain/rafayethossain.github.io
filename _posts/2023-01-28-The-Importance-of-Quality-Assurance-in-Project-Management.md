@@ -186,10 +186,4 @@ Then take the one practice marked "no" and write the smallest version you can ad
 
 **Insight:** defects found late generally cost more to fix than defects found early -- that direction is reliable, but fixed multipliers ("10x," "100x") are heuristics from specific studies, not laws. Measure your own escape rate and rework, and QA investment argues for itself with your numbers.
 
-## Related reads
-
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — keep quality visible during delivery.
-- [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/) — the QA process behind the scenes.
-- [How to Measure Project Success](/2023-01-14-How-to-Evaluate-Project-Sucess-as-a-Beginner-Project-Manager/) — include quality in success metrics.
-
 {% include blog-footer.html %}

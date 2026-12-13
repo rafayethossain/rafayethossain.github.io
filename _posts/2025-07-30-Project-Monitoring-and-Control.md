@@ -18,6 +18,19 @@ bigimg: /assets/img/cover.jpg
 permalink: /project-monitoring-control-guide/
 canonical_url: https://rafayethossain.github.io/project-monitoring-control-guide/
 meta_keywords: "project monitoring, project control, project management guide, project checklist, project performance, project tracking, project oversight"
+related_posts:
+  - url: "/project-risk-management-guide/"
+    note: "for the risk side of control."
+  - url: "/earned-value-management-guide/"
+    note: "a useful way to measure schedule and cost performance."
+  - url: "/critical-path-method-guide/"
+    note: "for schedule control on dependent tasks."
+  - url: "/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/"
+    note: "for cost tracking basics."
+  - url: "/2022-12-12-Understanding-Project-Scope-and-Requirements/"
+    note: "to prevent scope creep before it starts."
+  - url: "/2022-12-01-Achieving-Project-Success-with-DMAIC-Methodology/"
+    note: "improve a process with evidence."
 ---
 
 Most projects don't go off track all at once. They drift a little at a time: a missed milestone here, a quiet scope change there, a budget line that no one checks until it's too late.
@@ -212,14 +225,5 @@ Work only the breached rows into decisions: monitoring reveals drift, control de
 | Action conversion | Breaches with cause + owned corrective action / total breaches | 100% converted; unbreached weeks still log the check (evidence of monitoring, not absence of it) |
 
 **Insight:** projects rarely derail all at once -- they drift. The weekly habit above is the whole guide in miniature: baseline, threshold, actual, decision. Earned value (see the EVM guide) formalizes schedule/cost variance when the data supports it; the habit matters more than the tooling.
-
-## Related reads
-
-- [The Ultimate Guide to Project Risk Management](/project-risk-management-guide/) — for the risk side of control.
-- [A Beginner's Guide to Earned Value Management (EVM)](/earned-value-management-guide/) — a useful way to measure schedule and cost performance.
-- [A Deep Dive into the Critical Path Method (CPM)](/critical-path-method-guide/) — for schedule control on dependent tasks.
-- [How to Develop and Manage a Project Budget](/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/) — for cost tracking basics.
-- [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — to prevent scope creep before it starts.
-- [Achieving Project Success with DMAIC Methodology](/2022-12-01-Achieving-Project-Success-with-DMAIC-Methodology/) — improve a process with evidence.
 
 {% include blog-footer.html %}

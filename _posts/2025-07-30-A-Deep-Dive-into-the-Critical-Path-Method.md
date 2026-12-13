@@ -18,6 +18,15 @@ bigimg: /assets/img/cover.jpg
 permalink: /critical-path-method-guide/
 canonical_url: https://rafayethossain.github.io/critical-path-method-guide/
 meta_keywords: "critical path method, CPM guide, project scheduling techniques, project management tools, task management, project duration, network diagram"
+related_posts:
+  - url: "/2023-01-05-How-to-Develop-a-Project-Schedule-as-a-Beginner-Project-Manager/"
+    note: "build the schedule around the critical path."
+  - url: "/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/"
+    note: "define tasks before sequencing them."
+  - url: "/project-monitoring-control-guide/"
+    note: "watch critical tasks during execution."
+  - url: "/project-risk-management-guide/"
+    note: "manage risks on critical tasks."
 ---
 
 The Critical Path Method (CPM) schedules a project from its network of activities and dependencies: the longest path through that network sets the earliest finish, and activities on it have zero float. This guide defines the terms, walks the forward/backward passes, and adds a small worked example with numbers you can check.
@@ -136,12 +145,5 @@ Forward pass: ES of a task = latest EF of its predecessors. Backward pass: LF of
 | Float ownership | Non-critical tasks with float value written down (not assumed) | Every task's float known; near-critical tasks (small float) watched like critical ones |
 
 **Insight:** the critical path moves as estimates and progress change -- recalculate when durations slip, do not laminate the first calculation. And remember CPM assumes the durations you feed it: accuracy is conditional on estimate realism, and resource overallocation is invisible to pure CPM until you level resources separately.
-
-## Related reads
-
-- [How to Develop a Project Schedule](/2023-01-05-How-to-Develop-a-Project-Schedule-as-a-Beginner-Project-Manager/) — build the schedule around the critical path.
-- [How to Create a Work Breakdown Structure (WBS)](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/) — define tasks before sequencing them.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — watch critical tasks during execution.
-- [The Ultimate Guide to Project Risk Management](/project-risk-management-guide/) — manage risks on critical tasks.
 
 {% include blog-footer.html %}

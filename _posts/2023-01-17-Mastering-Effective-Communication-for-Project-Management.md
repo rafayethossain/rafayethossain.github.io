@@ -10,6 +10,17 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "communicate with the right people in the right way."
+  - url: "/2023-01-18-Mastering-Effective-Email-Communication-for-Project-Management/"
+    note: "write clearer project emails."
+  - url: "/project-manager-team-collaboration-guide/"
+    note: "collaboration beyond meetings."
+  - url: "/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/"
+    note: "make the BA/PM partnership work."
+  - url: "/2023-01-19-Powerful-Presentation-Techniques-for-Business-Analysts-in-Project-Management/"
+    note: "present analysis so stakeholders decide."
 ---
 
 Most project problems show up as communication problems first: unclear expectations, missed context, or people talking past each other.
@@ -153,13 +164,5 @@ Paraphrase *before* responding, in different words than theirs. Ask "what would 
 | Misunderstandings caught early | Misunderstandings caught by paraphrase/example *in the meeting* vs discovered later as rework (your log) | Early catches rising; each late discovery names the check that would have caught it |
 
 **Insight:** verify understanding, do not assume it -- ask for an example ("can you give me a time when this would happen?"), use a visual, and check comprehension out loud. In remote and cross-language settings, "overcommunicating intentionally" usually means documenting the paraphrase where everyone can see it, not sending more messages.
-
-## Related reads
-
-- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — communicate with the right people in the right way.
-- [Mastering Effective Email Communication for Project Management](/2023-01-18-Mastering-Effective-Email-Communication-for-Project-Management/) — write clearer project emails.
-- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/) — collaboration beyond meetings.
-- [The Power of Collaboration Between Business Analysts and Project Managers](/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/) — make the BA/PM partnership work.
-- [Presentation Techniques for Business Analysts](/2023-01-19-Powerful-Presentation-Techniques-for-Business-Analysts-in-Project-Management/) — present analysis so stakeholders decide.
 
 {% include blog-footer.html %}

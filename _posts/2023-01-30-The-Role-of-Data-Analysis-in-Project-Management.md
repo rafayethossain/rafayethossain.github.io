@@ -14,6 +14,13 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2023-01-14-How-to-Evaluate-Project-Sucess-as-a-Beginner-Project-Manager/"
+    note: "pick useful metrics."
+  - url: "/project-monitoring-control-guide/"
+    note: "turn data into action."
+  - url: "/earned-value-management-guide/"
+    note: "a structured way to analyze project performance."
 ---
 
 Many projects discover trouble late because status is reported in impressions ("mostly on track") rather than measured against a baseline. Data analysis -- choosing a few meaningful metrics, checking they are trustworthy, and reviewing trends -- is how a PM spots drift while correction is still cheap. This guide covers five techniques, their limits, and a four-week way to start.
@@ -133,11 +140,5 @@ Then hold the first review: plot each metric against its baseline, state what wa
 | Decision yield | Reviews where a metric changed a decision (reallocate, re-plan, escalate, stop) / reviews held | At least occasional -- a metric that never changes a decision is reporting decoration, retire or fix it |
 
 **Insight:** numbers mislead when definitions are sloppy. State what was measured, over what period, and how completely -- and keep the people behind the numbers in the conversation. Analysis earns its place only when it changes a decision.
-
-## Related reads
-
-- [How to Measure Project Success](/2023-01-14-How-to-Evaluate-Project-Sucess-as-a-Beginner-Project-Manager/) — pick useful metrics.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — turn data into action.
-- [Earned Value Management (EVM)](/earned-value-management-guide/) — a structured way to analyze project performance.
 
 {% include blog-footer.html %}

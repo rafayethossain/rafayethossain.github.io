@@ -14,6 +14,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/project-risk-management-guide/"
+    note: "a deeper risk management framework."
+  - url: "/project-monitoring-control-guide/"
+    note: "track risks during execution."
+  - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
+    note: "include risk planning in the plan."
+  - url: "/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/"
+    note: "manage cost-related risks."
 ---
 
 Risk management is a repeatable loop, not a prediction machine: identify possible events, assess probability and impact, agree a response and an owner, then review as facts change. This guide uses one running hypothetical — building an e-commerce website — to show each step. For the deeper framework, see the [full risk management guide](/project-risk-management-guide/).
@@ -96,12 +105,5 @@ Ratings must rest on evidence stated in the reasoning column (past incidents, de
 | Review discipline | Reviews held / reviews scheduled in the register | 100% held; dormant registers are archaeology, not management |
 
 **Insight:** you cannot judge effectiveness by comparing outcomes "with and without" the plan -- no control version of your project exists. Judge it retrospectively instead: were major risks identified before they materialized, did responses trigger on time, and which actualized issues had been foreseeable-but-unowned? That review is the honest effectiveness measure.
-
-## Related reads
-
-- [The Ultimate Guide to Project Risk Management](/project-risk-management-guide/) — a deeper risk management framework.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — track risks during execution.
-- [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — include risk planning in the plan.
-- [How to Develop and Manage a Project Budget](/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/) — manage cost-related risks.
 
 {% include blog-footer.html %}

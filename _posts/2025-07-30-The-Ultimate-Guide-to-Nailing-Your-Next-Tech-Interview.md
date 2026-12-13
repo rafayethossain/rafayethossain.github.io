@@ -18,6 +18,13 @@ bigimg: /assets/img/cover.jpg
 permalink: /nail-tech-interview-guide/
 canonical_url: https://rafayethossain.github.io/nail-tech-interview-guide/
 meta_keywords: "tech interview preparation, coding interview questions, system design interview, behavioral interview tips, software engineer interview, how to pass tech interview, interview strategies"
+related_posts:
+  - url: "/importance-of-soft-skills-tech-professionals/"
+    note: "the non-coding part of interviews."
+  - url: "/build-personal-brand-tech-professional/"
+    note: "support your job search."
+  - url: "/stay-up-to-date-tech-trends/"
+    note: "keep your knowledge fresh."
 ---
 
 Tech interviews typically assess coding/problem-solving, system design (for mid/senior roles), and behavioral evidence -- plus communication throughout. No preparation guarantees an offer: roles, interviewer judgment, and luck all play a part. What preparation does is remove avoidable failures: unclear reasoning, untested code, and stories you cannot support. This guide walks preparation, each round, and follow-up.
@@ -146,11 +153,5 @@ Interview formats measure timed performance, not just ability -- practice under 
 | Practice-out-loud ratio | Minutes solving aloud / total mock minutes | Near 100% -- silent solving is the most common mock failure and the easiest to fix |
 
 **Insight:** "cultural fit" should mean behaviors (how you collaborate, take feedback, own outcomes), not resembling the interviewer -- share concrete behaviors, and evaluate fit in their direction too, because you are choosing as well. And never fabricate a STAR story: interviewers probe details, and an invented result collapses under the second follow-up question.
-
-## Related reads
-
-- [The Importance of Soft Skills for Tech Professionals](/importance-of-soft-skills-tech-professionals/) — the non-coding part of interviews.
-- [How to Build a Personal Brand as a Tech Professional](/build-personal-brand-tech-professional/) — support your job search.
-- [How to Stay Up-to-Date with the Latest Tech Trends](/stay-up-to-date-tech-trends/) — keep your knowledge fresh.
 
 {% include blog-footer.html %}

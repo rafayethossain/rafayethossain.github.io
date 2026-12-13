@@ -18,6 +18,15 @@ bigimg: /assets/img/cover.jpg
 permalink: /project-risk-management-guide/
 canonical_url: https://rafayethossain.github.io/project-risk-management-guide/
 meta_keywords: "project risk management, risk management process, types of project risks, risk response strategies, project management best practices, risk register"
+related_posts:
+  - url: "/2023-01-12-How-to-Identify-and-Manage-Project-Risk-as-a-Beginner/"
+    note: "a beginner-friendly starting point."
+  - url: "/project-monitoring-control-guide/"
+    note: "track risks alongside progress."
+  - url: "/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/"
+    note: "plan for cost risk."
+  - url: "/critical-path-method-guide/"
+    note: "protect schedule-critical work."
 ---
 
 Project risk management is a lifecycle process: identify uncertain events, analyze likelihood and impact, plan responses with owners, and review as facts change. It covers threats and opportunities. Done lightly (one register, reviewed regularly) it prevents surprises; done as paperwork theater it prevents nothing. This guide gives the full process in proportionate form.
@@ -144,12 +153,5 @@ Two honesty rules while filling it: (1) multiplying ordinal labels (1-3 x 1-3) p
 | Review discipline | Reviews held / reviews scheduled (monthly minimum habit) | 100% held; stale registers are archaeology -- at each review, close dead risks and add new ones |
 
 **Insight:** effective risk management is proportionate: one living register, reviewed on cadence, beats a comprehensive document nobody opens. And effectiveness is judged retrospectively -- major risks caught early, responses triggered on time, foreseeable-but-unowned issues (there should be none) -- not by comparing outcomes "with and without" the plan, a comparison no single project can honestly make.
-
-## Related reads
-
-- [Learn How to Proactively Manage Risks to Keep Your Project on Track](/2023-01-12-How-to-Identify-and-Manage-Project-Risk-as-a-Beginner/) — a beginner-friendly starting point.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — track risks alongside progress.
-- [How to Develop and Manage a Project Budget](/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/) — plan for cost risk.
-- [A Deep Dive into the Critical Path Method (CPM)](/critical-path-method-guide/) — protect schedule-critical work.
 
 {% include blog-footer.html %}

@@ -16,6 +16,13 @@ image: /assets/img/cover.jpg
 bigimg: /assets/img/cover.jpg
 permalink: /halstead-complexity-loc-metrics-guide/
 canonical_url: https://rafayethossain.github.io/halstead-complexity-loc-metrics-guide/
+related_posts:
+  - url: "/how-to-write-test-cases-guide/"
+    note: "- cyclomatic complexity and basis path testing."
+  - url: "/2023-01-30-The-Role-of-Data-Analysis-in-Project-Management/"
+    note: "- measure/metric/indicator and defect removal efficiency."
+  - url: "/introduction-to-software-testing-guide/"
+    note: "- where metrics sit in the wider quality picture."
 ---
 
 Control-flow complexity (cyclomatic complexity, covered in [How to Write Test Cases](/how-to-write-test-cases-guide/)) counts decisions. **Halstead complexity** counts something else entirely: the operators and operands in the code itself. This guide works one example all the way through with an explicitly stated counting convention, then puts LOC-based size metrics in their proper, limited place.
@@ -88,11 +95,5 @@ Size-oriented metrics built on lines of code remain popular because lines are si
 | Comparison validity | Comparisons made within same language + counting rule (yes/no per comparison) | No cross-language LOC ranking anywhere in your notes |
 
 **Insight:** complexity metrics describe code; they do not judge it. Cyclomatic complexity counts decision paths, Halstead counts symbol information -- use them to find refactor candidates and to size testing effort, then confirm with coverage and defect data from your own project. A metric whose convention nobody can reproduce is numerology with decimals.
-
-## Related reads
-
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) -- cyclomatic complexity and basis path testing.
-- [How Data Analysis Helps Project Managers](/2023-01-30-The-Role-of-Data-Analysis-in-Project-Management/) -- measure/metric/indicator and defect removal efficiency.
-- [Introduction to Software Testing](/introduction-to-software-testing-guide/) -- where metrics sit in the wider quality picture.
 
 {% include blog-footer.html %}

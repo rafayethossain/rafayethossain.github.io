@@ -16,6 +16,15 @@ image: /assets/img/cover.jpg
 bigimg: /assets/img/cover.jpg
 permalink: /webapp-testing-guide/
 canonical_url: https://rafayethossain.github.io/webapp-testing-guide/
+related_posts:
+  - url: "/2018-09-30-Front-End-Testing-Fundamentals/"
+    note: "- client-layer testing in depth."
+  - url: "/2018-10-05-Mobile-App-Testing-Fundamentals/"
+    note: "- the device-configuration matrix method."
+  - url: "/performance-testing-guide/"
+    note: "- step 9 done properly."
+  - url: "/software-reviews-defect-amplification-guide/"
+    note: "- steps 1-3 are reviews; here is why they pay."
 ---
 
 A web application is not one program -- it is a chain of programs on different machines, under different control, changing at different rates. That is why web testing needs its own strategy: errors surface in browsers you do not control, trace across layers you do not own, and arrive from configurations multiplying faster than any hardware lab. This guide covers the three ideas that organize the work: which errors hurt most, which layers to test, and in what order.
@@ -90,12 +99,5 @@ Take one user journey in your own web product (label it "Journey A"; aggregate b
 | Review yield | Errors found in steps 1-3 reviews (count per release) | Non-zero and tracked -- errors found in models are the cheapest ones you will ever fix |
 
 **Insight:** most web defects are traceable to one of two causes: an error introduced in a layer nobody tested independently, or a configuration nobody in the team actually uses. The layer walk and the probable-configuration matrix attack exactly those two -- everything else in web testing is refinement.
-
-## Related reads
-
-- [Front-End Testing Fundamentals](/2018-09-30-Front-End-Testing-Fundamentals/) -- client-layer testing in depth.
-- [Mobile App Testing Fundamentals](/2018-10-05-Mobile-App-Testing-Fundamentals/) -- the device-configuration matrix method.
-- [A Beginner's Guide to Performance Testing](/performance-testing-guide/) -- step 9 done properly.
-- [Software Reviews and Defect Amplification](/software-reviews-defect-amplification-guide/) -- steps 1-3 are reviews; here is why they pay.
 
 {% include blog-footer.html %}
