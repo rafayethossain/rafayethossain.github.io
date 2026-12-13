@@ -125,7 +125,7 @@ Different types of performance tests serve specific purposes:
 *   **Understand Your Application:** A good understanding of your application's architecture, critical business flows, and potential bottlenecks will help you design more effective tests.
 *   **Don't Forget the Database:** Databases are often a major bottleneck. Monitor database performance metrics (e.g., query times, connection pools, locks) during tests.
 
-<figure style="margin:1.5rem auto;text-align:center">
+<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 320" width="680" role="img" aria-label="Schematic chart: p95 response time stays near flat then rises sharply as load passes the knee; a horizontal line marks the objective threshold. Averages hide the tail." style="max-width:100%;height:auto">
 <defs><marker id="perfArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs>
 <rect x="380" y="40" width="210" height="110" style="fill:var(--color-accent);fill-opacity:0.12"/>

@@ -58,7 +58,7 @@ The second step is to measure the current state of your ecommerce website projec
 **Key Activities:** Determine what data to collect, collect and analyze data, validate the measurement system
 **Popular Tools and Techniques:** Data collection plan, operational definitions for each metric, Pareto charts and histograms, and measurement validation (for web analytics: tracking QA and sample checks that the data means what you think; Gage R&R is the manufacturing-gauge analogue)
 
-<figure style="margin:1.5rem auto;text-align:center">
+<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 335" width="680" role="img" aria-label="Pareto chart with illustrative assumed defect counts by cause: incomplete specification 42, misread communication 28, design logic error 18, standards violated 9, other 6. The cumulative line crosses 80 percent at the third cause." style="max-width:100%;height:auto">
 <line x1="90" y1="90" x2="630" y2="90" stroke-width="1.5" stroke-dasharray="6 5" style="stroke:var(--color-border)"/>
 <text x="632" y="94" font-size="11" style="fill:var(--color-text-muted)">80%</text>

@@ -117,7 +117,7 @@ Top-down finds major control/design flaws early and yields a working skeleton qu
 
 **Smoke testing** is the frequent (often daily) check of the newest build for *showstopper* errors: integrate the build, run the critical-function tests, and reject the build if they fail. Benefits: integration risk surfaces daily instead of at the end, errors are found while the newest changes are still the suspects (diagnosis is simpler), and progress is assessable day by day. Limitations: it is shallow -- it checks only critical functions, does not replace full testing, needs a working automated daily build, and a pass can breed false confidence. (Keep smoke distinct from sanity testing above: smoke gates a build *before* detailed testing; sanity re-checks a specific fix *after* a change.)
 
-<figure style="margin:1.5rem auto;text-align:center">
+<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 300" width="680" role="img" aria-label="Testing pyramid: a wide base of many unit tests, then integration tests, system tests, and a narrow top of UI or end-to-end tests." style="max-width:100%;height:auto">
 <polygon points="270,35 370,35 392,85 248,85" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.9;stroke:var(--color-border)"/>
 <polygon points="248,85 392,85 422,140 218,140" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.65;stroke:var(--color-border)"/>

@@ -93,7 +93,7 @@ In this hypothetical, each work package now has an owner a planner can estimate 
 
 A good WBS makes the project easier to estimate, assign, and track. If a task still feels fuzzy, break it down one more level.
 
-<figure style="margin:1.5rem auto;text-align:center">
+<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 740 260" width="740" role="img" aria-label="Work breakdown structure tree: Project A decomposes into Deliverable A and Deliverable B; Deliverable A into three work packages, Deliverable B into two. Children of each element sum to the parent scope under the 100 percent rule." style="max-width:100%;height:auto">
 <line x1="340" y1="58" x2="240" y2="103" stroke-width="2" style="stroke:var(--color-text-muted)"/>
 <line x1="400" y1="58" x2="500" y2="103" stroke-width="2" style="stroke:var(--color-text-muted)"/>

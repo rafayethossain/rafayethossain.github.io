@@ -119,7 +119,7 @@ Read the six phases above as the right side of a V. On the left (development) si
 
 Why bother drawing the V? Four payoffs, especially where failure is expensive: test planning starts at requirements time (not after code); verification happens at every level, not only at the end; traceability runs down one side and up the other (requirement -> acceptance test is a straight line); and entry/exit criteria per level become concrete ("no integration testing until module tests pass their exit criteria"). UAT itself differs from earlier levels in who decides (customers/end users, against business requirements and real scenarios, in a realistic environment) -- unit through system testing ask "does it work as built?", UAT asks "is it what we asked for, and can we accept it?"
 
-<figure style="margin:1.5rem auto;text-align:center">
+<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 360" width="680" role="img" aria-label="V-model diagram: development goes down Requirements, System design, Architecture design, Module design on the left; testing comes up Unit, Integration, System, Acceptance on the right. Each development level pairs horizontally with its test partner." style="max-width:100%;height:auto">
 <defs><marker id="vArrowD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs>
 <line x1="130" y1="74" x2="196" y2="126" stroke-width="2" marker-end="url(#vArrowD)" style="stroke:var(--color-text-muted)"/>

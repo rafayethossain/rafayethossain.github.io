@@ -82,7 +82,7 @@ From these core metrics, several key performance indicators (KPIs) and variances
 *   **Estimate at Completion (EAC):** Forecast total cost. The common EAC = BAC / CPI assumes future cost efficiency equals past efficiency -- state that assumption, and use a different formula (for example AC + bottom-up re-estimate) when the future work differs from the past.
 *   **To-Complete Performance Index (TCPI):** Cost efficiency required on remaining work to hit a target budget: TCPI = (BAC - EV) / (BAC - AC) for the original BAC. A TCPI far above past CPI means the target is unrealistic.
 
-<figure style="margin:1.5rem auto;text-align:center">
+<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 330" width="680" role="img" aria-label="Schematic earned value chart: Planned Value rises to the budget at completion; Earned Value lags below it (behind schedule); Actual Cost runs above Earned Value (over budget)." style="max-width:100%;height:auto">
 <line x1="90" y1="60" x2="560" y2="60" stroke-width="1.5" stroke-dasharray="6 5" style="stroke:var(--color-border)"/>
 <line x1="90" y1="40" x2="90" y2="280" stroke-width="1.5" style="stroke:var(--color-border)"/>

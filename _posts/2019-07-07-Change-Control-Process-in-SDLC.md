@@ -167,7 +167,7 @@ Imagine you are a Business Analyst working on an e-commerce website. A new chang
 This exercise will help you think critically about the implications of changes in a real-world scenario.
 
 
-<figure style="margin:1.5rem auto;text-align:center">
+<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 300" width="680" role="img" aria-label="Change control flow: Request to Impact analysis to Decision. Accept proceeds to Implement and Test, then Update records. Defer and Reject are side exits from the decision." style="max-width:100%;height:auto">
 <defs><marker id="ccArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker>
 <marker id="ccArrowD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs>

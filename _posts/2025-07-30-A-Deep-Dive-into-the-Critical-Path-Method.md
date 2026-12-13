@@ -59,7 +59,7 @@ To understand CPM, it's essential to grasp several key terms:
 *   **Duration:** The estimated time required to complete an activity.
 *   **Network Diagram:** A visual representation of tasks and their dependencies, often using nodes for tasks and arrows for relationships.
 
-    <figure style="margin:1.5rem auto;text-align:center">
+    <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 640 220" width="640" role="img" aria-label="Network diagram: Task A leads to Tasks B and C; both lead to Task D, then Task E. The highlighted path A-B-D-E totals 11, the other path A-C-D-E totals 9." style="max-width:100%;height:auto">
 <defs>
 <marker id="cpmArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker>

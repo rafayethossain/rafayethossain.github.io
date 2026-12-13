@@ -82,7 +82,7 @@ Worked example (assumed inputs, shown so you can substitute your own): prelimina
 
 Same project, same test phases: early reviews cut field escapes roughly five-fold in this illustration (3.19 -> 0.65), because they stop errors before amplification multiplies them. Substitute your own pass-through shares, factors, and detection rates -- measure detection efficiency per phase from your escaped-vs-caught history rather than assuming 50%.
 
-<figure style="margin:1.5rem auto;text-align:center">
+<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 640 310" width="640" role="img" aria-label="Bar chart of errors released to the field in the worked example: 3.19 errors without reviews versus 0.65 errors with reviews, using the same test phases." style="max-width:100%;height:auto">
 <line x1="90" y1="30" x2="90" y2="250" stroke-width="1.5" style="stroke:var(--color-border)"/>
 <line x1="90" y1="250" x2="590" y2="250" stroke-width="1.5" style="stroke:var(--color-border)"/>

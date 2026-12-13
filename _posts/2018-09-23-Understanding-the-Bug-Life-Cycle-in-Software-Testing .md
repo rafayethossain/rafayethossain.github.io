@@ -148,7 +148,7 @@ Track trends to improve the process — not to blame individuals:
 
 Review these monthly with the team and change one bottleneck at a time.
 
-<figure style="margin:1.5rem auto;text-align:center">
+<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 700 330" width="700" role="img" aria-label="Bug life cycle flow: New to Assigned to Fixed to Retest to Closed. A failed retest loops back as Reopened. Side exits lead to Deferred, Rejected, and Duplicate." style="max-width:100%;height:auto">
 <defs><marker id="bugArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker>
 <marker id="bugArrowAcc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-accent)"/></marker></defs>

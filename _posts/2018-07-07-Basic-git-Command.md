@@ -371,7 +371,7 @@ A: It depends on what you want to keep. `git restore --staged <file>` unstages a
 A: A `.gitignore` file specifies intentionally untracked files that Git should ignore. This is useful for avoiding clutter in your repository with files like build artifacts or local configuration files.
 
 
-<figure style="margin:1.5rem auto;text-align:center">
+<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 105" width="680" role="img" aria-label="Git workflow flow: initialize a repository, commit work, create a branch, merge with conflict resolution, then push. Recovery via reflog is the safety net." style="max-width:100%;height:auto">
 <defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs>
 <rect x="30" y="35" width="110" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="85" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Init repo</text><text x="85" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">git init</text>
