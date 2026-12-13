@@ -44,6 +44,23 @@ You start seeing patterns in your historical project data. Maybe scope creep alw
 
 Instead of "mostly on track," report measured position with its basis: schedule variance from the baseline, defect counts from the tracker, satisfaction from a named survey. Numbers can mislead when definitions are sloppy -- state what was measured, over what period, and how completely.
 
+## Measures, metrics, indicators -- and process versus product
+
+Before choosing techniques, get the vocabulary straight, because teams arguing about "the numbers" are often mixing three different things:
+
+| Term | Meaning | Example |
+|---|---|---|
+| Measure | A single quantitative value for one attribute | 134 errors found in testing |
+| Metric | A quantitative measure relating two or more measures | Errors per KLOC = errors / thousands of lines of code |
+| Indicator | A metric (or combination) that supports an insight or decision | An error rate above your agreed threshold triggers a release review |
+
+**Process metrics** judge how the work is going and improve it over time: defects found before release, defect removal efficiency, rework effort, review effectiveness. **Product metrics** judge the software itself: size, complexity, structure, test coverage. (Project metrics -- effort and schedule for one project -- are a third, tactical kind used to run a single project.) Mixing the kinds produces bad decisions: a rising product defect count may mean worse code, better testing, or larger scope -- process metrics tell you which.
+
+Two size-oriented workhorses, with their known limits:
+
+- **Defect removal efficiency (DRE) = E / (E + D)**, where E = errors found before release and D = defects found after release. Worked arithmetic (illustrative inputs): E=134 found before release, D=29 after -> DRE = 134 / (134+29) = 0.82 -- about 82% of known defects were caught before release. DRE compares releases only when counting rules stay constant.
+- **LOC / KLOC metrics** (errors per KLOC, productivity = KLOC per person-month, cost per LOC) are simple to count, easy to automate, and widely comparable -- which is their appeal and their trap: they are **language-dependent** (the same function takes very different line counts in different languages), so cross-language or cross-team comparisons mislead. Use them within one consistent codebase and counting rule, or prefer language-independent measures (function points, delivered features, defect outcomes).
+
 ## Five techniques (and their limits)
 
 ### **1. Data Mining: Your Project's Detective Work**
