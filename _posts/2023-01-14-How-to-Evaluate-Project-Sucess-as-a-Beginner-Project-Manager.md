@@ -2,7 +2,7 @@
 layout: post
 title: "How to Measure Project Success: 5 Practical Metrics for New Project Managers" 
 subtitle: On time and on budget is the baseline — value, quality, and stakeholder experience decide the rest
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags:
   [
@@ -148,9 +148,26 @@ Measuring project success isn't about perfect metrics—it's about asking better
 
 **Your next step:** Pick one current project and apply these five metrics. You'll be amazed at what you discover.
 
-## A practical next step
+## Try it on your project (40 minutes)
 
-For your last project, score it on these five areas: business value, stakeholder satisfaction, team health, quality, and learning. You'll get a more honest picture than schedule/budget alone.
+Score your most recently completed project (label it "Project A"; counts and periods only, no names or financial actuals you cannot share -- index money to 100 if needed) on the five measures from this post. Every score needs its evidence: source, period, and definition. A score without evidence is an opinion with a label.
+
+| Measure | Your evidence (source + period + definition) | Score (strong / mixed / weak) | Follow-up owner |
+|---|---|---|---|
+| Completion (time, scope, budget vs baseline tolerances agreed with sponsor) | | | |
+| Quality (escaped defects, rework, acceptance results) | | | |
+| Stakeholder satisfaction (per group -- sponsor, users, team separately; survey or structured feedback, not NPS-as-substitute) | | | |
+| Resource use (estimate-vs-actual by major activity; where did hours go?) | | | |
+| Business value (benefit realised vs business case, with stated rate assumptions for time savings) | | | |
+
+Use the tiers from this post as discussion prompts, not a validated score: a project strong on delivery but weak on adoption is a partial result -- name the gap and its follow-up owner in the table.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Evidence completeness | Measures with source + period + definition stated / 5 | 5/5 before any verdict is quoted |
+| Gap ownership | Weak/mixed measures with a follow-up owner + date / total weak-or-mixed | 100% owned -- an unowned gap is a repeated lesson |
+
+**Insight:** on-time/on-budget is the baseline verdict, never the whole verdict. The two questions that widen it cheapest: "is it being used as intended?" (quality/adoption evidence) and "who would choose to work with this team again, and why?" (stakeholder evidence per group). If your evidence column cannot answer either, that gap in measurement is itself the finding.
 
 ## Related reads
 
