@@ -12,7 +12,7 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 ---
 
@@ -77,6 +77,29 @@ Monitor the progress of the ecommerce website project and make adjustments as ne
 
 
 DMAIC is useful when you need to improve an existing process with evidence, not guesses. Define the problem clearly, measure what matters, and only then decide what to change.
+
+## Try it on your project (45 minutes)
+
+DMAIC improves an *existing* process -- so pick one running process in your work that underperforms (label it "Process A"; aggregate counts only, no real names, systems, or customer data) and work the first two phases properly:
+
+**Define:** write a one-paragraph problem statement (process, defect measure, business impact in your own terms) and a scope boundary (what is in, what is explicitly out).
+
+**Measure:** for your defect measure, write an operational definition a second person could apply identically (what counts, what does not, where the data comes from). Then take a baseline sample and validate the measurement itself before trusting it -- for web/analytics data that means tracking checks and spot-verifying records; the manufacturing analogue is gauge repeatability. Record sample size and period.
+
+| Phase output | Your entry |
+|---|---|
+| Problem statement (one paragraph) | |
+| Operational definition of the defect measure | |
+| Data source + collection period + sample size | |
+| Measurement validation checks performed (list) | |
+| Baseline result (with period) | |
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Definition reproducibility | A colleague counting 10 sample cases with your definition vs your counts (agreements / 10) | High agreement; disagreements named and definition clarified |
+| Baseline integrity | Sample size and period stated, validation checks listed | Baseline is trustworthy enough to judge Analyze/Improve against |
+
+**Insight:** DMAIC is for fixing a launched process whose results disappoint -- not a lifecycle for building something new (use project management to launch, DMAIC when the launched process underperforms). And set improvement targets from your baseline, capacity, and seasonality; a round percentage copied from a blog is a guess, however confidently formatted.
 
 ## Related reads
 
