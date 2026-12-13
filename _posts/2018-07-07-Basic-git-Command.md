@@ -3,7 +3,7 @@ layout: post
 title: "Basic Git Commands for Beginners"
 subtitle: "Learn init, clone, add, commit, branch, merge, pull, and safer ways to undo changes."
 date: 2018-07-07
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Learn the everyday Git commands for init, clone, add, commit, branch, merge, pull, and undoing changes safely."
@@ -362,6 +362,21 @@ A: It depends on what you want to keep. `git restore --staged <file>` unstages a
 
 A: A `.gitignore` file specifies intentionally untracked files that Git should ignore. This is useful for avoiding clutter in your repository with files like build artifacts or local configuration files.
 
+
+## Try it on your project (30 minutes)
+
+Do this drill in a throwaway practice repository -- never on a real project, and use a placeholder name such as `practice-repo` instead of any real project name.
+
+1. Initialize the repo, make two commits, then create a branch and change the same line on both branches to force a conflict.
+2. Resolve the conflict, merge, and record the exact `git status` output at each stage in a small log: stage / expected status / matched (yes or no).
+3. Stash an unfinished edit, switch branches, pop the stash. Then delete a committed file, restore it, and finally make one commit and undo it with `git reset --soft`, recovering it with `git reflog` so you can see the hash before and after.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Drill steps passed | Steps matching expected `git status` output / 9 steps | 9/9 before you touch a real repository |
+| Recovery time | Minutes from `git reset` to the commit being reachable again via reflog | Recovered without help; write the two commands you used |
+
+**Insight:** before any destructive command (`reset --hard`, `clean`, force-push), write the operation and its undo in one line first -- for example, "soft reset to HEAD~1; undo: `git reflog`, then `git reset --soft <hash>`." If you cannot write the undo, do not run the command yet.
 
 ## Conclusion
 
