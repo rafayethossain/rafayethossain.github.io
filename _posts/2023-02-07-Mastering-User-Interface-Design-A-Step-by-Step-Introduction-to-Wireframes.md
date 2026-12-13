@@ -21,6 +21,12 @@ last_modified_at: 2026-12-13
 related_posts:
   - url: "/2023-02-05-A-Step-by-Step-Guide-to-Design-Engaging-Software-Systems/"
     note: "broader UI design basics."
+  - url: "/2018-09-30-Front-End-Testing-Fundamentals/"
+    note: "Test the UI you wireframe"
+  - url: "/introduction-to-software-testing-guide/"
+    note: "Testing levels your wireframes feed"
+  - url: "/webapp-testing-guide/"
+    note: "From wireframe to layered web testing"
 ---
 
 A wireframe fixes layout, hierarchy, and flow before visual design and code make changes expensive. This guide covers fidelity levels, common UI controls, reusable patterns, accessibility basics, and a validation step with users -- with tool names as examples, not endorsements.
