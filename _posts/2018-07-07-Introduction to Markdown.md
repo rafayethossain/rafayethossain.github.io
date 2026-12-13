@@ -3,7 +3,7 @@ layout: post
 title: "Introduction to Markdown for Beginners"
 subtitle: "Headings, emphasis, lists, links, images, code, tables, and task lists, with examples you can copy."
 date: 2018-07-07
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Learn Markdown headings, emphasis, lists, links, images, code blocks, tables, and task lists, and where extensions differ by platform."
@@ -265,6 +265,21 @@ A: You can use a backslash (`\`) to escape special characters in Markdown. For e
 **Q: What is the difference between Markdown and HTML?**
 
 A: Markdown is plain-text formatting that converts to HTML; the source is meant to stay readable. HTML is the markup browsers render directly, with more layout control but noisier source.
+
+## Try it on your project (20 minutes)
+
+Take one plain-text note about your own work (a meeting note or task list -- anonymize names and links first; use "Project A" and role labels instead of real names) and turn it into a short README-style document:
+
+1. Add a heading hierarchy (one `#`, then `##`/`###` -- never skip a level), a bulleted list, a small table, one link, and one image with alt text written for a reader who cannot see the image.
+2. Render the file where it will actually be read (for example GitHub or your site generator) -- do not judge it in a plain editor.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Outline order | Heading levels in order, no skipped levels | One H1, clean nesting |
+| Accessibility basics | Images with meaningful alt text / total images; inline code used for names/commands | 100% alt coverage; code formatting where it aids scanning |
+| Broken links | Links clicked in the rendered view that fail | 0 |
+
+**Insight:** core Markdown has no tables or task lists in some renderers, while GitHub-flavored Markdown does. A syntax that looks fine in your editor can silently break where it publishes -- always test in the target renderer, the same way you would run code before shipping it.
 
 ## Sources
 
