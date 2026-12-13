@@ -2,7 +2,7 @@
 layout: post
 title: "How to Prepare a Business Case for a Project"
 subtitle: "A practical guide to building a clear, convincing business case."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis]
 image: /assets/img/diary.png
@@ -123,6 +123,33 @@ Fix errors now. A spreadsheet mistake found in the meeting costs more credibilit
 ### Phase 5: Present the business case
 
 Assume the audience has not read the document (send it in advance, but do not rely on it). Lead with the problem and why it matters, give your recommendation early, then support it: why this option over the others, what it returns and when, and the top risks with mitigations (details in an appendix for questions). End with a specific decision request — approve, amend, or reject — and the immediate next step if approved.
+
+## Try it on your project (45 minutes)
+
+Build a one-page business case for a real decision in your work (call it "Decision A"; use your own figures withcurrency amounts rounded or indexed to 100 if confidentiality requires -- never real client financials):
+
+| Element | Your entry |
+|---|---|
+| Problem/opportunity in one sentence, with evidence | |
+| Option 0: do nothing (cost of inaction, stated honestly) | |
+| Option A: proposed change -- one-time cost | |
+| Option A: recurring annual cost and annual benefit (each with source) | |
+| Option B (a smaller/cheaper alternative, if one exists) | |
+| Risks to the benefit estimates | |
+| Recommendation and the decision needed, by when | |
+
+Then compute, showing your inputs:
+
+- **Payback period** = one-time investment / annual net benefit (benefit minus recurring cost), assuming roughly steady annual benefit. *Your numbers:* ____ / ____ = ____ years.
+- **First-year net** = annual benefit - recurring cost - one-time cost. *Your number:* ____.
+- **Sensitivity:** recompute payback with benefit 20% lower and cost 20% higher. Does the recommendation survive? Write the condition under which it would flip.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Evidence per number | Cost/benefit figures with a named source or labelled estimate / total figures | Every figure sourced or flagged as an assumption -- none presented as fact by default |
+| Sensitivity verdict | Recommendation holds / flips under the stress case (state which) | Decision-maker sees the flip condition before approving, not after |
+
+**Insight:** a business case is evidence for a decision, not a sales document for a preferred option. Keeping "do nothing" as a real option with a real cost is what makes the comparison honest -- and the sensitivity flip condition is the most valuable line on the page, because it tells the approver exactly what to watch.
 
 ## Related reads
 
