@@ -3,7 +3,7 @@ layout: post
 title: "Change Control in the SDLC: From Request to Closure"
 subtitle: "How change requests are assessed, decided, implemented, tested, and recorded."
 date: 2019-07-07
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 tags:
@@ -158,6 +158,28 @@ Imagine you are a Business Analyst working on an e-commerce website. A new chang
 
 This exercise will help you think critically about the implications of changes in a real-world scenario.
 
+
+## Try it on your project (30 minutes)
+
+Process one mock change end to end on paper (label it "CR-A"; generic descriptions only, no real system names or figures). First classify it honestly: a *defect* against already-approved requirements is not a change request -- it follows the bug life cycle. Only proceed below if it truly changes approved scope or behavior.
+
+| Stage | Your entry |
+|---|---|
+| Request: what changes, requested by (role), business justification in one sentence | |
+| Impact analysis: scope / schedule / cost / quality (each: none, low, high -- with one-line reason) | |
+| Options: implement now, defer to next release, reject -- with consequence of each | |
+| Decision: decided by (role with authority for your lifecycle), date, conditions | |
+| Implementation + test evidence: how it was built and verified against the approved change | |
+| Record closure: baselines/documents updated (list them) | |
+
+Gate rule: no decision row may be filled before the impact row is complete. In Agile settings the same fields apply, compressed -- product owner decides priority/scope trade-offs within the sprint goal; anything endangering the sprint goal is negotiated or deferred, not silently absorbed.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|
+| Field completeness | Stages with substantive entries / 6 | 6/6 before implementation starts on real changes |
+| Classification accuracy | Defects misfiled as change requests in your last review (count from your tracker audit) | 0 -- misfiled defects bypass test cycles and corrupt scope metrics |
+
+**Insight:** change control is not permission to say no; it is the mechanism that makes "yes" mean something -- costed, scheduled, tested, and recorded. The defect/change boundary matters because the two paths carry different evidence: defects prove against the *approved* baseline, changes *move* the baseline, and only the second needs re-approval.
 
 ## Conclusion
 
