@@ -2,7 +2,7 @@
 layout: post
 title: "What Are Software Requirements?"
 subtitle: "A practical guide to types of requirements, how to write them, and how to manage them."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [business system analysis, system analysis, business analysis, software requirements, functional requirements, non-functional requirements]
 image: /assets/img/diary.png
@@ -327,6 +327,27 @@ Then business requirement will help you to fulfill that rule. For the curfew rul
 
 
 
+
+## Try it on your project (30 minutes)
+
+Take five fuzzy requirements from your current work (copy the wording pattern only -- anonymize content, use "Requirement A" labels) and rewrite each into testable form. A testable requirement names: the actor/condition, the behavior, and a measurable criterion with its verification method.
+
+| # | Original (fuzzy) | Rewritten: condition + behavior + measure | Verification method (test / review / analysis / demo) |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+
+Worked pattern (invented text, your content goes in the blanks): instead of "the system shall be fast," write "when ____ (condition), the system shall ____ (behavior) within ____ seconds in ____% of measured cases (measure), verified by ____ (method)." If you cannot fill the measure blank, the requirement is not ready for sign-off -- log it as an open question with an owner instead of passing it downstream.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Testability score | Rewritten requirements passing all four elements (condition, behavior, measure, method) / 5 | 5/5; partial rewrites stay on the open-questions list |
+| Verification coverage | Requirements whose method is a real test vs review-only | Critical behavior verified by test, not by opinion |
+
+**Insight:** a "shall" without a measure is a wish wearing a uniform. Verification (built to spec?) and validation (right thing for the user?) need different evidence -- testable wording is what lets a tester prove the first and a stakeholder confirm the second, instead of both arguing from the same vague sentence.
 
 ## Related reads
 
