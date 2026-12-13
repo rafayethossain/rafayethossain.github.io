@@ -3,8 +3,8 @@ layout: post
 title: "Presentation Techniques for Business Analysts"
 subtitle: Practical ways to present analysis clearly and get useful decisions.
 share-description: "Learn practical presentation techniques for business analysts, including the STORY framework for turning analysis into decisions."
-last-updated: 2026-12-07
-last_modified_at: 2026-12-12
+last-updated: 2026-12-13
+last_modified_at: 2026-12-13
 tags:
   [
        business analysis,
@@ -25,20 +25,9 @@ cover-img: /assets/img/cover.jpg
 - Close with the expected outcome so stakeholders can decide.
 
 
-Sarah walked into the boardroom with sweaty palms and a PowerPoint deck that would make or break her career.
+To make the framework concrete, this guide uses one invented illustration — “Sarah,” a business analyst presenting a troubled portal project — with illustrative figures throughout. Treat the numbers as placeholders showing format, not benchmarks or reported results.
 
-The project was hemorrhaging money. Stakeholders were confused. The development team was frustrated. And everyone was looking at her—the business analyst—to explain how they'd gotten so far off track.
-
-Seven minutes later, she walked out with full stakeholder buy-in, additional funding, and a promotion offer.
-
-**What happened in those seven minutes?** Sarah didn't just present information—she told a story that transformed confusion into clarity and skepticism into support.
-
-Here's exactly how she did it (and how you can master the same techniques).
-
-
-## Why Most BA Presentations Fail Before You Even Start Speaking
-
-Let's be brutally honest: Most business analyst presentations are digital sleeping pills.
+## Why BA presentations lose the room
 
 **The typical BA presentation:**
 - Drowns stakeholders in process diagrams
@@ -50,9 +39,9 @@ Let's be brutally honest: Most business analyst presentations are digital sleepi
 
 But here's what the best presenters know: **Your presentation isn't about your analysis—it's about their transformation.**
 
-## The STORY Framework That Turns Data Into Decisions
+## The STORY framework
 
-Sarah used what I call the STORY framework—and it works every single time:
+A simple five-part structure — Situation, Tension, Options, Recommendation, Yield — that moves an audience from context to decision:
 
 ### **S** - Situation (Set the Scene)
 ### **T** - Tension (Identify the Problem)  
@@ -60,9 +49,9 @@ Sarah used what I call the STORY framework—and it works every single time:
 ### **R** - Recommendation (Make Your Case)
 ### **Y** - Yield (Show the Outcome)
 
-Let's break down exactly how Sarah used this framework to save her project.
+Here is the illustration applied step by step (fictional scenario; figures illustrative):
 
-## Sarah's 7-Minute Presentation Breakdown
+## The illustration, slide by slide
 
 ### Slide 1: The Situation (60 seconds)
 **What Sarah said:** "Three months ago, we launched the customer portal project to reduce support calls by 40%. Today, I want to show you exactly where we stand and what needs to happen next."
@@ -115,10 +104,10 @@ She showed two simple charts:
 After every slide, ask yourself: "So what does this mean for my audience?"
 
 **Weak:** "Our analysis identified 47 user stories."
-**Strong:** "We discovered three critical user needs that, if addressed, will increase adoption by 60%."
+**Strong:** "We discovered three critical user needs; addressing them is expected to raise adoption — by how much depends on baseline and measurement, which we state next."
 
 ### The Rule of Three
-Human brains love patterns of three. Structure everything in threes:
+Groupings of three are easy to remember and present cleanly — useful, but not a rule. Structure everything in threes only where the content genuinely fits:
 - Three main problems
 - Three potential solutions  
 - Three success metrics
@@ -131,7 +120,9 @@ Start with an intriguing statement that creates curiosity:
 - "I found something surprising in our user research"  
 - "The data tells a different story than we expected"
 
-## The Presentation Templates That Work Every Time
+## Three presentation outlines
+
+Figures inside these outlines (percentages, dollars, ratings) are placeholders showing where *your* measured numbers belong — replace them with your project data and state sources/baselines.
 
 ### The Project Status Update That Engages
 
@@ -207,15 +198,15 @@ Start with an intriguing statement that creates curiosity:
 **Don't say:** "I have ten more slides, but I'll go quickly..."
 **Do say:** "We have five minutes left, so let me jump to the most important decision we need to make today."
 
-## The Technology Stack That Makes You Look Like a Pro
+## Tools that help
 
 ### For Visual Impact
 - **Canva or Figma:** Create professional-looking diagrams
-- **Unsplash:** High-quality, free images that don't look stock
+- **Unsplash:** Free images that don't look stock (check each photo's license terms for your use)
 - **ColorBrewer:** Choose color schemes that work for colorblind viewers
 
 ### For Data Visualization
-- **Tableau Public:** Interactive charts that tell stories
+- **Tableau Public:** Interactive charts (note: public by default — never put confidential project data there)
 - **Google Charts:** Simple, clean visualizations
 - **Excel/Google Sheets:** Sometimes simple is better
 
@@ -224,7 +215,7 @@ Start with an intriguing statement that creates curiosity:
 - **Loom:** Record practice sessions to self-critique
 - **Mentimeter:** Live polling for audience engagement
 
-## The 48-Hour Presentation Prep Framework
+## A two-day preparation plan
 
 ### Day 1: Content Creation
 **Morning (2 hours):**
@@ -267,25 +258,14 @@ Track these metrics to improve over time:
 - Ability to handle unexpected questions
 - Feedback from trusted colleagues
 
-## Your Next Presentation Action Plan
+## Before your next presentation
 
-**Before your next presentation:**
-
-1. **Define success:** What specific outcome do you want?
+1. **Define success:** What specific decision do you want?
 2. **Know your audience:** What do they care about most?
-3. **Use the STORY framework:** Structure your content for maximum impact
-4. **Practice the opening:** Nail your first 60 seconds
-5. **Prepare for questions:** Anticipate the top 5 questions you might get
+3. **Use STORY:** Context → problem → options → recommendation → expected outcome.
+4. **Practice the opening** and anticipate likely questions.
 
-**Remember:** Your presentation isn't about proving how smart you are—it's about helping your audience make the right decision.
-
-The difference between average business analysts and exceptional ones isn't technical knowledge.
-
-It's the ability to transform complex analysis into compelling stories that drive action.
-
-**Your stakeholders are waiting for that story. What will yours be?**
-
----
+A good presentation does not prove how smart you are; it helps the audience decide well.
 
 ## Related reads
 
