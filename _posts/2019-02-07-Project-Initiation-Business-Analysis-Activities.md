@@ -2,7 +2,7 @@
 layout: post
 title: "Project Initiation Activities for a Business Analyst"
 subtitle: "What a BA should clarify before a project gathers speed."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [system analysis, business analysis, business analyst, project management, project initiation, business case, feasibility study, project charter, stakeholder management]
 image: /assets/img/diary.png
@@ -164,6 +164,29 @@ Imagine you are the Business Analyst for a new project to implement an online fe
 
 This exercise will help you apply the concepts of project initiation in a practical scenario.
 
+
+## Try it on your project (30 minutes)
+
+Draft the BA input list for your next project's initiation (call it "Project A"; roles only, no real names). The sponsor owns authorization -- your job is making sure the authorization decision has what it needs:
+
+| Input needed for the charter decision | Answer or "unknown -- owner: ___" | Source (who/what will confirm) |
+|---|---|---|
+| Problem or opportunity in one sentence | | |
+| Business objective and its measure | | |
+| Stakeholders affected, including who can block it | | |
+| High-level scope: in / explicitly out | | |
+| Constraints (date, budget envelope, compliance) | | |
+| Top assumptions that, if wrong, change the project | | |
+| Success criteria the sponsor will judge by | | |
+
+Every "unknown" gets a named owner and a date by which it will be answered -- unknowns without owners become scope disputes later.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Open questions owned | Questions with owner + due date / total open questions | 100% owned before the charter review meeting; unowned questions are agenda items, not trivia |
+| Exclusions written | Explicit "out of scope" items listed (count) | At least the items stakeholders most commonly assume are included -- written down, agreed |
+
+**Insight:** initiation quality is decided by what was made explicit before authorization. A charter approved with ownerless unknowns does not remove uncertainty -- it just transfers it to the delivery team, with interest. The BA's highest-value initiation habit is converting unknowns into owned questions with dates.
 
 ## Conclusion
 
