@@ -2,7 +2,7 @@
 layout: post
 title: "An Introduction to Business Analysis"
 subtitle: "What business analysts do, the skills that matter, and where to start."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [system analysis, business analysis, business analyst, ba roles, ba skills, business analysis tools, career in business analysis]
 image: /assets/img/diary.png
@@ -265,6 +265,26 @@ Choose a real-world business problem you've observed (e.g., a slow checkout proc
 
 This exercise will help you practice your analytical and problem-solving skills in a practical context. Share your analysis in the comments below!
 
+
+## Try it on your project (30 minutes)
+
+Alongside the problem-analysis exercise above, map your *current role* onto BABOK v3's six knowledge areas. For each area, write one recent task you actually did (described generically -- "clarified a disputed requirement in a review meeting," never a real project or client name) or mark it as a gap.
+
+| BABOK v3 knowledge area | Task I already do (one line) | Evidence I could show (artifact type) | Gap? |
+|---|---|---|---|
+| Business Analysis Planning and Monitoring | | | |
+| Elicitation and Collaboration | | | |
+| Requirements Analysis and Design Definition | | | |
+| Strategy Analysis | | | |
+| Requirements Analysis and Management (life cycle) | | | |
+| Solution Evaluation | | | |
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Coverage | Areas with at least one real task + evidence type / 6 | No area blank; gaps are named, not hidden |
+| Growth target | One gap area converted into a dated artifact plan (what you will produce, by when) | 1 target -- the next thing you practice deliberately |
+
+**Insight:** business analysis is work, not a job title. Most people in adjacent roles (testing, support, development, operations) already perform parts of several knowledge areas -- naming the map turns "I want to move into BA" into a specific, evidence-backed gap list instead of a vague career wish.
 
 ## Where to go next
 
