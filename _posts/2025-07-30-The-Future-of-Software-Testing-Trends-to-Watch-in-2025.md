@@ -111,6 +111,18 @@ Testing is extending beyond controlled lab settings to represent real-world cond
 *   **Continuous Monitoring in Production:** Utilizing monitoring tools to track application performance and user behavior in live environments, identifying issues before they impact a large user base.
 *   **Synthetic Monitoring:** Simulating user interactions in production to proactively detect performance bottlenecks.
 
+## Risk-based testing, with the arithmetic shown
+
+Risk-based testing spends the limited test budget where failure hurts most. The process, in order:
+
+1. **Identify** features/modules and the risks attached to each.
+2. **Assess** each risk -- exposure is probability x impact, judged from evidence (change frequency, defect history, user criticality).
+3. **Prioritise** by exposure: highest risk first.
+4. **Design and allocate** test effort, environments, and automation in that priority order.
+5. **Execute** in priority order, so a cut-off anywhere leaves the safest remainder untested, not the riskiest.
+
+The same arithmetic sizes a coverage claim. Worked illustration (assumed inputs, shown so you can substitute your own): 250 modules, an assumed 8% defective -- that is 250 x 0.08 = 20 defective modules. If testing detects 85% of present defects, detected = 20 x 0.85 = 17 modules, and escapes = 20 - 17 = **3 defective modules reach production**. Every number here is an assumption to replace with your measured rates -- the value is the structure: how many defects exist (estimate), what fraction your testing removes (measure from your escape history), and what therefore ships (compute, then argue about the inputs, not the conclusion).
+
 ## Try it on your project (one sprint to trial)
 
 Pick exactly one trend from this post that matches a measured pain point in your team (generic labels only -- "slow regression," "production escapes"), baseline it, trial it on one team or one sprint, and review with your own numbers:
