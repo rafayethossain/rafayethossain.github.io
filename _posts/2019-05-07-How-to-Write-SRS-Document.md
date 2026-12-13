@@ -2,7 +2,7 @@
 layout: post
 title: "How to Write an SRS Document That the Team Actually Uses"
 subtitle: "A practical guide to writing a clear Software Requirements Specification."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags:
   [
@@ -165,9 +165,28 @@ Before declaring your SRS complete, run through these critical checkpoints:
 - Each requirement has a unique identifier
 - Requirements link back to business objectives
 
-## A practical next step
+## Try it on your project (45 minutes)
 
-If you're starting an SRS, write the scope, assumptions, and 10 key functional requirements first. Get those reviewed before you fill in every section.
+Assemble a mini-SRS outline for one real feature in your work (call it "Feature A"; anonymize everything). Structure it as: purpose and scope (including explicit exclusions), functional requirements with IDs, non-functional requirements with measures, and a traceability note. Write FRs in the pattern: *ID -- When [condition], the system shall [behavior], verified by [method]*.
+
+| Element | Your mini-SRS entry |
+|---|---|
+| Scope: in / explicitly out | |
+| FR-1 … (condition, behavior, measure, method) | |
+| FR-2 … | |
+| FR-3 … | |
+| NFR-1 … (measure + threshold provenance) | |
+| NFR-2 … | |
+| Traceability: each FR -> source requirement -> planned test | |
+
+Any threshold you cannot yet source from agreement or baseline must be marked *provisional -- baselined after first measurement* with an owner and date. Illustrative numbers from examples (including this blog) are format demonstrations, never requirements.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| FR completeness | FRs with ID + verification method / total FRs | 100% -- an FR without a method is a wish with a number attached |
+| NFR quantification | NFRs with measure and provenance stated / total NFRs | 100% stated (agreed or provisional-with-owner); zero borrowed thresholds |
+
+**Insight:** an SRS earns its keep at verification time, not at writing time. Structure aligned to ISO/IEC/IEEE 29148 qualities (unambiguous, verifiable, traceable) is useful precisely because each requirement can then be estimated, built, and tested without reinterpretation -- the expensive kind of agreement is the one renegotiated item by item during testing.
 
 ## Related reads
 
