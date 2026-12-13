@@ -148,6 +148,39 @@ Track trends to improve the process — not to blame individuals:
 
 Review these monthly with the team and change one bottleneck at a time.
 
+<figure style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 700 330" width="700" role="img" aria-label="Bug life cycle flow: New to Assigned to Fixed to Retest to Closed. A failed retest loops back as Reopened. Side exits lead to Deferred, Rejected, and Duplicate." style="max-width:100%;height:auto">
+<defs><marker id="bugArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker>
+<marker id="bugArrowAcc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-accent)"/></marker></defs>
+<line x1="128" y1="78" x2="162" y2="78" stroke-width="2.5" marker-end="url(#bugArrow)" style="stroke:var(--color-text-muted)"/>
+<line x1="266" y1="78" x2="300" y2="78" stroke-width="2.5" marker-end="url(#bugArrow)" style="stroke:var(--color-text-muted)"/>
+<line x1="404" y1="78" x2="438" y2="78" stroke-width="2.5" marker-end="url(#bugArrow)" style="stroke:var(--color-text-muted)"/>
+<line x1="542" y1="78" x2="576" y2="78" stroke-width="2.5" marker-end="url(#bugArrow)" style="stroke:var(--color-accent)"/>
+<path d="M483,118 L483,190 L345,190 L345,128" fill="none" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#bugArrowAcc)" style="stroke:var(--color-accent)"/>
+<text x="414" y="182" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-accent)">Reopened (failed retest)</text>
+<line x1="207" y1="118" x2="207" y2="232" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#bugArrow)" style="stroke:var(--color-text-muted)"/>
+<line x1="483" y1="118" x2="483" y2="232" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#bugArrow)" style="stroke:var(--color-text-muted)"/>
+<rect x="10" y="56" width="118" height="44" rx="8" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
+<rect x="148" y="56" width="118" height="44" rx="8" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
+<rect x="286" y="56" width="118" height="44" rx="8" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
+<rect x="424" y="56" width="118" height="44" rx="8" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
+<rect x="562" y="56" width="118" height="44" rx="8" stroke-width="2.5" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
+<rect x="137" y="236" width="140" height="38" rx="8" stroke-width="1.5" stroke-dasharray="5 4" style="fill:var(--color-surface);stroke:var(--color-text-muted)"/>
+<rect x="413" y="236" width="140" height="38" rx="8" stroke-width="1.5" stroke-dasharray="5 4" style="fill:var(--color-surface);stroke:var(--color-text-muted)"/>
+<rect x="562" y="236" width="118" height="38" rx="8" stroke-width="1.5" stroke-dasharray="5 4" style="fill:var(--color-surface);stroke:var(--color-text-muted)"/>
+<text x="69" y="84" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--color-heading)">New</text>
+<text x="207" y="84" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--color-heading)">Assigned</text>
+<text x="345" y="84" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--color-heading)">Fixed</text>
+<text x="483" y="80" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--color-heading)">Retest /</text>
+<text x="483" y="97" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--color-heading)">Verify</text>
+<text x="621" y="84" text-anchor="middle" font-size="14" font-weight="700" style="fill:var(--color-heading)">Closed</text>
+<text x="207" y="260" text-anchor="middle" font-size="13" style="fill:var(--color-text-main)">Deferred</text>
+<text x="483" y="260" text-anchor="middle" font-size="13" style="fill:var(--color-text-main)">Rejected</text>
+<text x="621" y="260" text-anchor="middle" font-size="13" style="fill:var(--color-text-main)">Duplicate</text>
+<text x="350" y="305" text-anchor="middle" font-size="13" style="fill:var(--color-text-muted)">Side exits: postponed (deferred), not a bug (rejected), already reported (duplicate)</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Bug life cycle: the happy path across the top, the Reopened loop on failure, and the three side exits below. Status names follow the stages defined above.</figcaption>
+</figure>
 ## One defect, three names: error, fault, failure
 
 The life-cycle statuses above track a defect's journey, but the vocabulary underneath them follows a causal chain worth keeping straight:
