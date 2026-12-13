@@ -21,6 +21,19 @@ DMAIC is a Six Sigma improvement methodology — Define, Measure, Analyze, Impro
 This guide walks through each phase using one running example: improving an ecommerce website's checkout conversion.
 
 
+## The core is DMA -- then the path splits
+
+Six Sigma is a statistical quality strategy built on three core steps that apply to every project: **Define** the customer requirements and goals, **Measure** the existing process and its output to learn the current quality level, and **Analyze** the defect data to find the vital few causes. Its quality target is at most **3.4 defects per million opportunities** -- where an "opportunity" is each chance for a defect (per transaction, per field, per step, defined by you before counting).
+
+Then the method splits by what you are doing:
+
+| Situation | Added steps | Name |
+|---|---|---|
+| Improving an *existing* process | Improve (remove root causes), Control (hold the gains) | DMAIC -- the rest of this guide |
+| Creating a *new* process | Design (prevent root causes by design), Verify (confirm the design meets requirements) | DMADV |
+
+Statistical SQA fits inside Measure and Analyze: (1) collect and categorise every error/defect, (2) trace each to its underlying cause (incomplete specification, misread communication, design logic error, violated standard, and so on), (3) apply the Pareto principle -- roughly 80% of defects typically trace to about 20% of causes -- to isolate the vital few, and (4) correct those causes, then re-measure to confirm. Fixing the vital few first is why this sequence beats generic "try harder" quality drives.
+
 ## Define
 
 The first step in the DMAIC methodology is to define the problem you are trying to solve. In the context of your ecommerce website project, you need to clearly define the scope of the project and the goals you want to achieve. This includes identifying the target audience, the type of products or services you will offer, and the website's functionality and design.
