@@ -1,5 +1,7 @@
 ---
 layout: post
+date: 2022-12-15
+permalink: /2022-12-15-How-to-Conduct-a-SWOT-Analysis-for-Your-Project/
 title: How to Use SWOT Analysis to Drive Project Success
 subtitle: A short, project-focused SWOT workshop: define the goal, fill four quadrants, prioritize, act.
 tags:
