@@ -338,6 +338,12 @@ Then business requirement will help you to fulfill that rule. For the curfew rul
 
 
 
+<figure style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 680 191" width="680" role="img" aria-label="Stacked requirement layers: business requirements at the base, user requirements above, system requirements at the top." style="max-width:100%;height:auto">
+<defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="80" y="25" width="520" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.95;stroke:var(--color-border)"/><text x="340" y="45" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">System</text><text x="340" y="61" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">what it must do</text><rect x="107" y="77" width="465" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.77;stroke:var(--color-border)"/><text x="340" y="97" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">User</text><text x="340" y="113" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">who needs what</text><rect x="135" y="129" width="410" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.59;stroke:var(--color-border)"/><text x="340" y="149" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Business</text><text x="340" y="165" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">why / outcomes</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Requirement layers: business (why), user (who/what), system (must-do behaviour).</figcaption>
+</figure>
 ## Try it on your project (30 minutes)
 
 Take five fuzzy requirements from your current work (copy the wording pattern only -- anonymize content, use "Requirement A" labels) and rewrite each into testable form. A testable requirement names: the actor/condition, the behavior, and a measurable criterion with its verification method.
