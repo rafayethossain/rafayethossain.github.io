@@ -2,7 +2,7 @@
 layout: post
 title: "Communication Skills for Business Analysts in Project Management"
 subtitle: Practical ways to communicate clearly with stakeholders, developers, and project teams.
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [project management, project manager, business analysis]
 image: /assets/img/diary.png
@@ -134,6 +134,25 @@ Practice saying: "I understand your urgency, and here's what's possible given ou
 ## Start with one habit
 
 In your next stakeholder meeting, paraphrase requirements back before moving on, and ask what success would look like. Small, repeated checks prevent larger misunderstandings later.
+
+## Try it on your project (one week, in real meetings)
+
+Practice the two cheap checks from this post in your next stakeholder interactions, and log them (roles and topics only -- no real names, organizations, or confidential content):
+
+| Interaction (role + topic in generic terms) | Paraphrase used? ("So what I'm hearing is…") | What success would look like -- asked? (quote their outcome words) | Misunderstanding caught (what + when) |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+
+Paraphrase *before* responding, in different words than theirs. Ask "what would success look like?" instead of "what do you want?" -- the first reveals outcomes, the second often collects features the speaker later regrets.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Paraphrase habit | Interactions where you paraphrased before responding / logged interactions | Trending to habit (most interactions); count is yours, not a benchmark |
+| Misunderstandings caught early | Misunderstandings caught by paraphrase/example *in the meeting* vs discovered later as rework (your log) | Early catches rising; each late discovery names the check that would have caught it |
+
+**Insight:** verify understanding, do not assume it -- ask for an example ("can you give me a time when this would happen?"), use a visual, and check comprehension out loud. In remote and cross-language settings, "overcommunicating intentionally" usually means documenting the paraphrase where everyone can see it, not sending more messages.
 
 ## Related reads
 
