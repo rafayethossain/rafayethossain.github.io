@@ -15,6 +15,31 @@ cover-img: /assets/img/cover.jpg
 
 Quality assurance is how a project earns trust in its deliverables: requirements checked before build, testing throughout delivery, acceptance agreed with stakeholders, and monitoring after launch. This guide explains each part and why late defect-finding is usually the expensive option.
 
+## QA, QC, and testing are not the same job
+
+These three terms are used interchangeably in too many teams, which is how quality work gets double-counted in plans and missing in audits. A useful way to separate them:
+
+| | Quality assurance (QA) | Quality control (QC) | Testing |
+|---|---|---|---|
+| Focus | The *process* used to build the software | The *product* that comes out of the process | The running program |
+| Aim | Prevent defects | Detect defects | Find errors by executing the software with test cases |
+| Typical activities | Audits, standards, process definition, reporting on QC results | Reviews, inspections, and tests of each work product | Test design and execution against requirements |
+| When | Throughout, before/during/after build | On every work product, early and late | Once code (or a build) exists to run |
+| Example | Auditing that every module actually received a code review | A code review that finds a logic error | Running checkout tests that expose a totals bug |
+
+Containment helps: QA contains QC, and QC contains testing -- testing is one QC technique, and QC is one QA concern. QA prevents, QC and testing detect; a team with excellent testing and no QA keeps rediscovering the same defect classes release after release.
+
+What SQA (software quality assurance) looks like phase by phase:
+
+| Phase | Typical SQA activity |
+|---|---|
+| Requirements | Review the specification for completeness and testability; agree standards and the quality plan |
+| Design | Design reviews against standards; check traceability back to requirements |
+| Coding | Code inspections; coding-standard and static-analysis checks |
+| Testing | Review the test plan and cases; audit that planned tests really ran; track defects to closure |
+| Deployment | Acceptance and release audit; configuration check of what actually ships |
+| Maintenance | Change control, regression checks, defect and metric trends feeding back into the process |
+
 ## How projects lose confidence
 
 Technical problems become quality problems when they reach users: confidence drops, rework grows, and stakeholders stop trusting delivery dates.
