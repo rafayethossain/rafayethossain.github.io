@@ -2,7 +2,7 @@
 layout: post
 title: "Your First Selenium Python Test: A Beginner Walkthrough"
 subtitle: "Write a simple browser test with Selenium and Python."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [software testing, test automation, python, selenium, webdriver]
 image: /assets/img/selenium-with-python.png
@@ -179,9 +179,20 @@ This basic test opens the door to endless possibilities:
 - **Cross-browser testing:** Run the same test on Chrome, Firefox, and Safari
 - **Data-driven testing:** Test with multiple search terms from a spreadsheet
 
-## A practical next step
+## Try it on your project (25 minutes)
 
-Change the search term, add one more assertion (for example, check the page title), and run the script again. Small changes like this are the fastest way to learn Selenium.
+Extend this post's walkthrough script on your local test page (no real logins, no production systems):
+
+1. Add a **second assertion** about something visible happening after your action -- for example, after clicking a button, an element's text changes. Wait for it explicitly (`WebDriverWait` with an expected condition), never with `time.sleep`.
+2. Wrap the body in `try/finally` so the driver always quits, and in an `except` path save a screenshot to a local file with a timestamped name (placeholder names only -- screenshots of test pages, never of real user data).
+3. Deliberately break the second assertion (assert text that does not exist) and confirm: the test fails fast, a screenshot file appears, and no browser window is left open.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Assertions | Both assertions evaluated (pass/fail each) on the good run | 2/2 pass using explicit waits only -- zero `sleep` calls in the file |
+| Failure path | Forced-failure run: screenshot created? browser closed? (y/n each, time to fail) | Screenshot yes, orphan browser no, failure in seconds not timeout-minutes |
+
+**Insight:** the `try/finally` quit is not decoration. A leaked driver locks its profile directory and leaves zombie browser processes, so your *next* run fails for reasons that look like flakiness. Most "random" Selenium failures in beginner suites are unclosed resources from the previous test, not timing.
 
 ## Related reads
 
