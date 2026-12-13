@@ -3,7 +3,7 @@ layout: post
 title: "From QA to BA: How to Make the Move Without Starting Over"
 subtitle: "A practical path for testers who want to work closer to the business problem."
 date: 2025-08-05
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide for software testers moving into business analysis. Use the QA skills you already have, close the real gaps, and get hands-on BA experience."
@@ -121,10 +121,25 @@ Not always. Certifications can help, but practical examples and solid fundamenta
 **What's the next role after BA?**
 It depends on what you enjoy. Some BAs grow into senior BA roles, product roles, or [project management](/business-analyst-to-project-manager-transition-guide/).
 
-## A practical next step
+## Try it on your project (45 minutes)
 
-Pick one feature your team is working on and write down the business problem behind it. Then list the stakeholders, the main requirement, and three questions you would ask before development starts. That small exercise is a real BA rep.
+Build your skills-transfer inventory. QA work already produces BA evidence -- map it before you claim a skills gap:
 
-If you're also figuring out the bigger career path, read [The Business Analyst Career Path](/business-analyst-career-path-guide/) next.
+| QA artifact you already produce (generic name, no client/project names) | BA task it evidences | Gap if any |
+|---|---|---|
+| (e.g., requirement clarification notes from defect triage) | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
+Fill five rows from your own recent work. Then list BA tasks with **no** artifact yet (for example, stakeholder interviews, process modeling, acceptance criteria workshops) -- that list is your learning plan, in priority order.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Evidence rows | BA tasks backed by an artifact you can show / 5 rows | 5/5 mapped honestly; an artifact you cannot share (confidential) still counts if you can describe its *type* without names or data |
+| Gap plan | Top gap converted into one artifact to produce in the next 30 days (named, dated) | 1 artifact planned -- not "learn BA" in general |
+
+**Insight:** hiring managers promote evidence, not intentions. A tester who can show clarified requirements, traceability thinking, and stakeholder-facing defect reviews is already doing junior BA work under a QA title. The transition task is mostly making that visible (portfolio of artifact *types*, anonymized) and closing the one or two named gaps -- not starting from zero.
 
 {% include blog-footer.html %}
