@@ -74,6 +74,22 @@ To put it simply, imagine you're building a house.
 
 In practice the two overlap. Acceptance testing usually checks agreed criteria (verification) and confirms the result is fit to use (validation) at the same time.
 
+### Reliability is not availability -- and neither is correctness
+
+Three different questions, often collapsed into one vague "is it stable?":
+
+| Question | Meaning | Measure |
+|---|---|---|
+| Correct? | Does it match its specification, case by case? | Specification conformance (testing) |
+| Reliable? | Will it run *without failure for a period of time* in a stated environment? | R(t) = e^(-t / MTTF), where MTTF = mean time to failure |
+| Available? | Is it operating *right now*, when asked? | Availability = MTTF / (MTTF + MTTR) x 100%, where MTTR = mean time to repair |
+
+Worked numbers (illustrative): with MTTF = 200 hours and MTTR = 4 hours, availability = 200 / 204 x 100% = about 98.0% -- the system is up at a randomly chosen moment about 98% of the time. Reliability over a 50-hour run is R(50) = e^(-50/200) = e^-0.25 = about 0.78 -- a roughly 78% chance of no failure across that whole period. Same system: high availability (fails fast, recovers in seconds) yet modest reliability (it *does* fail within the window). A program can also be correct on every specified case yet unreliable in real use, because real inputs, load, and time expose failure modes the specification never exercised. Correctness is about matching the spec; reliability is about surviving real operation.
+
+### What makes a test good, and software testable
+
+A good test (four characteristics worth checking your suite against): it has a **high probability of finding an error**; it is **not redundant** (two tests finding the same error waste time); it is **"best of breed"** within a group of similar tests (the one most likely to expose a whole class of errors); and it is **neither too simple nor too complex** (combined mega-tests hide which step failed). Testability -- how easily the software *can* be tested -- improves with operability (works well enough to test efficiently), observability (wrong results are easy to see), controllability (inputs/state can be driven), decomposability (parts testable separately), simplicity, stability (changes don't invalidate old tests), and understandability. When a feature resists testing, complain in these terms -- they point at the fix.
+
 ## The Software Testing Life Cycle (STLC)
 
 The STLC is a common name for the test process stages many teams use. ISTQB's fundamental test process uses similar activities under different labels: test planning and control, test analysis and design, test implementation and execution, evaluating exit criteria and reporting, and test completion. The STLC list below uses the labels most beginner guides use:
