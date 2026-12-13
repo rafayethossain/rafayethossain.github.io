@@ -2,7 +2,7 @@
 layout: post
 title: "Understanding Project Scope and Requirements"
 subtitle: "A practical guide for project managers to define scope, manage requirements, and avoid surprises."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags:
   [
@@ -54,6 +54,26 @@ Effective requirements management requires careful planning, stakeholder involve
  
 
 Clear scope and clear requirements save a lot of rework. When they change (and they will), make the change visible and get agreement before the team builds.
+
+## Try it on your project (35 minutes)
+
+Draft a scope statement for a current project (label it "Project A"; generic deliverable names only). Keep scope (the boundary of work) and requirements (conditions deliverables must meet) in separate sections -- mixing them is how teams agree on a boundary but never on what "good" means:
+
+**Scope statement**
+- Objective in one sentence, with its measure:
+- Deliverables included:
+- **Explicitly excluded** (write at least the items stakeholders most commonly assume are included -- exclusions are scope's immune system):
+- Constraints bounding the work (date, budget envelope, compliance) -- recorded *alongside* scope, not as deliverables:
+- Key assumptions, each with an owner:
+
+**Requirements sketch** (top 5): for each, condition + behavior + measure, linked forward to the WBS work package that will deliver it.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Boundary explicitness | Exclusions written (count) and assumptions owned (count / total assumptions) | Exclusions present and agreed; every assumption has an owner |
+| Scope-requirement trace | Top requirements linked to a WBS package / 5 | 5/5 linked; an unlinked requirement is either out of scope or missing a package |
+
+**Insight:** constraints (time, budget, resources) bound scope -- they are not scope. And scope creep becomes debatable only against a written boundary: "which exclusion does this new idea violate, or which requirement does it change?" is a five-minute conversation with this statement on the table, and a five-week argument without it.
 
 ## Related reads
 
