@@ -2,7 +2,7 @@
 layout: post
 title: "Front-End Testing Fundamentals"
 subtitle: "A practical guide to GUI testing and web application quality checks."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags:
   [
@@ -195,9 +195,21 @@ To ensure a robust and high-quality front-end, consider these best practices:
 *   **Collaborate:** Foster strong communication between developers, designers, and QA engineers.
 
 
-## A practical next step
+## Try it on your project (40 minutes)
 
-Open your app on a phone and a desktop browser, then run through one core user flow (sign up, login, or checkout). Note every visual glitch, confusing message, and slow step. That's a solid start for a front-end test pass.
+On a small practice page or a safe test page of your own (never a production system with real user data):
+
+1. **Component test:** render one interactive component (for example, a form field with validation) and assert its behavior from the user's point of view -- type text, submit, check the message the user sees.
+2. **Browser test:** automate one real browser flow (load page, perform the main action, assert the resulting state) using role/label-based locators rather than brittle CSS selectors.
+3. **Accessibility spot-check:** navigate the same flow with keyboard only, and check text/background contrast against WCAG AA (4.5:1 for normal text, 3:1 for large text). Record failures by type, anonymized.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Flakiness | Run the full suite 5 times; count tests that pass sometimes and fail others | 0 flaky tests tolerated silently -- each one is either fixed or quarantined with an owner |
+| Locator quality | Locators based on role/label/text / total locators | Role/label first; CSS/XPath only where semantics truly don't exist |
+| Accessibility failures | Keyboard traps, missing focus, contrast failures found (counts by type) | All keyboard-path failures fixed; contrast measured, not eyeballed |
+
+**Insight:** recorded or copy-generated tests break whenever the page structure changes, because they encode *how the page is built* instead of *what the user does*. Tests written against roles, labels, and visible text survive redesigns -- which is why the locator choice is a maintenance-budget decision, not a style preference.
 
 ## Sources
 
