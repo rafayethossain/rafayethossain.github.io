@@ -114,9 +114,28 @@ While often compared, CPM, PERT (Program Evaluation and Review Technique), and G
 *   **PERT:** Estimates project duration by considering the probabilistic nature of task durations (optimistic, most likely, and pessimistic scenarios), making it suitable for projects with uncertain task times.
 *   **Gantt Chart:** A visual representation of the project schedule, outlining tasks, durations, and dependencies in a bar chart format. It can be used in conjunction with CPM to visualize the critical path.
 
-## A practical next step
+## Try it on your project (45 minutes)
 
-Map your current project tasks, estimate durations, and mark dependencies. Then find the longest path. That path is where a delay will hurt the finish date first.
+**Step 1 -- verify the worked example:** recompute this post's example yourself (durations A=2, B=3, C=1, D=4, E=2; paths A-B-D-E = 11 weeks, A-C-D-E = 9 weeks, so C carries 2 weeks of float). If your arithmetic differs, find the discrepancy before continuing -- CPM errors compound silently.
+
+**Step 2 -- run your own slice:** take five tasks from a current project (generic labels Task A-E, durations in days/weeks with their estimate basis, no real project names or dates). Build the dependency list, then do both passes:
+
+| Task | Duration | ES | EF (= ES + dur) | LF | LS (= LF - dur) | Float (LS - ES) | Critical? |
+|---|---|---|---|---|---|---|---|
+| A | | | | | | | |
+| B | | | | | | | |
+| C | | | | | | | |
+| D | | | | | | | |
+| E | | | | | | | |
+
+Forward pass: ES of a task = latest EF of its predecessors. Backward pass: LF of a task = earliest LS of its successors, starting from the project finish at the largest EF. Critical tasks have zero float; the critical path's duration is the project's earliest finish.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Path arithmetic | Sum of durations along each candidate path, critical path identified | Sums independently re-added and matching the forward pass finish |
+| Float ownership | Non-critical tasks with float value written down (not assumed) | Every task's float known; near-critical tasks (small float) watched like critical ones |
+
+**Insight:** the critical path moves as estimates and progress change -- recalculate when durations slip, do not laminate the first calculation. And remember CPM assumes the durations you feed it: accuracy is conditional on estimate realism, and resource overallocation is invisible to pure CPM until you level resources separately.
 
 ## Related reads
 
