@@ -220,6 +220,12 @@ Links may move over time; the repository folder above is the stable entry point.
 *   [My First Python Selenium Script](/2019-01-09-My-First-Python-Selenium-Script/)
 
 
+<figure style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 680 243" width="680" role="img" aria-label="Reading ladder stacked from beginner basics at the base to advanced deep dives and reference works at the top." style="max-width:100%;height:auto">
+<defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="70" y="25" width="540" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.95;stroke:var(--color-border)"/><text x="340" y="45" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Reference</text><text x="340" y="61" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">keep on shelf</text><rect x="90" y="77" width="500" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.81;stroke:var(--color-border)"/><text x="340" y="97" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Advanced</text><text x="340" y="113" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">deep dives</text><rect x="110" y="129" width="460" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.67;stroke:var(--color-border)"/><text x="340" y="149" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Intermediate</text><text x="340" y="165" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">projects and patterns</text><rect x="130" y="181" width="420" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.53;stroke:var(--color-border)"/><text x="340" y="201" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Basics</text><text x="340" y="217" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">first programs</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Reading ladder: climb in order; one book tied to a real job beats breadth.</figcaption>
+</figure>
 ## Try it on your project (one sitting, then weekly)
 
 Turn this bibliography into a plan instead of a wish list:
