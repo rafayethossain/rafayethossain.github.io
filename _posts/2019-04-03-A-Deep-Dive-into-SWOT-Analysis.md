@@ -3,7 +3,7 @@ layout: post
 title: "SWOT Analysis: A Practical Guide with Examples"
 subtitle: "How to identify strengths, weaknesses, opportunities, and threats and turn them into decisions."
 date: 2019-04-03
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to SWOT analysis: how to run it, avoid common mistakes, and turn findings into clear actions."
@@ -169,9 +169,25 @@ To ensure your SWOT analysis is as effective as possible, be mindful of these co
 *   **Failing to Translate Insights into Action:** The analysis itself is just the first step. The real value comes from developing and implementing actionable strategies based on your findings.
 *   **Over-Brainstorming without Prioritization:** While comprehensive brainstorming is good, too many factors can dilute focus. Prioritize the most impactful items.
 
-## A practical next step
+## Try it on your project (45-minute workshop)
 
-Run a quick SWOT on a real project or product you know. Keep it to 3-5 points per quadrant, then pick one action for the biggest weakness and one for the best opportunity.
+Run SWOT for one specific decision (label it "Decision A" -- anonymized) against a written objective. Rules: strengths/weaknesses must be internal and evidenced; opportunities/threats external and evidenced. Every item needs an evidence entry -- "team is strong" is not evidence; "two certified specialists on staff (roster, this quarter)" is.
+
+| Quadrant | Item | Evidence (source + date) | Internal/External check |
+|---|---|---|---|
+| Strength | | | |
+| Weakness | | | |
+| Opportunity | | | |
+| Threat | | | |
+
+Then derive strategies from pairs -- SO (use strength to capture opportunity), WO (fix weakness via opportunity), ST (use strength against threat), WT (defensive fix) -- and pick at most three actions total, each with an owner and date. Rank candidates by impact on the objective x strength of evidence, and park the rest in a visible "later" list.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Evidence ratio | Items with dated evidence / total items | 100% -- unevidenced items leave the board or get an evidence task |
+| Action conversion | Paired strategies converted to owned, dated actions / strategies proposed | 3 maximum live actions; everything else parked, not forgotten |
+
+**Insight:** SWOT's most common failure is classification drift -- an external threat ("vendor raises prices") filed as a weakness, or a wish ("great team culture") filed as a strength. The internal/external check column catches it in the room, while fixing it costs one marker stroke instead of a reworked strategy.
 
 ## Related reads
 
