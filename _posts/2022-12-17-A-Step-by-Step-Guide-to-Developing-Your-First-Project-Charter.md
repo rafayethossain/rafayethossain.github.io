@@ -12,7 +12,7 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 ---
 
@@ -194,6 +194,29 @@ Once the project charter is complete, it should be reviewed and approved by all 
 
 
 A good project charter doesn't need to be long. It needs to make the project's purpose, scope, authority, and success criteria clear.
+
+## Try it on your project (40 minutes)
+
+Draft a 1-2 page charter for a real forthcoming effort (label it "Project A"; roles and generic deliverables only -- no real names, figures, or dates you cannot share; use indexed amounts if needed). Fill every row; write the executive summary *last*:
+
+| Charter section | Your entry |
+|---|---|
+| Purpose: problem/opportunity in 2-3 sentences | |
+| Objective: measurable, with baseline + target + date | |
+| Scope included / explicitly excluded | |
+| Key stakeholders (roles) and sponsor | |
+| High-level milestones (no detailed task schedule -- that comes after authorization) | |
+| Budget summary (envelope and basis, no confidential detail) | |
+| High-level risks and assumptions | |
+| Success criteria (each: metric + threshold + measurement point) | |
+| Project manager named + authority delegated (decisions, spend limit, escalation path) | |
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Completeness | Sections filled / 9 rows | 9/9 before sponsor review; empty rows become pre-approval questions with owners |
+| Success-criteria testability | Criteria with all three elements (metric, threshold, measurement point) / total criteria | 100% -- a criterion missing its measurement point cannot be judged at closure |
+
+**Insight:** a charter is a sponsor-issued baseline authorization -- not a contract and not the detailed plan. High-level milestones belong here; tasks, durations, and dependencies wait for the schedule after authorization. And treat the charter as the baseline it is: material changes go through change control and, where needed, charter amendment, never a quiet edit.
 
 ## Related reads
 
