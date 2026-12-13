@@ -3,7 +3,7 @@ layout: post
 title: "A Beginner's Guide to Performance Testing"
 subtitle: "How to check whether your app stays fast, stable, and ready for real traffic."
 date: 2018-10-06
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A beginner-friendly guide to performance testing: what it is, why it matters, common test types, key metrics, and practical first steps."
@@ -115,9 +115,21 @@ Different types of performance tests serve specific purposes:
 *   **Understand Your Application:** A good understanding of your application's architecture, critical business flows, and potential bottlenecks will help you design more effective tests.
 *   **Don't Forget the Database:** Databases are often a major bottleneck. Monitor database performance metrics (e.g., query times, connection pools, locks) during tests.
 
-### A practical next step
+## Try it on your project (45 minutes)
 
-Start with one critical user flow (login, search, or checkout) and test it under a realistic load. Record response time, error rate, and where the system slows down first.
+Design one performance scenario for a safe test environment (never production with real user data; anonymize system names):
+
+1. **Workload model:** write your expected concurrent users, request mix, and ramp-up in blanks -- derive them from your own analytics or stakeholder-agreed estimates, and state the source of each number.
+2. **Thresholds before running:** pick response-time percentiles and error-rate limits from your service objectives. For web vitals, compare against the published field thresholds (LCP 2.5s, INP 200ms, CLS 0.1 at the 75th percentile) only where they apply -- otherwise set thresholds from your baseline and record why.
+3. **Run and read percentiles:** record p50, p95, p99 response time, error rate, and throughput at your target load. Decide load vs stress purpose in advance: load asks "does it meet the objective at expected peak?"; stress asks "where does it break, and how?"
+
+| Measurement | Formula / definition | Your result and threshold |
+|---|---|---|
+| p95 response time | 95th percentile of response times at target load | |
+| Error rate | Failed requests / total requests at target load | |
+| Headroom | Load where errors first breach the limit / target load | |
+
+**Insight:** averages hide pain. A system with a fine average and a terrible p99 feels broken to the users at the tail -- which is why objectives are written as percentiles with a measurement window, never as a single average or a best-case run.
 
 ## Related reads
 
