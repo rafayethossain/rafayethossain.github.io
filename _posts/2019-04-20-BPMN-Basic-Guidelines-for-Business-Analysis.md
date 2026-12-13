@@ -83,6 +83,28 @@ Other task types exist (send, receive, script). Learn the four above first; add 
 
 Start with a simple "as-is" process map before trying to model every exception. A clear basic flow is more useful than a crowded diagram nobody reads.
 
+<figure style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 680 280" width="680" role="img" aria-label="Two-pool BPMN mini diagram: Requester submits a request, message flow carries it to the Approver pool where Review and Decision happen, and the decision flows back as a message." style="max-width:100%;height:auto">
+<defs><marker id="bpmnArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs>
+<rect x="30" y="25" width="620" height="95" rx="10" fill="none" stroke-width="1.5" style="stroke:var(--color-border)"/>
+<rect x="30" y="165" width="620" height="95" rx="10" fill="none" stroke-width="1.5" style="stroke:var(--color-border)"/>
+<text x="45" y="48" font-size="13" font-weight="700" style="fill:var(--color-heading)">Requester pool</text>
+<text x="45" y="188" font-size="13" font-weight="700" style="fill:var(--color-heading)">Approver pool</text>
+<rect x="180" y="55" width="150" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
+<text x="255" y="81" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Submit request</text>
+<rect x="180" y="200" width="130" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
+<text x="245" y="226" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Review</text>
+<rect x="380" y="200" width="150" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
+<text x="455" y="226" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Decision</text>
+<line x1="330" y1="76" x2="394" y2="76" stroke-width="2.5" marker-end="url(#bpmnArrow)" style="stroke:var(--color-text-muted)"/>
+<line x1="330" y1="90" x2="245" y2="196" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#bpmnArrow)" style="stroke:var(--color-accent)"/>
+<text x="270" y="150" font-size="12" style="fill:var(--color-accent)">message flow: request</text>
+<line x1="530" y1="221" x2="470" y2="110" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#bpmnArrow)" style="stroke:var(--color-accent)"/>
+<text x="505" y="165" font-size="12" style="fill:var(--color-accent)">result</text>
+<text x="340" y="270" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)">Sequence flow stays inside a pool; message flow (dashed) crosses pools</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Mini two-pool BPMN: solid arrows sequence work inside a pool, dashed message flows carry the request and result across the boundary -- where hand-off delays hide.</figcaption>
+</figure>
 ## Try it on your project (35 minutes)
 
 Model one approval flow from your own work (generic labels: "Requester," "Approver," "System" -- no real organization or tool names) and validate it by walking tokens:
