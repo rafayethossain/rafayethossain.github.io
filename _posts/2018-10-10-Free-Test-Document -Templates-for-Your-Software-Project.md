@@ -3,7 +3,7 @@ layout: post
 title: "Free Software Testing Templates for QA Teams"
 subtitle: "Ready-to-use templates for test plans, test cases, bug reports, and more."
 date: 2018-10-10
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Free software testing templates for QA teams: test plan, test case, bug report, and other useful documents to help you start faster."
@@ -185,6 +185,22 @@ No download handy? Start from these fields:
 Full formats: [How to Write Test Cases](/how-to-write-test-cases-guide/) · [How to Write a Bug Report](/how-to-write-effective-bug-report/).
 
 Pick one template, adapt it to your project, and remove sections you don't need. A short document people use is better than a perfect one nobody opens.
+
+## Try it on your project (30 minutes)
+
+Use the starter templates above on a miniature slice of your own work (anonymize: "Requirement A", "Test case TC-1" -- no real project names or links):
+
+1. Enter three requirements from a current feature into the RTM starter: ID, source, test case link, status.
+2. Write two test cases in the test-case starter for the first requirement, one positive and one negative.
+3. Delete-check: for every column in both templates, write one decision that column feeds (for example, "Status feeds the release gate review"). Any column feeding no decision is a candidate for removal from your team's template.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Template completeness | Required fields filled / total required fields across both templates | 3/3 requirements traced; 2/2 test cases complete |
+| Orphan requirements | Requirements with no linked test case (count) | 0 in your slice -- or a dated plan to cover each orphan |
+| Dead columns | Columns with no decision attached (count) | 0 retained -- cut or justify each one |
+
+**Insight:** a template earns its fields by feeding decisions: traceability feeds coverage judgments, status feeds gate reviews, severity rationale feeds triage. Fields collected "because the template has them" become copy-paste theater within one release cycle -- prune them while the template is still starter-sized.
 
 ## Related reads
 
