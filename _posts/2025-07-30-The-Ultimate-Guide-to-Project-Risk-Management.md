@@ -125,9 +125,25 @@ To maximize the effectiveness of risk management, consider these best practices:
 *   **Consider Opportunities:** Actively seek out and plan for positive risks (opportunities) in addition to threats.
 *   **Learn from Experience:** Document lessons learned from risk management activities to improve future projects.
 
-## A practical next step
+## Try it on your project (45 minutes, then monthly)
 
-Create a simple risk register for your current project: risk, likelihood, impact, owner, and next action. Review it regularly, not once.
+Build or refresh a risk register for your current project (generic risk descriptions and role owners only -- no real names, systems, clients, or confidential figures). Define your bands *first*, in concrete terms tied to your project (for example: Impact high = slips the committed milestone or exceeds the contingency the sponsor agreed; Probability high = has already happened twice this project, or a named dependency confirms it -- write your own definitions):
+
+| ID | Risk / opportunity (cause -> event -> consequence) | Probability band + reasoning | Impact band + reasoning | Owner (role) | Response (threat: avoid/mitigate/transfer/accept; opportunity: exploit/enhance/share/accept) | Trigger | Contingency | Review date |
+|---|---|---|---|---|---|---|---|---|
+| R1 | | | | | | | | |
+| R2 | | | | | | | | |
+| R3 | | | | | | | | |
+| O1 | | | | | | | | |
+
+Two honesty rules while filling it: (1) multiplying ordinal labels (1-3 x 1-3) produces pseudo-numbers -- use scores only to order discussion, with reasoning recorded beside every rating; (2) "accept" must say *active* (monitor with trigger + contingency) or *passive* (consciously no plan) -- and transfer shifts financial coverage, never delivery accountability.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Register completeness | Rows with all fields filled (especially trigger + contingency) / total rows | 100%; rows missing triggers are not yet managed risks |
+| Review discipline | Reviews held / reviews scheduled (monthly minimum habit) | 100% held; stale registers are archaeology -- at each review, close dead risks and add new ones |
+
+**Insight:** effective risk management is proportionate: one living register, reviewed on cadence, beats a comprehensive document nobody opens. And effectiveness is judged retrospectively -- major risks caught early, responses triggered on time, foreseeable-but-unowned issues (there should be none) -- not by comparing outcomes "with and without" the plan, a comparison no single project can honestly make.
 
 ## Related reads
 
