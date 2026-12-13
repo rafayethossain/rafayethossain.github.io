@@ -3,7 +3,7 @@ layout: post
 title: "Software Testing Glossary: Common QA Terms Explained"
 subtitle: "A plain-English reference for common software testing and QA terms."
 date: 2018-08-12
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical glossary of software testing terms for QA professionals and beginners, with clear definitions for common concepts, testing types, and test artifacts."
@@ -105,6 +105,27 @@ A: QA covers planned, process-level activities that give confidence quality requ
 
 A: Black-box (specification-based) testing designs tests from specified behavior, without relying on internal structure. White-box (structure-based) testing designs tests from the internal structure, such as code branches and coverage.
 
+
+## Try it on your project (15 minutes)
+
+This is an audit, not a reading exercise. Take five terms your team actually writes in documents or tickets (for example: *defect, incident, regression, severity, exit criteria* -- anonymize the documents; copy terms only, no project names or links).
+
+For each term, fill in:
+
+| Term (yours) | Meaning in your documents | Meaning in this glossary | Match? (same / narrower / wider / different) | Action (keep, align wording, or add local note) |
+|---|---|---|---|---|
+| 1. | | | | |
+| 2. | | | | |
+| 3. | | | | |
+| 4. | | | | |
+| 5. | | | | |
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Mismatch count | Terms marked narrower/wider/different / 5 | 0 unexplained mismatches; every mismatch has an action |
+| Re-audit result | Repeat after aligning wording, next documentation update | Mismatches trending to zero |
+
+**Insight:** the common failure is not ignorance of terms but *glossary drift* -- the same word quietly meaning different things in test reports, bug trackers, and contracts. Define each term once in your project glossary, link to it, and reuse the wording; where local usage legitimately differs, say so in a local note instead of silently diverging.
 
 ## Sources
 
