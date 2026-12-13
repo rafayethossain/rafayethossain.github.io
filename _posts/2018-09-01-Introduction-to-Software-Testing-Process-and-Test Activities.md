@@ -119,6 +119,47 @@ Read the six phases above as the right side of a V. On the left (development) si
 
 Why bother drawing the V? Four payoffs, especially where failure is expensive: test planning starts at requirements time (not after code); verification happens at every level, not only at the end; traceability runs down one side and up the other (requirement -> acceptance test is a straight line); and entry/exit criteria per level become concrete ("no integration testing until module tests pass their exit criteria"). UAT itself differs from earlier levels in who decides (customers/end users, against business requirements and real scenarios, in a realistic environment) -- unit through system testing ask "does it work as built?", UAT asks "is it what we asked for, and can we accept it?"
 
+<figure style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 680 360" width="680" role="img" aria-label="V-model diagram: development goes down Requirements, System design, Architecture design, Module design on the left; testing comes up Unit, Integration, System, Acceptance on the right. Each development level pairs horizontally with its test partner." style="max-width:100%;height:auto">
+<defs><marker id="vArrowD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs>
+<line x1="130" y1="74" x2="196" y2="126" stroke-width="2" marker-end="url(#vArrowD)" style="stroke:var(--color-text-muted)"/>
+<line x1="210" y1="154" x2="276" y2="206" stroke-width="2" marker-end="url(#vArrowD)" style="stroke:var(--color-text-muted)"/>
+<line x1="290" y1="234" x2="316" y2="266" stroke-width="2" marker-end="url(#vArrowD)" style="stroke:var(--color-text-muted)"/>
+<line x1="364" y1="266" x2="390" y2="234" stroke-width="2" marker-end="url(#vArrowD)" style="stroke:var(--color-accent)"/>
+<line x1="404" y1="206" x2="470" y2="154" stroke-width="2" marker-end="url(#vArrowD)" style="stroke:var(--color-accent)"/>
+<line x1="484" y1="126" x2="550" y2="74" stroke-width="2" marker-end="url(#vArrowD)" style="stroke:var(--color-accent)"/>
+<line x1="124" y1="50" x2="556" y2="50" stroke-width="1.5" stroke-dasharray="5 5" style="stroke:var(--color-border)"/>
+<line x1="204" y1="130" x2="476" y2="130" stroke-width="1.5" stroke-dasharray="5 5" style="stroke:var(--color-border)"/>
+<line x1="284" y1="210" x2="396" y2="210" stroke-width="1.5" stroke-dasharray="5 5" style="stroke:var(--color-border)"/>
+<line x1="344" y1="290" x2="336" y2="290" stroke-width="1.5" stroke-dasharray="5 5" style="stroke:var(--color-border)"/>
+<circle cx="100" cy="50" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
+<circle cx="180" cy="130" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
+<circle cx="260" cy="210" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
+<circle cx="320" cy="290" r="24" stroke-width=" accent" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/>
+<circle cx="360" cy="290" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
+<circle cx="420" cy="210" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
+<circle cx="500" cy="130" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
+<circle cx="580" cy="50" r="24" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-accent)"/>
+<text x="100" y="56" text-anchor="middle" font-size="15" font-weight="700" style="fill:var(--color-heading)">R</text>
+<text x="180" y="136" text-anchor="middle" font-size="15" font-weight="700" style="fill:var(--color-heading)">SD</text>
+<text x="260" y="216" text-anchor="middle" font-size="15" font-weight="700" style="fill:var(--color-heading)">AD</text>
+<text x="320" y="296" text-anchor="middle" font-size="15" font-weight="700" style="fill:var(--color-heading)">M</text>
+<text x="360" y="296" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">U</text>
+<text x="420" y="216" text-anchor="middle" font-size="15" font-weight="700" style="fill:var(--color-heading)">I</text>
+<text x="500" y="136" text-anchor="middle" font-size="15" font-weight="700" style="fill:var(--color-heading)">ST</text>
+<text x="580" y="56" text-anchor="middle" font-size="15" font-weight="700" style="fill:var(--color-heading)">A</text>
+<text x="132" y="55" font-size="13" style="fill:var(--color-text-main)">Requirements</text>
+<text x="212" y="135" font-size="13" style="fill:var(--color-text-main)">System design</text>
+<text x="292" y="215" font-size="13" style="fill:var(--color-text-main)">Architecture</text>
+<text x="292" y="312" text-anchor="end" font-size="13" style="fill:var(--color-text-main)">Module design</text>
+<text x="388" y="312" font-size="13" style="fill:var(--color-text-main)">Unit test</text>
+<text x="448" y="215" font-size="13" style="fill:var(--color-text-main)">Integration</text>
+<text x="528" y="135" font-size="13" style="fill:var(--color-text-main)">System test</text>
+<text x="552" y="55" text-anchor="end" font-size="13" style="fill:var(--color-text-main)">Acceptance</text>
+<text x="340" y="345" text-anchor="middle" font-size="13" style="fill:var(--color-text-muted)">Dashed lines pair each development level with its test partner</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">The V-model: development descends on the left, testing ascends on the right, and each level verifies its partner.</figcaption>
+</figure>
 ## Benefits of STLC
 
 Implementing the STLC offers significant advantages:
