@@ -3,7 +3,7 @@ layout: post
 title: "A/B Testing for Business Analysts: A Practical Guide"
 subtitle: "A practical guide to planning, running, and reading A/B tests with confidence."
 date: 2019-04-06
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to A/B testing for business analysts: hypotheses, test design, metrics, and how to read results."
@@ -143,9 +143,30 @@ A3: Two related mistakes: stopping too early, and peeking repeatedly until a res
 A4: To ensure reliable results, focus on a clear hypothesis, isolate the variable you're testing, ensure your sample groups are truly random and representative, and run the test for a sufficient duration to achieve statistical significance. Avoid external factors that could skew results during the test period.
 
 
-## A practical next step
+## Try it on your project (40 minutes)
 
-Pick one small change on a page or product flow (a button label, form step, or headline), write a clear hypothesis, and define the one metric that will decide the result.
+Design -- on paper, before any tool is configured -- one experiment on a page or flow you can actually measure (anonymized as "Flow A"; use your own analytics aggregates only):
+
+| Design element | Your entry |
+|---|---|
+| Hypothesis (one sentence: change X will move metric Y because…) | |
+| Single primary metric (and its guardrail metrics) | |
+| Baseline conversion rate p1 (from your analytics, with period) | |
+| Minimum detectable effect (smallest lift worth shipping, absolute + relative) | |
+| Significance level and power you will use (state them; common choices are alpha 0.05, power 0.80 -- yours may differ, but choose before starting) | |
+| Required sample per variant (from a calculator or the two-proportion formula using your inputs above) | |
+| Runtime rule (fixed horizon: until required sample AND full weekly cycle complete) | |
+
+Sample-size formula (two-proportion comparison, equal allocation): n per variant = (Z + Z)^2 x [p1(1-p1) + p2(1-p2)] / (p2 - p1)^2, where the Z terms come from the alpha/power you chose, p1 is baseline, and p2 = p1 + your minimum detectable effect. Compute it once with your numbers and write the result down -- that number, not impatience, ends the test.
+
+During the run: check the split daily with an SRM (sample ratio mismatch) check -- if assignment is not landing near 50/50 (or your planned ratio) beyond chance, stop and fix instrumentation; results from a broken split are not results.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Pre-registration completeness | All 7 design rows filled before launch / 7 | 7/7 -- changing the metric or horizon mid-flight voids the read |
+| SRM status | Observed split vs planned ratio (daily check) | Within chance variation every day; any mismatch investigated before continuing |
+
+**Insight:** peeking -- checking significance daily and stopping the moment it crosses a line -- manufactures false wins, because with repeated looks a random fluctuation will eventually cross any threshold. The fixed-horizon rule and the pre-written sample size are not bureaucracy; they are what make the final p-value mean what you think it means (a p-value is *not* "95% chance B is better" -- see the correction earlier in this post).
 
 ## Related reads
 
