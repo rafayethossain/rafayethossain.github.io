@@ -3,7 +3,7 @@ layout: post
 title: "How to Install Selenium with Python (WebDriver Setup)"
 subtitle: "A step-by-step setup guide for getting Selenium and Python ready for web automation."
 date: 2019-01-08
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to installing Selenium with Python: prerequisites, package install, WebDriver setup, and a quick check that everything works."
@@ -222,9 +222,20 @@ WebDriverWait(driver, 10).until(
 ```
 
 
-## A practical next step
+## Try it on your project (25 minutes)
 
-Run one small script that opens a browser, visits a page, and checks the title. Once that works, move on to [Your First Selenium Python Test](/2019-01-09-My-First-Python-Selenium-Script/).
+Set up from a clean state and prove it with a verifying script against a harmless local page (a saved HTML file or `data:` page -- no real websites with logins, no production systems):
+
+1. Create a fresh virtual environment, install Selenium into it with the venv's pip, and record the installed version.
+2. Write a five-line script that opens your local test page with Selenium Manager resolving the browser driver automatically (no manual driver downloads, no `chromedriver.exe` on your path), asserts the page title, prints PASS, and always quits the driver in a `finally` block.
+3. Run it twice: once normally, once with the page file temporarily renamed, and confirm the failure is a clear error -- not a hang.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Setup verification | Driver resolved automatically? Title asserted? (pass/fail each) | Both pass with zero manual driver files |
+| Failure behavior | Missing-page run ends quickly with a readable error (time it) | 2/2 behaviors observed; no orphan browser processes left after either run |
+
+**Insight:** Selenium Manager removes the old "download a driver binary matching your exact browser version" chore -- but only if you let it. Manually installed legacy drivers beside a modern Selenium setup are the top cause of "works on my machine" version-mismatch errors. Keep one mechanism, inside the venv, and explicit waits instead of `sleep`.
 
 ## Related reads
 
