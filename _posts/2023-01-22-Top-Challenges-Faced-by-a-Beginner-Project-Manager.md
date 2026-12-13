@@ -243,9 +243,24 @@ So take a deep breath, pick one challenge from this list, and start there. You d
 
 Remember: every expert was once a beginner who refused to give up.
 
-## A practical next step
+## Try it on your project (one week)
 
-Pick one challenge you're facing this week (scope, communication, or time). Write down the symptom, the cause, and one small action you'll take. Small fixes build confidence quickly.
+Keep a symptom-cause-action log for your current top challenge (generic labels only -- "scope churn," "slow decisions" -- no real project names, people, or figures you cannot share):
+
+| Date | Symptom (what happened, observable) | Likely cause (your best evidence-based guess) | Small action taken | Result next day |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
+| | | | | |
+
+Pick the challenge from this post that matches your log (knowledge gap, resource shortage, stakeholder juggling, change churn, deadline/estimation). For estimation specifically, start logging estimate-vs-actual on every task you touch this week -- that log, not any percentage in this post, is how *your* buffers get sized.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Action completion | Actions taken / actions planned in the log | Small actions actually taken; a plan you renegotiate daily is a symptom, log it as one |
+| Estimate calibration (week 1) | Per task: estimated vs actual (ratio per task) | A personal baseline accumulating -- after several weeks your buffer comes from this column, not from borrowed rules |
+
+**Insight:** tackle one challenge at a time and build momentum through small, consistent wins. Buffers and change allowances must be sized from your own estimate-vs-actual history and risk -- any generic percentage (including ones in earlier drafts of posts like this) is a placeholder until your log replaces it.
 
 ## Related reads
 
