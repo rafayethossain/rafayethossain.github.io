@@ -35,39 +35,6 @@ layout: page
 </section>
 {% endif %}
 
-{% if paginator.page == 1 or paginator == nil %}
-<style>
-  .topic-groups { max-width: 1100px; margin: 2.5rem auto 1rem auto; font-family: var(--body-font); color: var(--color-text-main); }
-  .topic-groups h2 { font-family: var(--header-font); font-size: var(--step-2); text-align: center; color: var(--color-heading); margin-bottom: 0.4rem; }
-  .topic-groups .topic-intro { text-align: center; color: var(--color-text-muted); margin-bottom: 1.6rem; }
-  .topic-group { margin-bottom: 1.8rem; }
-  .topic-group h3 { font-size: var(--step-1); color: var(--color-heading); border-bottom: 1px solid var(--color-border); padding-bottom: 0.35rem; margin-bottom: 0.7rem; }
-  .topic-group ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.35rem 1.6rem; }
-  .topic-group li { margin: 0; }
-  .topic-group a { color: var(--color-link); text-decoration: none; font-weight: 600; }
-  .topic-group a:hover, .topic-group a:focus { color: var(--color-link-hover); text-decoration: underline; }
-  .topic-group .topic-date { color: var(--color-text-muted); font-size: 0.9em; margin-left: 0.4rem; }
-</style>
-<section class="topic-groups" aria-labelledby="topic-groups-title">
-  <h2 id="topic-groups-title">Browse by topic</h2>
-  <p class="topic-intro">All posts grouped by subject, in reading order within each group. Newest posts also appear under Latest posts below.</p>
-  {% assign topic_order = "Business Analysis|Project Management|Software Testing|Python & Tools|Career & Productivity" | split: "|" %}
-  {% for topic in topic_order %}
-    {% assign topic_posts = site.posts | where: "topic", topic | sort: "date" %}
-    {% if topic_posts.size > 0 %}
-    <div class="topic-group">
-      <h3>{{ topic }} ({{ topic_posts.size }})</h3>
-      <ul>
-        {% for post in topic_posts %}
-        <li><a href="{{ post.url | relative_url }}">{{ post.title | strip_html }}</a><span class="topic-date">{{ post.date | date: "%Y" }}</span></li>
-        {% endfor %}
-      </ul>
-    </div>
-    {% endif %}
-  {% endfor %}
-</section>
-{% endif %}
-
 <div class="posts-section-header">
   <h2 class="posts-section-title">Latest posts</h2>
 </div>
@@ -231,3 +198,43 @@ layout: page
   </ul>
 </nav>
 {% endif %}
+
+{% if paginator.page == 1 or paginator == nil %}
+<style>
+  .topic-groups { max-width: 1100px; margin: 2.5rem auto 1rem auto; font-family: var(--body-font); color: var(--color-text-main); }
+  .topic-groups h2 { font-family: var(--header-font); font-size: var(--step-2); text-align: center; color: var(--color-heading); margin-bottom: 0.4rem; }
+  .topic-groups .topic-intro { text-align: center; color: var(--color-text-muted); margin-bottom: 1.6rem; }
+  .topic-group { margin-bottom: 1.8rem; }
+  .topic-group h3 { font-size: var(--step-1); color: var(--color-heading); border-bottom: 1px solid var(--color-border); padding-bottom: 0.35rem; margin-bottom: 0.7rem; }
+  .topic-group ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.35rem 1.6rem; }
+  .topic-group li { margin: 0; }
+  .topic-group a { color: var(--color-link); text-decoration: none; font-weight: 600; font-size: 0.95em; }
+  .topic-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-bottom: 1.4rem; }
+  .topic-chip { background: var(--color-surface-alt); border: 1px solid var(--color-border); border-radius: 1.2rem; padding: 0.3rem 0.85rem; font-size: 0.9em; font-weight: 700; color: var(--color-text-main); text-decoration: none; }
+  .topic-chip:hover, .topic-chip:focus { background: var(--color-button-bg); color: var(--color-button-text); }
+  .topic-group a:hover, .topic-group a:focus { color: var(--color-link-hover); text-decoration: underline; }
+  .topic-group .topic-date { color: var(--color-text-muted); font-size: 0.9em; margin-left: 0.4rem; }
+</style>
+<section class="topic-groups" aria-labelledby="topic-groups-title">
+  <h2 id="topic-groups-title">Browse by topic</h2>
+  <p class="topic-intro">All posts grouped by subject, in reading order within each group. Newest posts also appear under Latest posts above.</p>
+  <nav class="topic-chips" aria-label="Jump to topic group">
+    {% for topic in topic_order %}{% assign topic_posts_chips = site.posts | where: "topic", topic %}<a class="topic-chip" href="#topic-{{ topic | slugify }}">{{ topic }} ({{ topic_posts_chips.size }})</a>{% endfor %}
+  </nav>
+  {% assign topic_order = "Business Analysis|Project Management|Software Testing|Python & Tools|Career & Productivity" | split: "|" %}
+  {% for topic in topic_order %}
+    {% assign topic_posts = site.posts | where: "topic", topic | sort: "date" %}
+    {% if topic_posts.size > 0 %}
+    <div class="topic-group" id="topic-{{ topic | slugify }}">
+      <h3>{{ topic }} ({{ topic_posts.size }})</h3>
+      <ul>
+        {% for post in topic_posts %}
+        <li><a href="{{ post.url | relative_url }}">{{ post.title | strip_html }}</a><span class="topic-date">{{ post.date | date: "%Y" }}</span></li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  {% endfor %}
+</section>
+{% endif %}
+
