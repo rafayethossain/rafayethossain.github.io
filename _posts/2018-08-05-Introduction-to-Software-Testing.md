@@ -3,7 +3,7 @@ layout: post
 title: "Introduction to Software Testing: A Beginner's Guide"
 subtitle: "What software testing is, why it matters, and where to start."
 date: 2025-08-05
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A beginner-friendly introduction to software testing: what it is, why it matters, the main testing types, and how the testing life cycle fits together."
@@ -160,6 +160,32 @@ Once the basics are clear, learn testing as a workflow:
 2. Turn requirements into checks with [How to Write Test Cases](/how-to-write-test-cases-guide/).
 3. Report failures clearly with [How to Write a Bug Report Developers Will Actually Use](/how-to-write-effective-bug-report/).
 4. Keep the [Ultimate Software Testing Glossary](/the-ultimate-software-testing-glossary/) open when terms blur together.
+
+## Try it on your project (15 minutes)
+
+Classify each activity below as **verification** (are we building the product right? -- checking work products against specs) or **validation** (are we building the right product? -- confirming the product meets user needs in use). Write one justification line per row before checking the key.
+
+| # | Activity | Your call | Why |
+|---|---|---|---|
+| 1 | Reviewing a requirements document against the style guide and completeness checklist | | |
+| 2 | A user completing checkout on the live product while you observe silently | | |
+| 3 | Running unit tests during development | | |
+| 4 | Beta users reporting whether a new feature solves their problem | | |
+| 5 | Static code review against coding standards | | |
+| 6 | Acceptance testing signed off by the business customer | | |
+| 7 | Checking a design document traces every requirement | | |
+| 8 | Measuring task time and errors for first-time users in a usability study | | |
+| 9 | Executing regression tests after a fix | | |
+| 10 | Reviewing test results with stakeholders to confirm priorities | | |
+
+**Answer key:** Verification: 1, 3, 5, 7, 9. Validation: 2, 4, 6, 8. Item 10 is validation when stakeholders confirm the product meets their needs, verification when it only checks process compliance -- note which reading you picked and why.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Classification score | Correct calls / 10, justifications written before peeking | 8+/10 with defensible reasons on the rest |
+| Defect escape baseline | Defects found after release in your last release (from your tracker, anonymized counts only) | A number recorded -- you now have a baseline to improve |
+
+**Insight:** level (unit, integration, system, acceptance) answers *when* testing happens; type (functional, security, usability) answers *what focus* it has. Mixing the two axes is how test plans end up with gaps that nobody owns.
 
 ## Sources
 
