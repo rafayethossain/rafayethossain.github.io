@@ -3,7 +3,7 @@ layout: post
 title: "Stakeholder Management: A Practical Guide for BAs and Project Teams"
 subtitle: "How to identify the right people, understand their influence, and keep them aligned through the project."
 date: 2025-08-05
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to stakeholder management for business analysts and project teams. Learn how to identify stakeholders, prioritize them, use a RACI matrix, and communicate with less friction."
@@ -201,9 +201,26 @@ A2: Agree cadence per stakeholder in your communication plan, based on power/int
 A3: A shareholder owns a share in a company and is therefore a type of stakeholder. However, the term "stakeholder" is broader and includes anyone with an interest in the project, such as employees, customers, and suppliers.
 
 
-## A practical next step
+## Try it on your project (30 minutes)
 
-For your current project (or a past one), list five stakeholders and place them on a simple power/interest grid. Then write one sentence about how you'll communicate with each of them. That small exercise usually reveals gaps fast.
+Plot your current project's stakeholders (roles only -- "Sponsor", "Ops lead", "End-user rep"; no real names or organizations) on power/interest, then assign an engagement approach per quadrant:
+
+| Stakeholder (role) | Power (low/high) | Interest (low/high) | Engagement approach | Owner | Next contact (date) |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+
+Quadrant rules: high power + high interest = collaborate closely; high power + low interest = keep satisfied with concise, decision-focused updates; low power + high interest = keep informed and use as a feedback channel; low/low = monitor with minimal effort. Re-plot at every phase change -- salience moves as stakes change.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Coverage | Stakeholders with named owner + next contact / total stakeholders listed | 100% owned; an unowned stakeholder is an unmanaged risk |
+| Quadrant fit | Approaches matching the quadrant rule / stakeholders | Deviations deliberate and noted (e.g., a low-power blocker discovered late gets promoted) |
+
+**Insight:** the stakeholder who surprises projects is rarely the powerful sponsor -- it is the low-power, high-interest role (support team, compliance, power users) whose objections surface at acceptance. Plotting forces that conversation early, while engagement is still cheap.
 
 ## Related reads
 
