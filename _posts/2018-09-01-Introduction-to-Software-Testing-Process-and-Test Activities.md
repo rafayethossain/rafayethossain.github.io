@@ -3,7 +3,7 @@ layout: post
 title: "Software Testing Life Cycle (STLC): Phases, Activities, and Deliverables"
 subtitle: "A practical walkthrough of the STLC phases and what each one should produce."
 date: 2025-08-05
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to the Software Testing Life Cycle (STLC): phases, entry/exit criteria, activities, deliverables, and how to use it in real projects."
@@ -128,9 +128,27 @@ A2: SDLC (Software Development Life Cycle) is the overall process of software de
 A3: Pick a small set and define each one. Escaped defects (production defects found by users) trending down is a strong signal. Requirements coverage from the RTM — the share of requirements with executed, passing tests — shows breadth. Defects found by phase show whether early checks are catching problems sooner. Be careful with pass rate or code-coverage percentages alone: both can look healthy while important risks remain untested.
 
 
-## A practical next step
+## Try it on your project (30 minutes)
 
-If your team doesn't have a clear testing process yet, start small: write down the entry criteria, main activity, and exit criteria for just one phase (test planning or test execution). That alone makes the process easier to follow.
+Map your most recent release (call it "Release A" -- no real names or dates needed) onto the life cycle. For each phase, record the artifact that proves the phase happened and whether its entry criteria were actually met before work started.
+
+| Phase | Artifact produced (name or "none") | Entry criteria met? (y/n) | Gap carried into next phase |
+|---|---|---|---|
+| Requirements analysis | | | |
+| Test planning | | | |
+| Test case design | | | |
+| Test environment & data setup | | | |
+| Test execution | | | |
+| Test closure | | | |
+
+Then pick the single largest gap and write the smallest fix for the next release -- for example, "no entry check on environment readiness; add a 5-item readiness confirmation to the execution kickoff."
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Artifact completeness | Phases with a produced artifact / 6 phases | 6/6, or a conscious "not applicable because…" per gap |
+| Entry-criteria failures | Phases started without entry criteria met (count) | Trending to 0; every failure has a named cause |
+
+**Insight:** a requirements traceability matrix is drafted early and finalized when test design completes -- not reconstructed at closure. A matrix built at the end only proves someone can draw lines after the fact; built during design, it exposes uncovered requirements while covering them is still cheap.
 
 ## Sources
 
