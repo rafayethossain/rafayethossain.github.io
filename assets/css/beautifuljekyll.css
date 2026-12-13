@@ -2364,6 +2364,40 @@ html { scroll-behavior: smooth; }
   max-width: 42rem;
 }
 
+.blog-pager .pager-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+  text-align: left;
+}
+
+.blog-pager .pager-label {
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.blog-pager .pager-title {
+  font-weight: 700;
+  max-width: 320px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.blog-pager .page-item.next .pager-text {
+  text-align: right;
+  align-items: flex-end;
+}
+
+@media (max-width: 575px) {
+  .blog-pager .pager-title {
+    display: none;
+  }
+}
+
 /* Pager */
 .blog-pager .page-link {
   border-radius: var(--radius-sm);
