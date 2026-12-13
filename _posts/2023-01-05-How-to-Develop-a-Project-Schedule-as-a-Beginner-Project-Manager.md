@@ -2,7 +2,7 @@
 layout: post
 title: Mastering the Art of Project Scheduling as a Beginner 
 subtitle: A step-by-step guide to building a realistic project schedule.
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags:
   [
@@ -63,6 +63,27 @@ Now assemble the schedule: start/end dates, durations, dependencies, resources, 
 - Helps to identify potential delays and issues in advance
 
 A schedule is only useful if the team believes it. Build it with the people doing the work, then update it when reality changes.
+
+## Try it on your project (45 minutes)
+
+Build a schedule slice for one deliverable of your current project (label tasks generically -- "Design," "Build," "Test" -- no real project names or dates you cannot share; use relative weeks):
+
+| Task | Duration + basis (who estimated, from what past work) | Predecessors | Resource (role) + availability/calendar notes | Start-Finish (relative) |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+
+Then: (1) mark the critical path (longest dependency chain) and compute float for non-critical tasks; (2) check resources -- does any person/role exceed availability in any week? Level or re-sequence; (3) agree the schedule with the people who will do the work, save it as the **baseline**, and from then on compare actuals against it through change control.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Estimate basis coverage | Tasks with a stated basis / total tasks | 100% -- a bare number nobody can defend is a guess with a date |
+| Baseline discipline | Baseline saved and changes since handled via change control (yes/no, count of silent date edits) | Baseline exists; silent edits = 0 |
+| Critical-path protection | Critical tasks with owner + buffer/review point (count) | Every critical task owned; float on non-critical tasks known, not assumed |
+
+**Insight:** a schedule is only useful if the team believes it -- build it *with* the people doing the work, include calendars and availability (a network with no resource check produces dates nobody can staff), and update it when reality changes. The baseline is what makes variance visible; without it every delay is just an opinion.
 
 ## Related reads
 
