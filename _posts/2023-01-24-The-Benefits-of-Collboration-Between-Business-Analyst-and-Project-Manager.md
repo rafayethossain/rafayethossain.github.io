@@ -152,9 +152,24 @@ The best partnerships happen when both roles stop protecting their territories a
 
 Collaboration between BA and PM is not a slogan; it is joint ownership of two questions -- are we building the right thing, and can we deliver it well? Projects that ask both, continuously, correct course earlier than projects that ask only one.
 
-## A practical next step
+## Try it on your project (set up this week, run weekly)
 
-If you're a BA or PM, set up one short weekly sync with the other role. Review scope changes, risks, and stakeholder feedback together before they become surprises.
+Set up one short weekly BA-PM sync with a fixed agenda that forces the two joint questions -- *are we building the right thing?* and *can we deliver it well?* -- using anonymized working material only (generic item labels, no real client data or project names in shared notes beyond your team's own tools):
+
+| Agenda block (15-20 min total) | BA brings | PM brings | Output written down |
+|---|---|---|---|
+| Scope changes since last sync | Customer/user feedback themes (counts, not quotes from identifiable users) | Schedule/budget impact of each change | Decision per change: accept / defer / reject + owner |
+| Risks (joint list) | Market/user-signal risks | Execution/feasibility risks | Updated risk + owner |
+| Stakeholder feedback | What the business side is asking, in outcome terms | What delivery can commit to | One agreed message outward |
+
+Agree the shared metrics list in week one: pick 2-3 business-side measures (BA-owned) and 2-3 delivery measures (PM-owned), each with definition, source, and review cadence. Two measures reviewed weekly beat twenty reviewed never.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Sync discipline | Syncs held / syncs scheduled (your calendar, 4 weeks) | 4/4 or rescheduled same-week with both attendees -- cancelled syncs are how silos reform |
+| Joint decisions | Scope changes decided jointly with written output / scope changes raised | Trending to 100%; unilateral scope accepts are logged as process defects, not blamed |
+
+**Insight:** collaboration is joint ownership of two questions, asked continuously. The BA protects "right thing" (evidence: user feedback, outcome metrics); the PM protects "deliverable" (evidence: capacity, dependencies, burndown of remaining work). When either question goes unasked for weeks, the project optimizes one at the expense of the other.
 
 ## Related reads
 
