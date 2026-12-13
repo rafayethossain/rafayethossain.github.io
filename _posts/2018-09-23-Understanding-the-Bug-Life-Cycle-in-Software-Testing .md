@@ -17,6 +17,15 @@ cover-img: /assets/img/cover.jpg
 permalink: /bug-life-cycle-software-testing/
 canonical_url: https://rafayethossain.github.io/bug-life-cycle-software-testing/
 meta_keywords: "bug life cycle, defect life cycle, software testing, quality assurance, qa, stlc, bug resolution, defect management, software quality, testing process, software development life cycle, sdlc, bug tracking, defect tracking, software quality assurance"
+related_posts:
+  - url: "/how-to-write-effective-bug-report/"
+    note: "the report that starts the cycle."
+  - url: "/how-to-write-test-cases-guide/"
+    note: "how defects are found in the first place."
+  - url: "/software-testing-life-cycle-guide/"
+    note: "the bigger QA process around defect management."
+  - url: "/the-ultimate-software-testing-glossary/"
+    note: "common defect and QA terms."
 ---
 
 Finding a bug is only the start. What happens next - who owns it, what status it moves to, when it gets fixed, and how it gets closed - matters just as much.
@@ -172,12 +181,5 @@ Set your threshold from your own history: if your reopen rate is, say, consisten
 - Atlassian, "Software testing in continuous delivery" — how defect fixes and regression checks run inside a delivery pipeline. <https://www.atlassian.com/continuous-delivery/software-testing>
 
 Status names and workflows vary by organization; this post describes one common model, not a mandated one.
-
-## Related reads
-
-- [How to Write a Bug Report Developers Will Actually Use](/how-to-write-effective-bug-report/) — the report that starts the cycle.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — how defects are found in the first place.
-- [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/) — the bigger QA process around defect management.
-- [Software Testing Glossary](/the-ultimate-software-testing-glossary/) — common defect and QA terms.
 
 {% include blog-footer.html %}

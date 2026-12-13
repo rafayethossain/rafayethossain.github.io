@@ -19,6 +19,11 @@ canonical_url: https://rafayethossain.github.io/mastering-markdown-for-beginners
 meta_keywords: "Introduction to Markdown, Markdown tutorial, Markdown syntax, Markdown guide, writing in Markdown"
 toc: true
 toc_float: true
+related_posts:
+  - url: "/basic-git-commands/"
+    note: "version control basics for your projects."
+  - url: "/2019-05-07-How-to-Write-SRS-Document/"
+    note: "a place where clear writing matters."
 ---
 
 Markdown is a way to format plain text with simple punctuation, so the source stays readable and converts cleanly to HTML. It is used for notes, documentation, README files, and blog posts. If you keep those files in Git, see [Basic Git Commands](/basic-git-commands/) for the workflow that goes with them.
@@ -288,10 +293,5 @@ Take one plain-text note about your own work (a meeting note or task list -- ano
 - GitHub Docs, "Basic writing and formatting syntax" — practical GFM reference for GitHub rendering. <https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax>
 
 Sources checked on 2026-12-12.
-
-## Related reads
-
-- [Basic Git Commands](/basic-git-commands/) — version control basics for your projects.
-- [How to Write an SRS Document That the Team Actually Uses](/2019-05-07-How-to-Write-SRS-Document/) — a place where clear writing matters.
 
 {% include blog-footer.html %}

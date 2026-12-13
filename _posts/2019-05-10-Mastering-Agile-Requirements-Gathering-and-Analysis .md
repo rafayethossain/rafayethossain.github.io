@@ -15,6 +15,13 @@ last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 canonical_url: https://rafayethossain.github.io/the-business-analysts-guide-to-agile-methodologies/
 meta_keywords: "Business Analyst Agile Methodologies, Agile BA, Agile for Business Analysts, BA in Scrum, Agile Requirements"
+related_posts:
+  - url: "/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/"
+    note: "practical Agile requirement writing."
+  - url: "/agile-scrum-in-a-nutshell/"
+    note: "understand the Scrum context."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "core analysis skills."
 ---
 
 
@@ -189,11 +196,5 @@ Then check your refinement habit: for the stories entering the next sprint, what
 ## Conclusion
 
 Agile does not remove BA work; it moves it into the increment loop — clarify, slice, refine, accept, measure, repeat. BAs who understand the problem deeply and make decisions visible help teams build the right increments, not just more of them.
-
-## Related reads
-
-- [How to Write SMART User Stories and Epics](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/) — practical Agile requirement writing.
-- [Agile Scrum in a Nutshell](/agile-scrum-in-a-nutshell/) — understand the Scrum context.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — core analysis skills.
 
 {% include blog-footer.html %}

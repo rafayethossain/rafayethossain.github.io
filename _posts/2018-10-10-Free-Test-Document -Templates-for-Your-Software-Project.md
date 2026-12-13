@@ -18,6 +18,13 @@ canonical_url: https://rafayethossain.github.io/free-test-document-templates-for
 meta_keywords: "free software testing templates, test plan template, test case template, bug report template, QA documentation templates"
 toc: true
 toc_float: true
+related_posts:
+  - url: "/create-comprehensive-test-plan/"
+    note: "[How to Write Test Cases](/how-to-write-test-cases-guide/)"
+  - url: "/how-to-write-effective-bug-report/"
+    note: "[Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/)"
+  - url: "/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/"
+    note: "link requirements to tests."
 ---
 
 Good test documentation saves you when the project gets busy, people change, or someone needs to pick up work quickly.
@@ -201,13 +208,5 @@ Use the starter templates above on a miniature slice of your own work (anonymize
 | Dead columns | Columns with no decision attached (count) | 0 retained -- cut or justify each one |
 
 **Insight:** a template earns its fields by feeding decisions: traceability feeds coverage judgments, status feeds gate reviews, severity rationale feeds triage. Fields collected "because the template has them" become copy-paste theater within one release cycle -- prune them while the template is still starter-sized.
-
-## Related reads
-
-- [How to Create a Test Plan That Actually Helps the Team](/create-comprehensive-test-plan/)
-- [How to Write Test Cases](/how-to-write-test-cases-guide/)
-- [How to Write a Bug Report Developers Will Actually Use](/how-to-write-effective-bug-report/)
-- [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/)
-- [Requirement Traceability Matrix (RTM)](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) — link requirements to tests.
 
 {% include blog-footer.html %}

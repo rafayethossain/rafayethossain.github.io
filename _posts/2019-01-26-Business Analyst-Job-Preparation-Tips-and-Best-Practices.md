@@ -19,6 +19,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-01-20-A-Comprehensive-Curriculum-for-Beginners-IT-Business-Analysis-Course/"
+    note: "skills to build."
+  - url: "/business-analyst-career-path-guide/"
+    note: "where the role can lead."
+  - url: "/2019-01-22-Introduction-to-Business-Analysis/"
+    note: "core BA concepts."
+  - url: "/qa-to-ba-transition-guide/"
+    note: "if you're moving from testing."
 ---
 
 Some BA candidates get interviews but struggle to turn them into offers. Often the gap isn't knowledge. It's preparation: how clearly you explain your thinking, how you tell project stories, and how well you connect your skills to the role.
@@ -354,12 +363,5 @@ Rewrite the three weakest bullets using the pattern: *Action + artifact + result
 | Defensibility | Claims you could *not* explain if asked (count) | 0 -- every number on the resume must survive "how was that measured?" |
 
 **Insight:** resumes fail interviews on defensibility, not formatting. A modest, provable claim ("cut clarification meetings by holding one weekly requirements review" -- where you can describe the before/after) beats an inflated percentage you invented under pressure. In interviews, use STAR for stories; a resume is an index of evidence, not the evidence itself.
-
-## Related reads
-
-- [A Practical Business Analysis Curriculum for Beginners](/2019-01-20-A-Comprehensive-Curriculum-for-Beginners-IT-Business-Analysis-Course/) — skills to build.
-- [The Business Analyst Career Path](/business-analyst-career-path-guide/) — where the role can lead.
-- [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/) — core BA concepts.
-- [How to Transition from QA to Business Analysis](/qa-to-ba-transition-guide/) — if you're moving from testing.
 
 {% include blog-footer.html %}

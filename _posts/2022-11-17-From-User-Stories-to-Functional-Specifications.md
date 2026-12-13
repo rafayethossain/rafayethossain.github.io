@@ -18,6 +18,15 @@ bigimg: /assets/img/cover.jpg
 permalink: /user-stories-to-functional-specifications/
 canonical_url: https://rafayethossain.github.io/user-stories-to-functional-specifications/
 meta_keywords: "user stories to functional specifications, functional requirements document, SRS, FRD, agile documentation, business analyst guide, software requirements"
+related_posts:
+  - url: "/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/"
+    note: "start with better stories."
+  - url: "/2019-05-07-How-to-Write-SRS-Document/"
+    note: "a more formal spec format."
+  - url: "/2019-03-03-What-is-Software-Requirements/"
+    note: "requirement fundamentals."
+  - url: "/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
+    note: "another way to detail behavior."
 ---
 
 User stories capture the who, what, and why in one short statement. That brevity is their strength in conversation — and their limit when a team needs buildable, testable detail. A functional specification supplies that detail: behaviors, rules, data, interfaces, and quality constraints, stated precisely enough to implement and verify.
@@ -154,12 +163,5 @@ Boundary check while you write: frameworks, algorithms, and internal structure b
 | Testability sample | Rules/acceptance criteria a tester could verify without asking you (count) | All sampled criteria verifiable as written |
 
 **Insight:** terms like FSD, FRD, and SRS are related but not identical across organizations -- define which one your team means before writing to it. The conversion's value is not document length; it is moving ambiguity from build/test time (expensive) to spec-review time (cheap), one explicit rule at a time.
-
-## Related reads
-
-- [How to Write SMART User Stories and Epics](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/) — start with better stories.
-- [How to Write an SRS Document That the Team Actually Uses](/2019-05-07-How-to-Write-SRS-Document/) — a more formal spec format.
-- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — requirement fundamentals.
-- [How to Write Effective Use Cases](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) — another way to detail behavior.
 
 {% include blog-footer.html %}

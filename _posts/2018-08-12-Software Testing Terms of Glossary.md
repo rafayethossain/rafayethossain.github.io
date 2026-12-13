@@ -19,6 +19,15 @@ canonical_url: https://rafayethossain.github.io/the-ultimate-software-testing-gl
 meta_keywords: "software testing glossary, qa terminology, testing terms, software testing, quality assurance, qa, testing definitions"
 toc: true
 toc_float: true
+related_posts:
+  - url: "/introduction-to-software-testing-guide/"
+    note: "the basics behind these terms."
+  - url: "/software-testing-types-guide/"
+    note: "where functional, non-functional, and other test types fit."
+  - url: "/how-to-write-test-cases-guide/"
+    note: "common test artifacts in practice."
+  - url: "/how-to-write-effective-bug-report/"
+    note: "how defect terms show up in real reports."
 ---
 
 Software testing comes with a lot of overlapping terms. This glossary is a quick reference for the ones you'll see most often in QA work, interviews, and project docs.
@@ -134,12 +143,5 @@ For each term, fill in:
 
 Definitions were simplified for beginners; where exact ISTQB wording matters (exams, audits), use the glossary itself.
 
-
-## Related reads
-
-- [Introduction to Software Testing](/introduction-to-software-testing-guide/) — the basics behind these terms.
-- [Software Testing Types](/software-testing-types-guide/) — where functional, non-functional, and other test types fit.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — common test artifacts in practice.
-- [How to Write a Bug Report Developers Will Actually Use](/how-to-write-effective-bug-report/) — how defect terms show up in real reports.
 
 {% include blog-footer.html %}

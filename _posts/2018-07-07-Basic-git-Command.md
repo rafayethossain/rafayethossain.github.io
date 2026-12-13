@@ -17,6 +17,11 @@ bigimg: /assets/img/cover.jpg
 permalink: /basic-git-commands/
 canonical_url: https://rafayethossain.github.io/basic-git-commands/
 meta_keywords: "Basic Git Commands, Git tutorial, Git for beginners, version control, Git workflow"
+related_posts:
+  - url: "/mastering-markdown-for-beginners/"
+    note: "write clear docs and READMEs alongside your commits."
+  - url: "/basic-python-coding/"
+    note: "a small, safe project to practice with Git."
 ---
 
 Git tracks changes to files so you can review history, work on branches, and undo mistakes. This guide covers the commands beginners use most: setting up a repository, staging and committing work, branching and merging, syncing with a remote, and undoing changes without losing work by accident.
@@ -397,10 +402,5 @@ Happy coding—and may your commits always be clean!
 - Git manual, `git-stash` (git-scm.com) — `stash push` is the current form; `stash save` is deprecated. <https://git-scm.com/docs/git-stash>
 
 Sources checked on 2026-12-12.
-
-## Related reads
-
-- [Mastering Markdown for Beginners](/mastering-markdown-for-beginners/) — write clear docs and READMEs alongside your commits.
-- [Basic Python Coding for Beginners](/basic-python-coding/) — a small, safe project to practice with Git.
 
 {% include blog-footer.html %}

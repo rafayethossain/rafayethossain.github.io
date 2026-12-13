@@ -10,6 +10,13 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/selenium-with-python.png
 share-img: /assets/img/selenium-with-python.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/basic-python-coding/"
+    note: "core syntax before these tricks."
+  - url: "/beginner-tips-for-learning-python/"
+    note: "study habits that make snippets stick."
+  - url: "/free-python-books/"
+    note: "a curated reading list."
 ---
 
 This is a collection of short Python snippets you can use for quick practice and reference.
@@ -825,11 +832,5 @@ If a snippet crashes or its output differs from any comment beside it, you have 
 ## Credits
 
 _Icons made by [Smashicons](https://www.flaticon.com/authors/smashicons) from [www.flaticon.com](https://www.flaticon.com/) is licensed by [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)._
-
-## Related reads
-
-- [Basic Python Coding for Beginners](/basic-python-coding/) — core syntax before these tricks.
-- [10 Practical Tips for Learning Python](/beginner-tips-for-learning-python/) — study habits that make snippets stick.
-- [Python Books Worth Reading](/free-python-books/) — a curated reading list.
 
 {% include blog-footer.html %}

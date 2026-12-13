@@ -19,6 +19,15 @@ canonical_url: https://rafayethossain.github.io/how-to-install-python-on-windows
 meta_keywords: "install python on windows, python windows setup, python installation guide, python for beginners, python tutorial, virtual environments, pip"
 toc: true
 toc_float: true
+related_posts:
+  - url: "/basic-python-coding/"
+    note: "start writing simple Python."
+  - url: "/beginner-tips-for-learning-python/"
+    note: "build a steady learning habit."
+  - url: "/how-to-install-selenium-python-webdriver/"
+    note: "next step for automation."
+  - url: "/2019-01-09-My-First-Python-Selenium-Script/"
+    note: "run your first browser test."
 ---
 
 Installing Python on Windows is usually easy. The frustrating part is the small setup details: PATH, pip, multiple Python versions, and virtual environments.
@@ -232,12 +241,5 @@ Run this clean-room drill and record every output (outputs contain no personal d
 | Global-install check | Package importable *outside* the venv? (it should not be, unless installed globally on purpose) | "No" confirms your installs are isolated |
 
 **Insight:** always create the virtual environment before installing anything, and always install with the environment's own pipe (`py -m pip` inside the venv) so you can see which Python you are actually talking to. Most beginner setup failures are not Python failures -- they are "the package went into a different interpreter than the one running my script" failures, and the venv discipline makes that class of error structurally impossible.
-
-## Related reads
-
-- [Basic Python Coding for Beginners](/basic-python-coding/) — start writing simple Python.
-- [10 Practical Tips for Learning Python](/beginner-tips-for-learning-python/) — build a steady learning habit.
-- [How to Install Selenium Python WebDriver](/how-to-install-selenium-python-webdriver/) — next step for automation.
-- [Your First Selenium Python Test](/2019-01-09-My-First-Python-Selenium-Script/) — run your first browser test.
 
 {% include blog-footer.html %}

@@ -18,6 +18,15 @@ bigimg: /assets/img/cover.jpg
 permalink: /api-testing-with-postman-guide/
 canonical_url: https://rafayethossain.github.io/api-testing-with-postman-guide/
 meta_keywords: "Postman API testing, API testing guide, how to test APIs, REST API testing, Postman automation, API validation, software quality assurance"
+related_posts:
+  - url: "/software-testing-types-guide/"
+    note: "where API testing fits."
+  - url: "/how-to-write-test-cases-guide/"
+    note: "turn API scenarios into clear checks."
+  - url: "/how-to-write-effective-bug-report/"
+    note: "report API defects with request/response details."
+  - url: "/performance-testing-guide/"
+    note: "when you need to test API load, not just correctness."
 ---
 
 ### Introduction
@@ -165,12 +174,5 @@ Store base URL and tokens in environments/variables (Postman now uses Scripts/po
 | Negative-test enforcement | Unauthorized cross-user request actually refused (yes/no) | "No" stops the release conversation until fixed or risk-accepted in writing |
 
 **Insight:** a 200 status code proves almost nothing. Assert the body contract (fields, types, values that encode business rules) and the refusal cases -- APIs fail silently by returning the wrong *data* with the right status.
-
-## Related reads
-
-- [Software Testing Types](/software-testing-types-guide/) — where API testing fits.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — turn API scenarios into clear checks.
-- [How to Write a Bug Report Developers Will Actually Use](/how-to-write-effective-bug-report/) — report API defects with request/response details.
-- [A Beginner's Guide to Performance Testing](/performance-testing-guide/) — when you need to test API load, not just correctness.
 
 {% include blog-footer.html %}

@@ -11,6 +11,17 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-03-03-What-is-Software-Requirements/"
+    note: "where use cases fit."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "refine the requirements behind the use case."
+  - url: "/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/"
+    note: "visualize the flow after defining it."
+  - url: "/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/"
+    note: "map the process around the use case."
+  - url: "/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/"
+    note: "compare stories with use cases."
 ---
 
 
@@ -145,13 +156,5 @@ Now swap documents with a colleague who did not write it: they play the system, 
 | Stranger test | Guesses the role-playing colleague needed (count) | 0 after one revision round |
 
 **Insight:** a use case describes one user goal end to end -- not one click, and not a whole module. If your draft needs "then repeat for each screen" or splits into unrelated goals, it is two use cases wearing one title. The failure postcondition matters as much as the success one: it is what support and testing rely on when step 4 goes wrong.
-
-## Related reads
-
-- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — where use cases fit.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — refine the requirements behind the use case.
-- [Wireframing for UI Design](/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/) — visualize the flow after defining it.
-- [BPMN Basics for Business Analysis](/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/) — map the process around the use case.
-- [How to Write SMART User Stories and Epics](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/) — compare stories with use cases.
 
 {% include blog-footer.html %}

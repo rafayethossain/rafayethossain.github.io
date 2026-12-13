@@ -299,11 +299,4 @@ Alongside the problem-analysis exercise above, map your *current role* onto BABO
 
 Pick one real process around you (ordering food, support tickets, onboarding) and write down the problem, the people involved, and what a better outcome would look like. That's business analysis in small form.
 
-## Related reads
-
-- [A Practical Business Analysis Curriculum for Beginners](/2019-01-20-A-Comprehensive-Curriculum-for-Beginners-IT-Business-Analysis-Course/) — a learning roadmap.
-- [The Business Analyst Career Path](/business-analyst-career-path-guide/) — growth and role options.
-- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — a core day-to-day skill.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — turning needs into clear requirements.
-
 {% include blog-footer.html %}

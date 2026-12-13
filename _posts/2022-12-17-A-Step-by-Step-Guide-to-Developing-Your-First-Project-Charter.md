@@ -14,6 +14,15 @@ share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
+related_posts:
+  - url: "/2019-02-07-Project-Initiation-Business-Analysis-Activities/"
+    note: "early project work."
+  - url: "/2022-12-12-Understanding-Project-Scope-and-Requirements/"
+    note: "define scope clearly."
+  - url: "/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/"
+    note: "justify the project."
+  - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
+    note: "what comes after the charter."
 ---
 
 A project charter is the short authorizing document that formally starts a project: why it exists, what success looks like, who is accountable, and how much authority and funding the project manager has. It is deliberately brief — detailed plans come after authorization. This guide walks through each charter section with one worked example.
@@ -217,12 +226,5 @@ Draft a 1-2 page charter for a real forthcoming effort (label it "Project A"; ro
 | Success-criteria testability | Criteria with all three elements (metric, threshold, measurement point) / total criteria | 100% -- a criterion missing its measurement point cannot be judged at closure |
 
 **Insight:** a charter is a sponsor-issued baseline authorization -- not a contract and not the detailed plan. High-level milestones belong here; tasks, durations, and dependencies wait for the schedule after authorization. And treat the charter as the baseline it is: material changes go through change control and, where needed, charter amendment, never a quiet edit.
-
-## Related reads
-
-- [Project Initiation Activities for a Business Analyst](/2019-02-07-Project-Initiation-Business-Analysis-Activities/) — early project work.
-- [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — define scope clearly.
-- [How to Prepare a Business Case](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/) — justify the project.
-- [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — what comes after the charter.
 
 {% include blog-footer.html %}

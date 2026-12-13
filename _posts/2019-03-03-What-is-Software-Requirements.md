@@ -10,6 +10,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-03-30-Requirement-Elicitation-Complete-Guidelines/"
+    note: "how to gather requirements from stakeholders."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "analyze and refine what you gathered."
+  - url: "/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/"
+    note: "decide what comes first."
+  - url: "/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/"
+    note: "track requirements through delivery."
 ---
 
 Software requirements describe what a system must do and how well it must do it. Get them right and the team builds the right thing; get them wrong and even good execution wastes effort. This guide covers requirement types, how to write them well, and how to manage changes and traceability.
@@ -348,12 +357,5 @@ Worked pattern (invented text, your content goes in the blanks): instead of "the
 | Verification coverage | Requirements whose method is a real test vs review-only | Critical behavior verified by test, not by opinion |
 
 **Insight:** a "shall" without a measure is a wish wearing a uniform. Verification (built to spec?) and validation (right thing for the user?) need different evidence -- testable wording is what lets a tester prove the first and a stakeholder confirm the second, instead of both arguing from the same vague sentence.
-
-## Related reads
-
-- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — how to gather requirements from stakeholders.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — analyze and refine what you gathered.
-- [How to Prioritize Requirements with MoSCoW](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) — decide what comes first.
-- [Requirement Traceability Matrix (RTM)](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) — track requirements through delivery.
 
 {% include blog-footer.html %}

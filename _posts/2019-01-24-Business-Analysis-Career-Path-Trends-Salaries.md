@@ -15,6 +15,15 @@ share-img: /assets/img/share-image.png
 permalink: /business-analyst-career-path-guide/
 canonical_url: https://rafayethossain.github.io/business-analyst-career-path-guide/
 meta_keywords: "business analysis career path, business analyst salary, business analysis trends, business analyst skills, business analyst certifications"
+related_posts:
+  - url: "/2019-01-22-Introduction-to-Business-Analysis/"
+    note: "what the role looks like day to day."
+  - url: "/2019-01-20-A-Comprehensive-Curriculum-for-Beginners-IT-Business-Analysis-Course/"
+    note: "a learning roadmap."
+  - url: "/2019-01-26-Business-Analyst-Job-Preparation-Tips-and-Best-Practices/"
+    note: "interview and job-search prep."
+  - url: "/qa-to-ba-transition-guide/"
+    note: "a common path into BA work."
 ---
 
 Thinking about a career as a Business Analyst? It's a role with a lot of room to grow, especially if you like solving problems and working between business and technology.
@@ -127,12 +136,5 @@ For each row, write one line on why you trust or distrust that source (sample, d
 | Comparability | Figures actually comparable to each other (same definition set) | At least 2 directly comparable, or an honest "not yet comparable -- more research needed" |
 
 **Insight:** the useful salary question is never "what do BAs earn?" but "what does *this level, in this market, on this pay definition* earn, according to a dated source I can re-check?" Career-path decisions (domain switch, certification, location) made on a single undated number are decisions made on noise.
-
-## Related reads
-
-- [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/) — what the role looks like day to day.
-- [A Practical Business Analysis Curriculum for Beginners](/2019-01-20-A-Comprehensive-Curriculum-for-Beginners-IT-Business-Analysis-Course/) — a learning roadmap.
-- [Business Analyst Job Preparation Tips and Best Practices](/2019-01-26-Business-Analyst-Job-Preparation-Tips-and-Best-Practices/) — interview and job-search prep.
-- [How to Transition from QA to Business Analysis](/qa-to-ba-transition-guide/) — a common path into BA work.
 
 {% include blog-footer.html %}

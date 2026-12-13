@@ -20,6 +20,13 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-03-03-What-is-Software-Requirements/"
+    note: "requirement basics."
+  - url: "/2019-05-07-How-to-Write-SRS-Document/"
+    note: "turn specs into a usable document."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "analyze before you specify."
 ---
 
 After capturing and analyzing requirements, the next step in [requirements work](/2019-03-03-What-is-Software-Requirements/) is **specification**: translating stakeholder needs into clear, detailed, checkable statements the team can build and test against. This guide covers the core techniques for producing a usable Software Requirements Specification (SRS) — or its Agile equivalents.
@@ -152,11 +159,5 @@ Rules while rewriting: numbers must be either (a) agreed with the stakeholder wh
 ## Conclusion
 
 Specification turns analyzed needs into statements a team can build, estimate, and test against. Categorize, derive, attribute, prioritize, and validate — and keep the current version in one agreed place. That discipline, not document length, is what reduces rework.
-
-## Related reads
-
-- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — requirement basics.
-- [How to Write an SRS Document That the Team Actually Uses](/2019-05-07-How-to-Write-SRS-Document/) — turn specs into a usable document.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — analyze before you specify.
 
 {% include blog-footer.html %}

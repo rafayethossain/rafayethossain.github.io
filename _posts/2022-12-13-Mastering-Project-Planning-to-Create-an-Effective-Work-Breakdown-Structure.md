@@ -14,6 +14,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2022-12-12-Understanding-Project-Scope-and-Requirements/"
+    note: "define the scope before breaking it down."
+  - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
+    note: "put the WBS into a full plan."
+  - url: "/critical-path-method-guide/"
+    note: "plan dependencies and timing."
+  - url: "/2022-10-10-Project-Management-Beginner's-Guide/"
+    note: "core PM basics."
 ---
 A Work Breakdown Structure (WBS) turns project scope into deliverables and work packages people can estimate, assign, and track. This guide defines the WBS precisely (it is not a task list), walks through building one top-down, and shows a small worked example.
  
@@ -104,12 +113,5 @@ Then audit with the 100% rule: do the children of each element sum to exactly th
 | Work-package size | Lowest-level elements a planner can estimate and assign to one owner (count vs total lowest-level) | 100% estimable/assignable -- anything larger gets decomposed or flagged |
 
 **Insight:** the WBS shows *what* scope exists; the schedule shows *when and in what order* activities happen. Mixing the two produces a task list with no scope guarantee -- dependencies and dates belong to the schedule/CPM side, coverage completeness belongs here.
-
-## Related reads
-
-- [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — define the scope before breaking it down.
-- [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — put the WBS into a full plan.
-- [A Deep Dive into the Critical Path Method (CPM)](/critical-path-method-guide/) — plan dependencies and timing.
-- [Project Management Beginner's Guide](/2022-10-10-Project-Management-Beginner's-Guide/) — core PM basics.
 
 {% include blog-footer.html %}

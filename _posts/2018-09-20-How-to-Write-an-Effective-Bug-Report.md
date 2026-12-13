@@ -18,6 +18,15 @@ bigimg: /assets/img/cover.jpg
 permalink: /how-to-write-effective-bug-report/
 canonical_url: https://rafayethossain.github.io/how-to-write-effective-bug-report/
 meta_keywords: "how to write bug report, effective bug report, bug report writing guide, defect report, bug tracking, defect management, qa best practices, bug reporting best practices, bug report elements"
+related_posts:
+  - url: "/how-to-write-test-cases-guide/"
+    note: "the other side of clear QA documentation."
+  - url: "/bug-life-cycle-software-testing/"
+    note: "what happens after you file the report."
+  - url: "/software-testing-life-cycle-guide/"
+    note: "where defect reporting fits in the process."
+  - url: "/the-ultimate-software-testing-glossary/"
+    note: "quick definitions for common QA terms."
 ---
 
 You find a serious bug, log it quickly, and wait. Then the developer asks, "Can you share the steps?" or "I can't reproduce this."
@@ -240,12 +249,5 @@ Now hand the rewritten report to a colleague (or re-read it as the developer). E
 
 - ISTQB Glossary (official API, glossary.istqb.org), checked on 2026-12-12 — defect report (documentation of a defect's occurrence, nature, and status) and failure definitions are paraphrased here. <https://glossary.istqb.org/en/search>
 - GitLab Handbook, "Communication" (handbook.gitlab.com) — practical guidance to state the desired outcome clearly for bugs, not only the current behavior. <https://handbook.gitlab.com/handbook/communication/>
-
-## Related reads
-
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — the other side of clear QA documentation.
-- [Understanding the Bug Life Cycle in Software Testing](/bug-life-cycle-software-testing/) — what happens after you file the report.
-- [Mastering the Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/) — where defect reporting fits in the process.
-- [The Ultimate Software Testing Glossary](/the-ultimate-software-testing-glossary/) — quick definitions for common QA terms.
 
 {% include blog-footer.html %}

@@ -14,6 +14,15 @@ share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
+related_posts:
+  - url: "/project-monitoring-control-guide/"
+    note: "track improvements after changes."
+  - url: "/2023-01-14-How-to-Evaluate-Project-Sucess-as-a-Beginner-Project-Manager/"
+    note: "choose the right outcomes."
+  - url: "/project-risk-management-guide/"
+    note: "manage risks during process changes."
+  - url: "/2022-10-10-Project-Management-Beginner's-Guide/"
+    note: "PM fundamentals."
 ---
 
 DMAIC is a Six Sigma improvement methodology — Define, Measure, Analyze, Improve, Control — for fixing an *existing* process whose results disappoint. It is not a general lifecycle for building a new website from scratch: use project management to launch, then DMAIC when a launched process (checkout conversion, ticket handling, returns) underperforms and you need evidence before changing it.
@@ -113,12 +122,5 @@ DMAIC improves an *existing* process -- so pick one running process in your work
 | Baseline integrity | Sample size and period stated, validation checks listed | Baseline is trustworthy enough to judge Analyze/Improve against |
 
 **Insight:** DMAIC is for fixing a launched process whose results disappoint -- not a lifecycle for building something new (use project management to launch, DMAIC when the launched process underperforms). And set improvement targets from your baseline, capacity, and seasonality; a round percentage copied from a blog is a guess, however confidently formatted.
-
-## Related reads
-
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — track improvements after changes.
-- [How to Measure Project Success](/2023-01-14-How-to-Evaluate-Project-Sucess-as-a-Beginner-Project-Manager/) — choose the right outcomes.
-- [The Ultimate Guide to Project Risk Management](/project-risk-management-guide/) — manage risks during process changes.
-- [Project Management Beginner's Guide](/2022-10-10-Project-Management-Beginner's-Guide/) — PM fundamentals.
 
 {% include blog-footer.html %}

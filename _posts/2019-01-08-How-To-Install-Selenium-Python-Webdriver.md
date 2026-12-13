@@ -19,6 +19,11 @@ canonical_url: https://rafayethossain.github.io/how-to-install-selenium-python-w
 meta_keywords: "install selenium python, selenium webdriver setup, python web automation, automated testing python, selenium tutorial, qa automation"
 toc: true
 toc_float: true
+related_posts:
+  - url: "/how-to-install-python-on-windows/"
+    note: "[Basic Python Coding for Beginners](/basic-python-coding/)"
+  - url: "/2019-01-09-My-First-Python-Selenium-Script/"
+    note: "[How to Write Test Cases](/how-to-write-test-cases-guide/) — useful when you turn manual checks into automation."
 ---
 
 If you want to automate browser tests with Python, Selenium is a good place to start. The setup is simple once you know the order: install Python, install the Selenium package, and make sure a browser driver is available.
@@ -236,12 +241,5 @@ Set up from a clean state and prove it with a verifying script against a harmles
 | Failure behavior | Missing-page run ends quickly with a readable error (time it) | 2/2 behaviors observed; no orphan browser processes left after either run |
 
 **Insight:** Selenium Manager removes the old "download a driver binary matching your exact browser version" chore -- but only if you let it. Manually installed legacy drivers beside a modern Selenium setup are the top cause of "works on my machine" version-mismatch errors. Keep one mechanism, inside the venv, and explicit waits instead of `sleep`.
-
-## Related reads
-
-- [How to Install Python on Windows](/how-to-install-python-on-windows/)
-- [Basic Python Coding for Beginners](/basic-python-coding/)
-- [Your First Selenium Python Test](/2019-01-09-My-First-Python-Selenium-Script/)
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — useful when you turn manual checks into automation.
 
 {% include blog-footer.html %}

@@ -221,12 +221,4 @@ Classify each activity below as **verification** (are we building the product ri
 
 Sources checked on 2026-12-12. Exact ISTQB syllabus wording was not quoted; see the project tracker for the access note.
 
-## Related reads
-
-- [Mastering the Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/) — the step-by-step testing process.
-- [Software Testing Types](/software-testing-types-guide/) — functional, non-functional, and the main levels of testing.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — turn requirements into clear checks.
-- [How to Write a Bug Report Developers Will Actually Use](/how-to-write-effective-bug-report/) — report issues clearly when tests fail.
-- [The Ultimate Software Testing Glossary](/the-ultimate-software-testing-glossary/) — common QA terms in one place.
-
 {% include blog-footer.html %}

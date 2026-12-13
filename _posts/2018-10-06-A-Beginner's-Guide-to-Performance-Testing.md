@@ -18,6 +18,15 @@ bigimg: /assets/img/cover.jpg
 permalink: /performance-testing-guide/
 canonical_url: https://rafayethossain.github.io/performance-testing-guide/
 meta_keywords: "performance testing guide, what is performance testing, types of performance tests, performance testing tools, load testing guide, stress testing guide, application performance testing"
+related_posts:
+  - url: "/software-testing-types-guide/"
+    note: "where performance testing fits."
+  - url: "/2018-10-05-Mobile-App-Testing-Fundamentals/"
+    note: "performance in real mobile conditions."
+  - url: "/2018-09-30-Front-End-Testing-Fundamentals/"
+    note: "UI-side performance and responsiveness."
+  - url: "/project-monitoring-control-guide/"
+    note: "tracking performance and risk after release planning."
 ---
 
 ### Introduction
@@ -130,12 +139,5 @@ Design one performance scenario for a safe test environment (never production wi
 | Headroom | Load where errors first breach the limit / target load | |
 
 **Insight:** averages hide pain. A system with a fine average and a terrible p99 feels broken to the users at the tail -- which is why objectives are written as percentiles with a measurement window, never as a single average or a best-case run.
-
-## Related reads
-
-- [Software Testing Types](/software-testing-types-guide/) — where performance testing fits.
-- [Mobile App Testing Fundamentals](/2018-10-05-Mobile-App-Testing-Fundamentals/) — performance in real mobile conditions.
-- [Front-End Testing Fundamentals](/2018-09-30-Front-End-Testing-Fundamentals/) — UI-side performance and responsiveness.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — tracking performance and risk after release planning.
 
 {% include blog-footer.html %}

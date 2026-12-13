@@ -10,6 +10,15 @@ share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
+related_posts:
+  - url: "/agile-scrum-in-a-nutshell/"
+    note: "the most common Agile framework."
+  - url: "/2022-11-28-Agile-vs-Waterfall-Choosing-the-Right-Methodology-for-Your-Project/"
+    note: "choose the right approach."
+  - url: "/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/"
+    note: "write better Agile requirements."
+  - url: "/the-business-analysts-guide-to-agile-methodologies/"
+    note: "the BA angle."
 ---
 
 Agile project management means delivering in small increments, getting feedback, and adapting — instead of freezing a full plan up front. This guide explains the Manifesto values and principles, the main frameworks (Scrum, Kanban, Lean), a beginner roadmap, and the challenges teams actually hit.
@@ -146,13 +155,6 @@ Run one real sprint-planning session shape on a backlog slice from your current 
 | Forecast honesty | Stories completed by sprint end / stories forecast (your last 3 sprints, counts only) | Trending toward a stable ratio you can plan with -- not 100% by heroic overtime |
 
 **Insight:** planning answers three questions in order -- why is this sprint valuable (goal), what can be done (selection with commitments), how (the build plan). Teams that start from the backlog list and never write the goal get busy sprints that deliver motion instead of value; the goal is what lets scope be clarified or renegotiated mid-sprint without the sprint collapsing.
-
-## Related reads
-
-- [Agile Scrum in a Nutshell](/agile-scrum-in-a-nutshell/) — the most common Agile framework.
-- [Agile vs. Waterfall](/2022-11-28-Agile-vs-Waterfall-Choosing-the-Right-Methodology-for-Your-Project/) — choose the right approach.
-- [How to Write SMART User Stories and Epics](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/) — write better Agile requirements.
-- [The Business Analyst's Guide to Agile Methodologies](/the-business-analysts-guide-to-agile-methodologies/) — the BA angle.
 
 {% include blog-footer.html %}
 

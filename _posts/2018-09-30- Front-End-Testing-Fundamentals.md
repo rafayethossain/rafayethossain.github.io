@@ -26,6 +26,17 @@ bigimg: /assets/img/front-end-testing.png
 thumbnail-img: /assets/img/front-end-testing.png
 share-img: /assets/img/front-end-testing.png
 cover-img: /assets/img/front-end-testing.png
+related_posts:
+  - url: "/software-testing-types-guide/"
+    note: "where front-end checks fit in the bigger testing mix."
+  - url: "/performance-testing-guide/"
+    note: "for speed and load issues."
+  - url: "/how-to-write-test-cases-guide/"
+    note: "turn your UI checks into repeatable test cases."
+  - url: "/how-to-write-effective-bug-report/"
+    note: "report UI issues clearly."
+  - url: "/the-ultimate-software-testing-glossary/"
+    note: "precise meanings for GUI, component, and E2E terms."
 ---
 The front end is where users feel your product. If a button doesn't work, a layout breaks on mobile, or a page feels slow, people don't care how clean the backend is.
 
@@ -218,13 +229,5 @@ On a small practice page or a safe test page of your own (never a production sys
 - W3C, Understanding WCAG 2.2 — Contrast (Minimum): at least 4.5:1 for normal text, 3:1 for large text. <https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html>
 
 Sources checked on 2026-12-12. Tool names are examples, not endorsements; choose by your stack and team skills.
-
-## Related reads
-
-- [Software Testing Types](/software-testing-types-guide/) — where front-end checks fit in the bigger testing mix.
-- [A Beginner's Guide to Performance Testing](/performance-testing-guide/) — for speed and load issues.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — turn your UI checks into repeatable test cases.
-- [How to Write a Bug Report Developers Will Actually Use](/how-to-write-effective-bug-report/) — report UI issues clearly.
-- [Software Testing Glossary](/the-ultimate-software-testing-glossary/) — precise meanings for GUI, component, and E2E terms.
 
 {% include blog-footer.html %}

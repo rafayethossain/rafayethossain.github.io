@@ -10,6 +10,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/selenium-with-python.png
 share-img: /assets/img/selenium-with-python.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/how-to-install-selenium-python-webdriver/"
+    note: "setup before this script."
+  - url: "/basic-python-coding/"
+    note: "Python basics used in the script."
+  - url: "/how-to-write-test-cases-guide/"
+    note: "turn manual checks into automation candidates."
+  - url: "/software-testing-life-cycle-guide/"
+    note: "where automation fits in the QA process."
 ---
 
 If Selenium feels intimidating at first, start small. You don't need a big framework to learn the basics.
@@ -193,12 +202,5 @@ Extend this post's walkthrough script on your local test page (no real logins, n
 | Failure path | Forced-failure run: screenshot created? browser closed? (y/n each, time to fail) | Screenshot yes, orphan browser no, failure in seconds not timeout-minutes |
 
 **Insight:** the `try/finally` quit is not decoration. A leaked driver locks its profile directory and leaves zombie browser processes, so your *next* run fails for reasons that look like flakiness. Most "random" Selenium failures in beginner suites are unclosed resources from the previous test, not timing.
-
-## Related reads
-
-- [How to Install Selenium with Python](/how-to-install-selenium-python-webdriver/) — setup before this script.
-- [Basic Python Coding for Beginners](/basic-python-coding/) — Python basics used in the script.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — turn manual checks into automation candidates.
-- [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/) — where automation fits in the QA process.
 
 {% include blog-footer.html %}

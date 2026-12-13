@@ -23,6 +23,15 @@ thumbnail-img: /assets/img/diary.png
 permalink: /agile-scrum-in-a-nutshell/
 canonical_url: https://rafayethossain.github.io/agile-scrum-in-a-nutshell/
 meta_keywords: "agile scrum, scrum framework, scrum guide, scrum for beginners, project management"
+related_posts:
+  - url: "/2022-11-05-Agile-Project-Management-for-Beginners/"
+    note: "the bigger Agile picture."
+  - url: "/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/"
+    note: "write better backlog items."
+  - url: "/2022-11-28-Agile-vs-Waterfall-Choosing-the-Right-Methodology-for-Your-Project/"
+    note: "when Scrum fits."
+  - url: "/project-manager-team-collaboration-guide/"
+    note: "make Scrum teamwork work."
 ---
 
 If you're new to the world of project management, you've probably heard the terms "Agile" and "Scrum" thrown around. But what do they actually mean? This guide breaks down the Scrum framework into its accountabilities, events, and artifacts, using current (2020) Scrum Guide terminology.
@@ -199,13 +208,6 @@ Finish the walk by checking the three artifacts each carry their commitment: Pro
 | DoD honesty | Items presented at review only if DoD met (your last review, counts) | 100% -- incomplete items returned to the backlog visibly, not carried as "mostly done" |
 
 **Insight:** Scrum's inspect-and-adapt loop only works when each artifact's commitment makes progress inspectable. Without a Sprint Goal, mid-sprint changes have nothing to be judged against; without a real Definition of Done, "done" inflates sprint over sprint until the increment cannot be released.
-
-## Related reads
-
-- [Agile Project Management for Beginners](/2022-11-05-Agile-Project-Management-for-Beginners/) — the bigger Agile picture.
-- [How to Write SMART User Stories and Epics](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/) — write better backlog items.
-- [Agile vs. Waterfall](/2022-11-28-Agile-vs-Waterfall-Choosing-the-Right-Methodology-for-Your-Project/) — when Scrum fits.
-- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/) — make Scrum teamwork work.
 
 {% include blog-footer.html %}
 

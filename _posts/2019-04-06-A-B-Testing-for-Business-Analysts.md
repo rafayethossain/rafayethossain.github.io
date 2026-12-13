@@ -15,6 +15,15 @@ share-img: /assets/img/share-image.png
 permalink: /a-b-testing-for-business-analysts/
 canonical_url: https://rafayethossain.github.io/a-b-testing-for-business-analysts/
 meta_keywords: "a/b testing, split testing, business analysis, data-driven decision making, conversion rate optimization, experimentation, product optimization"
+related_posts:
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "define the problem before testing solutions."
+  - url: "/swot-analysis-guide/"
+    note: "understand context before choosing what to test."
+  - url: "/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/"
+    note: "prototype ideas before experimenting."
+  - url: "/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/"
+    note: "plan the cost/impact side of changes."
 ---
 
 ## Introduction
@@ -167,12 +176,5 @@ During the run: check the split daily with an SRM (sample ratio mismatch) check 
 | SRM status | Observed split vs planned ratio (daily check) | Within chance variation every day; any mismatch investigated before continuing |
 
 **Insight:** peeking -- checking significance daily and stopping the moment it crosses a line -- manufactures false wins, because with repeated looks a random fluctuation will eventually cross any threshold. The fixed-horizon rule and the pre-written sample size are not bureaucracy; they are what make the final p-value mean what you think it means (a p-value is *not* "95% chance B is better" -- see the correction earlier in this post).
-
-## Related reads
-
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — define the problem before testing solutions.
-- [SWOT Analysis](/swot-analysis-guide/) — understand context before choosing what to test.
-- [User Interface Design: Wireframes](/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/) — prototype ideas before experimenting.
-- [How to Develop and Manage a Project Budget](/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/) — plan the cost/impact side of changes.
 
 {% include blog-footer.html %}

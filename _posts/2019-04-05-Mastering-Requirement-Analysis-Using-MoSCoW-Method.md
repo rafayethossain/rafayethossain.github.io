@@ -10,6 +10,17 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "the broader analysis process."
+  - url: "/2019-03-03-What-is-Software-Requirements/"
+    note: "define requirements before prioritizing them."
+  - url: "/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/"
+    note: "track prioritized requirements through delivery."
+  - url: "/swot-analysis-guide/"
+    note: "another decision-support tool for BAs."
+  - url: "/2019-04-07-Mastering-Requirement-Prioritizing-Using-Kano-Analysis/"
+    note: "another prioritization technique."
 ---
 
 As a business analyst or IT professional, understanding the needs of your stakeholders is crucial to the success of any project. This is where requirement analysis and prioritization come into play. By prioritizing requirements, you can ensure that the most critical needs are met first, and the project is aligned with stakeholder expectations. In this blog, we will explore the MoSCoW method, a popular technique for prioritizing project requirements.
@@ -111,13 +122,5 @@ Then run the inflation check with the team: read only the Must list aloud. If de
 | Must load vs capacity | Must items vs what the team can actually deliver this cycle (their own estimate) | Musts fit capacity; overflow moved to Should/Won't *before* planning, not discovered during it |
 
 **Insight:** Must-inflation is MoSCoW's signature failure: everything stakeholders want becomes Must, the category stops meaning "no workaround," and the plan fails anyway -- just later and angrier. The workaround question, asked item by item in the room, is the entire cure.
-
-## Related reads
-
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — the broader analysis process.
-- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — define requirements before prioritizing them.
-- [Requirement Traceability Matrix (RTM)](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) — track prioritized requirements through delivery.
-- [SWOT Analysis](/swot-analysis-guide/) — another decision-support tool for BAs.
-- [Mastering Requirement Prioritizing Using Kano Analysis](/2019-04-07-Mastering-Requirement-Prioritizing-Using-Kano-Analysis/) — another prioritization technique.
 
 {% include blog-footer.html %}

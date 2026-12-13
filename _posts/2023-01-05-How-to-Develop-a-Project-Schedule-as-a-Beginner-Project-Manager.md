@@ -14,6 +14,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/"
+    note: "define tasks before scheduling them."
+  - url: "/critical-path-method-guide/"
+    note: "find the tasks that control your finish date."
+  - url: "/project-monitoring-control-guide/"
+    note: "track schedule drift."
+  - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
+    note: "fit the schedule into the full plan."
 ---
 
 A project schedule turns the approved scope into dated, sequenced work. This guide builds one step by step with a small scenario: define deliverables, break them into tasks (see [WBS](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/)), sequence and estimate them, add resources and calendars, then baseline and maintain the schedule.
@@ -84,12 +93,5 @@ Then: (1) mark the critical path (longest dependency chain) and compute float fo
 | Critical-path protection | Critical tasks with owner + buffer/review point (count) | Every critical task owned; float on non-critical tasks known, not assumed |
 
 **Insight:** a schedule is only useful if the team believes it -- build it *with* the people doing the work, include calendars and availability (a network with no resource check produces dates nobody can staff), and update it when reality changes. The baseline is what makes variance visible; without it every delay is just an opinion.
-
-## Related reads
-
-- [How to Create a Work Breakdown Structure (WBS)](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/) — define tasks before scheduling them.
-- [A Deep Dive into the Critical Path Method (CPM)](/critical-path-method-guide/) — find the tasks that control your finish date.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — track schedule drift.
-- [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — fit the schedule into the full plan.
 
 {% include blog-footer.html %}

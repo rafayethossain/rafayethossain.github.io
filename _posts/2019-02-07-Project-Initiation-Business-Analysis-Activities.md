@@ -10,6 +10,17 @@ bigimg: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/"
+    note: "justify the project before it starts."
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "identify and align the right people early."
+  - url: "/2019-03-30-Requirement-Elicitation-Complete-Guidelines/"
+    note: "gather early requirements and context."
+  - url: "/2022-12-12-Understanding-Project-Scope-and-Requirements/"
+    note: "keep scope clear from the start."
+  - url: "/2022-12-17-A-Step-by-Step-Guide-to-Developing-Your-First-Project-Charter/"
+    note: "formalize the project start."
 ---
 
 Project initiation is where a project is justified and authorized before significant resources are committed. For a Business Analyst (BA), this phase means understanding the core problem, defining a high-level solution direction, and aligning stakeholders.
@@ -191,13 +202,5 @@ Every "unknown" gets a named owner and a date by which it will be answered -- un
 ## Conclusion
 
 Initiation is where a project earns the right to consume resources: a justified case, a feasible direction, an authorized start, and stakeholders who understand what success means. BA work in this phase — problem framing, options, stakeholder analysis, and clear documentation — is what makes those decisions evidence-based instead of hopeful.
-
-## Related reads
-
-- [How to Prepare a Business Case](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/) — justify the project before it starts.
-- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — identify and align the right people early.
-- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gather early requirements and context.
-- [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — keep scope clear from the start.
-- [How to Prepare Your First Project Charter](/2022-12-17-A-Step-by-Step-Guide-to-Developing-Your-First-Project-Charter/) — formalize the project start.
 
 {% include blog-footer.html %}

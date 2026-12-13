@@ -10,6 +10,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-02-07-Project-Initiation-Business-Analysis-Activities/"
+    note: "where the business case fits in early project work."
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "get the right people behind the case."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "what comes after approval."
+  - url: "/2019-03-30-Requirement-Elicitation-Complete-Guidelines/"
+    note: "gather the facts you need for a solid case."
 ---
 
 You have a brilliant idea. You want to assemble an expert team and demonstrate to stakeholders that your idea is viable.
@@ -150,12 +159,5 @@ Then compute, showing your inputs:
 | Sensitivity verdict | Recommendation holds / flips under the stress case (state which) | Decision-maker sees the flip condition before approving, not after |
 
 **Insight:** a business case is evidence for a decision, not a sales document for a preferred option. Keeping "do nothing" as a real option with a real cost is what makes the comparison honest -- and the sensitivity flip condition is the most valuable line on the page, because it tells the approver exactly what to watch.
-
-## Related reads
-
-- [Project Initiation Activities of a Business Analyst](/2019-02-07-Project-Initiation-Business-Analysis-Activities/) — where the business case fits in early project work.
-- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — get the right people behind the case.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — what comes after approval.
-- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gather the facts you need for a solid case.
 
 {% include blog-footer.html %}

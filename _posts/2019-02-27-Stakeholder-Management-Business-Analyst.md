@@ -15,6 +15,15 @@ share-img: /assets/img/share-image.png
 permalink: /mastering-stakeholder-management-guide/
 canonical_url: https://rafayethossain.github.io/mastering-stakeholder-management-guide/
 meta_keywords: "stakeholder management, stakeholder analysis, RACI matrix, project success, business analysis guide"
+related_posts:
+  - url: "/2019-02-07-Project-Initiation-Business-Analysis-Activities/"
+    note: "where stakeholder identification often starts."
+  - url: "/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/"
+    note: "useful when stakeholders need clarity on why the project matters."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "the next step after stakeholder input."
+  - url: "/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/"
+    note: "how BA/PM partnership supports stakeholder alignment."
 ---
 
 If a project feels like it's being pulled in ten directions, the problem is often people, not the plan. Different stakeholders want different things, and if you don't spot that early, the confusion shows up later as scope changes, delays, and painful meetings.
@@ -221,12 +230,5 @@ Quadrant rules: high power + high interest = collaborate closely; high power + l
 | Quadrant fit | Approaches matching the quadrant rule / stakeholders | Deviations deliberate and noted (e.g., a low-power blocker discovered late gets promoted) |
 
 **Insight:** the stakeholder who surprises projects is rarely the powerful sponsor -- it is the low-power, high-interest role (support team, compliance, power users) whose objections surface at acceptance. Plotting forces that conversation early, while engagement is still cheap.
-
-## Related reads
-
-- [Project Initiation Activities for Business Analysts](/2019-02-07-Project-Initiation-Business-Analysis-Activities/) — where stakeholder identification often starts.
-- [How to Prepare a Business Case](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/) — useful when stakeholders need clarity on why the project matters.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — the next step after stakeholder input.
-- [The Power of Collaboration Between Business Analysts and Project Managers](/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/) — how BA/PM partnership supports stakeholder alignment.
 
 {% include blog-footer.html %}

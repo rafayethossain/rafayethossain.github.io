@@ -23,6 +23,13 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-06-06-Requirement-Approval-Process/"
+    note: "the step before controlled changes."
+  - url: "/2022-12-12-Understanding-Project-Scope-and-Requirements/"
+    note: "manage scope impact."
+  - url: "/project-monitoring-control-guide/"
+    note: "keep changes visible."
 ---
 In software projects, change is inevitable. Success hinges on managing it effectively. A robust **Change Control Process** within the Software Development Life Cycle (SDLC) provides the structure to handle modifications without derailing the project. This guide covers the essentials of change control, impact analysis, and their implementation.
 
@@ -184,11 +191,5 @@ Gate rule: no decision row may be filled before the impact row is complete. In A
 ## Conclusion
 
 Change control does not stop change; it makes change a recorded decision with analyzed impact. Submit clearly, analyze honestly (including do-nothing), decide explicitly, implement and test the approved version, then close with updated documents. That discipline is what keeps a changing project controllable.
-
-## Related reads
-
-- [Requirement Approval Process](/2019-06-06-Requirement-Approval-Process/) — the step before controlled changes.
-- [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — manage scope impact.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — keep changes visible.
 
 {% include blog-footer.html %}

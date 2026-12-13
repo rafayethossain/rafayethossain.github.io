@@ -10,6 +10,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-01-22-Introduction-to-Business-Analysis/"
+    note: "the role and day-to-day basics."
+  - url: "/business-analyst-career-path-guide/"
+    note: "roles, growth, and skills."
+  - url: "/2019-01-26-Business-Analyst-Job-Preparation-Tips-and-Best-Practices/"
+    note: "prepare for interviews and applications."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "a core BA skill to learn early."
 ---
 
 If you're trying to break into business analysis, it helps to have a clear learning path. This curriculum lays out the core topics in a sensible order, from the basics to the skills you'll use on real projects.
@@ -132,12 +141,5 @@ Use practice data ("Project A", invented requirements) for every artifact -- nev
 | Module discipline | New resources started before finishing the current module's artifact (count) | 0 -- finish one module's artifact before opening the next resource |
 
 **Insight:** curricula fail at the seams, not inside modules. The artifact-per-module rule is the seam: it converts "I studied elicitation" (uncheckable) into "here is my one-page elicitation plan for Practice Project A" (checkable). If a week produces no artifact, you did not study that module -- you browsed it. Plan the next four weeks accordingly.
-
-## Related reads
-
-- [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/) — the role and day-to-day basics.
-- [The Business Analyst Career Path](/business-analyst-career-path-guide/) — roles, growth, and skills.
-- [Business Analyst Job Preparation Tips and Best Practices](/2019-01-26-Business-Analyst-Job-Preparation-Tips-and-Best-Practices/) — prepare for interviews and applications.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — a core BA skill to learn early.
 
 {% include blog-footer.html %}

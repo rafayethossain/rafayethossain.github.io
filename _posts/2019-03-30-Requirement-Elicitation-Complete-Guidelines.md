@@ -18,6 +18,17 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-03-03-What-is-Software-Requirements/"
+    note: "the basics before elicitation."
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "know who to talk to and how."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "what to do after you gather requirements."
+  - url: "/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
+    note: "a useful way to model what you learn."
+  - url: "/2019-05-01-Requirement-Specification-Techniques/"
+    note: "turn gathered needs into a clear spec."
 ---
 
 Requirement elicitation is how a BA discovers what stakeholders actually need — often more than they can state directly. This guide introduces the main techniques (brainstorming, workshops, interviews, surveys, observation, document review, prototyping, and interface analysis), when each helps, and where each misleads. Background: [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/).
@@ -489,13 +500,5 @@ Prepare 5-7 questions per information need -- a mix of open ("walk me through wh
 | Open-question aging | Open questions past their due date (count) | 0 overdue without a renewed date and owner |
 
 **Insight:** technique choice is a fit decision, not a preference. Interviews surface reasoning and priorities; observation surfaces the steps people no longer notice they take; document and interface analysis surface what the current system actually enforces. Using only interviews for tacit work is the classic elicitation failure -- you collect what people *say* they do, polished, instead of what they do.
-
-## Related reads
-
-- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — the basics before elicitation.
-- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — know who to talk to and how.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — what to do after you gather requirements.
-- [Use Case Diagram](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) — a useful way to model what you learn.
-- [Requirement Specification Techniques](/2019-05-01-Requirement-Specification-Techniques/) — turn gathered needs into a clear spec.
 
 {% include blog-footer.html %}

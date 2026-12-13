@@ -10,6 +10,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/"
+    note: "a simpler prioritization approach."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "the broader analysis process."
+  - url: "/2019-03-30-Requirement-Elicitation-Complete-Guidelines/"
+    note: "gather the customer input Kano needs."
+  - url: "/a-b-testing-for-business-analysts/"
+    note: "validate feature ideas with real data."
 ---
 
 As a business analyst, one of your most important tasks is prioritizing requirements. This process involves identifying the most critical requirements for a project and then allocating resources to meet those requirements. Requirement prioritization is a complex process, and there are many methods you can use to accomplish it. In this guide, we will introduce you to Kano Analysis, a powerful method for requirement prioritization that can help you make better decisions and achieve better project outcomes. For the basics, see [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/). You can also compare this with the [MoSCoW Method](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/).
@@ -129,12 +138,5 @@ Record each respondent's pair, then classify each feature using the standard Kan
 | Drift check | Date of this study; re-run date set (Kano categories drift as expectations rise) | Re-run scheduled; last study's categories compared, movers explained |
 
 **Insight:** Kano's counter-intuitive core is that absence and presence are asymmetric -- the same feature can delight when present and enrage when absent (One-dimensional), or delight when present and barely register when absent (Attractive). A single "how important is this feature, 1-5?" question cannot see that asymmetry, which is why the paired questions exist.
-
-## Related reads
-
-- [How to Prioritize Requirements with the MoSCoW Method](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) — a simpler prioritization approach.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — the broader analysis process.
-- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gather the customer input Kano needs.
-- [A/B Testing for Business Analysts](/a-b-testing-for-business-analysts/) — validate feature ideas with real data.
 
 {% include blog-footer.html %}

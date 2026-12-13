@@ -11,6 +11,19 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-03-03-What-is-Software-Requirements/"
+    note: "the bigger requirements context."
+  - url: "/2019-05-07-How-to-Write-SRS-Document/"
+    note: "when you need more formal documentation."
+  - url: "/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/"
+    note: "prioritize the backlog."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "refine stories before build."
+  - url: "/user-stories-to-functional-specifications/"
+    note: "turn stories into detailed specs."
+  - url: "/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
+    note: "compare story detail with a full use case."
 ---
 
 A good user story is short, but it still needs to be clear enough for a team to estimate, build, and test. This guide shows a practical way to write user stories and epics: state the user's goal, check the story with SMART, and agree on acceptance criteria before planning.
@@ -152,14 +165,5 @@ Then hand each rewritten story to someone who was not in the refinement conversa
 - Wake, B. "INVEST in Good Stories, and SMART Tasks" (XP123, 2003) — INVEST for stories; SMART for tasks and goals. <https://xp123.com/articles/invest-in-good-stories-and-smart-tasks/>
 
 Sources checked on 2026-12-12.
-
-## Related reads
-
-- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — the bigger requirements context.
-- [How to Write an SRS Document That the Team Actually Uses](/2019-05-07-How-to-Write-SRS-Document/) — when you need more formal documentation.
-- [How to Prioritize Requirements with the MoSCoW Method](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) — prioritize the backlog.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — refine stories before build.
-- [From User Stories to Functional Specifications](/user-stories-to-functional-specifications/) — turn stories into detailed specs.
-- [How to Write Effective Use Cases](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) — compare story detail with a full use case.
 
 {% include blog-footer.html %}

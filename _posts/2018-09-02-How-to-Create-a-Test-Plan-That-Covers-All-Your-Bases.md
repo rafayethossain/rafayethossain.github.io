@@ -18,6 +18,15 @@ bigimg: /assets/img/cover.jpg
 permalink: /create-comprehensive-test-plan/
 canonical_url: https://rafayethossain.github.io/create-comprehensive-test-plan/
 meta_keywords: "test plan guide, how to write test plan, software testing plan, QA test plan, comprehensive testing, test strategy, test management plan"
+related_posts:
+  - url: "/software-testing-life-cycle-guide/"
+    note: "where the test plan fits."
+  - url: "/how-to-write-test-cases-guide/"
+    note: "the next step after planning."
+  - url: "/software-testing-types-guide/"
+    note: "choose the right mix of tests."
+  - url: "/free-test-document-templates-for-your-software-project/"
+    note: "starter formats you can adapt."
 ---
 
 ### Introduction
@@ -177,12 +186,5 @@ Then apply the suspension rule for real: write down in advance the condition tha
 
 - ISTQB Glossary (official API, glossary.istqb.org), checked on 2026-12-12 — test plan (objectives, means, and schedule), test strategy, test estimation, test environment, test data, and risk-based testing definitions are paraphrased here. <https://glossary.istqb.org/en/search>
 - Atlassian, "Software testing in continuous delivery" — how plan-driven testing adapts inside a delivery pipeline. <https://www.atlassian.com/continuous-delivery/software-testing>
-
-## Related reads
-
-- [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/) — where the test plan fits.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — the next step after planning.
-- [Software Testing Types](/software-testing-types-guide/) — choose the right mix of tests.
-- [Free Software Testing Templates](/free-test-document-templates-for-your-software-project/) — starter formats you can adapt.
 
 {% include blog-footer.html %}

@@ -19,6 +19,10 @@ canonical_url: https://rafayethossain.github.io/free-python-books/
 meta_keywords: "free python books, python books pdf, learn python, python programming books, python data science books, python web development books, best python books"
 toc: true
 toc_float: true
+related_posts:
+  - url: "/beginner-tips-for-learning-python/"
+    note: "[Basic Python Coding for Beginners](/basic-python-coding/)"
+  - url: "/how-to-install-selenium-python-webdriver/"
 ---
 
 If you learn well by reading, a good Python book can be a solid companion to practice.
@@ -218,11 +222,5 @@ Turn this bibliography into a plan instead of a wish list:
 | Job check (monthly) | Can you point to where the book changed your work? (yes + example, or no) | "No" twice in a row means switch books -- the list above is long for a reason |
 
 **Insight:** a book you finished but never applied is entertainment, not training. One book tied to a real job, read with a pen and a practice folder open, outperforms five skimmed titles -- and tells you exactly which title on this list to buy next, if any.
-
-## Related reads
-
-- [10 Practical Tips for Learning Python](/beginner-tips-for-learning-python/)
-- [Basic Python Coding for Beginners](/basic-python-coding/)
-- [How to Install Selenium Python WebDriver](/how-to-install-selenium-python-webdriver/)
 
 {% include blog-footer.html %}

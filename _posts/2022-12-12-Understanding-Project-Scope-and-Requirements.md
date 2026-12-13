@@ -14,6 +14,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-05-07-How-to-Write-SRS-Document/"
+    note: "document requirements clearly."
+  - url: "/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/"
+    note: "turn scope into planned work."
+  - url: "/project-monitoring-control-guide/"
+    note: "catch scope drift early."
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "align people on what's in and out."
 ---
 
 
@@ -74,12 +83,5 @@ Draft a scope statement for a current project (label it "Project A"; generic del
 | Scope-requirement trace | Top requirements linked to a WBS package / 5 | 5/5 linked; an unlinked requirement is either out of scope or missing a package |
 
 **Insight:** constraints (time, budget, resources) bound scope -- they are not scope. And scope creep becomes debatable only against a written boundary: "which exclusion does this new idea violate, or which requirement does it change?" is a five-minute conversation with this statement on the table, and a five-week argument without it.
-
-## Related reads
-
-- [How to Write an SRS Document That the Team Actually Uses](/2019-05-07-How-to-Write-SRS-Document/) — document requirements clearly.
-- [Mastering Project Planning: Work Breakdown Structure](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/) — turn scope into planned work.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — catch scope drift early.
-- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — align people on what's in and out.
 
 {% include blog-footer.html %}

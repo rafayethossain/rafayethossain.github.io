@@ -18,6 +18,15 @@ bigimg: /assets/img/cover.jpg
 permalink: /swot-analysis-guide/
 canonical_url: https://rafayethossain.github.io/swot-analysis-guide/
 meta_keywords: "SWOT analysis guide, strategic planning, business analysis techniques, strengths weaknesses opportunities threats, business strategy examples"
+related_posts:
+  - url: "/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/"
+    note: "use SWOT findings to support decisions."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "turn insights into requirements."
+  - url: "/project-monitoring-control-guide/"
+    note: "track whether your actions worked."
+  - url: "/2022-12-15-How-to-Conduct-a-SWOT-Analysis-for-Your-Project/"
+    note: "apply SWOT to a real project."
 ---
 
 ### Introduction
@@ -188,12 +197,5 @@ Then derive strategies from pairs -- SO (use strength to capture opportunity), W
 | Action conversion | Paired strategies converted to owned, dated actions / strategies proposed | 3 maximum live actions; everything else parked, not forgotten |
 
 **Insight:** SWOT's most common failure is classification drift -- an external threat ("vendor raises prices") filed as a weakness, or a wish ("great team culture") filed as a strength. The internal/external check column catches it in the room, while fixing it costs one marker stroke instead of a reworked strategy.
-
-## Related reads
-
-- [How to Prepare a Business Case](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/) — use SWOT findings to support decisions.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — turn insights into requirements.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — track whether your actions worked.
-- [How to Use SWOT Analysis to Drive Project Success](/2022-12-15-How-to-Conduct-a-SWOT-Analysis-for-Your-Project/) — apply SWOT to a real project.
 
 {% include blog-footer.html %}

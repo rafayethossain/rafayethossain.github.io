@@ -10,6 +10,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-03-03-What-is-Software-Requirements/"
+    note: "what goes into the matrix."
+  - url: "/how-to-write-test-cases-guide/"
+    note: "the test side of traceability."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "refine requirements before tracing them."
+  - url: "/project-monitoring-control-guide/"
+    note: "keep delivery aligned with scope."
 ---
 In any complex project, it's easy to lose track of what was requested, what was built, and what was tested. A **Requirement Traceability Matrix (RTM)** helps connect those dots.
 
@@ -100,12 +109,5 @@ Then audit adequacy, not just presence: for each linked test, ask "does this tes
 | Update lag | Days between a requirement change and its RTM update (track your next 5 changes) | Same-day updates at change points |
 
 **Insight:** a link is not coverage. RTMs fail quietly when links accumulate faster than verification -- every row filled, nothing actually checked. The adequacy column is the difference between a traceability matrix and a very organized rumor.
-
-## Related reads
-
-- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — what goes into the matrix.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — the test side of traceability.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — refine requirements before tracing them.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — keep delivery aligned with scope.
 
 {% include blog-footer.html %}

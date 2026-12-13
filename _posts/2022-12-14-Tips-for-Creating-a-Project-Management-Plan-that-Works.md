@@ -14,6 +14,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2022-12-12-Understanding-Project-Scope-and-Requirements/"
+    note: "define what the plan is built on."
+  - url: "/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/"
+    note: "break the work into pieces."
+  - url: "/project-monitoring-control-guide/"
+    note: "keep the plan alive during execution."
+  - url: "/project-manager-team-collaboration-guide/"
+    note: "make the plan work in real team settings."
 ---
 
 A project plan is useful when it helps people make decisions during the project, not just when it looks good at kickoff.
@@ -166,12 +175,5 @@ For estimates, use three-point thinking where it helps: optimistic, most likely,
 | Estimate calibration | Per completed item: estimated vs actual, logged from this cycle onward | A personal history accumulating -- buffers sized from it next cycle, not from copied percentages |
 
 **Insight:** the five tips share one principle -- a plan is a decision tool during execution, not a kickoff artifact. Leading indicators (open decisions aging, review turnaround, defect arrivals) warn while options are still cheap; lagging variances only explain what already went wrong.
-
-## Related reads
-
-- [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — define what the plan is built on.
-- [How to Create a Work Breakdown Structure (WBS)](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/) — break the work into pieces.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — keep the plan alive during execution.
-- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/) — make the plan work in real team settings.
 
 {% include blog-footer.html %}

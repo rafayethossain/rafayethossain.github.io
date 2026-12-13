@@ -22,6 +22,17 @@ share-img: /assets/img/share-image.png
 permalink: /business-analyst-to-project-manager-transition-guide/
 canonical_url: https://rafayethossain.github.io/business-analyst-to-project-manager-transition-guide/
 meta_keywords: "business analyst to project manager, ba to pm transition, project management career path, business analyst skills for project management, project manager certifications"
+related_posts:
+  - url: "/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/"
+    note: "understand the partnership before switching roles."
+  - url: "/2022-10-10-Project-Management-Beginner's-Guide/"
+    note: "core PM fundamentals."
+  - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
+    note: "a key PM skill."
+  - url: "/2019-01-22-Introduction-to-Business-Analysis/"
+    note: "if you want to compare the roles side by side."
+  - url: "/mastering-project-management-for-business-analysts/"
+    note: "PM skills BAs often own."
 ---
 
 Many BAs consider project management as a adjacent move: same project, wider accountability for delivery. This guide compares the roles honestly, maps which BA skills transfer, and suggests a low-risk way to test PM work before changing titles.
@@ -101,13 +112,5 @@ For salary or demand claims, use the research method from the career-path post: 
 | Artifact production | Planned artifacts produced in 90 days / planned | 100% of a *small* plan beats 20% of a heroic one |
 
 **Insight:** frame credentials by eligibility evidence, not by stand-out promises. The transition asset is a portable trail of PM-shaped artifacts from BA work (initiations you informed, risks you tracked, plans you shaped) -- employers and PMI both read artifacts. Build the trail first; the title follows the evidence.
-
-## Related reads
-
-- [The Power of Collaboration Between Business Analysts and Project Managers](/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/) — understand the partnership before switching roles.
-- [Project Management Beginner's Guide](/2022-10-10-Project-Management-Beginner's-Guide/) — core PM fundamentals.
-- [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — a key PM skill.
-- [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/) — if you want to compare the roles side by side.
-- [Mastering Project Management as a Business Analyst](/mastering-project-management-for-business-analysts/) — PM skills BAs often own.
 
 {% include blog-footer.html %}

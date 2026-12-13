@@ -15,6 +15,17 @@ share-img: /assets/img/share-image.png
 permalink: /software-testing-types-guide/
 canonical_url: https://rafayethossain.github.io/software-testing-types-guide/
 meta_keywords: "software testing types, functional testing, non-functional testing, unit testing, integration testing, system testing, acceptance testing, agile testing, waterfall testing"
+related_posts:
+  - url: "/introduction-to-software-testing-guide/"
+    note: "the basics before diving into types."
+  - url: "/software-testing-life-cycle-guide/"
+    note: "when different test activities happen."
+  - url: "/how-to-write-test-cases-guide/"
+    note: "turn test ideas into runnable checks."
+  - url: "/performance-testing-guide/"
+    note: "a deeper look at one key non-functional type."
+  - url: "/the-ultimate-software-testing-glossary/"
+    note: "precise meanings for bug, defect, error, and failure."
 ---
 
 "Software testing" covers a lot of ground. Unit tests, integration tests, performance tests, usability checks — they all matter, but they answer different questions.
@@ -205,13 +216,5 @@ Run one row end to end this week: for example, define the smoke scope for your n
 - ISTQB Glossary (official API, glossary.istqb.org), definitions checked on 2026-12-12 — functional and non-functional testing, performance, load and stress testing, security and usability testing, regression, exploratory, ad hoc, and smoke testing wording is paraphrased here for beginners. <https://glossary.istqb.org/en/search>
 - Fowler, M. "Test Pyramid" (martinfowler.com, 2012) — origin (Mike Cohn, 2003–2009), unit/service/GUI layers, and the caveat that fast, reliable high-level tests change the balance. <https://martinfowler.com/bliki/TestPyramid.html>
 - Atlassian, "Software testing in continuous delivery" — manual/automated testing and pipeline testing in practice. <https://www.atlassian.com/continuous-delivery/software-testing>
-
-## Related reads
-
-- [Introduction to Software Testing](/introduction-to-software-testing-guide/) — the basics before diving into types.
-- [Mastering the Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/) — when different test activities happen.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — turn test ideas into runnable checks.
-- [A Beginner's Guide to Performance Testing](/performance-testing-guide/) — a deeper look at one key non-functional type.
-- [Software Testing Glossary](/the-ultimate-software-testing-glossary/) — precise meanings for bug, defect, error, and failure.
 
 {% include blog-footer.html %}

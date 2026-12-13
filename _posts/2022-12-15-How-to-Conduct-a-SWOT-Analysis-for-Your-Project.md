@@ -16,6 +16,13 @@ share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
+related_posts:
+  - url: "/swot-analysis-guide/"
+    note: "the full SWOT guide."
+  - url: "/project-risk-management-guide/"
+    note: "turn threats into risk plans."
+  - url: "/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/"
+    note: "use SWOT in project justification."
 ---
 
 Before planning hardens, a short SWOT check can surface what the team believes will help or hurt this specific project. This post runs a project-applied SWOT in one workshop: set the objective, fill the four quadrants with evidence, prioritize, and convert findings into actions. For the full framework (including SO/WO/ST/WT strategies), see the [full SWOT guide](/swot-analysis-guide/).
@@ -114,11 +121,5 @@ Rank by impact x evidence strength, keep only the top few per quadrant for actio
 | Action conversion | Top findings converted to owned, dated actions | At most 3 live actions; the parked list is reviewed at the next gate, not forgotten |
 
 **Insight:** the list itself decides nothing -- prioritized, evidence-backed findings converted into actions do. And run the internal/external check out loud per item: most workshop errors are classification errors (an external vendor threat filed as a weakness), and they are cheapest to fix with a marker while the room is still there.
-
-## Related reads
-
-- [SWOT Analysis: A Practical Guide with Examples](/swot-analysis-guide/) — the full SWOT guide.
-- [The Ultimate Guide to Project Risk Management](/project-risk-management-guide/) — turn threats into risk plans.
-- [How to Prepare a Business Case](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/) — use SWOT in project justification.
 
 {% include blog-footer.html %}

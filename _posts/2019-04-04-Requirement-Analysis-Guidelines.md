@@ -18,6 +18,17 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-03-03-What-is-Software-Requirements/"
+    note: "the foundation before analysis."
+  - url: "/2019-03-30-Requirement-Elicitation-Complete-Guidelines/"
+    note: "gather the raw input."
+  - url: "/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/"
+    note: "decide what matters most."
+  - url: "/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
+    note: "model user interactions clearly."
+  - url: "/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/"
+    note: "process notation in depth."
 ---
 After [elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) comes analysis: turning raw stakeholder input into requirements the team can build and test. Analysis is where vague wishes become precise, prioritized, and traceable needs.
 
@@ -130,13 +141,5 @@ A stuck token means a missing branch: no rejection path, no timeout exit, or an 
 | Model fitness | Each element answers the one question this model was drawn for (yes/no per element -- delete elements that don't) | No decorative elements survive |
 
 **Insight:** sequence flow lives inside a pool; message flow crosses pool boundaries. Drawing an approval that spans teams with sequence arrows alone hides exactly the hand-off where delays and lost requests occur. The token walk is how you catch that on paper instead of in production.
-
-## Related reads
-
-- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — the foundation before analysis.
-- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gather the raw input.
-- [How to Prioritize Requirements with MoSCoW](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) — decide what matters most.
-- [Use Case Diagram](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) — model user interactions clearly.
-- [BPMN Basics for Business Analysis](/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/) — process notation in depth.
 
 {% include blog-footer.html %}

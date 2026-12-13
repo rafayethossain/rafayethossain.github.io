@@ -19,6 +19,13 @@ canonical_url: https://rafayethossain.github.io/basic-python-coding/
 meta_keywords: "basic python coding, python fundamentals, python for beginners, python tutorial, python variables, python data types, python operators"
 toc: true
 toc_float: true
+related_posts:
+  - url: "/how-to-install-python-on-windows/"
+    note: "setup first, if needed."
+  - url: "/beginner-tips-for-learning-python/"
+    note: "study habits for these basics."
+  - url: "/free-python-books/"
+    note: "books to deepen each topic."
 ---
 
 If you're just starting with Python, these small examples are a good place to begin.
@@ -156,11 +163,5 @@ Predict-then-run drills. For each snippet, write your predicted output *before* 
 - [Automate The Boring Stuff with Python (source code)](https://github.com/rafayethossain/Basic-Python-Script/tree/master/02.%20Automate-The-Boring-Stuff-With-Python)
 - [Selenium Python examples](https://github.com/rafayethossain/Basic-Python-Script/tree/master/03.%20Selenium-Python)
 - [Selenium Python Crash Course](https://github.com/rafayethossain/Basic-Python-Script/tree/master/04.%20Selenium%20Crash%20Course)
-
-## Related reads
-
-- [How to Install Python on Windows](/how-to-install-python-on-windows/) — setup first, if needed.
-- [10 Practical Tips for Learning Python](/beginner-tips-for-learning-python/) — study habits for these basics.
-- [Python Books Worth Reading](/free-python-books/) — books to deepen each topic.
 
 {% include blog-footer.html %}

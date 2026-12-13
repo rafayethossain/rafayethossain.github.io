@@ -14,6 +14,15 @@ share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
+related_posts:
+  - url: "/2022-11-05-Agile-Project-Management-for-Beginners/"
+    note: "when Agile fits."
+  - url: "/agile-scrum-in-a-nutshell/"
+    note: "a common Agile framework."
+  - url: "/2022-10-10-Project-Management-Beginner's-Guide/"
+    note: "core PM basics."
+  - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
+    note: "plan for either approach."
 ---
 
 Project management methodologies are the frameworks that guide project managers and their teams in planning, executing, and delivering projects. Agile and waterfall are two of the most popular methodologies used in the industry today. Neither is universally better. The choice is mainly about how much uncertainty you must absorb — and when you need feedback.
@@ -74,12 +83,5 @@ Place the project on the spectrum and write the hybrid you will actually run if 
 | Placement defensibility | One-paragraph justification a skeptic could audit (scores + evidence + boundary) | Written and dated; revisit trigger named (e.g., scope churn exceeds the rate assumed) |
 
 **Insight:** size alone never decides this choice -- large programs run Agile with multiple teams, and small fixed-scope work can be plan-driven. Distribution, dependency structure, and how often users must see increments to correct course matter more than headcount. The honest output of this exercise is often a deliberate hybrid with a named boundary, not a pure label.
-
-## Related reads
-
-- [Agile Project Management for Beginners](/2022-11-05-Agile-Project-Management-for-Beginners/) — when Agile fits.
-- [Agile Scrum in a Nutshell](/agile-scrum-in-a-nutshell/) — a common Agile framework.
-- [Project Management Beginner's Guide](/2022-10-10-Project-Management-Beginner's-Guide/) — core PM basics.
-- [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — plan for either approach.
 
 {% include blog-footer.html %}

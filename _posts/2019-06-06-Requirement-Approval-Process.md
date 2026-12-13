@@ -19,6 +19,13 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-05-07-How-to-Write-SRS-Document/"
+    note: "prepare requirements for review."
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "get the right approvals."
+  - url: "/2019-07-07-Change-Control-Process-in-SDLC/"
+    note: "what happens after approval."
 ---
 
 After eliciting, analyzing, and documenting requirements, the next step is **requirement approval**: formal sign-off that turns a draft into the agreed baseline. Sign-off records agreement — it does not by itself create understanding, so these reviews must surface disagreements *before* anyone signs.
@@ -128,11 +135,5 @@ Now audit your last three approvals against this template. Any approval that exi
 | Condition closure | Conditions from past approvals still open past their agreed date (count) | 0 overdue without a renewed date -- conditions are commitments, not footnotes |
 
 **Insight:** sign-off records agreement; it does not verify correctness. Testing still proves the build matches the approved requirement -- conflating the two is how "approved" becomes a shield against a failed acceptance test. The conditions/deferred fields are where approval earns its value: they make "yes, if…" and "not this" explicit while everyone still remembers what they meant.
-
-## Related reads
-
-- [How to Write an SRS Document That the Team Actually Uses](/2019-05-07-How-to-Write-SRS-Document/) — prepare requirements for review.
-- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — get the right approvals.
-- [Change Control Process in SDLC](/2019-07-07-Change-Control-Process-in-SDLC/) — what happens after approval.
 
 {% include blog-footer.html %}

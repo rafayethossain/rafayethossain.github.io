@@ -10,6 +10,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
+    note: "describe user-system interactions in detail."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "connect process maps to requirements."
+  - url: "/swot-analysis-guide/"
+    note: "understand the context around process changes."
+  - url: "/2019-01-22-Introduction-to-Business-Analysis/"
+    note: "the BA role behind process work."
 ---
 
 As a business analyst, much of your work is understanding, explaining, and improving business processes. **Business Process Model and Notation (BPMN)** gives those processes a shared visual notation. This guide covers the core elements and a practical way to use them when mapping real processes.
@@ -93,12 +102,5 @@ Model one approval flow from your own work (generic labels: "Requester," "Approv
 | Walkthrough closure | Scenarios reaching an end event / 3 walked | 3/3 after fixes; stuck points logged, not silently patched |
 
 **Insight:** in BPMN, sequence flow orders work inside one pool; message flow carries communication between pools. The boundary rule sounds pedantic until you count hand-offs: cross-pool sequence arrows hide exactly where requests wait, get lost, or bounce -- the points a process improvement most needs to see.
-
-## Related reads
-
-- [How to Write Effective Use Cases](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) — describe user-system interactions in detail.
-- [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/) — connect process maps to requirements.
-- [SWOT Analysis](/swot-analysis-guide/) — understand the context around process changes.
-- [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/) — the BA role behind process work.
 
 {% include blog-footer.html %}

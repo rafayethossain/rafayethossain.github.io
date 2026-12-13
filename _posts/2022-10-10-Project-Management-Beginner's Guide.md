@@ -12,6 +12,17 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2022-12-12-Understanding-Project-Scope-and-Requirements/"
+    note: "get scope right early."
+  - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
+    note: "turn planning into action."
+  - url: "/project-monitoring-control-guide/"
+    note: "keep the project on track."
+  - url: "/business-analyst-to-project-manager-transition-guide/"
+    note: "a common career path."
+  - url: "/2023-01-22-Top-Challenges-Faced-by-a-Beginner-Project-Manager/"
+    note: "common pitfalls to watch for."
 ---
 
 
@@ -106,13 +117,5 @@ Two checks while you fill it: (1) initiating belongs in the map -- the charter a
 | Authorization order | Planning spend that began before charter approval (count from your project) | 0, or each exception risk-accepted in writing by the sponsor |
 
 **Insight:** process groups are not a ladder you climb once. Initiating through controlling loop per phase (and per Agile increment), with closing releasing each phase's obligations. Teams that treat "planning done, now executing" as a one-way door discover variances at closing -- the most expensive possible moment to learn them.
-
-## Related reads
-
-- [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/) — get scope right early.
-- [Tips for Creating a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/) — turn planning into action.
-- [Project Monitoring and Control](/project-monitoring-control-guide/) — keep the project on track.
-- [From Business Analyst to Project Manager](/business-analyst-to-project-manager-transition-guide/) — a common career path.
-- [Top Challenges Faced by a Beginner Project Manager](/2023-01-22-Top-Challenges-Faced-by-a-Beginner-Project-Manager/) — common pitfalls to watch for.
 
 {% include blog-footer.html %}

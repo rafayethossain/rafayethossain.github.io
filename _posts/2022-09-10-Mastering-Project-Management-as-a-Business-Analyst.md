@@ -15,6 +15,15 @@ share-img: /assets/img/share-image.png
 permalink: /mastering-project-management-for-business-analysts/
 canonical_url: https://rafayethossain.github.io/mastering-project-management-for-business-analysts/
 meta_keywords: "project management for business analysts, business analyst project management skills, ba and pm collaboration, requirements management, stakeholder management"
+related_posts:
+  - url: "/business-analyst-to-project-manager-transition-guide/"
+    note: "the next career step."
+  - url: "/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/"
+    note: "work better across roles."
+  - url: "/2022-10-10-Project-Management-Beginner's-Guide/"
+    note: "PM fundamentals."
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "a key shared skill."
 ---
 
 
@@ -154,12 +163,5 @@ Rules to encode while you draw: Developers size their own work (the BA/PM clarif
 | Ownerless items | Decisions/artifacts with no accountable role (count) | 0; assign or explicitly accept each one in the chart |
 
 **Insight:** most BA/PM friction is not personality -- it is uncharted hand-offs discovered mid-phase. The chart's value is making the seams visible while they are still pencil lines: who clarifies, who decides, who estimates, and who accepts are four different verbs, and projects suffer when one role silently absorbs all four.
-
-## Related reads
-
-- [From Business Analyst to Project Manager](/business-analyst-to-project-manager-transition-guide/) — the next career step.
-- [The Power of Collaboration Between Business Analysts and Project Managers](/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/) — work better across roles.
-- [Project Management Beginner's Guide](/2022-10-10-Project-Management-Beginner's-Guide/) — PM fundamentals.
-- [Stakeholder Management for BAs](/mastering-stakeholder-management-guide/) — a key shared skill.
 
 {% include blog-footer.html %}

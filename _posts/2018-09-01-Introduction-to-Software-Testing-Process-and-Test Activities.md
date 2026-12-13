@@ -15,6 +15,17 @@ share-img: /assets/img/share-image.png
 permalink: /software-testing-life-cycle-guide/
 canonical_url: https://rafayethossain.github.io/software-testing-life-cycle-guide/
 meta_keywords: "software testing life cycle, stlc phases, software testing process, qa process, test planning, test execution, test cycle closure"
+related_posts:
+  - url: "/introduction-to-software-testing-guide/"
+    note: "the basics before the process view."
+  - url: "/create-comprehensive-test-plan/"
+    note: "the planning phase in detail."
+  - url: "/how-to-write-test-cases-guide/"
+    note: "the test design/development phase."
+  - url: "/bug-life-cycle-software-testing/"
+    note: "what happens after defects are found."
+  - url: "/2023-01-28-The-Importance-of-Quality-Assurance-in-Project-Management/"
+    note: "where QA fits in delivery."
 ---
 
 Good testing doesn't start when someone clicks "Run." It starts much earlier, when requirements are still being discussed.
@@ -167,13 +178,5 @@ Then pick the single largest gap and write the smallest fix for the next release
 
 - ISTQB Glossary (official API, glossary.istqb.org), checked on 2026-12-12 — entry criteria, exit criteria, test planning, test control, test analysis, test design, test implementation, test execution, and test completion definitions are paraphrased here. <https://glossary.istqb.org/en/search>
 - Atlassian, "Software testing in continuous delivery" — how testing activities run inside a delivery pipeline week to week. <https://www.atlassian.com/continuous-delivery/software-testing>
-
-## Related reads
-
-- [Introduction to Software Testing](/introduction-to-software-testing-guide/) — the basics before the process view.
-- [How to Create a Test Plan That Covers All Your Bases](/create-comprehensive-test-plan/) — the planning phase in detail.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — the test design/development phase.
-- [Understanding the Bug Life Cycle in Software Testing](/bug-life-cycle-software-testing/) — what happens after defects are found.
-- [Why Quality Assurance Matters in Project Management](/2023-01-28-The-Importance-of-Quality-Assurance-in-Project-Management/) — where QA fits in delivery.
 
 {% include blog-footer.html %}

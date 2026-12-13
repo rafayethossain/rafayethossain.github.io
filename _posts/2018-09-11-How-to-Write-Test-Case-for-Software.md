@@ -15,6 +15,17 @@ share-img: /assets/img/share-image.png
 permalink: /how-to-write-test-cases-guide/
 canonical_url: https://rafayethossain.github.io/how-to-write-test-cases-guide/
 meta_keywords: "how to write test cases, effective test cases, test case writing guide, test case elements, test case design techniques, qa best practices"
+related_posts:
+  - url: "/introduction-to-software-testing-guide/"
+    note: "if you want the basics first."
+  - url: "/software-testing-life-cycle-guide/"
+    note: "where test case writing fits in the full QA process."
+  - url: "/how-to-write-effective-bug-report/"
+    note: "what to do when a test case fails."
+  - url: "/bug-life-cycle-software-testing/"
+    note: "how defects move from report to closure."
+  - url: "/free-test-document-templates-for-your-software-project/"
+    note: "starter formats you can adapt."
 ---
 
 A requirement says "the login should work." Simple enough, until you have to test it.
@@ -317,13 +328,5 @@ For each case, write the expected result *before* you run it, then execute and r
 
 - ISTQB Glossary (official API, glossary.istqb.org), checked on 2026-12-12 — test case, test condition, equivalence partitioning, boundary value analysis, decision table testing, state transition testing, error guessing, and use case testing definitions are paraphrased here. <https://glossary.istqb.org/en/search>
 - Cucumber, "Gherkin Reference" (cucumber.io) — Given/When/Then scenario format. <https://cucumber.io/docs/gherkin/reference/>
-
-## Related reads
-
-- [Introduction to Software Testing](/introduction-to-software-testing-guide/) — if you want the basics first.
-- [Mastering the Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/) — where test case writing fits in the full QA process.
-- [How to Write an Effective Bug Report](/how-to-write-effective-bug-report/) — what to do when a test case fails.
-- [Understanding the Bug Life Cycle in Software Testing](/bug-life-cycle-software-testing/) — how defects move from report to closure.
-- [Free Software Testing Templates](/free-test-document-templates-for-your-software-project/) — starter formats you can adapt.
 
 {% include blog-footer.html %}

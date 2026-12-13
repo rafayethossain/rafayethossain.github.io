@@ -17,6 +17,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-03-03-What-is-Software-Requirements/"
+    note: "the building blocks of an SRS."
+  - url: "/2019-03-30-Requirement-Elicitation-Complete-Guidelines/"
+    note: "gather the right input before writing."
+  - url: "/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/"
+    note: "decide what matters most."
+  - url: "/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/"
+    note: "track requirements after the SRS."
 ---
 A lot of project confusion comes from one simple problem: people think they agreed on the requirements, but they didn't.
 
@@ -187,12 +196,5 @@ Any threshold you cannot yet source from agreement or baseline must be marked *p
 | NFR quantification | NFRs with measure and provenance stated / total NFRs | 100% stated (agreed or provisional-with-owner); zero borrowed thresholds |
 
 **Insight:** an SRS earns its keep at verification time, not at writing time. Structure aligned to ISO/IEC/IEEE 29148 qualities (unambiguous, verifiable, traceable) is useful precisely because each requirement can then be estimated, built, and tested without reinterpretation -- the expensive kind of agreement is the one renegotiated item by item during testing.
-
-## Related reads
-
-- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — the building blocks of an SRS.
-- [The Art of Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gather the right input before writing.
-- [How to Prioritize Requirements with the MoSCoW Method](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) — decide what matters most.
-- [Requirement Traceability Matrix (RTM)](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) — track requirements after the SRS.
 
 {% include blog-footer.html %}

@@ -10,6 +10,15 @@ bigimg: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2018-09-30-Front-End-Testing-Fundamentals/"
+    note: "useful for mobile web and UI checks."
+  - url: "/performance-testing-guide/"
+    note: "for speed, load, and stability."
+  - url: "/how-to-write-test-cases-guide/"
+    note: "structure your mobile test scenarios."
+  - url: "/how-to-write-effective-bug-report/"
+    note: "capture device/network details clearly."
 ---
 
 People use mobile apps in messy real-world conditions: weak networks, old devices, incoming calls, low battery, and constant interruptions. That's why mobile testing needs more than a quick "it works on my phone" check.
@@ -167,12 +176,5 @@ Now rank the rows by *share × failure cost*. Your test devices and emulators sh
 | Untested top-risk cells | Rows in your top rank marked untested | 0 -- or an explicit risk acceptance with owner and date |
 
 **Insight:** you cannot test every device/OS combination, and trying spreads effort evenly over unequal risk. The matrix turns "test on everything" into a defensible allocation: most coverage where most users and most failure cost are, and a written decision for everything else. Emulators and cloud device farms then fill the gaps you chose -- in that order.
-
-## Related reads
-
-- [Front-End Testing Fundamentals](/2018-09-30-Front-End-Testing-Fundamentals/) — useful for mobile web and UI checks.
-- [A Beginner's Guide to Performance Testing](/performance-testing-guide/) — for speed, load, and stability.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) — structure your mobile test scenarios.
-- [How to Write a Bug Report Developers Will Actually Use](/how-to-write-effective-bug-report/) — capture device/network details clearly.
 
 {% include blog-footer.html %}

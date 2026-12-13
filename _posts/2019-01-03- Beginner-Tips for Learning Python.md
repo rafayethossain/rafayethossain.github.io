@@ -19,6 +19,17 @@ canonical_url: https://rafayethossain.github.io/beginner-tips-for-learning-pytho
 meta_keywords: "learn python, python for beginners, how to learn python, python tutorial, python tips, coding for beginners, python programming"
 toc: true
 toc_float: true
+related_posts:
+  - url: "/how-to-install-python-on-windows/"
+    note: "get your setup right first."
+  - url: "/basic-python-coding/"
+    note: "core syntax and concepts."
+  - url: "/free-python-books/"
+    note: "extra learning material."
+  - url: "/how-to-install-selenium-python-webdriver/"
+    note: "use Python for test automation."
+  - url: "/2019-01-07-Python-Easy-Trick-Collected/"
+    note: "short examples to practice with."
 ---
 
 Python is a good first language because you can start small and still build useful things with it.
@@ -137,13 +148,5 @@ On day 7, re-run every snippet from the week in a fresh file. Anything you can n
 | Explain-back check (day 7) | Concepts you can explain aloud without notes / 7 | New resource starts only after this is mostly green |
 
 **Insight:** reading about code and running code are different skills that feel identical while you're doing them. The log forces the distinction: a day counts only when something executed. That single rule -- executed or it didn't happen -- is what separates a finished tutorial from a finished *chapter*.
-
-## Related reads
-
-- [How to Install Python on Windows](/how-to-install-python-on-windows/) — get your setup right first.
-- [Basic Python Coding for Beginners](/basic-python-coding/) — core syntax and concepts.
-- [Free Python Books](/free-python-books/) — extra learning material.
-- [How to Install Selenium Python WebDriver](/how-to-install-selenium-python-webdriver/) — use Python for test automation.
-- [Python Snippets: A Small Collection of Useful Tricks](/2019-01-07-Python-Easy-Trick-Collected/) — short examples to practice with.
 
 {% include blog-footer.html %}
