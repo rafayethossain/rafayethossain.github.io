@@ -11,7 +11,7 @@ cover-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/share-image.png
 permalink: /the-business-analysts-guide-to-agile-methodologies/
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 canonical_url: https://rafayethossain.github.io/the-business-analysts-guide-to-agile-methodologies/
 meta_keywords: "Business Analyst Agile Methodologies, Agile BA, Agile for Business Analysts, BA in Scrum, Agile Requirements"
@@ -164,6 +164,27 @@ A4: In sprint reviews, BAs can help demonstrate completed features, gather feedb
 **Q5: What tools are essential for an Agile Business Analyst?**
 A5: Essential tools include Agile project management software (e.g., Jira, Trello, Azure DevOps), collaboration platforms (e.g., Confluence, Miro), prototyping/wireframing tools (e.g., Figma, Balsamiq), and communication tools (e.g., Slack, Microsoft Teams). The most important 'tool,' however, is strong communication and facilitation skills.
 
+
+## Try it on your project (30 minutes)
+
+Map one real sprint from your current work (label it "Sprint A"; roles and counts only, no stories' real titles or client names) onto the accountabilities in this post:
+
+| Sprint activity | Who did it (role) | Who *should* own it per Scrum | Match? |
+|---|---|---|---|
+| Ordering the backlog by value | | Product Owner | |
+| Sizing / estimating stories | | Developers | |
+| Clarifying acceptance criteria with stakeholders | | BA supports; PO/Developers own | |
+| Inspecting the increment with stakeholders (review) | | Scrum Team + stakeholders | |
+| Removing impediments / facilitating events | | Scrum Master | |
+
+Then check your refinement habit: for the stories entering the next sprint, what percentage already have clear acceptance criteria *before* planning starts?
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Accountability match | Activities with correct owner / 5 rows | 5/5 after one correction round -- mismatches become explicit working agreements, not silent workarounds |
+| Refinement readiness | Stories with clear acceptance criteria before planning / stories planned (your last sprint) | Rising sprint over sprint; use your own counts as the baseline |
+
+**Insight:** the BA in Agile does not own the backlog, do the sizing, or approve the work -- the Product Owner owns value and ordering, Developers size and build, and the Scrum Master owns the process effectiveness. The BA's leverage is clarification quality: ready stories with testable criteria are what let those accountabilities actually function.
 
 ## Conclusion
 
