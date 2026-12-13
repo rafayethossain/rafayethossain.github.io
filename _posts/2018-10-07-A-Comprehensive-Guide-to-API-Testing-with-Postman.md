@@ -3,7 +3,7 @@ layout: post
 title: "API Testing with Postman: A Practical Guide"
 subtitle: "How to validate APIs with clear requests, checks, and repeatable tests."
 date: 2018-10-07
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to API testing with Postman: how to send requests, check responses, organize collections, and cover the basics of reliable API validation."
@@ -149,9 +149,22 @@ Postman tests can be integrated into CI/CD pipelines using Newman (its command-l
 *   **Version Control:** Export collections and environments and store them in a version control system (like Git).
 *   **Meaningful Naming:** Use clear and descriptive names for requests, tests, and variables.
 
-### A practical next step
+## Try it on your project (40 minutes)
 
-Pick one API endpoint your team uses, send a happy-path request in Postman, then test one bad input and one auth failure. Save all three in a collection so you can run them again.
+Build a small Postman collection for one endpoint of a sandbox, mock, or local API (never a production API with write operations; use placeholder names like "Endpoint A" and dummy tokens):
+
+1. **Happy path:** one request with valid input; assert status code and the key fields in the response body.
+2. **Negative authorization (BOLA check):** request a resource belonging to a different dummy user with the first user's token. The expected result is a refusal (401/403) -- if the API returns the other user's data, you have found a real defect class, not a test problem.
+3. **Boundary/validation:** one case per input rule (missing field, wrong type, limit value) with the expected error shape asserted.
+
+Store base URL and tokens in environments/variables (Postman now uses Scripts/post-response tabs for assertions), never hard-coded in requests or shared collections.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Assertion pass count | Passing assertions / total assertions in the collection run | All green against the sandbox; failures triaged as product defect vs test defect |
+| Negative-test enforcement | Unauthorized cross-user request actually refused (yes/no) | "No" stops the release conversation until fixed or risk-accepted in writing |
+
+**Insight:** a 200 status code proves almost nothing. Assert the body contract (fields, types, values that encode business rules) and the refusal cases -- APIs fail silently by returning the wrong *data* with the right status.
 
 ## Related reads
 
