@@ -3,7 +3,7 @@ layout: post
 title: "10 Practical Tips for Learning Python"
 subtitle: "Small habits that make learning Python easier to stick with."
 date: 2019-01-03
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Practical tips for learning Python: daily practice, small projects, notes, and the right resources for beginners."
@@ -114,9 +114,29 @@ A: The usual ones: tutorial-hopping without finishing anything, copy-typing exam
 *   [Python Resource Books and Recipe](/free-python-books/)
 
 
-## A practical next step
+## Try it on your project (7 days, 15-30 minutes a day)
 
-Pick one small project (a calculator, file renamer, or simple scraper) and build it this week. Small finished projects teach more than long unfinished tutorials.
+Keep a one-page learning log. Each day: one micro-goal (a single concept from one chosen resource -- finish that resource before starting another), one snippet you actually execute, and one line on what surprised you.
+
+| Day | Micro-goal (one concept) | Snippet executed? (ran without error: y/n) | Surprise / fix needed |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
+| 7 | | | |
+
+On day 7, re-run every snippet from the week in a fresh file. Anything you can no longer explain, re-learn that day instead of moving on.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Execution rate | Snippets run without error / snippets attempted | Trending up across the week; errors logged with their fix, not hidden |
+| Practice consistency | Days practiced / 7; minutes per day vs plan | 15-30 focused minutes daily beats one long weekend session you won't repeat |
+| Explain-back check (day 7) | Concepts you can explain aloud without notes / 7 | New resource starts only after this is mostly green |
+
+**Insight:** reading about code and running code are different skills that feel identical while you're doing them. The log forces the distinction: a day counts only when something executed. That single rule -- executed or it didn't happen -- is what separates a finished tutorial from a finished *chapter*.
 
 ## Related reads
 
