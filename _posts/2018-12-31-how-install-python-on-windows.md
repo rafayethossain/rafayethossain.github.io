@@ -3,7 +3,7 @@ layout: post
 title: "How to Install Python on Windows"
 subtitle: "A step-by-step setup guide, including PATH, pip, and virtual environments."
 date: 2018-12-31
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to installing Python on Windows: download, install, verify PATH, use pip, and set up a virtual environment."
@@ -218,9 +218,20 @@ python -m pip --version
 **Solution:** Use `python -m pip --version` — that runs pip belonging to the interpreter you just verified, even if a bare `pip` command is not on PATH.
 
 
-## A practical next step
+## Try it on your project (20 minutes)
 
-Open a terminal and run python --version and pip --version. If both work, create a small virtual environment and install one package. That confirms your setup is ready for real work.
+Run this clean-room drill and record every output (outputs contain no personal data beyond your machine's Python version):
+
+1. Install Python using the current installer/manager path described above, then close and reopen the terminal.
+2. Verify the basics in order: `py --list` (or `python --version`) shows your install; create a fresh folder, initialize a virtual environment (`py -m venv .venv`), activate it, and confirm the prompt/indicator shows the environment.
+3. Install one small package *inside* the venv with `py -m pip install <package>` (a tiny utility package is fine) and run a three-line script that imports it and prints a result.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Verification checklist | Version command works? venv created and activated? package imports inside venv? (pass/fail each) | 3/3 -- if the venv check fails, fix it now, not mid-project |
+| Global-install check | Package importable *outside* the venv? (it should not be, unless installed globally on purpose) | "No" confirms your installs are isolated |
+
+**Insight:** always create the virtual environment before installing anything, and always install with the environment's own pipe (`py -m pip` inside the venv) so you can see which Python you are actually talking to. Most beginner setup failures are not Python failures -- they are "the package went into a different interpreter than the one running my script" failures, and the venv discipline makes that class of error structurally impossible.
 
 ## Related reads
 
