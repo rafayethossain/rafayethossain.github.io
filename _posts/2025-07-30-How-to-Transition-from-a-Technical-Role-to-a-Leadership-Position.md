@@ -98,9 +98,24 @@ You do not need a title to start acting like a leader -- but do not take on mana
 
 Staying a senior individual contributor or staff/principal engineer is a legitimate, often better-paid end state -- leadership influence does not require managing people. Decide which path you want (technical depth, people management, or a hybrid tech-lead role) with your manager, using real openings and criteria in your organization rather than generic advice.
 
-## A practical next step
+## Try it on your project (45 minutes)
 
-Look for one leadership opportunity in your current role: mentor someone, lead a small project, or run a planning session. Leadership starts before the title.
+Run a path audit on your actual week (roles and activity types only -- no real names, teams, or project details). Log your hours in three buckets for one representative week, then compare against the path you want:
+
+| Activity bucket | Examples (generic) | Your hours this week | Target path needs more/less? |
+|---|---|---|---|
+| Hands-on IC work (coding, deep technical problem-solving) | | | |
+| Technical leadership (design decisions, reviews, mentoring, unblocking others) | | | |
+| People management (1:1s, hiring, performance, budgeting) | | | |
+
+Technical leadership (tech lead / staff / principal -- still hands-on and influential) and people management are distinct paths with different daily work; senior individual contributor is a legitimate end state, not a failed promotion. Decide deliberately with your manager which path the real openings in your organization reward -- criteria from postings and promotion evidence, not generic advice. Then pick *one* leadership rep for the next two weeks (mentor someone, lead a small initiative, run a planning session) and agree its scope in writing.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Week audit completeness | Buckets totalled to your working hours (all hours classified) | 100% classified; unclassifiable time named (that is data too) |
+| Rep completion | Planned leadership reps completed with feedback received / planned | Reps done *and* feedback collected -- doing management work informally without agreed scope, authority, or recognition is the trap to avoid |
+
+**Insight:** leadership starts before the title, but responsibility without agreed authority burns people out. Expand scope deliberately: volunteer, mentor, lead something small -- with the scope written down and a manager who knows. Influence is the asset; the title is bookkeeping.
 
 ## Related reads
 
