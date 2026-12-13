@@ -3,7 +3,7 @@ layout: post
 title: "How to Write Effective Use Cases"
 subtitle: "A step-by-step guide for clear, useful software use cases."
 share-description: "Learn how to write effective use cases with actors, goals, main and exception flows, plus a simple template and example."
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 tags: [use case, user stories, requirements gathering, functional requirements, business analysis, system analysis]
 image: /assets/img/diary.png
@@ -122,6 +122,29 @@ Here is a simple template you can use to structure your use cases:
 *   **Make rules explicit:** state validations and limits in the flows (password policy, lockout rules) — sourced from stakeholders/specifications, never invented inside the use case.
 
 Good use cases don't need fancy wording. They need a clear actor, a clear goal, and the main paths (including what can go wrong).
+
+## Try it on your project (35 minutes)
+
+Write one use case from your current work using this template (generic labels only -- "Customer," "Support Agent," "System" -- no real product or company names):
+
+| Element | Your entry |
+|---|---|
+| Use case name (verb + goal, e.g., "Reset forgotten password") | |
+| Primary actor / supporting actors | |
+| Precondition (verifiable state before the flow starts) | |
+| Main success scenario (numbered steps, actor actions vs system responses alternating) | |
+| Extensions / alternative flows (at least: invalid input, service unavailable) | |
+| Postcondition on success AND on failure | |
+| Linked business rules (IDs) and acceptance criteria | |
+
+Now swap documents with a colleague who did not write it: they play the system, following only your steps. Every place they must guess is a defect in the use case -- fix the text, not their imagination.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Template completeness | Elements filled / 7 rows | 7/7, failure postcondition included (the row most often missing) |
+| Stranger test | Guesses the role-playing colleague needed (count) | 0 after one revision round |
+
+**Insight:** a use case describes one user goal end to end -- not one click, and not a whole module. If your draft needs "then repeat for each screen" or splits into unrelated goals, it is two use cases wearing one title. The failure postcondition matters as much as the success one: it is what support and testing rely on when step 4 goes wrong.
 
 ## Related reads
 
