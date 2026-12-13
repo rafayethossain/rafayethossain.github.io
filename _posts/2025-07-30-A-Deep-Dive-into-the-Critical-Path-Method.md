@@ -85,7 +85,7 @@ To understand CPM, it's essential to grasp several key terms:
 <text x="560" y="126" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)">2</text>
 <text x="220" y="161" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--color-heading)">C</text>
 <text x="220" y="181" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)">1</text>
-<text x="320" y="205" text-anchor="middle" font-size="14" style="fill:var(--color-text-muted)">Highlighted path A-B-D-E = 11 (critical, zero float) · A-C-D-E = 9 (C has 2 float)</text>
+<text x="320" y="205" text-anchor="middle" font-size="14" style="fill:var(--color-text-muted)">A-B-D-E = 11 critical · A-C-D-E = 9 (C float 2)</text>
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Simple network diagram with the worked-example durations. The longest path sets the project duration.</figcaption>
 </figure>
