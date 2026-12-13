@@ -10,6 +10,15 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
+related_posts:
+  - url: "/2019-01-20-A-Comprehensive-Curriculum-for-Beginners-IT-Business-Analysis-Course/"
+    note: "a learning roadmap."
+  - url: "/business-analyst-career-path-guide/"
+    note: "growth and role options."
+  - url: "/mastering-stakeholder-management-guide/"
+    note: "a core day-to-day skill."
+  - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
+    note: "turning needs into clear requirements."
 ---
 
 Business analysis is a practical role. Some days you'll be clarifying requirements. Other days you'll be in meetings, sorting out conflicting feedback, or helping the team decide what to build next.

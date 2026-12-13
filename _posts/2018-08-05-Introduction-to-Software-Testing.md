@@ -15,6 +15,17 @@ share-img: /assets/img/share-image.png
 permalink: /introduction-to-software-testing-guide/
 canonical_url: https://rafayethossain.github.io/introduction-to-software-testing-guide/
 meta_keywords: "introduction to software testing, what is software testing, software testing basics, types of software testing"
+related_posts:
+  - url: "/software-testing-life-cycle-guide/"
+    note: "the step-by-step testing process."
+  - url: "/software-testing-types-guide/"
+    note: "functional, non-functional, and the main levels of testing."
+  - url: "/how-to-write-test-cases-guide/"
+    note: "turn requirements into clear checks."
+  - url: "/how-to-write-effective-bug-report/"
+    note: "report issues clearly when tests fail."
+  - url: "/the-ultimate-software-testing-glossary/"
+    note: "common QA terms in one place."
 ---
 
 A bug in production is annoying when it's a typo. It's a much bigger problem when it breaks checkout, leaks data, or blocks users from doing their job.
