@@ -193,9 +193,25 @@ This checklist provides a structured approach to ensure all critical aspects of 
 
 ---
 
-## A practical next step
+## Try it on your project (40 minutes this week, then weekly)
 
-Pick one active project and check three things this week: schedule variance, budget variance, and open risks. If any one of them is off, write down the cause and one corrective action. That's monitoring and control in its simplest form.
+Apply the checklist from this post to one active project (label it "Project A"; variances as percentages/counts only, no confidential figures). First define thresholds *before* looking at this week's numbers -- thresholds set after seeing data are rationalizations:
+
+| Signal | Baseline (plan) | Threshold agreed (e.g., schedule slip > X days, cost variance > Y%) | This week actual | Breached? | Cause (one line) | Corrective action + owner + date |
+|---|---|---|---|---|---|---|
+| Schedule variance (milestones) | | | | | | |
+| Budget variance (spent vs planned, index if needed) | | | | | | |
+| Open risks (count high-impact, unmitigated) | | | | | | |
+| Scope changes pending/underway (count) | | | | | | |
+
+Work only the breached rows into decisions: monitoring reveals drift, control decides -- report one without the other and the exercise is incomplete. Changes to plan, schedule, or budget go through your change control, then baselines update; never rebasing silently to make variance disappear.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Threshold discipline | Signals with thresholds written *before* this week's data was read / 4 signals | 4/4; a threshold invented after seeing the number is marked as such |
+| Action conversion | Breaches with cause + owned corrective action / total breaches | 100% converted; unbreached weeks still log the check (evidence of monitoring, not absence of it) |
+
+**Insight:** projects rarely derail all at once -- they drift. The weekly habit above is the whole guide in miniature: baseline, threshold, actual, decision. Earned value (see the EVM guide) formalizes schedule/cost variance when the data supports it; the habit matters more than the tooling.
 
 ## Related reads
 
