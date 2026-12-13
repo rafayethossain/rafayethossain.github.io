@@ -22,6 +22,8 @@ related_posts:
     note: "write clear docs and READMEs alongside your commits."
   - url: "/basic-python-coding/"
     note: "a small, safe project to practice with Git."
+  - url: "/how-to-install-python-on-windows/"
+    note: "Set up your tools cleanly before scripts live in a repo"
 ---
 
 Git tracks changes to files so you can review history, work on branches, and undo mistakes. This guide covers the commands beginners use most: setting up a repository, staging and committing work, branching and merging, syncing with a remote, and undoing changes without losing work by accident.
