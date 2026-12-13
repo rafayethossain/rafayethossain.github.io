@@ -94,6 +94,29 @@ Expect usable baselines in weeks, insight over a few review cycles -- not overni
 
 Data analysis earns its place when it changes a decision: reallocate, re-plan, escalate, or stop. Pick few metrics, define them carefully, review them on cadence (see [monitoring and control](/project-monitoring-control-guide/)), and keep the people behind the numbers in the conversation.
 
+## Try it on your project (40 minutes)
+
+Pick three metrics for your current project (generic names only -- "approval turnaround," "escaped defects," "auth failure rate" style descriptors, no real system names or figures shared publicly). For each, complete the operational definition before collecting anything:
+
+| Element | Metric 1: ______ | Metric 2: ______ | Metric 3: ______ |
+|---|---|---|---|
+| Definition (formula in words/numbers) | | | |
+| Unit | | | |
+| Data source (system/report) + known gaps | | | |
+| Collection cadence | | | |
+| Baseline (first period's value, dated) | | | |
+| Threshold + how set (from baseline/history -- write the method) | | | |
+| Action when breached (who does what) | | | |
+
+Then hold the first review: plot each metric against its baseline, state what was measured, over what period, and how complete the data is. Data mining, regression, and ML are optional later layers -- with small, biased project datasets their outputs are hypotheses to validate, and predictions about *people* (for example burnout risk) must never be treated as verdicts: at most a prompt for a human conversation.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Operational completeness | Metrics with all 7 elements filled / 3 | 3/3 before the first review; a metric missing its threshold method stays a draft |
+| Decision yield | Reviews where a metric changed a decision (reallocate, re-plan, escalate, stop) / reviews held | At least occasional -- a metric that never changes a decision is reporting decoration, retire or fix it |
+
+**Insight:** numbers mislead when definitions are sloppy. State what was measured, over what period, and how completely -- and keep the people behind the numbers in the conversation. Analysis earns its place only when it changes a decision.
+
 ## Related reads
 
 - [How to Measure Project Success](/2023-01-14-How-to-Evaluate-Project-Sucess-as-a-Beginner-Project-Manager/) — pick useful metrics.
