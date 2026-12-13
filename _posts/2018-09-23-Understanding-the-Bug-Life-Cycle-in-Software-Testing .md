@@ -3,7 +3,7 @@ layout: post
 title: "Bug Life Cycle in Software Testing: Stages, Statuses, and What to Do at Each Step"
 subtitle: "A practical guide to how defects move from report to closure."
 date: 2025-06-30
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to the bug life cycle in software testing: common statuses, who owns each step, and how to handle defects from discovery to closure."
@@ -138,9 +138,21 @@ Track trends to improve the process — not to blame individuals:
 
 Review these monthly with the team and change one bottleneck at a time.
 
-## A practical next step
+## Try it on your project (30 minutes)
 
-Check the bug statuses in your current tracker. If the team uses different words for the same thing (or the same word for different things), agree on a small, clear set of statuses and what each one means.
+**Part A -- simulate one defect.** On paper, walk a single defect (call it "DEF-1" -- invented for the exercise) through every status your team uses, from New to Closed, and write at each transition: who acts, what evidence moves it forward, and what makes it bounce back (for example, failed retest sends it to Reopened, not back to New).
+
+**Part B -- audit your real tracker (counts only, no names or titles).** For the last completed release cycle, export or count:
+
+| Measurement | Formula | Your value |
+|---|---|---|
+| Reopen rate | Defects reopened after a "fixed" claim / defects closed as fixed in the period | |
+| Average aging per status | Sum of days in status / defects that passed through it (report the worst status) | |
+| Escaped defects | Defects found after release that should have been caught earlier / total defects found in the release | |
+
+Set your threshold from your own history: if your reopen rate is, say, consistently the highest status-bounce in your trap, the fix is in retest evidence quality, not in exhorting people to be careful. Record the baseline now; re-measure next cycle.
+
+**Insight:** "deferred" and "rejected" are different decisions. Deferred means *real, but not now* -- it needs a revisit trigger (release, date, or condition). Rejected means *not a defect as reported* -- it needs a reason the reporter can check. Collapsing the two is how known problems silently become accepted risks nobody chose.
 
 ## Sources
 
