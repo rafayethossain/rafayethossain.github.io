@@ -8,7 +8,7 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 ---
 
@@ -125,9 +125,27 @@ Effective communication and collaboration are critical to the success of Agile p
 
 To address these challenges, project managers should focus on building a culture of trust and collaboration, communicating the benefits of Agile methodologies to stakeholders, and using data and metrics to prioritize requirements.
 
-## A practical next step
+## Try it on your project (60 minutes)
 
-Pick one small team effort, write a short product backlog in user-story form with acceptance criteria (see [SMART user stories](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/)), and run one sprint planning session. One real increment teaches more than reading about frameworks.
+Run one real sprint-planning session shape on a backlog slice from your current work (story titles anonymized as "Story 1...8" with sizes in your team's own units):
+
+1. **Sprint Goal first:** the Product Owner proposes why this sprint is valuable; the team agrees one sentence as the Sprint Goal. Write it before selecting any story.
+2. **What can be Done:** Developers (not the PO or BA) select and size items, forecasting from past performance and capacity -- write the forecast basis beside the selection.
+3. **How:** Developers sketch the plan to reach the Definition of Done, breaking items into day-sized tasks where useful.
+
+| Planning output | Present? (y/n) | Evidence (where written) |
+|---|---|---|
+| Sprint Goal (one sentence) | | |
+| Selected items sized by Developers | | |
+| Forecast basis stated (past performance/capacity/DoD) | | |
+| Definition of Done referenced for every selected item | | |
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Commitment completeness | Outputs present / 4 rows | 4/4 before the sprint starts; a missing Sprint Goal is the first fix |
+| Forecast honesty | Stories completed by sprint end / stories forecast (your last 3 sprints, counts only) | Trending toward a stable ratio you can plan with -- not 100% by heroic overtime |
+
+**Insight:** planning answers three questions in order -- why is this sprint valuable (goal), what can be done (selection with commitments), how (the build plan). Teams that start from the backlog list and never write the goal get busy sprints that deliver motion instead of value; the goal is what lets scope be clarified or renegotiated mid-sprint without the sprint collapsing.
 
 ## Related reads
 
