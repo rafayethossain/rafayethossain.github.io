@@ -126,9 +126,26 @@ As a project manager, you are the primary architect of a collaborative environme
 *   **Recognizing and Rewarding:** Acknowledge and appreciate collaborative efforts and achievements.
 *   **Setting the Tone:** Establish a culture of respect, trust, and shared responsibility.
 
-## A practical next step
+## Try it on your project (two weeks: baseline, fix, re-measure)
 
-Pick one collaboration pain point on your team (unclear ownership, slow decisions, or meeting overload) and fix that first. Small improvements in how the team works usually beat adding more process.
+Pick exactly one collaboration pain point on your team (generic label: "unclear ownership," "slow decisions," or "meeting overload" -- roles and counts only, no real names or project details) and work it as a measured experiment:
+
+| Step | Your entry |
+|---|---|
+| Pain point in one observable sentence | |
+| Baseline (week 1 counts: meeting hours per person, decisions waiting >2 days, ownerless tasks -- pick the metric matching your pain) | |
+| One working-agreement change (e.g., every task gets a named owner; decisions over X move to async-with-deadline; recurring meetings capped or converted to written updates) | |
+| Owner of the change + team agreement date | |
+| Re-measurement (week 2, same definition) | |
+
+Collaboration done badly costs more than it saves -- too many meetings, unclear ownership, and tool sprawl are collaboration problems too. Choose tools by need, team size, and data rules, train everyone on them, and remember psychological safety is behavioral: admitting mistakes and disagreeing without punishment, visibly rewarded by how leaders respond to bad news.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Before/after delta | Same metric, same definition, week 1 vs week 2 (your counts) | Movement in the intended direction, or an honest "no effect -- revert and try the next lever" |
+| Agreement adherence | Instances the new agreement was followed / instances it applied (your tally) | Rising adherence; violations treated as process defects, not personal failures |
+
+**Insight:** small improvements in how the team works usually beat adding more process. Change one working agreement at a time, measure the same way before and after, and keep what demonstrably helps.
 
 ## Related reads
 
