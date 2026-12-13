@@ -3,7 +3,7 @@ layout: post
 title: "Agile Scrum in a Nutshell: A Beginner's Guide"
 subtitle: "Roles, events, and artifacts in the 2020 Scrum Guide — and what actually happens in a sprint."
 date: 2022-11-11
-last-updated: 2026-12-12
+last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A comprehensive guide to Agile Scrum for beginners. Learn the core concepts, roles, events, and artifacts of the Scrum framework to ensure your project's success."
@@ -178,6 +178,27 @@ To implement Scrum, follow these steps:
 - Can slide the teams in different manners as Component or Feature teams or Both.
 - Component Team — each team is only responsible for the implementation for dedicated components in the system. For example, User Interface, Business Logic and Infrastructure.
 - Feature Team — fully responsible for implementation on of user stories as contained in the Scrum Backlog.
+
+## Try it on your project (40 minutes)
+
+Take one backlog item from your current work (anonymized as "Item A") and walk it through a full sprint on paper using the 2020 Guide checklist from this post:
+
+| Checkpoint | What you verify | Done? (y/n + where written) |
+|---|---|---|
+| Planning: Sprint Goal agreed before selection | Why-value stated in one sentence | |
+| Planning: item selected by Developers, sized by them | Forecast basis (past performance, capacity, DoD) noted | |
+| During: Sprint Backlog adapted daily toward the goal | Adaptation notes exist (what changed and why) | |
+| Review: item inspected against the Definition of Done | Met DoD = presented as done; not met = returns to Product Backlog | |
+| Retrospective: one improvement agreed for next sprint | Written, owned | |
+
+Finish the walk by checking the three artifacts each carry their commitment: Product Backlog -> Product Goal, Sprint Backlog -> Sprint Goal, Increment -> Definition of Done. Burndown charts and person-hour estimates are optional forecasting practices some teams use -- they are not required Scrum artifacts, so do not let their absence fail this exercise or their presence substitute for the commitments.
+
+| Measurement | How to record it | What "good" looks like |
+|---|---|---|
+| Commitment coverage | Artifacts with commitment present / 3 | 3/3 named in writing before the sprint starts |
+| DoD honesty | Items presented at review only if DoD met (your last review, counts) | 100% -- incomplete items returned to the backlog visibly, not carried as "mostly done" |
+
+**Insight:** Scrum's inspect-and-adapt loop only works when each artifact's commitment makes progress inspectable. Without a Sprint Goal, mid-sprint changes have nothing to be judged against; without a real Definition of Done, "done" inflates sprint over sprint until the increment cannot be released.
 
 ## Related reads
 
