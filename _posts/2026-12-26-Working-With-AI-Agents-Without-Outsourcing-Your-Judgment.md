@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "Working With AI Agents Without Outsourcing Your Judgment"
-subtitle: "The evidence on AI productivity is mixed because task fit and verification decide the outcome -- here are the habits and guardrails that tip it your way"
+subtitle: "What the research says, how to delegate at the right level, and the habits that keep the final call in your hands"
 date: 2026-12-26
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
-description: "What the METR trial, BCG experiment, WEF Future of Jobs, and DORA research say about human-AI collaboration, plus a delegation ladder, guardrails, four compounding habits, and a way to measure your own results."
+description: "What METR, BCG, WEF, and DORA research say about human-AI collaboration, plus a delegation ladder, a copyable agent brief, guardrails, four habits that protect judgment, and a 45-minute trial with measurements."
 tags: [AI agents, human-AI collaboration, AI productivity, critical thinking, verification, AI skills, career development, AI literacy, future of work]
 categories: [career development]
 cover-img: /assets/img/cover.jpg
@@ -28,11 +28,13 @@ related_posts:
 topic: "Career & Productivity"
 ---
 
-Two things can be true at once: AI agents can draft, search, code, and summarize faster than you can type, and they can still leave you slower than when you started. In a randomized trial published by METR in July 2025, 16 experienced open-source developers working on their own repositories took 19% longer when they were allowed to use AI tools. They had expected a 24% speedup, and even after the slowdown they believed AI had sped them up by 20%. That gap is the point. Productivity with AI is not a property of the tool. It is a property of how you frame the task, check the output, and notice what actually happened.
+I have learned to be suspicious of relief. When an agent returns a clean draft or a green test run, part of me wants to move on. That is when the real check is still ahead.
+
+How fast AI feels and how fast it makes us are not the same, and the gap has been measured. In a July 2025 randomized trial by METR, 16 experienced open-source developers working on their own repositories took 19% longer when allowed to use early-2025 AI tools. Beforehand they expected a 24% speedup. Afterward they believed AI had made them 20% faster. The tools slowed the work and also hid the slowdown from the people doing it.
 
 ## What the evidence says about working with AI
 
-No single study settles the question, and most of them measure different work. Read together, though, they point in a consistent direction:
+No single study settles the question, and each measures different work. Across these four settings, one theme repeats:
 
 | Source | Setting | Main finding | What it means for you |
 |---|---|---|---|
@@ -41,13 +43,13 @@ No single study settles the question, and most of them measure different work. R
 | WEF Future of Jobs Report 2025 | Survey of over 1,000 employers, representing more than 14 million workers | Employers expect 39% of workers' core skills to change by 2030; analytical thinking is the top core skill (seven in ten employers); AI and big data is the fastest-growing | Technical familiarity matters, but analytical thinking remains the base |
 | DORA, State of AI-assisted Software Development, 2025 | Software organizations | AI acts as an amplifier, magnifying existing strengths and weaknesses; returns depend on the organizational system more than the tool | Fix process, data, and review habits; a tool will not rescue a weak system |
 
-Three caveats keep this honest. The BCG experiment used GPT-4 in 2023, so its numbers describe that model, not the 2026 frontier. METR's follow-up study, reported in February 2026, ran into selection effects -- developers and tasks opting out -- and METR treated its raw speedup estimates as weak evidence while it redesigns the experiment. And a developer trial is not a project manager's or analyst's job. Use the studies as directional evidence about task fit and over-trust, not as a universal productivity verdict.
+Three limits matter here. The BCG experiment used GPT-4 in 2023, not a 2026 model. METR's follow-up, reported in February 2026, ran into selection effects, including developers declining tasks that would have required them to work without AI, and METR treated its raw estimates as weak evidence while it redesigns the trial. And a developer trial is not a project manager's or analyst's week. Use the studies as directional evidence about task fit and over-trust, not as a universal productivity verdict.
 
 ## The delegation ladder: from asking to acting
 
-Anthropic's "Building effective agents" (December 2024) draws a useful line between workflows, where LLMs and tools follow predefined code paths, and agents, where the LLM directs its own process and tool use. OpenAI's "A Practical Guide to Building Agents" makes a similar recommendation: start with a single agent and a few tools, and add orchestration only when the task demands it. Both warn that autonomy trades latency, cost, and control for capability.
+Anthropic's "Building effective agents" (December 2024) separates workflows, where models and tools follow paths you define, from agents, where the model directs its own process and tool use. OpenAI's "A Practical Guide to Building Agents" gives the same practical advice: start with a single agent and a few tools, and add orchestration only when the task needs it. Both point out that autonomy trades latency, cost, and control for capability.
 
-For anyone using these tools, that translates into a ladder. Climb only as far as the task needs:
+In practice, that becomes a ladder. Climb only as far as the task needs:
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 258" width="680" role="img" aria-label="Delegation ladder with four levels -- ask or draft, tool user, fixed workflow, and agent -- showing what the AI does and what the human owns at each level." style="max-width:100%;height:auto">
@@ -94,49 +96,70 @@ For anyone using these tools, that translates into a ladder. Climb only as far a
 | L3 Fixed workflow | Follows a designed sequence: draft, check, revise; routes by topic; runs parallel steps | Step design, pass/fail checks, exception handling | Repeatable team processes |
 | L4 Autonomous agent | Plans steps, uses tools, edits files or acts in systems in a loop | Sandbox, approvals for irreversible actions, budgets, logs, stop conditions | Bounded multi-step tasks with review |
 
-If a template or a deterministic rule does the job, do not add a model. And if a task needs an autonomous agent, say out loud what the worst plausible failure is and how you would detect it before you give the agent the key.
+For most BA and PM work, start at L1 or L2. If a template or a deterministic rule does the job, skip the model. If a task truly needs an agent, write down the worst plausible failure and how you would catch it before you hand over the key.
+
+A short brief prevents a lot of expensive mistakes. Copy this card before delegating to an agent:
+
+```
+Goal: ...
+Inputs and sources: ...
+Tools allowed: read-only / files / shell / web / none
+Actions forbidden: send, delete, pay, publish, change production
+Output format: ...
+Stop and ask me if: ...
+How I will check: ...
+```
+
+A better brief gives you a checkable result. Compare:
+
+| Weak brief | Better brief |
+|---|---|
+| "Write the status report." | "Use the 12 tracker rows below. Return a table with columns: item, status, evidence, gap. I will write the report." |
+| "Summarize the meeting notes." | "Extract decisions with line references. List open questions separately. No recommendations." |
+| "Find the bugs." | "Run tests A and B. Show each failure and its line. Do not edit files." |
+| "Fill the gaps in this BRD." | "Compare section 3 with policy extract P-02. Cite the clause for every gap. Mark missing evidence NOT FOUND." |
 
 ## Guardrails that keep you in charge
 
-- **Least privilege first.** Read-only or draft mode until you trust the output. Separate credentials, no production access, and no payments without human approval. OpenAI's guide recommends human oversight for high-risk actions -- sensitive, irreversible, or high-stakes -- until confidence in the agent's reliability grows.
+- **Least privilege first.** Start in read-only or draft mode. Use separate credentials, keep production access out of reach, and require human approval for payments or irreversible actions. OpenAI's guide recommends human oversight for high-risk actions (sensitive, irreversible, or high-stakes work) until confidence in the agent's reliability grows.
 - **Make it show evidence.** Ask for source IDs or links, visible calculations, named assumptions, and a list of what it could not verify.
 - **Verify outside the chat.** Run the test, open the link, recalculate the total, re-read the clause. Fluent confidence is not evidence.
-- **Classify data before you paste.** Public, internal, restricted. Use approved tools only, and keep personal or client-confidential material out of consumer tools unless policy clearly allows it. NIST's Generative AI Profile lists confabulation and human-AI configuration risks, including over-reliance, among the risks to manage.
-- **Budget time and cost.** Track API or subscription cost, and more importantly review time. A cheap draft with an expensive review is not cheap.
-- **Keep a short decision log for high-stakes work.** Tool, date, inputs, checks, and changes made. Five lines are enough.
+- **Classify data before you paste.** Public, internal, restricted. Use approved tools only, and keep personal or client-confidential material out of consumer tools unless policy clearly allows it. NIST's Generative AI Profile includes confabulation and human-AI configuration risks such as over-reliance.
+- **Budget time and cost.** Track subscription or API cost, and review time even more closely. A cheap draft with an expensive review is not cheap.
+- **Keep a short log for high-stakes work.** Tool, date, inputs, checks, and changes made. Five lines are enough.
 
-## Four habits that compound in the AI era
+## Four habits that protect your judgment
 
-The World Economic Forum's 2025 employer survey puts analytical thinking at the top of its core-skills list, with seven in ten employers calling it essential. It also reports 39% of workers' core skills expected to change by 2030, with creative thinking, resilience, and curiosity and lifelong learning rising in importance. Those are not soft extras. They are the habits that make AI use work:
+The World Economic Forum's Future of Jobs Report 2025, a survey of over 1,000 employers representing more than 14 million workers, expects 39% of core skills to change by 2030. Analytical thinking tops the list (seven in ten employers in 2025); 63% of employers name skill gaps as a major barrier, and 85% plan to prioritize upskilling. You do not have to wait for your organization to schedule it.
 
-1. **Problem framing.** Write down the goal, constraints, audience, source of truth, and acceptance criteria before prompting. A framed task is easier to verify and harder to fake.
-2. **Analytical thinking.** Ask what problem this actually solves, what evidence would change my mind, and what the model is assuming. AI can generate options; you judge them.
-3. **Verification discipline.** Build small checks into the day: recalculate numbers, open sources, run tests, ask a second reader for anything client-facing. Treat the output as a draft from a fast, confident colleague who carries no accountability.
-4. **A learning loop.** Once a month, test one new tool or model on a real task and record time and quality. The practical version of curiosity is a one-page log, not a news habit.
+1. **Frame the task before you prompt.** Write down the goal, audience, constraints, source of truth, and what "done" looks like. A framed task is easier to check and harder to fake.
+2. **Ask better questions.** What problem does this solve? What evidence would change my mind? What is the model assuming? AI is good at producing options; choosing between them is yours.
+3. **Check outside the chat.** Recalculate the number, open the source, run the test, and ask a colleague to read anything that leaves the team. Treat the output like a draft from a fast, confident colleague who will not be in the meeting when it goes wrong.
+4. **Keep a learning loop.** Once a month, test one new tool or model on a real sanitized task and write down what happened. Curiosity in practice is a one-page log, not a news habit.
 
 ## Staying current without chasing every release
 
-The agent tool market changes weekly, and chasing every launch is a full-time job with poor returns. A better routine: follow official release notes for tools you actually use, pick one trusted research or engineering source for the wider view, and spend one fixed hour a month on a hands-on trial of one new thing. Write down what happened. The earlier guide to [staying up to date with tech trends](/stay-up-to-date-tech-trends/) covers this routine in more depth; the key is that a trial you recorded beats ten announcements you skimmed.
+The agent tool market changes weekly, and chasing every launch is a full-time job with poor returns. A better routine: follow release notes for tools you actually use, pick one trusted research or engineering source for the wider view, and spend one fixed hour a month testing one new thing. Write down what happened. The guide to [staying up to date with tech trends](/stay-up-to-date-tech-trends/) covers the routine in more depth; a trial you recorded beats ten announcements you skimmed.
 
 ## Try it on your project (45 minutes)
 
-Pick one recurring task you do at least weekly -- meeting summaries, status drafts, research briefs -- and use sanitized, generic content only.
+Pick one recurring task you do at least weekly, such as meeting summaries, status drafts, or research briefs. Use sanitized, generic content only.
 
-1. Do the task manually and time it. Score quality from 1 to 5 with a rubric you define before starting: accuracy, completeness, usefulness.
+1. Do the task manually and time it. Before you see any AI output, score quality from 1 to 5 on a rubric you define now: accuracy, completeness, usefulness.
 2. Do the same task with an AI tool at the lowest useful rung of the ladder. Time everything: setup, prompting, checking, corrections.
 3. Before checking the result, write down your predicted time saved. Afterward, compute actual net time and quality score.
-4. Classify task fit: inside or outside the tool's visible capability? What evidence would move it?
-5. Repeat for three iterations before deciding to keep or drop the workflow.
+4. Classify task fit: is it inside or outside the tool's visible capability? What evidence would move it?
+5. Repeat for three iterations before deciding to keep or drop the workflow. If the result is worse, record that too.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Net time | Manual time - (AI time + verification + correction time) | Positive on repeated tasks; if negative, note the condition before deciding it is permanent |
-| Quality score | Predefined 1-5 rubric, scored by you or a colleague, blind where possible | Equal or better, not just faster; faster and worse is a net loss |
+| Quality score | Predefined 1-5 rubric, scored by you or a colleague, blind where possible | Equal or better, not merely faster; faster and worse is a net loss |
 | Calibration gap | Predicted speedup (%) - measured speedup (%) | Shrinking across trials; you are learning where your optimism bias lives |
 | Rework rate | Outputs needing substantive correction / outputs produced | Trending down; if stable, the task may still sit outside the capability frontier |
 | Confidentiality check | Restricted data entered into an unapproved tool? | Zero; stop and report if breached |
 
-**Insight:** AI agents reward people who can frame a task, check a claim, and measure what changed. Those are old professional skills wearing new tools: analytical thinking, verification, and judgment. Models will keep getting stronger. The job is to make sure your judgment stays in the loop, and that you can tell the difference between speed you gained and speed you only felt.
+**Insight:** AI agents make drafting, searching, and coding cheaper. That leaves the surrounding work -- framing the task, judging the options, checking the evidence -- as the scarce part. Models will keep improving. Releases will keep coming. What holds value is knowing what good work looks like, asking for evidence, and staying willing to say "not yet" when the answer has not been checked.
 
 ## Sources
 
