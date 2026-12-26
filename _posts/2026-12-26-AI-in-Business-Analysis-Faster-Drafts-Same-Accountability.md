@@ -6,7 +6,7 @@ date: 2026-12-26
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
-description: "A working guide to AI-assisted business analysis: help across the six BABOK knowledge areas, four failure modes, a source-tagged drafting workflow with a copyable prompt, and a 40-minute trial with measurements."
+description: "A working guide to AI-assisted business analysis: help across the six BABOK knowledge areas, four failure modes, an elicitation follow-up prompt, a source-tagged drafting workflow with a copyable prompt, a traceability example row, and a 40-minute trial with measurements."
 tags: [AI in business analysis, business analysis, requirements engineering, requirements elicitation, traceability, BABOK, acceptance criteria, stakeholder interviews]
 categories: [business analysis]
 cover-img: /assets/img/cover.jpg
@@ -28,9 +28,9 @@ related_posts:
 topic: "Business Analysis"
 ---
 
-You know the moment in a requirements workshop when everyone nods, and then a developer asks what happens if the field officer saves the form offline. The room goes quiet. That question is the job. AI can help you prepare for it: draft the interview guide, organize the notes, turn a decision into a testable sentence. It cannot sit in the room and notice what nobody said.
+Every requirements workshop has a moment when the room agrees on the happy path. Then a developer asks what happens if the field officer saves the form offline, and the room goes quiet. That question is the job. AI can help you prepare for it by drafting the interview guide, organizing notes, and turning a decision into a testable sentence. It cannot sit in the room and notice what nobody said.
 
-I have learned to distrust any requirements document with no open questions left. If everything is settled, either the scope is tiny or someone stopped asking. That instinct matters more, not less, when a tool can produce 40 tidy requirements in a minute.
+I have learned to distrust any requirements document with no open questions left. If everything is settled, either the scope is tiny or someone stopped asking. That instinct matters more when a tool can produce 40 tidy requirements in a minute.
 
 ## Where AI helps across the six BABOK knowledge areas
 
@@ -45,9 +45,9 @@ The BABOK Guide organizes business analysis into six knowledge areas. Each has d
 | Requirements analysis and design definition | Draft user stories, acceptance criteria, data dictionary entries, and interface text | Resolving ambiguity, making trade-offs, checking feasibility with delivery teams |
 | Solution evaluation | Propose measures, draft survey questions, summarize feedback | Choosing valid measures, interpreting results, deciding corrective action |
 
-The split is fairly reliable: AI turns inputs into structure; the analyst turns structure into agreement. A 2023 experiment with more than 750 BCG consultants shows the boundary. On a creative task inside GPT-4's capability, output quality came out 40% higher than the control group. On a business problem-solving task outside it -- tracing root causes from performance data and interviews -- participants performed 23% worse, and warnings about wrong answers did not stop the over-trust. That was GPT-4 in 2023, so read it as a warning about task fit, not a verdict on current models.
+The split is useful: AI turns inputs into structure, and the analyst turns structure into agreement. Task fit decides how far to trust a draft. In a 2023 field experiment with more than 750 BCG consultants, GPT-4 lifted quality 40% on a creative task inside its capability. On a root-cause task outside that range, participants did 23% worse than colleagues working without it. Warnings about wrong answers did not prevent the over-trust. That was GPT-4 in 2023, so treat it as a warning about fit, not a verdict on today's models. I cover the wider evidence in [working with AI agents without outsourcing judgment](/working-with-ai-agents-guide/).
 
-For a business analyst, the difference looks like this: "Help me draft acceptance criteria for this requirement" is inside the fence. "Tell me why sales are falling in this dataset" is outside it. The first gives you something to check. The second can sound authoritative and still be wrong.
+For a business analyst, the line sounds like this. "Draft acceptance criteria for this requirement" sits inside the fence. "Tell me why sales are falling in this dataset" sits outside it. The first gives you something to check. The second can sound authoritative and still be wrong.
 
 ## Four ways AI-assisted requirements go wrong
 
@@ -62,11 +62,20 @@ These are ordinary requirements problems moving faster, because a draft now arri
 
 False consensus is the easiest one to miss. Summarization tools are built to produce a coherent narrative, and coherence tends to smooth over the unresolved. If nothing is open, check whether the draft created certainty or the stakeholders did.
 
-The difference between a weak requirement and a useful one is easy to see. "The system shall handle reports efficiently" cannot be tested. "When a supervisor rejects a report, the system shall notify the submitting officer within 5 minutes" can. One starts an argument; the other starts a test.
+The difference between a weak requirement and a useful one is easy to see. "The system shall handle reports efficiently" cannot be tested. "When a supervisor rejects a report, the system shall notify the submitting officer within 5 minutes" can. One starts an argument. The other starts a test.
+
+When I review workshop notes, I use a small prompt to surface what nobody resolved:
+
+```
+From these sanitized workshop notes, list only what is still unresolved:
+missing rules, contradictions between participants, undefined terms, and
+exceptions nobody answered. Quote the note line for each item. Do not
+suggest answers.
+```
 
 ## A traceable drafting workflow
 
-A cleverer prompt will not solve this on its own. Make the source chain visible at every step, so a reviewer can check a requirement without asking where it came from:
+A cleverer prompt will not solve this on its own. Make the source chain visible at every step so a reviewer can check a requirement without asking where it came from:
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 220" width="680" role="img" aria-label="Traceable AI drafting workflow: approved sources feed an AI draft, which passes a verification gate and becomes an approved baseline; rejected drafts loop back for rewrite." style="max-width:100%;height:auto">
@@ -94,8 +103,8 @@ A cleverer prompt will not solve this on its own. Make the source chain visible 
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">A candidate requirement reaches the baseline only after it passes the verification gate and can be traced to an approved source.</figcaption>
 </figure>
 
-1. **Assemble approved sources with IDs.** Collect sanitized interview notes, workshop outputs, policy extracts, and relevant data definitions. Give each a short ID, such as INT-03, POL-07, or DATA-02. Check consent and tool terms before any third-party processing.
-2. **Ask for a table, not prose.** Use a schema your reviewers can scan:
+1. **Assemble approved sources with IDs.** Collect sanitized interview notes, workshop outputs, policy extracts, and data definitions. Give each a short ID: INT-03 for an interview or workshop, POL-07 for a policy, DATA-02 for a data definition, SYS-04 for system evidence. Check consent and tool terms before any third-party processing.
+2. **Ask for a table instead of prose.** Use a schema your reviewers can scan:
 
 ```
 Using only sources S1-S4 below, draft a requirements table with these columns:
@@ -105,14 +114,22 @@ Sources: ...
 ```
 
 3. **Review every row against its source.** Open the source, check the wording, and reject what is unsupported. Rewrite until each requirement is necessary, unambiguous, complete, consistent, singular, feasible, verifiable, and traceable. Convert acceptance criteria into Given-When-Then or whatever testable form your team already uses.
-4. **Reconcile conflicts in conversation.** Where the draft exposes contradictory needs, talk to the stakeholders and record the decision, date, and owner. AI can point at a conflict; only people can settle it.
+4. **Reconcile conflicts in conversation.** Where the draft exposes contradictory needs, talk to the stakeholders and record the decision, date, and owner. AI can point at a conflict. Only people can settle it.
 5. **Baseline and link.** Add approved requirements to the traceability matrix: business objective, source, requirement, acceptance criterion, verification method (test, demonstration, or inspection), and status (proposed, approved, or rejected). AI can draft candidate links, but each link gets checked like any other claim.
+
+One row in a working traceability matrix looks like this:
+
+| Objective | Requirement | Source | Acceptance criterion | Verification |
+|---|---|---|---|---|
+| O-02: A supervisor can approve a field report before submission | FR-014: When a supervisor rejects a report, the system shall notify the submitting officer within 5 minutes. | INT-03, confirmed in workshop 2 | A rejection submitted at 10:00 appears in the officer's notification list by 10:05. | Test: rejection flow, clock check |
+
+This is an illustrative row, not real project data. Its value is that someone else can check every cell.
 
 ## Traceability is what keeps a fast draft honest
 
-A draft requirement is an idea. A traced requirement has a chain someone else can audit. When an assistant proposes 40 requirements before lunch, traceability is the control that stops a plausible sentence from becoming a contract clause.
+A draft requirement is an idea. A traced requirement has a chain someone else can audit. When an assistant proposes 40 requirements before lunch, traceability is the control that keeps a plausible sentence from becoming a contract clause.
 
-My test is simple: point to the line in the source. If we cannot, the item goes to open questions, not into the baseline. That habit matters more when drafting is cheap, because volume is no longer evidence of effort. A short list of traced requirements is worth more than a long list of confident ones.
+My test is simple. Point to the line in the source. If we cannot, the item goes to open questions instead of the baseline. That habit matters more when drafting is cheap, because volume no longer proves effort. A short list of traced requirements is worth more than a long list of confident ones. For each row I ask three questions: Where is the source? What test proves it? Who disagrees with it?
 
 ## Try it on your project (40 minutes)
 
@@ -122,6 +139,8 @@ Pick one small, sanitized feature from your own work, or use a past project rena
 2. Give the sanitized sources to an approved AI tool using the table schema above. Ask for candidate requirements and acceptance criteria, with missing evidence marked "not found."
 3. Review each candidate with the quality check. Count unsupported claims, ambiguous statements, missing non-functional needs, and useful new questions. Useful questions count as a good result, not a failure.
 4. Time the drafting and the review separately, then rewrite the output into a baseline-ready section.
+
+If you only have 10 minutes, run steps 2 and 3 on five requirements and count unsupported rows.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
