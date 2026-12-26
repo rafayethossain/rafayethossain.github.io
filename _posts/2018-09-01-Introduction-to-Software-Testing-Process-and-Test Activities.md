@@ -3,8 +3,8 @@ layout: post
 title: "Software Testing Life Cycle (STLC): Phases, Activities, and Deliverables"
 subtitle: "A practical walkthrough of the STLC phases and what each one should produce."
 date: 2025-08-05
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
 description: "A practical guide to the Software Testing Life Cycle (STLC): phases, entry/exit criteria, activities, deliverables, and how to use it in real projects."
 tags: [software testing life cycle, stlc phases, software testing process, qa process, test planning, test execution, test cycle closure]
@@ -193,6 +193,33 @@ A2: SDLC (Software Development Life Cycle) is the overall process of software de
 **Q3: How do I measure the success of my STLC implementation?**
 A3: Pick a small set and define each one. Escaped defects (production defects found by users) trending down is a strong signal. Requirements coverage from the RTM — the share of requirements with executed, passing tests — shows breadth. Defects found by phase show whether early checks are catching problems sooner. Be careful with pass rate or code-coverage percentages alone: both can look healthy while important risks remain untested.
 
+
+## Where AI fits in the STLC (2026 update)
+
+AI can speed up drafting and critique across the life cycle, but each phase gate still needs a named human owner. Use the approved tools in the [AI-era skills guide](/ai-era-skills-guide/); the map was checked on 2026-12-26. The [software testing trends guide](/future-of-software-testing-2025/) covers wider AI testing claims and guards against flaky or low-value generated tests.
+
+| STLC phase | Useful AI help | Human gate |
+|---|---|---|
+| Requirement analysis | Summarize sanitized requirements, list ambiguities and testability gaps | BA and QA confirm coverage with the real stakeholders |
+| Test planning | Draft a plan skeleton, risk prompts, and open questions | Owners set scope, schedule, entry and exit thresholds |
+| Test design and development | Generate candidate cases, boundary ideas, synthetic data | Reviewer checks expected results, traceability, and test data rules |
+| Environment setup | Draft checklists, configuration notes, and script snippets | Engineer verifies environment, secrets, and access |
+| Execution | Group failures, summarize logs, draft status notes | Tester reproduces and confirms results from evidence |
+| Closure | Draft summary, lessons, and coverage gaps | Team checks metrics and signs the release decision |
+
+Use one small prompt to test phase readiness:
+
+```
+Using only the sanitized phase artifacts below, list deliverables completed, missing entry or exit evidence, open questions, and risks for the next phase. Cite the artifact line for each finding. Do not approve a gate, assign status, or invent metrics.
+Artifacts: ...
+```
+
+**Check before you move to the next phase:**
+
+- The phase owner has reviewed every AI-drafted finding against its source.
+- No status, pass/fail result, or gate approval is generated without evidence.
+- Inputs are sanitized and the approved tool is recorded.
+- Track setup, prompting, review, and rework time, not just drafting time.
 
 ## Try it on your project (30 minutes)
 

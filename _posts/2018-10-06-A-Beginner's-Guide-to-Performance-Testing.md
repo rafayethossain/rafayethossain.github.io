@@ -3,8 +3,8 @@ layout: post
 title: "A Beginner's Guide to Performance Testing"
 subtitle: "How to check whether your app stays fast, stable, and ready for real traffic."
 date: 2018-10-06
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
 description: "A beginner-friendly guide to performance testing: what it is, why it matters, common test types, key metrics, and practical first steps."
 tags: [performance testing, load testing, stress testing, scalability testing, software testing, QA, web performance, application performance]
@@ -141,6 +141,30 @@ Different types of performance tests serve specific purposes:
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Schematic percentile behaviour (not measured data): flat near the origin, then a sharp rise past the knee. Objectives are written at p95/p99 with a measurement window -- averages hide the tail users feel.</figcaption>
 </figure>
+
+## Using AI tools for performance testing (2026 update)
+
+AI can help model a workload, draft a k6, JMeter, or Locust script, and explain percentile metrics or suspect bottlenecks. It cannot supply your target load, thresholds, environment capacity, or measured results. Start from the [AI-era tool map](/ai-era-skills-guide/) and use approved tools. ChatGPT, Claude, or DeepSeek can challenge assumptions and check formulas; GitHub Copilot, OpenCode, or Cursor can draft or review load scripts. Never run load tests against production. Sanitize inputs and redact user data before uploading anything; use only approved tools.
+
+1. **Write the inputs first.** Target users, ramp pattern, request mix, think time, thresholds from service objectives, and environment size. Mark every guess as an assumption with an owner.
+2. **Ask for a scenario and script outline, not results.** Require a smoke-test step, and reject any fabricated number or threshold.
+3. **Smoke-test in an isolated environment.** Confirm requests hit the right endpoints and assertions fail when they should. Then run the agreed load and collect p50, p95, p99, error rate, and throughput from the tool.
+4. **Compare against pre-set thresholds.** Tune one variable and retest. Record what changed and whether the objective held.
+
+```
+Using only the workload inputs below, propose a performance test plan and script outline:
+user journey | load profile | ramp | think time | metrics (p50/p95/p99, error rate, throughput) | safety checks.
+Mark every unconfirmed value ASSUMPTION and ask for confirmation. Do not invent measured results or production targets. List what could make the test invalid.
+Inputs: ...
+```
+
+**Check before the run counts as evidence:**
+
+- Every load, threshold, and environment figure has a source or an explicit assumption owner.
+- Script is reviewed and smoke-tested in an isolated environment.
+- Results come from tool output, never from AI memory or estimates.
+- Go/no-go compares measured results with thresholds set before the run.
+
 ## Try it on your project (45 minutes)
 
 Design one performance scenario for a safe test environment (never production with real user data; anonymize system names):

@@ -3,8 +3,8 @@ layout: post
 title: "How to Write a Bug Report Developers Will Actually Use"
 subtitle: "A practical guide to writing bug reports that are clear, reproducible, and easy to act on."
 date: 2025-07-27
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
 description: "Learn how to write bug reports that help developers reproduce and fix issues faster. Covers the key fields, good examples, and common mistakes to avoid."
 tags: [software testing, bug report, defect report, quality assurance, qa, software development, bug tracking, defect management]
@@ -226,6 +226,30 @@ Share your bug report with a colleague or a mentor for feedback. The more you pr
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Bug report flow: summary, reproduction, expected versus actual, evidence, then severity and priority judged separately.</figcaption>
 </figure>
+
+## Using AI tools to clean up a bug report (2026 update)
+
+AI can turn rough notes into a structured report and point out missing evidence. It cannot know your environment, frequency, logs, or what you saw on screen. Use the approved tools in the [AI-era skills guide](/ai-era-skills-guide/); the map was checked on 2026-12-26. ChatGPT, Claude, or Gemini can restructure sanitized text. Perplexity can help find a public error message or vendor status page, and Grok can scan public posts for a reported outage, but a social post is a lead, not proof. Confirm from the vendor status page or your own logs. Redact tokens, internal URLs, customer names, and screenshots before any upload.
+
+1. **Collect the observed facts first.** Note build, environment, exact steps, expected result, actual result, how often it happens, and available evidence. Do not write a suspected root cause as fact.
+2. **Ask for a structured draft with missing fields flagged.** Never let the assistant fill a blank from probability.
+3. **Re-run the steps from a clean state** using the rewritten report. If you cannot reproduce it from those steps, fix the report or record the frequency and conditions.
+4. **Set severity and priority yourself.** Use your organization's definitions and give a one-line rationale for each.
+
+```
+Rewrite these sanitized bug notes into a report with:
+Title | Environment | Steps to reproduce | Expected result | Actual result | Frequency | Evidence | Severity rationale | Priority rationale.
+Do not guess missing facts, root cause, severity, or priority. Write MISSING for absent fields and list the evidence I still need to collect.
+Notes: ...
+```
+
+**Check before you file it:**
+
+- Another person can reproduce the failure from the steps, or the frequency and conditions are stated explicitly.
+- Every field comes from observed evidence; missing items are flagged rather than filled.
+- One defect per report; no speculation about code cause.
+- Redaction check passed before uploading text or images to an approved tool.
+
 ## Try it on your project (25 minutes)
 
 Take the weakest bug report currently in your tracker (anonymize: remove project names, user names, internal links, client data -- keep only the technical facts) and rewrite it using these fields, filling each from the evidence available. Where evidence is missing, write what is missing instead of guessing:

@@ -3,8 +3,8 @@ layout: post
 title: "API Testing with Postman: A Practical Guide"
 subtitle: "How to validate APIs with clear requests, checks, and repeatable tests."
 date: 2018-10-07
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
 description: "A practical guide to API testing with Postman: how to send requests, check responses, organize collections, and cover the basics of reliable API validation."
 tags: [API testing, Postman, software testing, API automation, REST API, QA, API development, testing tools]
@@ -165,6 +165,29 @@ Postman tests can be integrated into CI/CD pipelines using Newman (its command-l
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">API test flow against a sandbox: build, send, assert status and body, verify refusal cases, record results.</figcaption>
 </figure>
+
+## Using AI tools for Postman tests (2026 update)
+
+AI can draft assertion ideas, data-driven test cases, and Postman or Newman scripts from a sanitized API contract. It cannot know behavior the contract does not state, and it should never receive live secrets or customer data. Use the approved tools in the [AI-era skills guide](/ai-era-skills-guide/) (snapshot 2026-12-26). ChatGPT, Claude, or Gemini can critique your coverage; Perplexity can find public API standards with citations; GitHub Copilot, OpenCode, or Cursor can draft scripts in a repository. Run everything against a sandbox, mock, or local API.
+
+1. **Share a sanitized contract.** Include method, path placeholder, auth scheme, request schema, response schema, status codes, and business rules. Replace base URLs, tokens, and IDs with placeholders.
+2. **Ask for cases by category.** Request positive checks, validation errors, boundary values, cross-user authorization, and error response shape. Require `MISSING FROM SPEC` where the contract is silent.
+3. **Review assertions before running.** Check status code plus response fields, types, values, and refusal cases. Remove hard-coded secrets and make sure a failed assertion means a failed behavior, not a broken test.
+4. **Run in sandbox and CI.** Use Collection Runner or Newman, then inspect the diff before committing any script.
+
+```
+From this sanitized API contract, draft a Postman test checklist and one example test script. Include positive, negative, boundary, and cross-user refusal cases. For each assertion, state the expected status and body field and explain it in one line.
+Use only fields in the contract. Mark missing details OPEN QUESTION. Do not include real URLs, tokens, IDs, or personal data. Keep write tests out of production.
+Contract: ...
+```
+
+**Check before you run or commit the tests:**
+
+- Assertions cover status, body contract, error shape, and authorization refusal.
+- No secrets or real personal data enter prompts, collections, or environments.
+- Script runs in Collection Runner or Newman with a reviewed diff.
+- Failures are classified as product defect or test error against the contract.
+
 ## Try it on your project (40 minutes)
 
 Build a small Postman collection for one endpoint of a sandbox, mock, or local API (never a production API with write operations; use placeholder names like "Endpoint A" and dummy tokens):

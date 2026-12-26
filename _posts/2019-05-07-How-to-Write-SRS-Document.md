@@ -2,8 +2,8 @@
 layout: post
 title: "How to Write an SRS Document That the Team Actually Uses"
 subtitle: "A practical guide to writing a clear Software Requirements Specification."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 tags:
   [
     "SRS document",
@@ -181,6 +181,30 @@ Before declaring your SRS complete, run through these critical checkpoints:
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Mini-SRS layers: scope, functional requirements, quantified NFRs, traceability.</figcaption>
 </figure>
+
+## Using AI tools to draft an SRS (2026 update)
+
+AI can turn approved notes into requirement rows, expose ambiguity, and suggest testable wording. It cannot invent a threshold, regulation, stakeholder agreement, or priority. Pick an approved tool from the [AI-era tool map](/ai-era-skills-guide/) (checked 2026-12-26). Use Gemini Notebook or Claude Projects to keep a sanitized source pack together, ChatGPT, Claude, or Gemini to draft or critique wording, and Perplexity for public standards with the original text opened. Do not upload interview recordings, client documents, or personal data without permission and the right tool terms.
+
+1. **Build a source pack with IDs.** Use sanitized interview notes, workshop decisions, policy extracts, and data definitions. Give each source an ID such as `INT-01` or `POL-02`.
+2. **Draft a requirement table, not prose.** Require a source ID and acceptance criterion for every row. Unsupported items go to open questions.
+3. **Review each row against its source.** Check that it is necessary, singular, unambiguous, feasible, verifiable, and traceable. Quantified thresholds need an agreed source or must be marked provisional with an owner and date.
+4. **Resolve conflicts in conversation.** If sources disagree, quote both and take the decision to the named stakeholder. AI can surface the conflict; it cannot settle it.
+
+```
+Using only sources S1-S3 below, draft SRS requirement rows as a table:
+Req ID | Requirement (one rule per row) | Type (functional / non-functional / constraint) | Source IDs | Acceptance criteria | Open question.
+Write requirements in the form: When [condition], the system shall [behavior], verified by [method]. Do not invent thresholds, rules, roles, regulations, or priorities. Write NOT FOUND when evidence is missing and quote contradictions from both sources.
+Sources: ...
+```
+
+**Check before an SRS row reaches the baseline:**
+
+- Every baseline requirement has a source ID or is visibly listed as an open question.
+- Each row states one testable rule with clear condition, behavior, and verification method.
+- No invented regulation, threshold, or priority; provisional figures have owner and date.
+- Conflicts are quoted for human resolution, and the approved version plus change log are stored in the team's workspace.
+
 ## Try it on your project (45 minutes)
 
 Assemble a mini-SRS outline for one real feature in your work (call it "Feature A"; anonymize everything). Structure it as: purpose and scope (including explicit exclusions), functional requirements with IDs, non-functional requirements with measures, and a traceability note. Write FRs in the pattern: *ID -- When [condition], the system shall [behavior], verified by [method]*.

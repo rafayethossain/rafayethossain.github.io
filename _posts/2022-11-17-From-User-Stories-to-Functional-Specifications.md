@@ -3,8 +3,8 @@ layout: post
 title: "From User Stories to Functional Specifications"
 subtitle: "Bridging the Gap Between User Needs and Technical Implementation"
 date: 2022-11-17
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
 description: "Learn how to effectively translate high-level user stories into detailed functional specifications for successful software development. A step-by-step guide for Business Analysts."
 tags: [user stories, functional specifications, business analysis, software development, agile, requirements engineering]
@@ -148,6 +148,32 @@ Even with a clear process, certain pitfalls can hinder the effective conversion 
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Story to specification: detail is added where build/test needs it; technical design stays separate.</figcaption>
 </figure>
+
+## Using AI to expand a story without inventing scope (2026 update)
+
+AI is good at turning a story and acceptance criteria into a first functional-spec slice, including edge cases and missing rules. It cannot know which extra behavior the product owner actually agreed to. Use an approved assistant from the [AI-era skills guide](/ai-era-skills-guide/). Gemini Notebook or Claude Projects can hold the sanitized story and acceptance criteria; ChatGPT, Claude, or Gemini can draft the slice; Perplexity can check public API or standards references only when you open the citation. Keep frameworks and internal design out of the functional spec.
+
+1. **Provide the story, acceptance criteria, known rules, and out-of-scope boundary.** If those inputs are weak, fix the story first.
+2. **Ask for behavior and open questions, tagged by source.** Every rule should cite the story, acceptance criterion, or stakeholder note. Assumptions should be labeled `ASSUMPTION`.
+3. **Review with product, development, and testing.** Remove invented features, confirm edge cases, and move technical design choices to the design document.
+4. **Check testability.** A tester should be able to verify each acceptance criterion without asking what it means.
+
+```
+From the story and acceptance criteria below, draft a functional-specification slice:
+Behavior steps | Business rules (ID, condition, outcome) | Data and validation | Interfaces or UI expectations | NFR candidates | Acceptance criteria links | Open questions.
+Use only the supplied inputs. Mark assumptions ASSUMPTION and gaps OPEN QUESTION. Do not add features, priorities, or choose frameworks, libraries, or database design.
+Story: ...
+Acceptance criteria: ...
+Out-of-scope: ...
+```
+
+**Check before development uses it:**
+
+- No unagreed features, rules, or NFR thresholds; assumptions are labeled.
+- Every behavior and acceptance criterion traces back to the story or a named stakeholder.
+- Technical design stays out of the behavior rules.
+- Open questions have owners and dates before definition of ready.
+
 ## Try it on your project (40 minutes)
 
 Convert one story from your current work (paraphrased; generic actors, no real product names) into a functional-specification slice. Decide first whether the extra detail is warranted: a story plus acceptance criteria is often enough -- write that judgment down before expanding.

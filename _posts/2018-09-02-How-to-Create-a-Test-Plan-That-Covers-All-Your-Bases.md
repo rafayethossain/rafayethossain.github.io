@@ -3,8 +3,8 @@ layout: post
 title: "How to Create a Test Plan That Actually Helps the Team"
 subtitle: "A practical guide to building a test plan that is clear, useful, and easy to follow."
 date: 2018-09-02
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
 description: "A practical guide to writing a software test plan: what to include, how to scope it, and how to make it useful for the whole team."
 tags: [test plan, software testing, QA, quality assurance, test strategy, test management, software quality, testing best practices]
@@ -163,6 +163,29 @@ Have a plan for unexpected issues. What if a critical bug is found late in the c
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Test plan components stacked: scope, approach, resources, schedule, risks, then entry/exit criteria gating execution.</figcaption>
 </figure>
+
+## Using AI tools to draft a test plan (2026 update)
+
+AI helps with structure, a first pass, and a critique of gaps. It cannot know your release scope, staffing, dates, risk appetite, or entry and exit thresholds. Follow the [AI-era tools guide](/ai-era-skills-guide/) and use an approved assistant. Where the plan lives in Word, Excel, Outlook, or Teams, Microsoft Copilot can work with that content only under your tenant permissions; ChatGPT, Claude, or Gemini can draft a sanitized outline. Use Gemini Notebook or Claude Projects for approved project documents, and Perplexity for public standards with every citation opened. Never upload unapproved project documents.
+
+1. **Assemble five sanitized inputs.** Release scope, test approach, environments and data, team constraints, and previous defect or incident notes if sharing them is allowed.
+2. **Ask for a one-page draft with open questions.** Require `MISSING` or `OWNER TBD` instead of invented dates, headcount, thresholds, or risks.
+3. **Run a gap review.** Ask the assistant to list assumptions, missing owners, vague entry or exit criteria, and contradictions in the inputs. Compare the findings with the team's plan.
+4. **Decide with the team.** Owners set scope, schedule, risk ratings, and gates. Record decisions and versions in the plan.
+
+```
+Using only the sanitized inputs below, draft a one-page test plan with: scope in/out, approach and test types, environments and data, entry/suspension/resumption/exit criteria, top risks with owner, deliverables, and review cadence.
+Do not invent dates, staff, budgets, thresholds, or risks. Mark missing inputs OPEN QUESTION and suggest who should answer. List three assumptions I must confirm.
+Inputs: ...
+```
+
+**Check before you keep the draft:**
+
+- Every scope item, date, risk, and threshold has an owner or an open question.
+- Entry, suspension, resumption, and exit criteria are measurable and approved by QA plus delivery leads.
+- No staff, cost, schedule, or risk figure appears without a source in the inputs.
+- The plan is versioned and stored in the team's approved workspace. Test data approvals are recorded.
+
 ## Try it on your project (40 minutes)
 
 Draft a one-page test plan for your next real release (call it "Release A" -- anonymize names, dates, and links). One line per field is enough:

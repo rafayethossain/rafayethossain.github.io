@@ -2,8 +2,8 @@
 layout: post
 title: "Requirement Traceability Matrix (RTM): A Practical Guide"
 subtitle: "How to create and maintain an RTM that keeps requirements, tests, and delivery aligned."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 tags: [business system analysis, system analysis, business analysis, RTM, traceability matrix, requirements]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -95,6 +95,29 @@ An RTM doesn't need to be fancy. It just needs to be accurate, current, and easy
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Forward trace answers "is it covered?"; backward trace answers "why does this exist?" Both must hold.</figcaption>
 </figure>
+
+## Using AI tools to maintain an RTM (2026 update)
+
+AI can propose candidate links, find orphan rows, and draft a coverage summary from a small table. It cannot make a link adequate or invent requirement, test, or defect IDs. Follow the [AI-era skills guide](/ai-era-skills-guide/) and use an approved tool. For an approved Microsoft 365 workbook, Microsoft Copilot can help draft or summarize; ChatGPT, Claude, or Gemini can tidy a sanitized table export. DeepSeek can help check counts and formulas, but recalculate in the spreadsheet. Work on a copy and remove client data, tester names, and internal URLs first.
+
+1. **Export a small slice** with real IDs: requirements, design items, test cases, defects, and status. Keep the header row.
+2. **Ask for candidate links only from the supplied lists.** Require a reason for each candidate and a "human check" column. Do not let the assistant mark anything Pass.
+3. **Verify each candidate against the actual artifacts.** Open the requirement and test case, confirm the test verifies this requirement, then update the master RTM in the source system.
+4. **Use gap questions.** Ask for orphan requirements, unlinked failed tests, and requirements whose only link looks like a nearby test. Assign follow-up dates.
+
+```
+Using only the rows below, propose an RTM candidate table:
+Req ID | Requirement summary | Candidate design IDs | Candidate test IDs | Candidate defect IDs | Evidence/rationale | Human check (open).
+Use only IDs present in the data. Do not invent IDs, links, or Pass status. Write NOT IN TRACE DATA when evidence is missing. List orphan requirements, failed tests without defect links, and weak links separately for review.
+Data: ...
+```
+
+**Check before the RTM is updated:**
+
+- Every ID in the output exists in the source tracker; no invented rows or links.
+- Every link gets a human adequacy check against the requirement behavior.
+- Orphan requirements, unlinked failures, and weak links have an owner and due date.
+- The source RTM is updated with a timestamp and version, not just the chat output.
 
 ## Try it on your project (35 minutes)
 

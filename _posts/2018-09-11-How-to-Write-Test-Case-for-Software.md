@@ -3,8 +3,8 @@ layout: post
 title: "How to Write Test Cases: A Practical Guide for QA Teams"
 subtitle: "A clear, step-by-step way to write test cases that other people can actually run."
 date: 2025-08-05
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
 description: "A practical guide to writing test cases: the essential fields, common design techniques, and simple habits that make your QA work easier to trust and maintain."
 tags: [how to write test cases, effective test cases, test case writing guide, test case elements, test case design techniques, qa best practices]
@@ -308,6 +308,33 @@ Share your test case in the comments below or discuss it with a colleague. The b
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Test case anatomy: expected result written before execution; actual result and verdict recorded after.</figcaption>
 </figure>
+
+## Using AI tools to draft test cases (2026 update)
+
+AI is useful for generating coverage candidates and turning a requirement into a first draft. It cannot know the expected outcome unless the requirement or an accepted business rule says so. Use an approved assistant from the [AI-era skills guide](/ai-era-skills-guide/) (snapshot checked 2026-12-26). Free plans and data terms change, so confirm access before uploading anything. For source-grounded work, keep the sanitized requirement in Claude Projects or Gemini Notebook; use ChatGPT, Claude, or Gemini to draft cases; use GitHub Copilot, OpenCode, or Cursor only when turning approved cases into automation code.
+
+1. **Give one requirement plus the format.** Add existing case IDs, the fields you use, and the acceptance criteria. Do not paste a whole client specification.
+2. **Ask for coverage candidates, not a final suite.** Request happy path, negative paths, boundaries, decision rules, and state changes. Require a source sentence for every expected result and `OPEN QUESTION` where the source is silent.
+3. **Review before execution.** Delete duplicates and untestable ideas, set priority yourself, and confirm each expected result against the requirement or a named person. Write the expected result before running the test.
+4. **Measure the net gain.** Compare manual drafting time with setup, prompting, review, and correction time. Keep the prompt only if accepted cases and coverage improve.
+
+```
+Using only the requirement and acceptance criteria below, draft test case candidates as a table:
+Test ID | Objective | Preconditions | Steps | Test data | Expected result | Requirement source.
+Cover the happy path, negative paths, boundary values, and state changes. Do not invent a rule, threshold, or expected result. Write OPEN QUESTION where the source is silent. Do not assign priority.
+Requirement: ...
+Acceptance criteria: ...
+```
+
+**Check before you keep the draft:**
+
+- Every expected result traces to a requirement sentence, accepted rule, or named reviewer.
+- Expected results are fixed before execution and never edited after seeing actual results.
+- Coverage addresses every identified input class and boundary that matters for risk.
+- Inputs are sanitized, the tool is approved, and any generated automation has a reviewed diff and test run.
+
+AI shortens the first pass. It does not decide the right answer for you.
+
 ## Try it on your project (30 minutes)
 
 Pick one function or field from your current work (call it "input X" -- no real system names) that accepts a numeric or text input with a stated valid range. Write three test cases:
