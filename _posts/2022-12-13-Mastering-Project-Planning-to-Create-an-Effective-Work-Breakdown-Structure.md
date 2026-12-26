@@ -2,8 +2,8 @@
 layout: post
 title: "How to Create a Work Breakdown Structure (WBS)"
 subtitle: "A step-by-step guide to breaking project work into manageable pieces."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 tags:
   [
        project management,
@@ -105,6 +105,36 @@ By breaking down the project scope into these work packages and sub-tasks, the t
 In this hypothetical, each work package now has an owner a planner can estimate and assign, and progress can be rolled up to the deliverable level. (Outcomes in a real project still depend on estimates, staffing, and execution — the WBS makes that work visible, it does not guarantee success.)
 
 A good WBS makes the project easier to estimate, assign, and track. If a task still feels fuzzy, break it down one more level.
+
+## Using AI tools to draft and audit a WBS (2026 update)
+
+AI can propose a first-pass decomposition, rewrite WBS dictionary entries in one format, and challenge whether children cover a parent. It cannot confirm scope, decide that a work package is small enough, or approve the baseline. Use approved tools from the [AI-era skills guide](/ai-era-skills-guide/) (tool map checked on 2026-12-26); access, paid tiers, and data terms vary. ChatGPT, Claude, or Gemini can draft and critique a sanitized hierarchy. Claude Projects or Gemini Notebook can hold an approved scope extract beside the chat, if that use is permitted.
+
+1. **Prepare a sanitized scope extract.** Replace client and product names, rates, and personal data with labels such as "Deliverable A" and generic role names. Keep scope statements, assumptions, exclusions, and any existing WBS codes.
+2. **Ask for a candidate structure with gaps marked.** Require a scope-source line for every child, a 100% rule check at each parent, and `OPEN QUESTION` where scope is silent. Activities such as "hold workshop Tuesday" should be moved to the schedule list, not accepted as WBS elements.
+3. **Review with the delivery team.** Keep, rename, split, or delete each candidate. Confirm every lowest-level package can be estimated and assigned to one role, and complete its dictionary entry.
+4. **Measure before repeating.** Compare manual drafting time with setup, prompting, review, and correction time. Track gaps caught and unsupported elements removed; keep the prompt only if the WBS is more complete or faster to review.
+
+```
+Context: Approved scope extract, assumptions, exclusions, and current WBS are below; all labels are sanitized.
+Role: WBS reviewer for a [project type].
+Action:
+1. Propose child elements only where the scope supports them and cite the scope line for each.
+2. Test the 100% rule at every parent: list covered scope, gaps, and anything extra or outside scope.
+3. Flag activities or dates as MOVE TO SCHEDULE; flag scope gaps or extras as OPEN QUESTION.
+4. Draft a one-line dictionary note for each lowest-level package: output, owner role, assumption/exclusion.
+Output: WBS code | Element | Parent | Scope source | Dictionary note | Status (keep / split / OPEN QUESTION / MOVE TO SCHEDULE).
+Constraints: Do not invent deliverables, requirements, owners, estimates, or dates. Use no client or personal data.
+Self-check: Every child has a parent, every lowest-level element is a work package rather than an activity, and every gap has an OPEN QUESTION.
+Scope extract and current WBS: ...
+```
+
+**Check before the WBS is baselined:**
+
+- Every element traces to approved scope; gaps and extras are open questions with an owner.
+- Lowest-level elements are deliverables or work packages, not scheduled activities, and each has a role owner in the dictionary.
+- No scope, owner, estimate, or date is invented; the scope owner and delivery lead approve the baseline.
+- Inputs were sanitized and handled in an approved tool; net review time and gap counts support keeping the workflow.
 
 ## Try it on your project (40 minutes)
 

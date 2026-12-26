@@ -3,8 +3,8 @@ layout: post
 title: "Project Monitoring and Control: A Practical Guide (with Checklist)"
 subtitle: "How to spot project drift early and bring the work back on track."
 date: 2025-07-30
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
 description: "A practical guide to project monitoring and control: what to track, when to act, and a checklist you can use to keep projects on scope, on time, and within budget."
 tags: [project management, project monitoring, project control, project success, project checklist, project planning]
@@ -213,6 +213,37 @@ This checklist provides a structured approach to ensure all critical aspects of 
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Monitoring loop: thresholds set before reading data; breaches become owned corrective actions.</figcaption>
 </figure>
+
+## Using AI tools to summarize monitoring signals (2026 update)
+
+AI can turn a sanitized weekly signal table into an exception summary, test stated thresholds, and draft decision questions for the team. It cannot invent missing actuals, know the cause of a variance, approve a corrective action, or rebase a plan. Approved tools from the [AI-era skills guide](/ai-era-skills-guide/) fit; the map was checked on 2026-12-26, and access and data terms vary. Microsoft Copilot can summarize approved work content under tenant permissions; ChatGPT, Claude, or Gemini can work from a sanitized extract. For wider status drafting, see [AI in project management](/ai-in-project-management-guide/).
+
+1. **Set thresholds before sharing data.** Record baseline, agreed threshold, actual, source ID, and collection date for each signal. Keep raw personal or client data out of the prompt; use counts, indices, or percentages in an approved tool.
+2. **Ask for an exception view, not a status label.** Require `WITHIN THRESHOLD`, `BREACHED`, or `NOT VERIFIABLE` for each row using only the supplied numbers. Causes are stated only when evidence names them; otherwise `OPEN QUESTION`.
+3. **Verify and decide as the owner.** Check each actual against the source and recompute variance. Assign a cause investigation, corrective action, owner, and date only after human review; route plan or baseline changes through change control.
+4. **Measure control quality.** Track unsupported claims or missed breaches caught, time saved, and whether actions close on time. Keep the prompt if it improves early action without hiding uncertainty.
+
+```
+Context: Sanitized weekly signals for [project type] are below with baseline, pre-agreed threshold, actual, and source ID. Thresholds were set before data collection.
+Role: Project control analyst preparing an exception review.
+Action:
+1. Classify each signal as WITHIN THRESHOLD, BREACHED, or NOT VERIFIABLE using only the supplied numbers; show the comparison.
+2. For each breach, cite the source; state a cause only if the input provides evidence, otherwise write OPEN QUESTION.
+3. Draft one decision question and one owner role per breach; do not choose the action.
+4. List stale, missing, or contradictory data that could change the picture.
+Output: Signal ID | Status | Evidence | Cause or OPEN QUESTION | Decision needed | Owner role | Due date (only if supplied).
+Constraints: Do not invent actuals, thresholds, dates, causes, actions, or progress. Do not approve changes, rebase, or mark the project on track.
+Self-check: Recheck each threshold comparison; no unbreached row should be presented as a problem and no breach may be left without a question.
+Data: ...
+```
+
+**Check before the review meeting:**
+
+- Every status and variance is verified against the source data and a threshold set in advance; unknown causes remain open.
+- Each breach has an owner, decision question, and action with a date after human review; approved baseline changes go through change control.
+- Unbreached signals are still recorded as monitoring evidence.
+- Inputs are sanitized, and measured corrections, response time, and action closure support keeping the workflow.
+
 ## Try it on your project (40 minutes this week, then weekly)
 
 Apply the checklist from this post to one active project (label it "Project A"; variances as percentages/counts only, no confidential figures). First define thresholds *before* looking at this week's numbers -- thresholds set after seeing data are rationalizations:

@@ -192,9 +192,15 @@ AI can turn approved notes into requirement rows, expose ambiguity, and suggest 
 4. **Resolve conflicts in conversation.** If sources disagree, quote both and take the decision to the named stakeholder. AI can surface the conflict; it cannot settle it.
 
 ```
-Using only sources S1-S3 below, draft SRS requirement rows as a table:
-Req ID | Requirement (one rule per row) | Type (functional / non-functional / constraint) | Source IDs | Acceptance criteria | Open question.
-Write requirements in the form: When [condition], the system shall [behavior], verified by [method]. Do not invent thresholds, rules, roles, regulations, or priorities. Write NOT FOUND when evidence is missing and quote contradictions from both sources.
+Context: Use only sources S1-S3 below.
+Role: Business analyst drafting SRS requirement rows for review.
+Action:
+1. Draft one testable rule per row in this form: When [condition], the system shall [behavior], verified by [method].
+2. Cite source IDs for every requirement and acceptance criterion.
+3. Quote contradictions from both sources and write NOT FOUND where evidence is missing.
+Output: Req ID | Requirement | Type (functional / non-functional / constraint) | Source IDs | Acceptance criteria | Open question.
+Constraints: Do not invent thresholds, rules, roles, regulations, or priorities. Do not turn an assumption into a baseline requirement.
+Self-check: Every row is singular, testable, and traced to a supplied source or NOT FOUND.
 Sources: ...
 ```
 

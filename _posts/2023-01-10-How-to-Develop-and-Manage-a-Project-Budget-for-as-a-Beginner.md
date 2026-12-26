@@ -2,8 +2,8 @@
 layout: post
 title: A Beginner’s Guide to Developing and Managing an Effective Project Budget
 subtitle: Practical tips for planning, tracking, and controlling a project budget.
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 tags:
   [
        project management,
@@ -68,6 +68,37 @@ To ensure effective budget management, you need to follow some best practices. T
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Schematic indexed bars (estimate = upper, actual = lower) -- replace with your sheet; contingency stays tied to sized risks.</figcaption>
 </figure>
+
+## Using AI tools to build and challenge a budget (2026 update)
+
+AI can expand a cost checklist, expose missing assumptions, link contingency ideas to a risk list, and draft variance questions. It cannot know current rates, salaries, vendor prices, or the reserve your sponsor will approve. Use an approved tool from the [AI-era skills guide](/ai-era-skills-guide/) (tool map checked on 2026-12-26; access, paid tiers, and data terms vary). Microsoft Copilot can work with an approved Excel budget under tenant permissions; ChatGPT, Claude, or Gemini can review a sanitized or indexed extract. Never paste contract terms or staff salary data into an unapproved tool.
+
+1. **Sanitize and index the inputs.** Provide line items, quantities, durations, rate basis, risk list, and constraints. Use percentages, index values, or rounded figures where actual amounts are confidential.
+2. **Ask for gaps and risk links, not market rates.** Request missing cost categories, unstated assumptions, candidate contingency tied to each risk, and questions for owners. `OPEN QUESTION` replaces any estimate the inputs do not support.
+3. **Recalculate and approve in the source workbook.** Check totals and formulas in the approved spreadsheet. Cost owners validate each rate and quantity; risk owners and the sponsor agree contingency and any management reserve.
+4. **Measure the control value.** Time the manual and assisted first drafts, count errors caught, and review variances on the agreed cadence. Keep the prompt only if review improves cost coverage without slowing the team.
+
+```
+Context: Sanitized [project type] budget extract, duration basis, and risk list below; figures are [indexed / rounded / illustrative].
+Role: Cost-plan reviewer.
+Action:
+1. List the cost categories and assumptions present; flag missing categories as OPEN QUESTION without adding amounts.
+2. Propose contingency only against named risks and explain the basis from the inputs.
+3. Separate known-risk contingency from management reserve.
+4. Draft five variance-review questions that use only the supplied figures.
+Output: Line or risk ID | Basis in input | Gap or assumption | Question or action | Owner role to confirm.
+Constraints: Do not invent rates, salaries, prices, quantities, contingency percentages, or approval limits. Do not recommend a reserve amount without input evidence.
+Self-check: Every number in the answer appears in the inputs or is a clearly labeled question; no client or personal data is present.
+Budget extract, risks, constraints: ...
+```
+
+**Check before sharing the budget:**
+
+- Each cost line has a role owner, quantity, and rate basis confirmed by finance or the accountable owner; no rate comes from AI memory.
+- Contingency traces to sized risks; management reserve is separate and under sponsor control.
+- Totals and formulas are recalculated in the approved spreadsheet before circulation.
+- Inputs are sanitized or indexed, and measured setup, review, and correction time shows a net gain.
+
 ## Try it on your project (40 minutes)
 
 Build a budget sheet for a real project -- with figures indexed or rounded if confidentiality requires (line items labelled generically: "Developer time," "Licences," "Infrastructure" -- no real vendor contracts or salary data). Columns: line item, estimated cost *with basis*, contingency assigned, actual cost to date, variance, owner.

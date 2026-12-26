@@ -319,9 +319,15 @@ AI is useful for generating coverage candidates and turning a requirement into a
 4. **Measure the net gain.** Compare manual drafting time with setup, prompting, review, and correction time. Keep the prompt only if accepted cases and coverage improve.
 
 ```
-Using only the requirement and acceptance criteria below, draft test case candidates as a table:
-Test ID | Objective | Preconditions | Steps | Test data | Expected result | Requirement source.
-Cover the happy path, negative paths, boundary values, and state changes. Do not invent a rule, threshold, or expected result. Write OPEN QUESTION where the source is silent. Do not assign priority.
+Context: Use only the requirement and acceptance criteria below.
+Role: Test analyst drafting candidate cases for review.
+Action:
+1. Cover the happy path, negative paths, boundary values, and state changes.
+2. Give each expected result a quoted source line; write OPEN QUESTION where the source is silent.
+3. Check the set for duplicate or untestable cases before returning it.
+Output: Test ID | Objective | Preconditions | Steps | Test data | Expected result | Requirement source.
+Constraints: Do not invent rules, thresholds, data, expected results, or priorities. Do not claim coverage is complete.
+Self-check: Every case has a source or OPEN QUESTION; remove any duplicate before answering.
 Requirement: ...
 Acceptance criteria: ...
 ```

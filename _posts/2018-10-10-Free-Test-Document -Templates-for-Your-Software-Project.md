@@ -204,9 +204,16 @@ AI can adapt a starter template to your team, explain what a field is for, and s
 4. **Test it on one small task.** Time how long a colleague needs to fill it, and note any field they had to ask about.
 
 ```
-Review this sanitized test-document template against these decisions: [list decisions].
-Return a table: field | decision it feeds | evidence it preserves | keep/cut/merge | generic example.
-Do not add fields you cannot tie to a decision or required evidence. Label any field you cannot map OPEN QUESTION. Do not invent standards, roles, or regulations.
+Context: The template supports these decisions: [list decisions].
+Role: Test-document reviewer improving a reusable template.
+Action:
+1. Map each field to the decision it feeds and the evidence it preserves.
+2. Mark each field keep, cut, or merge and explain any cut or merge.
+3. Supply one generic example row using placeholders such as REQ-01 and TC-01.
+4. Flag any field that cannot be mapped as OPEN QUESTION.
+Output: Field | Decision it feeds | Evidence preserved | Keep/cut/merge | Generic example.
+Constraints: Do not add fields without a decision or required evidence. Do not invent standards, roles, regulations, or client details.
+Self-check: Every kept field maps to a decision or required evidence and the example contains no real data.
 Template: ...
 ```
 

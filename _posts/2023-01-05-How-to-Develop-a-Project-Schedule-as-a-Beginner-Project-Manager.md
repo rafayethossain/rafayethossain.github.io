@@ -2,8 +2,8 @@
 layout: post
 title: Mastering the Art of Project Scheduling as a Beginner 
 subtitle: A step-by-step guide to building a realistic project schedule.
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 tags:
   [
        project management,
@@ -81,6 +81,36 @@ Now assemble the schedule: start/end dates, durations, dependencies, resources, 
 - Helps to identify potential delays and issues in advance
 
 A schedule is only useful if the team believes it. Build it with the people doing the work, then update it when reality changes.
+
+## Using AI tools to challenge a schedule draft (2026 update)
+
+AI can turn a sanitized WBS slice into candidate activities, point out missing dependencies, question an estimate basis, and suggest scenarios to check. It cannot supply real durations, staff availability, calendars, or a validated critical path. Approved tools from the [AI-era skills guide](/ai-era-skills-guide/) fit; the tool map was checked on 2026-12-26, and access and data terms vary. ChatGPT, Claude, or Gemini can critique a sanitized schedule slice; DeepSeek can re-check date arithmetic. Keep the final calculation in your scheduling tool or spreadsheet.
+
+1. **Assemble a sanitized slice.** List task IDs, durations with their basis, predecessors, role capacity, calendar facts, and the target window. Use relative weeks and role labels, not real project names, dates, or staff names.
+2. **Ask for a critique, not a plan.** Request suggested dependencies, missing estimate bases, resource conflicts, and questions for the team. Require each suggestion to cite a task ID and stay a candidate for review.
+3. **Recalculate before agreeing.** Enter accepted changes in the scheduling tool, verify the critical path and float, and check availability against real calendars. The team confirms durations and sequencing; the project manager owns the baseline.
+4. **Measure the gain.** Compare the first pass with the manual version using setup, review, and correction time, plus missed dependencies caught. Save the prompt only if the schedule is easier for the team to defend.
+
+```
+Context: Sanitized [project type] schedule slice below uses relative weeks and role labels.
+Role: Skeptical schedule reviewer.
+Action:
+1. List likely predecessor and successor links; mark each STATED (with task IDs) or SUGGESTED.
+2. For each duration, quote the basis in the inputs or write OPEN QUESTION.
+3. Test role and calendar conflicts using only stated availability.
+4. Name three assumptions that could move the finish and the evidence needed to test each.
+Output: Task ID | Issue | Suggested change | Evidence needed | Effect to check (logic / duration / resource).
+Constraints: Do not invent dates, durations, availability, task names, or rates. Do not declare a critical path validated or approve a baseline.
+Self-check: Every suggestion cites a supplied task or a clearly marked missing link; no arithmetic is presented as final.
+Tasks, durations and basis, dependencies, availability: ...
+```
+
+**Check before the schedule is baselined:**
+
+- Each duration has a named estimator and basis; AI suggestions are not estimates until the team accepts them.
+- Dependency changes are checked by the delivery team and recalculated in the scheduling tool, including critical path and float.
+- Resource use fits confirmed calendars and availability; no silent overallocation.
+- Inputs are sanitized, the baseline goes through change control, and measured review time plus errors support reuse.
 
 ## Try it on your project (45 minutes)
 

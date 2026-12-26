@@ -159,9 +159,15 @@ AI is good at turning a story and acceptance criteria into a first functional-sp
 4. **Check testability.** A tester should be able to verify each acceptance criterion without asking what it means.
 
 ```
-From the story and acceptance criteria below, draft a functional-specification slice:
-Behavior steps | Business rules (ID, condition, outcome) | Data and validation | Interfaces or UI expectations | NFR candidates | Acceptance criteria links | Open questions.
-Use only the supplied inputs. Mark assumptions ASSUMPTION and gaps OPEN QUESTION. Do not add features, priorities, or choose frameworks, libraries, or database design.
+Context: Use only the story, acceptance criteria, rules, and out-of-scope boundary below.
+Role: Business analyst expanding an agreed story into a functional-spec slice.
+Action:
+1. Describe behavior steps, business rules, data and validation, interface expectations, and NFR candidates.
+2. Link each rule or behavior to its source; mark inferences ASSUMPTION and gaps OPEN QUESTION.
+3. List edge cases needing product, development, or QA confirmation.
+Output: Area | Behavior or rule | Source | Assumption or OPEN QUESTION | Owner role to confirm.
+Constraints: Do not add features, priorities, thresholds, frameworks, libraries, or database design. Do not change the out-of-scope boundary.
+Self-check: Every behavior is traceable and no engineering design choice appears in the rules.
 Story: ...
 Acceptance criteria: ...
 Out-of-scope: ...

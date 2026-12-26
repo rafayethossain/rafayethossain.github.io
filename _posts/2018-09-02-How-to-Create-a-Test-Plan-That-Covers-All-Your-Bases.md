@@ -174,8 +174,15 @@ AI helps with structure, a first pass, and a critique of gaps. It cannot know yo
 4. **Decide with the team.** Owners set scope, schedule, risk ratings, and gates. Record decisions and versions in the plan.
 
 ```
-Using only the sanitized inputs below, draft a one-page test plan with: scope in/out, approach and test types, environments and data, entry/suspension/resumption/exit criteria, top risks with owner, deliverables, and review cadence.
-Do not invent dates, staff, budgets, thresholds, or risks. Mark missing inputs OPEN QUESTION and suggest who should answer. List three assumptions I must confirm.
+Context: Use only the sanitized inputs below.
+Role: QA planner drafting a test plan for team review.
+Action:
+1. Draft scope in/out, approach and test types, environments and data, entry/suspension/resumption/exit criteria, deliverables, risks, and review cadence.
+2. For every missing date, owner, threshold, or risk, write OPEN QUESTION and name the role to answer.
+3. List three assumptions I must confirm and any contradiction between inputs.
+Output: Section | Draft | Source input | Assumption or OPEN QUESTION.
+Constraints: Do not invent dates, headcount, budgets, thresholds, or risks. Do not mark criteria approved.
+Self-check: Every threshold is measurable and every gap has a question and owner role.
 Inputs: ...
 ```
 

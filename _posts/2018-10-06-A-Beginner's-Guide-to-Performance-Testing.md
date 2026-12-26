@@ -152,9 +152,15 @@ AI can help model a workload, draft a k6, JMeter, or Locust script, and explain 
 4. **Compare against pre-set thresholds.** Tune one variable and retest. Record what changed and whether the objective held.
 
 ```
-Using only the workload inputs below, propose a performance test plan and script outline:
-user journey | load profile | ramp | think time | metrics (p50/p95/p99, error rate, throughput) | safety checks.
-Mark every unconfirmed value ASSUMPTION and ask for confirmation. Do not invent measured results or production targets. List what could make the test invalid.
+Context: Use only the sanitized workload inputs below.
+Role: Performance test analyst proposing a safe test design.
+Action:
+1. Define user journeys, load profile, ramp, think time, metrics (p50/p95/p99, error rate, throughput), and safety checks.
+2. Mark every unconfirmed value ASSUMPTION and name the owner role who must confirm it.
+3. List inputs that could invalidate the test and what to smoke-test before the real run.
+Output: Scenario item | Proposed plan | Source input or ASSUMPTION | Confirmation owner.
+Constraints: Do not invent measured results, production targets, thresholds, or capacity. Do not run or recommend load tests against production.
+Self-check: No fabricated number appears and every assumption has a confirmation owner.
 Inputs: ...
 ```
 

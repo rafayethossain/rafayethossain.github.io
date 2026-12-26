@@ -176,8 +176,15 @@ AI can draft assertion ideas, data-driven test cases, and Postman or Newman scri
 4. **Run in sandbox and CI.** Use Collection Runner or Newman, then inspect the diff before committing any script.
 
 ```
-From this sanitized API contract, draft a Postman test checklist and one example test script. Include positive, negative, boundary, and cross-user refusal cases. For each assertion, state the expected status and body field and explain it in one line.
-Use only fields in the contract. Mark missing details OPEN QUESTION. Do not include real URLs, tokens, IDs, or personal data. Keep write tests out of production.
+Context: Use only the sanitized contract below; placeholders replace all URLs, tokens, and IDs.
+Role: API test analyst drafting Postman checks from a contract.
+Action:
+1. Cover positive, negative, boundary, error-shape, and cross-user refusal cases.
+2. For each assertion, name the contract field or rule and expected status/body evidence.
+3. Mark missing details OPEN QUESTION and list cases needing sandbox data.
+Output: Case ID | Request | Expected status and body | Assertion logic | Contract source | Open question.
+Constraints: Do not invent endpoints, fields, status codes, or behavior. Do not include real URLs, tokens, IDs, or personal data. Keep write tests out of production.
+Self-check: Every assertion is traceable to the contract and contains no real secret or personal value.
 Contract: ...
 ```
 

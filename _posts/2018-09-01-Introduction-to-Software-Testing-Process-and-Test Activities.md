@@ -210,7 +210,15 @@ AI can speed up drafting and critique across the life cycle, but each phase gate
 Use one small prompt to test phase readiness:
 
 ```
-Using only the sanitized phase artifacts below, list deliverables completed, missing entry or exit evidence, open questions, and risks for the next phase. Cite the artifact line for each finding. Do not approve a gate, assign status, or invent metrics.
+Context: Use only the sanitized phase artifacts below.
+Role: QA phase-gate reviewer.
+Action:
+1. List deliverables completed, with the artifact line that proves each.
+2. Identify missing entry or exit evidence, open questions, and risks for the next phase.
+3. For each finding, name the phase owner who must verify it.
+Output: Finding type | Evidence or missing artifact | Impact on next phase | Owner role | OPEN QUESTION.
+Constraints: Do not approve a gate, assign a pass/fail status, or invent metrics, artifacts, owners, or completion evidence. Treat unsupported deliverables as unverified.
+Self-check: Every completed deliverable cites an artifact line and every gap has an owner role or OPEN QUESTION.
 Artifacts: ...
 ```
 

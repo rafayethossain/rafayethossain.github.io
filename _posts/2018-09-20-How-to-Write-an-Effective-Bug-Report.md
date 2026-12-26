@@ -237,9 +237,15 @@ AI can turn rough notes into a structured report and point out missing evidence.
 4. **Set severity and priority yourself.** Use your organization's definitions and give a one-line rationale for each.
 
 ```
-Rewrite these sanitized bug notes into a report with:
-Title | Environment | Steps to reproduce | Expected result | Actual result | Frequency | Evidence | Severity rationale | Priority rationale.
-Do not guess missing facts, root cause, severity, or priority. Write MISSING for absent fields and list the evidence I still need to collect.
+Context: Use only the sanitized notes below.
+Role: QA editor turning rough notes into a reviewable bug report.
+Action:
+1. Populate each field from observed evidence; write MISSING for absent facts.
+2. Separate observed behavior from any suspected cause and list evidence still needed.
+3. Flag steps another person could not reproduce from the notes.
+Output: Title | Environment | Steps to reproduce | Expected result | Actual result | Frequency | Evidence | Severity rationale | Priority rationale.
+Constraints: Do not guess facts, root cause, severity, or priority. Do not merge multiple defects. Exclude customer names, tokens, and internal URLs.
+Self-check: Each step is reproducible from observed evidence and every gap is marked MISSING.
 Notes: ...
 ```
 

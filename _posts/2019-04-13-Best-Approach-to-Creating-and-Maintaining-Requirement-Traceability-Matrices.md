@@ -106,9 +106,15 @@ AI can propose candidate links, find orphan rows, and draft a coverage summary f
 4. **Use gap questions.** Ask for orphan requirements, unlinked failed tests, and requirements whose only link looks like a nearby test. Assign follow-up dates.
 
 ```
-Using only the rows below, propose an RTM candidate table:
-Req ID | Requirement summary | Candidate design IDs | Candidate test IDs | Candidate defect IDs | Evidence/rationale | Human check (open).
-Use only IDs present in the data. Do not invent IDs, links, or Pass status. Write NOT IN TRACE DATA when evidence is missing. List orphan requirements, failed tests without defect links, and weak links separately for review.
+Context: Use only the requirement, design, test, and defect rows below.
+Role: Traceability analyst proposing links for human review.
+Action:
+1. Propose only links supported by matching IDs or explicit content; give a one-line reason for each.
+2. List orphan requirements, failed tests without defect links, and weak nearby-only links separately.
+3. Flag missing evidence as NOT IN TRACE DATA.
+Output: Req ID | Requirement summary | Candidate design/test/defect IDs | Evidence/rationale | Human check.
+Constraints: Do not invent IDs, links, coverage, or Pass status. Leave Human check OPEN.
+Self-check: Every proposed ID exists in the data and no row is marked Pass.
 Data: ...
 ```
 

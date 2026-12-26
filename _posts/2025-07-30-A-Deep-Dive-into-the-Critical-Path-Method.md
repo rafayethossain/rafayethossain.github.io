@@ -3,8 +3,8 @@ layout: post
 title: "A Deep Dive into the Critical Path Method (CPM)"
 subtitle: "Find the longest path, protect zero-float tasks, and know CPM's limits"
 date: 2025-07-30
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
 description: "Explore the Critical Path Method (CPM) in project management. Learn how to identify critical tasks, calculate project duration, and optimize schedules for efficient project delivery."
 tags: [project management, critical path method, CPM, project scheduling, project planning, task dependencies, project timeline]
@@ -144,6 +144,36 @@ While often compared, CPM, PERT (Program Evaluation and Review Technique), and G
 *   **CPM:** Focuses on identifying the critical path and determining the minimum project completion time, assuming fixed task durations.
 *   **PERT:** Estimates project duration by considering the probabilistic nature of task durations (optimistic, most likely, and pessimistic scenarios), making it suitable for projects with uncertain task times.
 *   **Gantt Chart:** A visual representation of the project schedule, outlining tasks, durations, and dependencies in a bar chart format. It can be used in conjunction with CPM to visualize the critical path.
+
+## Using AI tools to check CPM logic and arithmetic (2026 update)
+
+AI can walk through the forward and backward passes, test whether a stated critical path matches an activity table, and suggest which assumption or missing dependency to check next. It cannot set real durations, invent dependencies, or replace recalculation in a scheduling tool. Use approved tools from the [AI-era skills guide](/ai-era-skills-guide/) (map checked on 2026-12-26; access and data terms vary). ChatGPT, Claude, or Gemini can explain the passes and critique a sanitized network; DeepSeek can re-check table arithmetic. The scheduling tool or spreadsheet remains the calculation of record.
+
+1. **Give a small sanitized activity table.** Include task IDs, durations with basis, and predecessors. Use relative days or weeks, not real project names or dates; keep the network to a size a reviewer can check by hand.
+2. **Ask for a worked pass and a critique.** Require ES, EF, LS, LF, total float, path sums, and the named critical path. Also ask for missing-dependency questions, near-critical paths, and resource or calendar constraints the model does not show.
+3. **Recalculate independently.** Recompute each value in a spreadsheet or scheduling tool, check that path sums match the forward pass, and confirm float = 0 on the critical path. Validate the activity list and dependencies with the people doing the work.
+4. **Measure error detection.** Compare assisted and manual review time and count arithmetic or logic errors caught before they reached the baseline. Keep the prompt if it reduces those errors.
+
+```
+Context: Sanitized [project type] activity table below: ID, duration and estimate basis, predecessors. Durations are inputs I own.
+Role: CPM reviewer and tutor.
+Action:
+1. Perform forward and backward passes; show ES, EF, LS, LF, total float, and the formula used for each row.
+2. List every path with its summed duration and name the critical path.
+3. Flag missing dependency evidence, near-critical paths, and any calendar or resource constraint not represented.
+4. Give a separate arithmetic check I can run by hand.
+Output: Activity table | Path table | Issues: Type | Evidence needed | Question for owner.
+Constraints: Do not invent tasks, dependencies, durations, dates, resources, or float. If predecessors are insufficient, write OPEN QUESTION instead of assuming a network. Do not call the result a validated baseline.
+Self-check: Re-add each path and verify EF = ES + duration, LS = LF - duration, and float = LS - ES before answering.
+Activities and dependencies: ...
+```
+
+**Check before using the result:**
+
+- Every ES, EF, LS, LF, and float value is independently recalculated, and the critical path has zero float in the verified table.
+- Every duration has a named estimate basis; changes to duration or dependencies are owned and approved by the team.
+- Resource and calendar constraints are checked separately, and near-critical tasks with small float remain visible.
+- Inputs are sanitized, and measured arithmetic errors caught plus review time justify reuse.
 
 ## Try it on your project (45 minutes)
 

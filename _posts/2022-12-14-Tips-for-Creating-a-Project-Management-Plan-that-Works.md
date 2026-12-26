@@ -2,8 +2,8 @@
 layout: post
 title: "5 Practical Tips for a Project Management Plan That Works"
 subtitle: "How to build a project plan that helps the team, not just the paperwork."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 tags:
   [
        project management,
@@ -153,6 +153,36 @@ Most project managers define scope too broadly ("build an e-commerce website") o
 5. **Establish your project health dashboard with leading indicators**
 
 A good plan won't prevent every problem. But it will help you notice problems earlier and respond with less chaos.
+
+## Using AI tools to test plan consistency (2026 update)
+
+AI can cross-check a sanitized plan for contradictions, gaps, and unsupported assumptions across scope, stakeholders, schedule, communication, risk, and budget. It cannot approve the plan, choose trade-offs, or know whether a date or owner is real. Approved tools from the [AI-era skills guide](/ai-era-skills-guide/) fit; the map was checked on 2026-12-26, and access and data terms vary. ChatGPT, Claude, or Gemini can review a sanitized extract; Gemini Notebook or Claude Projects can hold approved plan sections if permitted; Microsoft Copilot can work in an approved Word or Excel file under tenant permissions.
+
+1. **Build a labeled input pack.** Supply short excerpts tagged `[SCOPE]`, `[STAKE]`, `[TIME]`, `[COMMS]`, `[RISK]`, and `[BUDGET]`, with known gaps noted. Remove client and personal details unless the approved tool and permissions cover them.
+2. **Ask for a trace and a contradiction list.** Require each finding to quote the section or say which section is missing. For every gap, ask for a question and the accountable role, not a filled-in answer.
+3. **Review with owners and test estimates.** Walk through findings with the people accountable for each section. For schedule estimates, the team supplies optimistic, most likely, and pessimistic values; check PERT arithmetic separately and size buffers from your own estimate-vs-actual history.
+4. **Measure plan use.** Track ownerless rows closed, contradictions resolved, and review time. Keep the workflow only if owners find the plan more usable during the project.
+
+```
+Context: Sanitized plan excerpts below are labeled [SCOPE], [STAKE], [TIME], [COMMS], [RISK], and [BUDGET].
+Role: Independent project-plan reviewer.
+Action:
+1. Trace outcome to scope item, milestone, risk owner, and review date.
+2. List contradictions, missing owners, unsupported dates or figures, and leading indicators with no threshold.
+3. For each gap, write OPEN QUESTION and one question for the accountable role; do not fill it yourself.
+4. Name three assumptions the plan depends on and evidence that would test each.
+Output: Area | Finding | Evidence quote or ID | Type (contradiction / missing / assumption) | Question for owner.
+Constraints: Do not rewrite the plan, invent dates, costs, owners, or thresholds, remove exclusions, or approve the plan.
+Self-check: Every finding quotes a supplied section or names a missing one; separate fact from suggestion.
+Plan extracts: ...
+```
+
+**Check before the plan is approved:**
+
+- Each finding was checked against the original plan; no new scope, dates, costs, or commitments remain.
+- Ownerless rows and contradictions have an owner and a review date; the sponsor and team approve the plan and trade-offs.
+- Three-point estimates come from the team, their arithmetic is checked, and buffers are calibrated from real history rather than a copied percentage.
+- Inputs were sanitized and the measured review cycle shows fewer gaps or faster decisions.
 
 ## Try it on your project (45 minutes)
 

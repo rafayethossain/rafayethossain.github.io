@@ -3,8 +3,8 @@ layout: post
 title: "A Beginner's Guide to Earned Value Management (EVM)"
 subtitle: "PV, EV, AC, CPI, SPI, and forecasting -- with worked formulas and honest limits"
 date: 2025-07-30
-last-updated: 2026-12-13
-last_modified_at: 2026-12-13
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
 description: "Learn the fundamentals of Earned Value Management (EVM) with this beginner-friendly guide. Understand key metrics, benefits, and a step-by-step approach to implementing EVM for better project control."
 tags: [project management, EVM, earned value management, project control, project performance, project metrics, project budgeting]
@@ -131,6 +131,36 @@ Implementing Earned Value Management typically involves several steps:
 - Percent-complete is often estimated subjectively -- prefer objective rules (0/100, 50/50, weighted milestones).
 - SPI trends to 1.0 at completion even on late projects, so track schedule slip against baseline dates as well.
 - Small projects may not repay the reporting overhead; scale the cadence to project size.
+
+## Using AI tools to explain and check EVM calculations (2026 update)
+
+AI can explain PV, EV, AC, and the derived indices, check formula substitution, and draft a plain-language variance note. It cannot make percent-complete measurement objective, invent project data, or decide which forecast assumption fits. Use approved tools from the [AI-era skills guide](/ai-era-skills-guide/) (map checked on 2026-12-26; access and data terms vary). ChatGPT, Claude, or DeepSeek can explain and check sanitized calculations; a spreadsheet remains the calculation of record. Index or express confidential cost data as percentages before using an unapproved or personal tool.
+
+1. **Prepare the minimum data set.** Supply period, PV, EV, AC, BAC, the percent-complete rule with evidence, and whether remaining work differs from work done. Mask or index confidential costs; do not upload raw contract detail.
+2. **Ask for formulas, substitutions, and assumptions.** Require CV, SV, CPI, SPI, EAC, and TCPI with arithmetic shown. The common `EAC = BAC / CPI` forecast is allowed only with the assumption stated; if remaining work differs, ask for a fresh bottom-up estimate instead.
+3. **Recalculate and test the story.** Recompute every metric in a spreadsheet, check signs, verify denominator issues, and confirm progress against delivery evidence. The project manager chooses the forecast view and any corrective action; the assistant only explains the arithmetic.
+4. **Measure accuracy and time.** Compare with the manual calculation, count formula or interpretation errors caught, and track whether review time falls. Keep the prompt only if the numbers and narrative remain trustworthy.
+
+```
+Context: Sanitized [project type] data below: period, PV, EV, AC, BAC, percent-complete rule, and evidence note.
+Role: EVM calculation checker and plain-language reviewer.
+Action:
+1. Compute CV = EV - AC, SV = EV - PV, CPI = EV / AC, and SPI = EV / PV, showing substitution.
+2. Compute EAC = BAC / CPI, label it conditional on future efficiency matching past, and note when a bottom-up estimate is needed instead.
+3. Compute TCPI = (BAC - EV) / (BAC - AC) and compare it with CPI.
+4. Draft a three-sentence status note from the computed results only.
+Output: Formula | Substitution | Result | Caveat; then assumptions and OPEN QUESTIONS.
+Constraints: Do not invent PV, EV, AC, BAC, progress, dates, causes, or forecasts. Do not call a subjective percent-complete objective. Flag division by zero as NOT COMPUTABLE.
+Self-check: Verify every arithmetic result and sign before drafting the note.
+Data and rules: ...
+```
+
+**Check before reporting EVM:**
+
+- PV, EV, AC, and BAC trace to the baseline and approved progress evidence; the percent-complete rule is stated.
+- Every index is independently recomputed, signs agree with whether CPI and SPI are above or below 1.0, and zero denominators are flagged.
+- EAC states its assumption, TCPI is compared with CPI, and no cause or corrective action is invented.
+- Inputs are sanitized or indexed, and measured corrections plus review time show a net gain.
 
 ## Try it on your project (40 minutes)
 

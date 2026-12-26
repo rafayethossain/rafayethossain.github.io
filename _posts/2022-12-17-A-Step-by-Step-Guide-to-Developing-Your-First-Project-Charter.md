@@ -12,8 +12,8 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 related_posts:
   - url: "/2019-02-07-Project-Initiation-Business-Analysis-Activities/"
     note: "early project work."
@@ -211,6 +211,36 @@ A good project charter doesn't need to be long. It needs to make the project's p
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Charter milestones stay high level; detailed dates live in the schedule after authorization.</figcaption>
 </figure>
+
+## Using AI tools to draft and test a charter (2026 update)
+
+AI can organize approved sponsor inputs into charter sections, test whether objectives and success criteria are SMART, and expose missing scope boundaries or delegated authority. It cannot choose the sponsor's objective, funding envelope, authority limit, or success target. Use approved tools from the [AI-era skills guide](/ai-era-skills-guide/) (map checked on 2026-12-26; access and data terms vary). ChatGPT, Claude, or Gemini can draft from a sanitized sponsor brief; Microsoft Copilot can work in an approved Word draft under tenant permissions.
+
+1. **Collect sponsor inputs and sanitize them.** Use only approved inputs: purpose, expected outcomes, scope and exclusions, funding basis, high-level milestones, roles, constraints, and success measures. Index or round figures that are confidential.
+2. **Ask for a draft with every claim sourced.** Require each section to cite an input or be marked `OPEN QUESTION` or `ASSUMPTION`. Apply a SMART test to each objective and success criterion: specific, measurable, achievable, relevant, and time-bound.
+3. **Review with the sponsor and project manager.** Check scope exclusions, budget basis, success measures, milestones, and delegated authority. Write the executive summary last. Only the sponsor or authorizing body approves the charter; record the approved version and any later amendment.
+4. **Measure review quality.** Track open questions resolved, review rounds, and time saved against the manual draft. Keep the prompt if the charter is clearer and no unsupported commitment survives.
+
+```
+Context: Sanitized sponsor inputs for a [project type] are below; this output is a draft, not an authorization.
+Role: Charter drafting assistant supporting the sponsor and project manager.
+Action:
+1. Draft purpose, measurable objective, scope in/out, benefits and costs, risks and assumptions, success criteria, high-level milestones, stakeholders, and PM authority.
+2. Test each objective and success criterion for SMART: specific, measurable, achievable, relevant, time-bound; show what is missing.
+3. Flag gaps in authority, funding basis, baseline, measurement point, or scope boundary.
+Output: Section | Draft text | Input source/ID | SMART or gap note | OPEN QUESTION and role to confirm.
+Constraints: Do not invent money, dates, benefits, goals, delegated limits, commitments, or stakeholder approvals. Label inferences ASSUMPTION. Do not call the charter approved.
+Self-check: Remove any sentence that cannot be traced to an input or clearly labeled draft question.
+Sponsor inputs: ...
+```
+
+**Check before sponsor review:**
+
+- Every figure, date, objective, target, and delegated limit traces to an input or is an open question with an owner.
+- Each objective and success criterion states a metric, baseline or threshold, measurement point, and timeframe, or is flagged as incomplete.
+- Scope exclusions and the project manager's authority are explicit; the sponsor alone approves the charter.
+- Inputs are sanitized, and measured review rounds and questions show whether the draft helped.
+
 ## Try it on your project (40 minutes)
 
 Draft a 1-2 page charter for a real forthcoming effort (label it "Project A"; roles and generic deliverables only -- no real names, figures, or dates you cannot share; use indexed amounts if needed). Fill every row; write the executive summary *last*:

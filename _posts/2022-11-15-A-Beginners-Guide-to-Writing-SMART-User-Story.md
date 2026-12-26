@@ -3,8 +3,8 @@ layout: post
 title: "How to Write SMART User Stories and Epics"
 subtitle: "A practical guide to writing clear user stories, epics, and acceptance criteria."
 share-description: "Learn how to write SMART user stories and epics with clear acceptance criteria, examples, and best practices."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 tags: [user stories, epics, agile, scrum, requirements, acceptance criteria, smart goals]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -146,6 +146,37 @@ Good user stories are small, clear, and testable. If a story is vague, the accep
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Story anatomy: epic outcome, story slice, testable criteria, done check.</figcaption>
 </figure>
+
+## Using AI tools to critique and split user stories (2026 update)
+
+AI can rewrite weak stories, test them against SMART and INVEST, draft Given/When/Then acceptance criteria, and suggest slices. It cannot decide real user value, priority, or what the product owner and team agree is in scope. Use approved tools from the [AI-era skills guide](/ai-era-skills-guide/) (map checked on 2026-12-26; access and data terms vary). ChatGPT, Claude, or Gemini can critique sanitized story drafts; Claude Projects or Gemini Notebook can keep approved product context if that use is permitted.
+
+1. **Supply the story and its boundaries.** Give the sanitized draft, user role, product goal, known business rules, and constraints. Do not paste the raw backlog or customer data; use generic roles and labels.
+2. **Ask for a SMART and INVEST critique plus criteria.** Require one-line evidence for each criterion and Given/When/Then criteria tied to an input. Where a rule is not supplied, require `OPEN QUESTION`; where a story holds several outcomes, ask for slices.
+3. **Agree the story with the product owner and team.** Confirm value, priority, size, and testability. The team estimates; AI does not assign story points or priority. Hand the rewritten story to someone outside the conversation to check whether it can be tested without follow-up questions.
+4. **Measure readiness and rework.** Track clarification questions, criteria changed after refinement, and time saved. Keep the prompt if stories reach a shared definition of ready with fewer follow-ups.
+
+```
+Context: Sanitized [product type] draft story, product goal, known rules, and constraints are below.
+Role: Agile requirements reviewer.
+Action:
+1. Rewrite the story as As a [role], I want [one goal], so that [benefit], using only the supplied role, goal, and benefit.
+2. Assess SMART for the goal and plan, and INVEST for story readiness; give one-line evidence for each criterion.
+3. Draft Given/When/Then acceptance criteria for agreed behavior; mark any unsupplied rule OPEN QUESTION instead of inventing it.
+4. If the story holds more than one outcome, propose slices and state the value each delivers.
+Output: Rewritten story | SMART table | INVEST table | Acceptance criteria | Open questions | Suggested slices.
+Constraints: Do not invent users, benefits, rules, thresholds, priorities, estimates, or technical design. Do not mark priority or size agreed. Use no customer data.
+Self-check: Every acceptance criterion is testable and traces to an input; remove unsupported claims before answering.
+Story and inputs: ...
+```
+
+**Check before the story enters a sprint:**
+
+- The product owner confirms the user, benefit, and priority; the team confirms size and estimate.
+- Each acceptance criterion is testable, linked to an agreed rule, and written in Given/When/Then form where useful.
+- SMART and INVEST failures are fixed rather than waived, and each slice delivers value on its own.
+- Inputs are sanitized, a fresh reader has no blocking questions, and measured rework or clarification questions trend down.
+
 ## Try it on your project (35 minutes)
 
 Rewrite three weak stories from your current backlog (paraphrased; generic roles like "customer" or "support agent" -- no real product names). For each, apply both checks from this post and add acceptance criteria in Given/When/Then form:

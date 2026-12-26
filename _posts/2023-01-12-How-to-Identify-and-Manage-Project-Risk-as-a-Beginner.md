@@ -2,8 +2,8 @@
 layout: post
 title: Learn How to Proactively Manage Risks to Keep Your Project on Track 
 subtitle: A beginner's guide to identifying and managing project risks.
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-26
+last_modified_at: 2026-12-26
 tags:
   [
        project management,
@@ -93,6 +93,37 @@ Effective risk management doesn't mean predicting everything. It means spotting 
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Risk loop: owners, triggers and contingencies turn worries into management.</figcaption>
 </figure>
+
+## Using AI tools to expand and test a risk register (2026 update)
+
+AI can suggest risks from sanitized scope and assumptions, sharpen cause-event-consequence wording, and point out rows missing a trigger, owner, or response. It cannot rate probability or impact for your project, accept risk on the team's behalf, or invent historical incidents. Use approved tools from the [AI-era skills guide](/ai-era-skills-guide/) (map checked on 2026-12-26; access and data terms vary). ChatGPT, Claude, or Gemini can facilitate a register review; Claude Projects or Gemini Notebook can hold an approved, sanitized project extract if permitted.
+
+1. **Set the rating bands and sanitize inputs first.** Define probability and impact bands for this project before any rating. Provide only generic scope facts, assumptions, dependencies, and an anonymized register; remove names, security details, and client identifiers.
+2. **Ask for candidates and missing fields.** Require each risk to use cause -> event -> consequence and cite an input line. Ask AI to test whether each response addresses the cause and to list evidence needed for rating.
+3. **Rate and own the register as a team.** Risk owners assign probability, impact, response, trigger, contingency, and review date using evidence. Delete generic or unsupported rows; record accepted risks explicitly.
+4. **Measure quality, not volume.** Track useful new risks kept, generic suggestions rejected, and correction time. Keep the workflow if the register becomes more complete and owned, not merely longer.
+
+```
+Context: Sanitized [project type] scope notes, assumptions, dependencies, and current register are below; probability and impact bands are [bands].
+Role: Risk workshop facilitator.
+Action:
+1. Suggest up to eight additional threats or opportunities stated as cause -> event -> consequence, each with a source line.
+2. For existing rows, flag missing owner, trigger, response, or contingency as OPEN QUESTION.
+3. Test each response against the cause, not only the consequence.
+4. List evidence needed before rating probability and impact.
+Output: ID | Type (threat/opportunity) | Cause -> event -> consequence | Source | Missing field | Response test | Evidence needed.
+Constraints: Do not assign probability or impact values, invent incidents, name people, or accept, transfer, or close a risk. Drop any generic risk unsupported by the inputs.
+Self-check: Reject your own suggestion if it cannot be tied to a supplied scope item, assumption, or dependency.
+Scope, assumptions, register: ...
+```
+
+**Check before the register is used:**
+
+- Every retained risk is traceable to a source, stated as cause -> event -> consequence, and has an owner, response, trigger, contingency, and review date.
+- Probability and impact ratings come from informed people using pre-agreed bands and stated evidence, not from the assistant.
+- Risk acceptance and response choices are approved by the accountable owner; opportunities have owners too.
+- Inputs are sanitized, and measured review time plus valid new risks support keeping the workflow.
+
 ## Try it on your project (40 minutes)
 
 Start (or refresh) a risk register for your current project -- generic risk descriptions and role owners only ("key reviewer unavailable," owner: "PM"; no real names, systems, or client details). Define your probability/impact bands *before* rating anything (for example, impact high = more than the slip/cost your project agrees it cannot absorb -- write your own band definitions in days/cost terms):
