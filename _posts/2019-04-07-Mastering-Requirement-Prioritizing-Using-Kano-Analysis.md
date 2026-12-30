@@ -20,8 +20,14 @@ related_posts:
   - url: "/a-b-testing-for-business-analysts/"
     note: "validate feature ideas with real data."
 topic: "Business Analysis"
+permalink: "/2019-04-07-Mastering-Requirement-Prioritizing-Using-Kano-Analysis/"
+date: 2019-04-07
+author: "Rafayet Hossain"
+description: "How to run a Kano analysis study, classify must-be, performance, and delighter requirements, and use the results to prioritize a backlog."
+categories: [business analysis, requirements]
+canonical_url: "https://rafayethossain.github.io/2019-04-07-Mastering-Requirement-Prioritizing-Using-Kano-Analysis/"
+meta_keywords: "kano analysis a practical guide to prioritizing requirements, business system analysis, system analysis, business analysis, kano analysis, requirements prioritization"
 ---
-
 As a business analyst, one of your most important tasks is prioritizing requirements. This process involves identifying the most critical requirements for a project and then allocating resources to meet those requirements. Requirement prioritization is a complex process, and there are many methods you can use to accomplish it. In this guide, we will introduce you to Kano Analysis, a powerful method for requirement prioritization that can help you make better decisions and achieve better project outcomes. For the basics, see [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/). You can also compare this with the [MoSCoW Method](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/).
 
 
@@ -120,6 +126,7 @@ Kano analysis is useful when you need more than a simple high/medium/low list. I
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Kano categories from paired functional/dysfunctional answers -- per segment, never averaged.</figcaption>
 </figure>
+
 ## Try it on your project (40 minutes)
 
 Run a miniature Kano study on five features of your own product area (label features F1-F5; respondents described by segment only -- "new users," "support staff" -- no real names or organizations):

@@ -24,8 +24,14 @@ related_posts:
   - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
     note: "what comes after the charter."
 topic: "Project Management"
+permalink: "/2022-12-17-A-Step-by-Step-Guide-to-Developing-Your-First-Project-Charter/"
+date: 2022-12-17
+author: "Rafayet Hossain"
+description: "How to prepare a first project charter: purpose, key elements, scope, benefits, risks, success measures, milestones, and stakeholder sign-off."
+categories: [project management]
+canonical_url: "https://rafayethossain.github.io/2022-12-17-A-Step-by-Step-Guide-to-Developing-Your-First-Project-Charter/"
+meta_keywords: "how to prepare your first project charter effectively, project management, project manager"
 ---
-
 A project charter is the short authorizing document that formally starts a project: why it exists, what success looks like, who is accountable, and how much authority and funding the project manager has. It is deliberately brief — detailed plans come after authorization. This guide walks through each charter section with one worked example.
 
 

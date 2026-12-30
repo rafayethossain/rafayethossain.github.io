@@ -37,16 +37,6 @@ topic: "Project Management"
 
 If you're new to the world of project management, you've probably heard the terms "Agile" and "Scrum" thrown around. But what do they actually mean? This guide breaks down the Scrum framework into its accountabilities, events, and artifacts, using current (2020) Scrum Guide terminology.
 
-## Key Takeaways
-
-- **Agile is a mindset, Scrum is a framework:** Agile is a set of principles, while Scrum is a specific framework for implementing those principles.
-- **Scrum is about iterative development:** Work is broken down into short cycles called Sprints, allowing for continuous feedback and improvement.
-- **One Scrum Team, three accountabilities:** Product Owner, Scrum Master, and Developers (the 2020 Guide dropped the separate "Developers" sub-team).
-- **There are five core Scrum events:** The Sprint, Sprint Planning, Daily Scrum, Sprint Review, and Sprint Retrospective.
-- **Scrum uses three main artifacts:** The Product Backlog, the Sprint Backlog, and the Increment.
-
----
-
 ## What is Agile?
 
 **Agile** is a mindset and a set of principles for software development that values:
@@ -58,8 +48,6 @@ If you're new to the world of project management, you've probably heard the term
 
 Agile methodologies, like Scrum, are designed to be flexible and adaptive, allowing teams to respond quickly to changing requirements and market conditions.
 
----
-
 ## What is Scrum?
 
 **Scrum** is a lightweight framework for developing and sustaining complex products. It provides a structure for teams to collaborate, learn from experience, self-organize, and continuously improve. Scrum is built on three pillars:
@@ -68,11 +56,9 @@ Agile methodologies, like Scrum, are designed to be flexible and adaptive, allow
 2.  **Inspection:** Regular checks on progress and artifacts to detect any undesirable variances.
 3.  **Adaptation:** Prompt adjustments to the process or product based on insights from inspection.
 
----
-
 ## Main components of Scrum Framework
 
-The Scrum framework provides a structured approach to Agile project management. The Scrum framework consists of three roles, five events, and three artifacts.
+The Scrum framework provides a structured approach to Agile project management. The [2020 Scrum Guide](https://scrumguides.org/scrum-guide.html) describes three accountabilities, five events, and three artifacts.
 
 ## The three accountabilities
 
@@ -111,13 +97,12 @@ A daily 15-minute meeting where the team members discuss progress and plan their
   - No issues or concerns raised during the meeting are allowed to be ignored due to the lack of time. Issues or concerns ought to be recorded by the Scrum Master and needs to be specifically handled after the meeting.
 
 4. Sprint Review:
-   A meeting where the team presents the work completed during the sprint to the Product Owner and stakeholders.
+   A working session where the Scrum Team and stakeholders inspect the outcome of the Sprint and progress toward the Product Goal, then adapt the Product Backlog.
 
-- Take place in the form of a demo of the new features.
-- Backlog items that are not completed shall not be demonstrated.
-- Incomplete items shall be taken back into the Scrum Product Backlog, re-estimated and completed in on of the following Sprints.
-- Should be kept very informal. No PowerPoint slides should be used and time for preparation and performing the meeting should be limited.
-- Scrum Product Owner inspects the implemented backlog entries and accepts the solution or adds new stories to the Scrum Product Backlog to adapt the functionality.
+- The team shows what was built and discusses what changed in the business or market since planning.
+- Backlog items that are not complete are not presented as done; they return to the Product Backlog for re-estimation and are candidates for a future Sprint.
+- The Product Owner and stakeholders discuss which backlog items to do next. The review is about inspecting the outcome and adapting the backlog, not a formal accept-or-reject gate for each item.
+- Keep time for real conversation with stakeholders rather than a one-way slide presentation. The event is timeboxed to four hours for a one-month Sprint; shorter Sprints usually need less.
 
 5. Sprint Retrospective:
    A meeting where the team reflects on the previous sprint and identifies areas for improvement.
@@ -126,16 +111,15 @@ A daily 15-minute meeting where the team members discuss progress and plan their
 - An integral part of the “inspect and adapt” process.
 - Actionable suggestion to improve performance should be available at the end of the meeting.
 - All team members reflect on the past Sprint and check three things:
-  - What went well during the Sprint, what didn’t.
-  - What improvements could be made in the next Sprint.
+  - What went well during the Sprint.
+  - What didn't go well, including how people interacted, the process, and the tools.
+  - What one improvement to make in the next Sprint, with an owner.
 
 ### Rules & Norms:
 
 - Time and location of the Daily Scrum Meeting.
 - The Definition Of Done (DoD) used to decide if work is finished or not.
 - Code guidelines.
-
----
 
 ## The three artifacts and their commitments
 
@@ -161,10 +145,10 @@ To implement Scrum, follow these steps:
   The Developers and Product Owner work together to select the features and requirements that will be completed during the upcoming sprint.
 
 - Conduct Daily Scrums:
-  The Developers meets daily to discuss progress and plan work for the day.
+  The Developers meet daily to inspect progress toward the Sprint Goal and adapt the plan for the day.
 
 - Conduct Sprint Review:
-  The Developers presents the work completed during the sprint to the Product Owner and stakeholders.
+  The Scrum Team and stakeholders inspect the Sprint outcome and adapt the Product Backlog.
 
 - Conduct Sprint Retrospective:
   The team reflects on the previous sprint and identifies areas for improvement.
@@ -178,16 +162,14 @@ To implement Scrum, follow these steps:
 
 ## Scrum User Stories
 
-- The entries in the Scrum Product Backlog.
-- Tells a short story about someone using the product.
-- Focus on exactly what the user needs without going into the details on how to achieve it.
-- Be a descriptive sentence.
+User stories are one common way to phrase Product Backlog items: a short description of a need from a user's point of view, focused on the outcome rather than the implementation. They are a backlog writing convention, not a required Scrum artifact; see [writing SMART user stories](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/) and [from user stories to functional specifications](/user-stories-to-functional-specifications/) for how to split and refine them.
 
 ## Distributed Scrum Teams
 
-- Can slide the teams in different manners as Component or Feature teams or Both.
-- Component Team — each team is only responsible for the implementation for dedicated components in the system. For example, User Interface, Business Logic and Infrastructure.
-- Feature Team — fully responsible for implementation on of user stories as contained in the Scrum Backlog.
+There are two common ways to split work across multiple teams, and some organizations use both:
+
+- Component team — responsible for implementation of a dedicated part of the system, such as the user interface, business logic, or infrastructure.
+- Feature team — responsible for end-to-end delivery of user stories or features from the Product Backlog.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 700 165" width="700" role="img" aria-label="Scrum events cycle within a sprint: planning, daily scrum adaptation, review, retrospective, then the next sprint begins." style="max-width:100%;height:auto">
@@ -195,6 +177,7 @@ To implement Scrum, follow these steps:
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Scrum events loop per sprint; commitments make each artifact inspectable.</figcaption>
 </figure>
+
 ## Try it on your project (40 minutes)
 
 Take one backlog item from your current work (anonymized as "Item A") and walk it through a full sprint on paper using the 2020 Guide checklist from this post:
@@ -207,7 +190,7 @@ Take one backlog item from your current work (anonymized as "Item A") and walk i
 | Review: item inspected against the Definition of Done | Met DoD = presented as done; not met = returns to Product Backlog | |
 | Retrospective: one improvement agreed for next sprint | Written, owned | |
 
-Finish the walk by checking the three artifacts each carry their commitment: Product Backlog -> Product Goal, Sprint Backlog -> Sprint Goal, Increment -> Definition of Done. Burndown charts and person-hour estimates are optional forecasting practices some teams use -- they are not required Scrum artifacts, so do not let their absence fail this exercise or their presence substitute for the commitments.
+Finish the walk by checking the three artifacts each carry their commitment: Product Backlog -> Product Goal, Sprint Backlog -> Sprint Goal, Increment -> Definition of Done. Burndown charts and person-hour estimates are optional forecasting practices, not required artifacts or commitments.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|

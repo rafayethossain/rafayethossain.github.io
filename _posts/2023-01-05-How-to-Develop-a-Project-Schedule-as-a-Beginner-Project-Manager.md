@@ -24,8 +24,14 @@ related_posts:
   - url: "/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/"
     note: "fit the schedule into the full plan."
 topic: "Project Management"
+permalink: "/2023-01-05-How-to-Develop-a-Project-Schedule-as-a-Beginner-Project-Manager/"
+date: 2023-01-05
+author: "Rafayet Hossain"
+description: "A step-by-step guide to building a realistic project schedule: scope, tasks, dependencies, durations, milestones, and a 2026 AI schedule check."
+categories: [project management]
+canonical_url: "https://rafayethossain.github.io/2023-01-05-How-to-Develop-a-Project-Schedule-as-a-Beginner-Project-Manager/"
+meta_keywords: "mastering the art of project scheduling as a beginner, project management, project manager"
 ---
-
 A project schedule turns the approved scope into dated, sequenced work. This guide builds one step by step with a small scenario: define deliverables, break them into tasks (see [WBS](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/)), sequence and estimate them, add resources and calendars, then baseline and maintain the schedule.
 
 

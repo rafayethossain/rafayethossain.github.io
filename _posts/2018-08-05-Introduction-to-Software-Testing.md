@@ -42,16 +42,6 @@ If you're starting out in QA, or you work with developers and want to understand
 - **Students** learning software quality.
 - **Product managers and business analysts** who need to understand how quality is checked before release.
 
-## Key takeaways
-
-*   **Testing shows defects, not their absence:** Testing can demonstrate that defects exist. It cannot prove a system has none, so plan coverage by risk.
-*   **Verification vs. Validation:** Verification asks "Are we building the product right?" while validation asks "Are we building the right product?"
-*   **STLC is a structured process:** The Software Testing Life Cycle guides testers through a systematic approach to quality assurance.
-*   **Functional vs. Non-Functional Testing:** Functional testing verifies what the software does, while non-functional testing assesses how well it performs.
-*   **Earlier is usually cheaper:** Defects found before release normally need less rework than defects found by users in production.
-
-
-
 ## What is Software Testing?
 
 Software testing is the process of evaluating a software application to identify defects, ensure it meets specified requirements, and verify its fitness for use. It's a critical part of the Software Development Life Cycle (SDLC) that helps deliver high-quality products to end-users.
@@ -162,7 +152,6 @@ For a more detailed breakdown, see our guide on [Software Testing Types](/softwa
 
 Start with tools your team already uses. A spreadsheet or issue tracker is enough to learn the craft; add specialist tools when volume or risk justifies them.
 
-
 *   **Test Management:** Jira, TestRail
 *   **Automation Testing:** Selenium, Cypress
 *   **API Testing:** Postman, Swagger UI
@@ -179,7 +168,6 @@ A2: Entry-level roles exist, but hiring varies by market. Employers usually look
 **Q3: What are the most important skills for a software tester?**
 A3: Attention to detail, critical thinking about risk, strong communication, and a curious mindset — plus enough technical fluency to investigate a failure instead of only reporting it.
 
-
 ## Where to go next
 
 Once the basics are clear, learn testing as a workflow:
@@ -195,6 +183,7 @@ Once the basics are clear, learn testing as a workflow:
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Test levels stacked from smallest scope (unit) to user acceptance at the top.</figcaption>
 </figure>
+
 ## Try it on your project (15 minutes)
 
 Classify each activity below as **verification** (are we building the product right? -- checking work products against specs) or **validation** (are we building the right product? -- confirming the product meets user needs in use). Write one justification line per row before checking the key.

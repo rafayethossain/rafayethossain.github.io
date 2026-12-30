@@ -7,7 +7,7 @@ last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical glossary of software testing terms for QA professionals and beginners, with clear definitions for common concepts, testing types, and test artifacts."
-tags: [Software Testing, Software Testing Glossary, QA Terminology, Testing Terms, Quality Assurance, QA, Testing]
+tags: [software testing, software testing Glossary, QA Terminology, testing Terms, quality assurance, QA, testing]
 categories: [Software Testing, QA]
 cover-img: /assets/img/diary.png
 thumbnail-img: /assets/img/diary.png
@@ -30,8 +30,7 @@ related_posts:
     note: "how defect terms show up in real reports."
 topic: "Software Testing"
 ---
-
-Software testing comes with a lot of overlapping terms. This glossary is a quick reference for the ones you'll see most often in QA work, interviews, and project docs.
+A tester files a bug report that says "login broken" while the requirements document calls the same thing a defect and the acceptance test calls it a failure. Software testing comes with a lot of overlapping terms, and this glossary is a quick reference for the ones you'll see most often in QA work, interviews, and project docs.
 
 If you're new to the field, read [Introduction to Software Testing](/introduction-to-software-testing-guide/) first, then return here whenever a term feels fuzzy. Terms are grouped by topic rather than alphabetically — use your browser's find (Ctrl+F) to jump to a term quickly.
 
@@ -52,6 +51,8 @@ These are the fundamental ideas that form the basis of software testing.
 | **Quality Assurance (QA)** | Activities focused on providing confidence that quality requirements will be fulfilled. QA works on the process to prevent defects. | Adopting review and coding standards to reduce defects escaping into testing. |
 | **Quality Control (QC)** | Activities designed to evaluate the quality of a component or system, such as reviews and testing. | Executing test cases to find defects before release. |
 | **Software Testing** | The process within the development lifecycle that evaluates the quality of a component or system and related work products. Testing identifies defects; fixing them is development work. | Executing a test case to check that login behaves as specified. |
+| **Verification** | Checking that a work product meets its specified requirements (building the product right). Reviews and static checks are typical; the code does not need to run. | Reviewing a requirements specification against the agreed business need. |
+| **Validation** | Checking that the product meets the user's actual needs in its intended context of use (building the right product). Testing and user acceptance are typical. | Users complete real business scenarios in acceptance testing. |
 
 
 ## Testing Levels
@@ -95,10 +96,10 @@ These are the documents and other items that are created during the testing proc
 | Term | Definition | Example |
 |---|---|---|
 | **Bug Report** | A document that describes a bug that was found during testing. | A tester creates a bug report with a detailed description of the bug, including steps to reproduce it. |
-| **Test Case** | A set of preconditions, inputs, actions (where applicable), expected results, and postconditions, developed from test conditions. | A tester verifies that login with a locked account shows the specified message (see the test-case guide for the full format). |
-| **Test Plan** | A document that describes the scope, approach, resources, and schedule of intended test activities. | A test manager creates a test plan that outlines the entire testing process for a new project. |
+| **Test Case** | A set of preconditions, inputs, actions (where applicable), expected results, and postconditions, developed from test conditions. | A tester verifies that login with a locked account shows the specified message (see [the test-case guide](/how-to-write-test-cases-guide/) for the full format). |
+| **Test Plan** | A document that describes the scope, approach, resources, and schedule of intended test activities. | A test manager creates a [test plan](/create-comprehensive-test-plan/) that outlines the entire testing process for a new project. |
 | **Test Strategy** | A high-level document that defines the testing approach for a project. | A test architect creates a test strategy that defines the overall testing approach for a new product. |
-| **Traceability Matrix** | A record that links requirements to test cases and results, so coverage and gaps are visible. The team maintains it as requirements and tests change. | Each requirement row points to its test cases; rows without tests show as gaps. |
+| **Traceability Matrix** | A record that links requirements to test cases and results, so coverage and gaps are visible. The team maintains it as requirements and tests change. | Each requirement row points to its test cases; rows without tests show as gaps; see the [traceability matrix guide](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/). |
 
 
 ## Frequently Asked Questions (FAQ)

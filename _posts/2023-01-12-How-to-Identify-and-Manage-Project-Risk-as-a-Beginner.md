@@ -24,8 +24,14 @@ related_posts:
   - url: "/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/"
     note: "manage cost-related risks."
 topic: "Project Management"
+permalink: "/2023-01-12-How-to-Identify-and-Manage-Project-Risk-as-a-Beginner/"
+date: 2023-01-12
+author: "Rafayet Hossain"
+description: "How to identify, assess, plan responses for, and monitor project risks, with a worked example, best practices, and a 2026 AI risk-register prompt."
+categories: [project management]
+canonical_url: "https://rafayethossain.github.io/2023-01-12-How-to-Identify-and-Manage-Project-Risk-as-a-Beginner/"
+meta_keywords: "learn how to proactively manage risks to keep your project on track, project management, project manager"
 ---
-
 Risk management is a repeatable loop, not a prediction machine: identify possible events, assess probability and impact, agree a response and an owner, then review as facts change. This guide uses one running hypothetical — building an e-commerce website — to show each step. For the deeper framework, see the [full risk management guide](/project-risk-management-guide/).
 
 

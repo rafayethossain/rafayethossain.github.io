@@ -4,7 +4,7 @@ title: "Your First Selenium Python Test: A Beginner Walkthrough"
 subtitle: "Write a simple browser test with Selenium and Python."
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
-tags: [software testing, test automation, python, selenium, webdriver]
+tags: [software testing, test automation, Python, selenium, WebDriver]
 image: /assets/img/selenium-with-python.png
 bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/selenium-with-python.png
@@ -20,11 +20,15 @@ related_posts:
   - url: "/software-testing-life-cycle-guide/"
     note: "where automation fits in the QA process."
 topic: "Python & Tools"
+permalink: "/2019-01-09-My-First-Python-Selenium-Script/"
+date: 2019-01-09
+author: "Rafayet Hossain"
+description: "A beginner walkthrough of a first Selenium Python browser test: setup, locating elements, assertions, common mistakes, and a practice exercise."
+categories: [Software Testing, Test Automation]
+canonical_url: "https://rafayethossain.github.io/2019-01-09-My-First-Python-Selenium-Script/"
+meta_keywords: "your first selenium python test a beginner walkthrough, software testing, test automation, python, selenium, webdriver"
 ---
-
-If Selenium feels intimidating at first, start small. You don't need a big framework to learn the basics.
-
-In this walkthrough, you'll write a simple test that opens a browser, visits a page, does a search, and checks the result.
+A short Python script opens Firefox, types `pycon` into python.org's search box, presses Enter, checks the results title, and closes the browser. This walkthrough builds that script line by line, so you can see what each part does before adding a test framework.
 
 Before you start, make sure your setup is ready: [How to Install Selenium with Python](/how-to-install-selenium-python-webdriver/).
 
@@ -88,6 +92,8 @@ finally:
 python python_org_search.py
 ```
 
+A successful run exits without an assertion error, closes the browser, and prints one line starting with `Results for 'pycon':` followed by the results page title.
+
 ## Breaking down the script
 
 Let's dissect this script so you understand exactly what's happening:
@@ -96,10 +102,13 @@ Let's dissect this script so you understand exactly what's happening:
 
 ```python
 from selenium import webdriver
+from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
+from selenium.webdriver.support import expected_conditions as EC
+from selenium.webdriver.support.ui import WebDriverWait
 ```
 
-Think of this as grabbing your toolbox. `webdriver` controls the browser, while `Keys` handles special keyboard inputs like Enter or Tab.
+Think of this as grabbing your toolbox. `webdriver` controls the browser, `Keys` handles special keyboard inputs like Enter or Tab, `By` specifies how to find an element, and `WebDriverWait` with `EC` waits for a condition instead of guessing a fixed sleep.
 
 ### Launching Your Browser
 
@@ -114,18 +123,10 @@ This line opens a fresh Firefox window. You could swap `Firefox()` for `Chrome()
 ### Navigating to a Website
 
 ```python
-driver.get("http://www.python.org")
+driver.get("https://www.python.org")
 ```
 
-Just like typing a URL in your address bar, except now Python does it for you. Selenium waits for the page to fully load before moving to the next line.
-
-### Verifying You're in the Right Place
-
-```python
-assert "Python" in driver.title
-```
-
-This is your safety check. If the page title doesn't contain "Python," your script stops here and alerts you something went wrong.
+Just like typing a URL in your address bar, except now Python does it for you. `get()` waits for the initial page load to finish, but it does not know which dynamic element or search result you need next — that is why the script uses explicit waits below.
 
 ### Finding Elements on the Page
 
@@ -172,7 +173,7 @@ Always clean up in a `finally` block, even if an assert fails halfway. `quit()` 
 ## Common Beginner Mistakes (And How to Avoid Them)
 
 **Mistake #1:** Outdated Selenium or missing browser
-_Solution:_ Current Selenium Manager downloads the matching driver automatically (Selenium 4.6+). Update both browser and Selenium, and check the official driver troubleshooting page if launch fails.
+_Solution:_ Current Selenium Manager downloads the matching driver automatically (Selenium 4.6+). Update both browser and Selenium, and check the official [Selenium troubleshooting docs](https://www.selenium.dev/documentation/webdriver/troubleshooting/) if launch fails.
 
 **Mistake #2:** Not waiting for elements to load
 _Solution:_ Delete `time.sleep()` habits — use explicit waits (`WebDriverWait` + expected conditions) for elements, titles, and URLs.
@@ -189,12 +190,29 @@ This basic test opens the door to endless possibilities:
 - **Cross-browser testing:** Run the same test on Chrome, Firefox, and Safari
 - **Data-driven testing:** Test with multiple search terms from a spreadsheet
 
+### When it fails
+
+| Symptom | Likely cause | Where to look |
+|---|---|---|
+| `TimeoutException` while waiting for `By.NAME, "q"` | Network issue, changed page markup, or bot check interposed | Check the page loads in the browser; confirm the locator with developer tools |
+| `TimeoutException` waiting for `url_contains("pycon")` | Search did not submit or results URL changed | Check the search box value and the URL after pressing Enter |
+| `AssertionError` on the title check | Landed on an error or different page | Print `driver.title` and `driver.current_url` at failure |
+| Browser fails to start | Browser missing, outdated, or driver launch blocked | Update browser and Selenium; check the Selenium troubleshooting docs |
+
+## Sources
+
+- Selenium documentation, [WebDriver](https://www.selenium.dev/documentation/webdriver/) — browser sessions, `get()`, navigation, and cleanup.
+- Selenium documentation, [Locators](https://www.selenium.dev/documentation/webdriver/elements/locators/) — `By` strategies and preferring user-facing locators.
+- Selenium documentation, [Waits](https://www.selenium.dev/documentation/webdriver/waits/) — explicit waits and expected conditions.
+- Selenium documentation, [Troubleshooting](https://www.selenium.dev/documentation/webdriver/troubleshooting/) — driver and launch errors.
+
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 105" width="680" role="img" aria-label="Flow of a robust first Selenium script, from launch to guaranteed cleanup." style="max-width:100%;height:auto">
 <defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="8" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="60.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Launch</text><line x1="112" y1="56" x2="124" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="124" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="176.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Open page</text><text x="176.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">local file</text><line x1="228" y1="56" x2="240" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="240" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="292.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Wait+find</text><text x="292.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">explicit</text><line x1="344" y1="56" x2="356" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="356" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="408.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Act</text><text x="408.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">click/type</text><line x1="460" y1="56" x2="472" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="472" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="524.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Assert</text><text x="524.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">visible state</text><line x1="576" y1="56" x2="588" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="588" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="640.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Quit</text><text x="640.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">finally</text>
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Script flow: launch, open, wait and find, act, assert, quit in finally.</figcaption>
 </figure>
+
 ## Try it on your project (25 minutes)
 
 Extend this post's walkthrough script on your local test page (no real logins, no production systems):
@@ -208,6 +226,6 @@ Extend this post's walkthrough script on your local test page (no real logins, n
 | Assertions | Both assertions evaluated (pass/fail each) on the good run | 2/2 pass using explicit waits only -- zero `sleep` calls in the file |
 | Failure path | Forced-failure run: screenshot created? browser closed? (y/n each, time to fail) | Screenshot yes, orphan browser no, failure in seconds not timeout-minutes |
 
-**Insight:** the `try/finally` quit is not decoration. A leaked driver locks its profile directory and leaves zombie browser processes, so your *next* run fails for reasons that look like flakiness. Most "random" Selenium failures in beginner suites are unclosed resources from the previous test, not timing.
+**Insight:** the `try/finally` quit is not decoration. A leaked driver locks its profile directory and leaves zombie browser processes, so your *next* run fails for reasons that look like flakiness. A common cause of "random" Selenium failures in beginner suites is an unclosed driver from the previous test, not timing.
 
 {% include blog-footer.html %}

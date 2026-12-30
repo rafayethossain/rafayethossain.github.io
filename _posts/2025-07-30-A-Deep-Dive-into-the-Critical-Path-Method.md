@@ -32,18 +32,6 @@ topic: "Project Management"
 
 The Critical Path Method (CPM) schedules a project from its network of activities and dependencies: the longest path through that network sets the earliest finish, and activities on it have zero float. This guide defines the terms, walks the forward/backward passes, and adds a small worked example with numbers you can check.
 
-## Key takeaways
-
-*   CPM identifies the longest sequence of tasks (critical path) that determines the project's minimum duration.
-*   Any delay on the critical path directly delays the entire project.
-*   The process involves listing tasks, identifying dependencies, creating a network diagram, and calculating early/late start/finish times.
-*   Float (or slack) indicates how much a task can be delayed without affecting the project timeline.
-*   CPM prioritizes tasks and exposes float -- accuracy still depends on duration estimates and complete dependencies.
-
----
-
-
-
 ## What is the Critical Path Method (CPM)?
 
 The Critical Path Method (CPM), also known as Critical Path Analysis (CPA) or Critical Path Scheduling, is a step-by-step project management system that identifies the key activities or tasks along a project's critical path. The critical path is defined as the longest sequence of interdependent tasks that must be completed on time for the entire project to finish by its earliest possible completion date. Any delay in a task on the critical path will directly delay the entire project.

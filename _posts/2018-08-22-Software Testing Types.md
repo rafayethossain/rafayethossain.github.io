@@ -33,16 +33,6 @@ topic: "Software Testing"
 
 If you've ever wondered which type of test to run and when, this guide gives you a simple map. For the basics first, see [Introduction to Software Testing](/introduction-to-software-testing-guide/).
 
-## Key takeaways
-
-*   **Functional vs. Non-Functional:** Functional testing verifies what the software does, while non-functional testing assesses how well it performs.
-*   **Levels of Testing:** Testing occurs at different levels: unit, integration, system, and acceptance, each with a specific focus.
-*   **Lifecycle shapes testing:** Waterfall, Agile, and continuous delivery place testing at different points and cadences.
-*   **Specialized types:** performance, security, usability, and exploratory testing cover quality aspects that functional checks miss. No single type covers everything.
-*   **The Testing Pyramid:** A model for balancing different testing efforts for optimal efficiency and coverage.
-
-
-
 ## Functional vs. Non-Functional Testing
 
 The most basic way to categorize software testing is to divide it into two main types: functional and non-functional testing.
@@ -67,7 +57,6 @@ Non-functional testing verifies how well the software performs under various con
 | **Focus**         | Business requirements, features, and user actions   | Performance, security, usability, reliability, etc.  |
 | **Question Asked**| "Does it work as expected?"                         | "Does it work well under various conditions?"        |
 | **Examples**      | Login behavior, checkout calculation, search filtering (at any level) | Response time under load, access-control checks, task success in usability tests |
-
 
 Levels and types cut across each other. A functional test can run at unit, integration, system, or acceptance level, and non-functional checks can apply at several levels too. The next section covers levels; the rest of this guide covers other types.
 
@@ -132,6 +121,7 @@ Top-down finds major control/design flaws early and yields a working skeleton qu
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">The testing pyramid (schematic proportions, not target percentages): push most checks to fast unit tests at the base and keep the expensive end-to-end layer thin.</figcaption>
 </figure>
+
 ### System Testing
 
 Tests the complete and integrated software system against the specified requirements, including non-functional checks at system level.
@@ -143,7 +133,6 @@ Tests the complete and integrated software system against the specified requirem
 Tests the software for acceptability by end users or clients against business requirements. User acceptance testing (UAT) belongs here; alpha and beta testing are acceptance variants (see the [glossary](/the-ultimate-software-testing-glossary/)).
 
 *   **Example:** Beta users testing a new feature before public release.
-
 
 ## Testing in Different Lifecycles
 
@@ -159,7 +148,6 @@ Testing is continuous inside each sprint: acceptance criteria are agreed before 
 
 Automated checks run in the pipeline on every change. Manual and exploratory testing then focus on risk, usability, and behavior automation cannot judge well.
 
-
 ## Other Important Testing Types
 
 Beyond the core, various specialized testing types address specific concerns:
@@ -173,7 +161,6 @@ Beyond the core, various specialized testing types address specific concerns:
 *   **Compatibility Testing:** Checks that the software works across target browsers, devices, operating systems, and integrations.
 *   **Exploratory Testing:** Tests are dynamically designed and executed from the tester's knowledge, exploration, and earlier results — planned learning, not random clicking.
 *   **Ad-hoc Testing:** Informal testing without test analysis or design. Useful for a quick look, but weaker than exploratory testing because nothing guides what to try next.
-
 
 ## The Testing Pyramid
 
@@ -190,7 +177,6 @@ The testing pyramid is a model that helps to visualize the different levels of t
 
 The pyramid was popularized by Mike Cohn in *Succeeding with Agile* (2009) and described by Martin Fowler (2012); layer names vary — Fowler uses unit, service, and GUI layers. Treat the pyramid as a balancing guide, not a quota: if your high-level tests are fast, reliable, and cheap to change, fewer low-level tests may be acceptable.
 
-
 ## Frequently Asked Questions (FAQ)
 
 **Q1: What is the difference between a bug and a defect?**
@@ -201,7 +187,6 @@ A2: A QA engineer helps ensure quality by planning tests by risk, designing and 
 
 **Q3: How do I choose the right testing types for my project?**
 A3: Start from requirements and risk: what must work, what could fail dangerously, and where users will feel pain first. Then choose levels and types to cover those risks within your lifecycle and budget — the testing pyramid helps balance fast low-level checks against slower end-to-end ones. Use the practical next step below to brief your approach.
-
 
 ## Try it on your project (25 minutes)
 

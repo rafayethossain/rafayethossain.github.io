@@ -34,20 +34,9 @@ User stories capture the who, what, and why in one short statement. That brevity
 
 This guide shows when that extra detail helps, when a story plus acceptance criteria is enough, and a step-by-step conversion process you can adapt to your team's documentation habits.
 
-## Key takeaways
-
-*   **User stories define *what* the user wants, focusing on value and acceptance criteria.** They are concise, high-level descriptions of a feature from an end-user's perspective, often following the format: "As a `<role>`, I want `<feature>` so that `<reason>`."
-*   **Functional specifications detail behavior precisely.** They outline functions, rules, interfaces, data, and non-functional requirements in testable form. (Implementation design — frameworks, algorithms, internal structure — belongs to technical design, not the functional spec.)
-*   **The conversion process clarifies requirements, aligns stakeholders, and guides development and testing.** It bridges the gap between high-level user needs and the granular detail required for technical implementation.
-*   **Key steps include deconstructing user stories, defining acceptance criteria, identifying granular functional requirements, detailing system behavior, and incorporating non-functional requirements.** This systematic approach ensures thoroughness and accuracy.
-*   **Collaboration, visual aids, clarity, and iterative refinement are crucial best practices.** The process should be highly collaborative, involving all relevant team members and stakeholders.
-
-
-
 ## Understanding User Stories
 
 User stories are concise, high-level descriptions of a feature from an end-user's perspective. They are a cornerstone of Agile methodologies, focusing on the "who," "what," and "why" of a requirement. They are intentionally brief and serve as conversation starters, not exhaustive documentation. Each user story should have clear acceptance criteria, defining the conditions under which the user story is considered complete and functional.
-
 
 ## Understanding Functional Specifications
 
@@ -140,7 +129,6 @@ Even with a clear process, certain pitfalls can hinder the effective conversion 
 *   **Ignoring Non-Functional Requirements:** Focusing solely on functional aspects and neglecting non-functional requirements (performance, security, usability) can lead to a product that works but fails to meet quality standards.
 *   **Vague Acceptance Criteria:** If user story acceptance criteria are not clear and testable, the functional specifications built upon them will likely inherit the same ambiguity.
 *   **Skipping Validation:** Failing to review and validate the functional specifications with all stakeholders can result in costly rework if misunderstandings are discovered late in the development cycle.
-
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 105" width="680" role="img" aria-label="Conversion flow from user story to behaviour, rules and data, interfaces and NFRs, then acceptance criteria." style="max-width:100%;height:auto">

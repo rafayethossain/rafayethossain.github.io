@@ -23,22 +23,17 @@ related_posts:
   - url: "/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/"
     note: "compare stories with use cases."
 topic: "Business Analysis"
+permalink: "/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
+date: 2019-04-15
+author: "Rafayet Hossain"
+description: "A step-by-step guide to writing effective use cases: components, template, login example, best practices, and a practice exercise."
+categories: [business analysis, requirements]
+canonical_url: "https://rafayethossain.github.io/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
+meta_keywords: "how to write effective use cases, use case, user stories, requirements gathering, functional requirements, business analysis, system analysis"
 ---
-
-
 Use cases help you describe how a user and a system interact to get something done. They're useful when user stories are too light and a full spec is too heavy.
 
 This guide walks through the main parts of a good use case, with a simple example. For background, see [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/).
-
-
-
-
-
-## Key takeaways
-
-- Define the actor, goal, preconditions, main flow, alternative and exception flows, and postconditions.
-- Keep one goal per use case and write in clear, simple language.
-- Include what can go wrong, not only the happy path.
 
 ## What is a Use Case?
 
@@ -141,6 +136,7 @@ Good use cases don't need fancy wording. They need a clear actor, a clear goal, 
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Use case anatomy: goal, preconditions, main flow, extensions, both postconditions.</figcaption>
 </figure>
+
 ## Try it on your project (35 minutes)
 
 Write one use case from your current work using this template (generic labels only -- "Customer," "Support Agent," "System" -- no real product or company names):

@@ -38,17 +38,6 @@ Postman is a handy tool for testing APIs by hand and building repeatable checks.
 
 If you need a refresher on where API testing fits, see [Software Testing Types](/software-testing-types-guide/). This guide covers sending requests, verifying responses, organizing collections, and running repeatable checks — whether you do them as a developer, QA engineer, or business analyst.
 
-## Key takeaways
-
-*   API testing checks contract and business logic directly: status codes, response bodies, headers, auth, and error behavior.
-*   Postman combines a request builder, collections, environments, and JavaScript tests in one place.
-*   Organize with collections/folders and variables/environments; assert with `pm.test()` in scripts.
-*   Run collections locally, on a schedule, or in CI (Collection Runner, Postman CLI/Newman) so checks repeat instead of relying on memory.
-*   Keep secrets out of exported collections, use data files for variants, and version-control collections/environments (without secret values).
-
-
-
-
 ## What is API Testing?
 
 API testing involves testing the functionality, reliability, performance, and security of Application Programming Interfaces. Unlike UI testing, which focuses on the graphical user interface, API testing directly interacts with the application's business logic layer, ensuring that the underlying data and operations work correctly.

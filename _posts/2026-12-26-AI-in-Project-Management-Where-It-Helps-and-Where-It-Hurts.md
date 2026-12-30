@@ -18,16 +18,16 @@ permalink: /ai-in-project-management-guide/
 canonical_url: https://rafayethossain.github.io/ai-in-project-management-guide/
 related_posts:
   - url: "/project-risk-management-guide/"
-    note: "- risk identification and response planning in depth."
+    note: "Risk identification and response planning in depth."
   - url: "/project-monitoring-control-guide/"
-    note: "- status reporting and control loops."
+    note: "Status reporting and control loops."
   - url: "/ai-in-business-analysis-guide/"
-    note: "- the companion post for requirements work."
+    note: "The companion post for requirements work."
   - url: "/working-with-ai-agents-guide/"
-    note: "- how to delegate to agents without outsourcing judgment."
+    note: "How to delegate to agents without outsourcing judgment."
 topic: "Project Management"
+meta_keywords: "ai in project management where it helps and where it hurts, ai in project management, project management, ai risk, project planning, risk management, ai governance"
 ---
-
 Most of the projects I work on are in public-sector automation, factory operations, or field reporting. In that kind of work the real status rarely sits in one place. It is spread between the tracker, what the field team saw this week, and the conversation after the review meeting.
 
 A status report that once took a morning can now be drafted in a minute. That speed helps. What goes wrong is treating the neat draft as the truth instead of one version of it. I still write the headline sentence by hand before I open any AI tool. It forces me to answer a simple question: what actually changed, and does it need a decision? The tool can help with the rest.

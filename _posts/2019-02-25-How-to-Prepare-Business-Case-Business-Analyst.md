@@ -20,22 +20,23 @@ related_posts:
   - url: "/2019-03-30-Requirement-Elicitation-Complete-Guidelines/"
     note: "gather the facts you need for a solid case."
 topic: "Business Analysis"
+permalink: "/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/"
+date: 2019-02-25
+author: "Rafayet Hossain"
+description: "How to build a business case in five phases: initial analysis, option identification, writing, review, and presentation."
+categories: [business analysis, project management]
+canonical_url: "https://rafayethossain.github.io/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/"
+meta_keywords: "how to prepare a business case for a project, business system analysis, system analysis, business analysis"
 ---
+An illustrative example (fictional): a support team resolves cases in a median of 72 hours against a 48-hour target. Before proposing new tooling, the business case sets out the problem's root causes, compares doing nothing with two realistic options on cost, benefit, risk, and payback, and recommends one. (The figures in this post are illustrative placeholders, not benchmarks.)
 
-You have a brilliant idea. You want to assemble an expert team and demonstrate to stakeholders that your idea is viable.
-
-**But how do you make that work?**
-
-Before your idea gets approved, you need to show why it's worth doing, what it will cost, and what happens if you do nothing. That's what a business case is for. (Related: [Project Initiation Activities of a Business Analyst](/2019-02-07-Project-Initiation-Business-Analysis-Activities/))
-
-
-**Pre-Project Activities**
+Before an idea gets approved, you need to show why it's worth doing, what it will cost, and what happens if you do nothing. That's what a business case is for. (Related: [Project Initiation Activities of a Business Analyst](/2019-02-07-Project-Initiation-Business-Analysis-Activities/))
 
 ## Understanding the business objective
 
 Start with the objective, goal, and purpose — not the solution. A well-built product can still fail the project if it solves the wrong problem. Identify the organization's goals, the stakeholder needs behind them, and how you will know the objective was met, before discussing features.
 
-## 03 Questions to Ask Yourself
+## Three questions to answer first
 
 1.  What is the purpose of the project?
 
@@ -58,11 +59,7 @@ Answering these three questions first prevents the common failure mode: building
 
 ## What is a business case?
 
-A business case is a decision document. It compares options — including doing nothing — on evidence: the problem or opportunity, expected benefits, costs, risks, and timing, ending with a clear recommendation. The author is usually not the final decision-maker; the document exists so that decision-maker can choose with eyes open.
-
-## What is the purpose of creating a business case?
-
-A business case identifies the problem or opportunity, lays out the feasible options, and recommends one. It is the justification for spending money and organizational attention — not a sales pitch. If the evidence is weak, the honest recommendation can be "do not proceed yet."
+A business case is a decision document, not a sales pitch. It identifies the problem or opportunity, compares feasible options — including doing nothing — on evidence (expected benefits, costs, risks, and timing), and recommends one. It is the justification for spending money and organizational attention; if the evidence is weak, the honest recommendation can be "do not proceed yet." The author is usually not the final decision-maker; the document exists so that decision-maker can choose with eyes open.
 
 ## When is a business case used?
 
@@ -74,9 +71,9 @@ A business case should answer: What are we trying to solve? What options exist? 
 
 Anyone accountable for the analysis: a business executive, business manager, or business analyst, usually with finance and operational input. In this guide that person is often you, the BA — preparing the evidence, while the decision stays with the sponsor or steering group.
 
-## 05 Phases of Developing an Effective Business Case
+## The five phases of a business case
 
-So there are really five phases to an effective business case and anyone can create a business case following these steps. These are as follows:
+An effective business case usually moves through five phases:
 
 1.  Initial Analysis
 2.  Determining Potential Solution
@@ -92,15 +89,15 @@ Understand the root problem or opportunity before discussing solutions:
 - What high-level business requirements follow? (A few clarifying questions often suffice at this stage — this is not yet a requirements document.)
 - What data will you need to compare options credibly (volumes, current costs, failure rates)?
 
-Example: support resolves cases in a median of 72 hours against a 48-hour target. Initial analysis asks *why* — staffing, tooling, handoffs, or unclear ownership — before proposing a fix.
+Example (illustrative placeholder): support resolves cases in a median of 72 hours against a 48-hour target. Initial analysis asks *why* — staffing, tooling, handoffs, or unclear ownership — before proposing a fix.
 
 ### Phase 2: Identify potential solutions
 
-List every feasible option, including **do nothing** (which has costs too: the problem persists). For each option, outline benefits, costs, timeline, risks, and when the investment pays back. Check early whether any option's return could justify its cost — discovering a 50-year payback after writing the full document wastes everyone's time. If a "cheap" option carries high delivery risk, say so plainly beside its price.
+List every feasible option, including **do nothing** (which has costs too: the problem persists). For each option, outline benefits, costs, timeline, risks, and when the investment pays back. Check early whether any option's return could justify its cost — discovering a payback period far beyond your threshold after writing the full document wastes everyone's time. If a "cheap" option carries high delivery risk, say so plainly beside its price.
 
-### Write the Business Case: Phase 03
+### Phase 3: Write the business case
 
-In phase two, you've done a lot of work on the business case. Most companies have a template that you use for their company as some are a little bit more formal, some are less formal.
+By this point you have done a lot of the analytical work. Your organization may have a template you can use — some are formal, some less so — so adapt the sections below to match it.
 
 A business case has the following six sections:
 - Executive Summary
@@ -114,7 +111,7 @@ The **executive summary** sits at the top but is written last. Decision-makers m
 
 The **problem statement** defines the issue or opportunity in one clear paragraph: who is affected, how badly, and what it costs to leave it unsolved. The **analysis** section shows your working — data consulted, people interviewed, findings — so reviewers can trust (or challenge) the numbers. **Solution options** then list each option with a short description and pros/cons; do-nothing always appears.
 
-The **cost-benefit analysis** compares options in money and time where possible: one-time vs recurring costs, when benefits arrive, and assumptions stated openly. Define your math in the document: payback period is when cumulative benefits exceed costs; ROI = (benefits − costs) ÷ costs over a stated period. A small sensitivity note ("benefits 20% lower → payback slips to month X") prevents false precision.
+The **cost-benefit analysis** compares options in money and time where possible: one-time vs recurring costs, when benefits arrive, and assumptions stated openly. Define your math in the document: payback period is when cumulative benefits exceed costs; ROI = (benefits − costs) ÷ costs over a stated period. A small sensitivity note ("if benefits are 20% lower, payback slips to month X") prevents false precision.
 
 Finally, the **recommendation**: the option you advise, why it beats the alternatives, and what happens next if it is approved.
 
@@ -136,7 +133,7 @@ Assume the audience has not read the document (send it in advance, but do not re
 
 ## Try it on your project (45 minutes)
 
-Build a one-page business case for a real decision in your work (call it "Decision A"; use your own figures withcurrency amounts rounded or indexed to 100 if confidentiality requires -- never real client financials):
+Build a one-page business case for a real decision in your work (call it "Decision A"; use your own figures, with currency amounts rounded or indexed to 100 if confidentiality requires -- never real client financials):
 
 | Element | Your entry |
 |---|---|
@@ -152,13 +149,30 @@ Then compute, showing your inputs:
 
 - **Payback period** = one-time investment / annual net benefit (benefit minus recurring cost), assuming roughly steady annual benefit. *Your numbers:* ____ / ____ = ____ years.
 - **First-year net** = annual benefit - recurring cost - one-time cost. *Your number:* ____.
-- **Sensitivity:** recompute payback with benefit 20% lower and cost 20% higher. Does the recommendation survive? Write the condition under which it would flip.
+- **Sensitivity:** recompute payback with benefit 20% lower and recurring cost 20% higher. Does the recommendation survive? Write the condition under which it would flip.
+
+**Illustrative worked example (fictional placeholders — not benchmarks):**
+
+- One-time cost: $100,000; recurring annual cost: $20,000; annual benefit: $60,000.
+- Annual net benefit: $60,000 − $20,000 = $40,000.
+- Payback period: $100,000 ÷ $40,000 = 2.5 years.
+- First-year net: $60,000 − $20,000 − $100,000 = −$60,000.
+- Sensitivity: benefit 20% lower ($48,000) and recurring cost 20% higher ($24,000) gives net benefit of $24,000 and payback of about 4.2 years ($100,000 ÷ $24,000). If the approver's threshold were 4 years, the recommendation would flip under this stress case.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Evidence per number | Cost/benefit figures with a named source or labelled estimate / total figures | Every figure sourced or flagged as an assumption -- none presented as fact by default |
 | Sensitivity verdict | Recommendation holds / flips under the stress case (state which) | Decision-maker sees the flip condition before approving, not after |
 
-**Insight:** a business case is evidence for a decision, not a sales document for a preferred option. Keeping "do nothing" as a real option with a real cost is what makes the comparison honest -- and the sensitivity flip condition is the most valuable line on the page, because it tells the approver exactly what to watch.
+**Insight:** a business case is evidence for a decision, not a sales document for a preferred option. Keeping "do nothing" as a real option with a real cost is what makes the comparison honest -- and the sensitivity flip condition is what tells the approver exactly what to watch.
+
+## Sources and further reading
+
+- [Project Initiation Activities of a Business Analyst](/2019-02-07-Project-Initiation-Business-Analysis-Activities/) — where the business case fits in early project work.
+- [How to Develop Your First Project Charter](/2022-12-17-A-Step-by-Step-Guide-to-Developing-Your-First-Project-Charter/) — turning approval into a charter and baseline.
+- [Mastering Stakeholder Management](/mastering-stakeholder-management-guide/) — getting the right people behind the case.
+- [Requirements Analysis: A Practical Guide for Business Analysts](/2019-04-04-Requirement-Analysis-Guidelines/) — what comes after approval.
+- [Powerful Presentation Techniques for Business Analysts](/2023-01-19-Powerful-Presentation-Techniques-for-Business-Analysts-in-Project-Management/) — presenting the case and asking for a decision.
+- [Requirement Approval: Business, Technical, and Sponsor Sign-Off](/2019-06-06-Requirement-Approval-Process/) — recording the decision once it is made.
 
 {% include blog-footer.html %}

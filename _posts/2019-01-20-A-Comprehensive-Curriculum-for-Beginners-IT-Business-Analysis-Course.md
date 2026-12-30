@@ -20,8 +20,14 @@ related_posts:
   - url: "/2019-04-04-Requirement-Analysis-Guidelines/"
     note: "a core BA skill to learn early."
 topic: "Business Analysis"
+permalink: "/2019-01-20-A-Comprehensive-Curriculum-for-Beginners-IT-Business-Analysis-Course/"
+date: 2019-01-20
+author: "Rafayet Hossain"
+description: "A six-module business analysis learning path covering foundations, requirements, project work, agile, tools, and career preparation."
+categories: [career, business analysis]
+canonical_url: "https://rafayethossain.github.io/2019-01-20-A-Comprehensive-Curriculum-for-Beginners-IT-Business-Analysis-Course/"
+meta_keywords: "a practical business analysis curriculum for beginners, business analysis, business analyst, ba course, business analysis fundamentals, requirements gathering"
 ---
-
 If you're trying to break into business analysis, it helps to have a clear learning path. This curriculum lays out the core topics in a sensible order, from the basics to the skills you'll use on real projects.
 
 You don't need to learn everything at once. Use it as a roadmap and build depth as you practice. For each module, produce one small artifact before moving on — a process map, a set of user stories with acceptance criteria, or a traceability excerpt. Artifacts, not highlighted text, are what junior BA portfolios are judged on.
@@ -129,6 +135,7 @@ By the end of this curriculum, you should have a solid foundation for junior BA 
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Four-week curriculum roadmap: one module and one artifact at a time.</figcaption>
 </figure>
+
 ## Try it on your project (45 minutes to plan, 4 weeks to run)
 
 Turn the curriculum into a four-week study plan. For each week pick exactly one module from this post, and define three things before you start: the **artifact** you will produce (one page maximum), the **timebox** (total minutes), and the **finish check** (how you will know the artifact is good enough -- use the module's own key outputs).

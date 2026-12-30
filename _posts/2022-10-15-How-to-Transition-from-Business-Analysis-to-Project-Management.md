@@ -36,7 +36,9 @@ related_posts:
 topic: "Project Management"
 ---
 
-Many BAs consider project management as a adjacent move: same project, wider accountability for delivery. This guide compares the roles honestly, maps which BA skills transfer, and suggests a low-risk way to test PM work before changing titles.
+An illustrative example: a business analyst who already runs requirements workshops offers to own the delivery plan and risk log for one small release, with an experienced PM coaching. The trial shows whether the BA wants the accountability — schedule, budget, team coordination — before either person changes a title. (Fictional example; the trial format is in "Run a small-project trial first" below.)
+
+Many BAs consider project management as an adjacent move: same project, wider accountability for delivery. This guide compares the roles, maps which BA skills transfer, and suggests a low-risk trial you can run before changing titles.
 
 ## The Key Differences Between a BA and a PM
 
@@ -57,6 +59,8 @@ So, what does a Project Manager actually do all day? One possible day on a predi
 - **Afternoon:** Spend time updating the project plan, tracking the budget, and managing risks. You might also have a meeting with the development team to resolve a technical issue.
 - **End of Day:** Wrap up the day by sending out a status report to stakeholders and preparing for the next day's meetings.
 
+For the concepts behind that day, see the [Project Management Beginner's Guide](/2022-10-10-Project-Management-Beginner's-Guide/) and [Project Management for Business Analysts](/mastering-project-management-for-business-analysts/).
+
 
 ## Your Transferable Skills
 
@@ -72,18 +76,32 @@ You already have a wealth of skills that are highly valuable in a PM role. Here 
 Ready to make the move from BA to PM? Here are a few steps you can take:
 
 1.  **Talk to your manager:** Let your manager know that you're interested in a PM role. They may be able to help you find opportunities to gain experience.
-2.  **Consider certification in perspective:** PMP/CAPM ([PMI](https://www.pmi.org/certifications/project-management-professional)) can support applications where employers ask for them — PMP eligibility requires documented project-leadership experience, so certification follows delivery evidence, not the other way round.
+2.  **Consider certification in perspective:** PMI offers both [PMP](https://www.pmi.org/certifications/project-management-professional) and [CAPM](https://www.pmi.org/certifications/certified-associate-capm) credentials. PMP eligibility requires documented project-leadership experience, so certification follows delivery evidence, not the other way round; check the current eligibility criteria on PMI's pages before planning.
 3.  **Network with PMs:** Connect with other PMs on LinkedIn and attend industry events. They can be a great resource for advice and job leads.
 4.  **Update your resume:** Highlight your transferable skills and any project management experience you have on your resume.
 
 For more on the collaboration between BAs and PMs, see [The Power of Collaboration Between Business Analysts and Project Managers](/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/).
 
 
+## Run a small-project trial first
+
+Before asking for a title change, test the parts of PM work you have not owned yet. Pick one small, low-risk release with a real deadline and ask to run it with an experienced PM as coach. Agree in advance which decisions you own. Illustrative scope for a first trial:
+
+| PM responsibility | What a small trial can look like (illustrative) | What it tests for you |
+|---|---|---|
+| Plan and schedule | Build the work breakdown and milestone dates for one release; review them with the PM | Whether sequencing and estimating energize or drain you |
+| Budget and cost tracking | Maintain the cost tracker for that release and flag variances | Whether you are comfortable owning cost conversations |
+| Risk and issues | Keep the risk log, chair the weekly review, and escalate one item | Whether you can push decisions through people who do not report to you |
+| Status communication | Send the weekly status report and present it to the sponsor | Whether you can deliver bad news plainly and early |
+
+Write one page before the trial: what you will own, what the PM keeps, how the two of you will review progress weekly, and what "stop" looks like if the trial overloads your BA role. Use anonymized examples in your notes. At the end, ask your manager and the PM for evidence-based feedback: which PM tasks you did well, which you avoided, and whether you want more of them. If the trial confirms the fit, it also produces artifacts you can cite in a PM application; if it does not, you have learned that cheaply.
+
+
 ## Frequently Asked Questions (FAQ)
 
 **Q1: Is it easy to transition from a BA to a PM?**
 
-A1: It is a common move, but not automatic: it depends on access to real delivery responsibilities (budget, schedule, team coordination) and on developing leadership/organizational skills beyond analysis. The small-project trial in "A practical next step" is the honest test.
+A1: It is a common move, but not automatic: it depends on access to real delivery responsibilities (budget, schedule, team coordination) and on developing leadership/organizational skills beyond analysis. The small-project trial above is the honest test.
 
 **Q2: What is the average salary for a PM?**
 
@@ -100,9 +118,10 @@ A3: The career path for a PM can vary, but it often leads to senior PM roles, pr
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">90-day evidence roadmap: audit, artifacts, eligibility -- in that order.</figcaption>
 </figure>
+
 ## Try it on your project (45 minutes)
 
-Run an eligibility-and-evidence audit instead of a motivation inventory. Two columns: what a PMP/CAPM-track role formally requires (check the *current* PMI pages yourself -- criteria change; this post links the official pages but eligibility is verified at application time, not from a blog) versus evidence you already hold (charters you contributed to, plans, risk registers, status reports -- described by type, anonymized, never confidential documents).
+Run an eligibility-and-evidence audit instead of a motivation inventory. Two columns: what a PMP/CAPM-track role formally requires (check the *current* [PMP](https://www.pmi.org/certifications/project-management-professional) and [CAPM](https://www.pmi.org/certifications/certified-associate-capm) pages yourself -- criteria change; eligibility is verified at application time, not from a blog) versus evidence you already hold (charters you contributed to, plans, risk registers, status reports -- described by type, anonymized, never confidential documents).
 
 | Requirement element (from PMI's current page, with access date) | Evidence I hold (artifact type) | Gap? | 90-day evidence plan (artifact to produce, by when) |
 |---|---|---|---|
@@ -119,5 +138,15 @@ For salary or demand claims, use the research method from the career-path post: 
 | Artifact production | Planned artifacts produced in 90 days / planned | 100% of a *small* plan beats 20% of a heroic one |
 
 **Insight:** frame credentials by eligibility evidence, not by stand-out promises. The transition asset is a portable trail of PM-shaped artifacts from BA work (initiations you informed, risks you tracked, plans you shaped) -- employers and PMI both read artifacts. Build the trail first; the title follows the evidence.
+
+## Sources and further reading
+
+- [PMI Project Management Professional (PMP)](https://www.pmi.org/certifications/project-management-professional) and [Certified Associate in Project Management (CAPM)](https://www.pmi.org/certifications/certified-associate-capm) — official certification pages; verify current eligibility criteria there.
+- [Project Management Beginner's Guide](/2022-10-10-Project-Management-Beginner's-Guide/) — core PM concepts and lifecycle phases.
+- [Project Management for Business Analysts](/mastering-project-management-for-business-analysts/) — where BA work meets delivery.
+- [The Power of Collaboration Between Business Analysts and Project Managers](/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/) — how the two roles work together.
+- [The Business Analyst Career Path](/business-analyst-career-path-guide/) — salary research method referenced in the FAQ.
+- [Top Challenges Faced by a Beginner Project Manager](/2023-01-22-Top-Challenges-Faced-by-a-Beginner-Project-Manager/) — common pitfalls in the first PM role.
+- [Project Risk Management: A Practical Guide](/project-risk-management-guide/) — a core PM responsibility to test in your trial.
 
 {% include blog-footer.html %}

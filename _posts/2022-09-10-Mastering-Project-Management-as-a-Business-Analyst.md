@@ -27,19 +27,10 @@ related_posts:
 topic: "Project Management"
 ---
 
-
 Business analysts already do much of the work that makes projects succeed: clarifying problems, aligning stakeholders, and defining what "done" means. This guide shows where BA work plugs into project management — scope, planning inputs, risk, communication, quality, and monitoring — and where the Project Manager's accountability begins.
-
-## Key takeaways
-
-*   **Project management awareness helps BAs:** understanding scope, schedule, cost, and risk trade-offs makes requirements advice more realistic.
-*   **BAs and PMs are partners in success:** While the roles are distinct, they are highly collaborative and share the common goal of project success.
-*   **Shared vocabulary with PMs:** knowing delivery basics makes BA–PM collaboration smoother (see Related reads).
-
 
 ## Importance of Project Management in the Role of a Business Analyst
 Project management skills are highly valuable for business analysts. As a business analyst, you are responsible for bridging the gap between stakeholders and the project team, and effective project management practices enable you to fulfill this role efficiently. By applying project management principles, you can ensure that project objectives are met, requirements are effectively managed, stakeholders are engaged, and risks are mitigated throughout the project lifecycle.
-
 
 ## Key Responsibilities of Business Analysts in Project Management
 As a business analyst, you play a crucial role in project management. Some key responsibilities include:
@@ -150,6 +141,7 @@ The BA contribution to project management is clarity where it matters most: a de
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">BA-PM hand-offs: clarify/deliver verbs stay distinct; decisions written, sizing and testing owned correctly.</figcaption>
 </figure>
+
 ## Try it on your project (30 minutes)
 
 Draw the BA/PM responsibility chart for your current project (roles only -- "BA," "PM," "PO," "Dev lead," "QA lead" -- no people's names). For each phase, name who *inputs*, who *decides*, and who *hands off to whom*:

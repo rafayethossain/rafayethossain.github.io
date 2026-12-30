@@ -20,17 +20,21 @@ related_posts:
   - url: "/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/"
     note: "track requirements through delivery."
 topic: "Business Analysis"
+permalink: "/2019-03-03-What-is-Software-Requirements/"
+date: 2019-03-03
+author: "Rafayet Hossain"
+description: "Software requirements explained: functional and non-functional types, SMART checks, documentation, change management, traceability, and validation."
+categories: [business analysis, requirements]
+canonical_url: "https://rafayethossain.github.io/2019-03-03-What-is-Software-Requirements/"
+meta_keywords: "what are software requirements, business system analysis, system analysis, business analysis, software requirements, functional requirements, non-functional requirements"
 ---
+An illustrative example (fictional): a banking app has a new requirement — when a customer clicks "View Balance," the current balance must appear within 3 seconds for 95% of requests, and only the account holder may see it. The first half is a functional requirement, the second half is a non-functional requirement plus an access rule, and a developer and tester can both check it without asking follow-up questions.
 
 Software requirements describe what a system must do and how well it must do it. Get them right and the team builds the right thing; get them wrong and even good execution wastes effort. This guide covers requirement types, how to write them well, and how to manage changes and traceability.
 
-
-
-
-
 ## What is Software Requirement?
 
-Software requirements serve as detailed descriptions of the services that software must provide. They can vary in complexity, ranging from high-level abstract declarations of user needs to comprehensive mathematical functional requirement specifications.
+Software requirements serve as detailed descriptions of the services that software must provide. They can vary in complexity, ranging from high-level declarations of user needs to detailed functional specifications.
 
 A software requirement represents a need, whether functional or non-functional, that must be implemented in a system. The term "functional" pertains to the provision of specific services to the user.
 
@@ -40,18 +44,15 @@ A non-functional software requirement can also involve performance, such as ensu
 
 
 
-## Relationship between different types of requirements and project success:
+## Types of requirements
 
-Business requirements serve to establish the project's purpose and align it with organizational objectives. They provide a clear understanding of why the project is being undertaken and how it contributes to the overall goals of the organization. 
+Requirements are usually grouped by what they describe: the business goal, the functionality, the quality attributes, and the technical constraints. The examples below follow those groups, and the at-a-glance list further down collects them in one place.
 
-Functional requirements, on the other hand, define the specific features and behaviors that the software system must possess to fulfill its intended purpose. These requirements outline the functionalities that users expect from the system and specify what actions the system should be able to perform.
-
-Non-functional requirements encompass qualities that go beyond the specific functionalities of the system. These requirements address aspects such as performance, usability, security, reliability, and maintainability. They focus on how well the system performs, how user-friendly it is, and how it ensures the safety and integrity of data.
-
-Technical requirements, as the name suggests, concentrate on the technical aspects of the system. They involve ensuring compatibility and integration with existing technologies and infrastructure within the organization. These requirements consider factors such as hardware, software, network capabilities, scalability, and interoperability.
-
-
-By paying careful attention to business, functional, non-functional, and technical requirements, organizations can deliver high-quality solutions that meet user needs, align with business objectives, and seamlessly function within the technical landscape. This comprehensive approach ensures that the developed software system is not only capable of performing the required functionalities but also meets the broader organizational goals and technical requirements.
+- **Business requirements** state the project's purpose and how it supports organizational goals.
+- **Functional requirements** describe the features and behaviours the software must provide.
+- **Non-functional requirements** describe quality attributes such as performance, usability, security, reliability, and maintainability — how well the system must perform.
+- **Technical requirements** cover compatibility and integration with existing hardware, software, networks, and infrastructure.
+- **Constraints** are limits that apply across the product, such as budget, deadlines, platforms, and regulations.
 
 ### Functional Requirements:
 
@@ -105,8 +106,10 @@ Functional and Data Requirements: Specifies the actions the product must perform
 
 ## Categories at a glance
 
+- **Business requirements:** the goal and why the project exists.
 - **Functional requirements:** things the product must do — actions it takes and data it manipulates.
 - **Non-functional requirements:** properties it must have — performance, security, usability, reliability, and similar quality attributes.
+- **Technical requirements:** compatibility and integration with existing infrastructure.
 - **Constraints:** global limits that apply across the product — purpose, users, budget, deadlines, platforms, and regulations.
 
 Most real requirements mix categories. "Checkout must complete in under 3 seconds for 95% of users" is functional (checkout completes) with a performance constraint attached. Classify for clarity, then trace them together.
@@ -131,7 +134,7 @@ Business analysts play a crucial role in the requirements management process. Th
 
 ## The Requirements Gathering Process:
 
-The requirements gathering process involves identifying and engaging key stakeholders to capture their needs and expectations. Business analysts utilize various techniques to elicit requirements, including interviews, workshops, surveys, and prototyping (see the [elicitation guide](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/)). These techniques facilitate open discussions, brainstorming sessions, and knowledge sharing, ensuring comprehensive requirement gathering. Once requirements are gathered, they must be documented and organized systematically to maintain clarity and aid in decision-making.
+The requirements gathering process involves identifying and engaging key stakeholders to capture their needs and expectations. Business analysts use techniques such as interviews, workshops, surveys, and prototyping (see the [elicitation guide](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/)). Once requirements are gathered, they must be documented and organized systematically to maintain clarity and aid in decision-making.
 
 **Phase of the Requirements Process:**
 
@@ -144,7 +147,7 @@ The requirements gathering process involves identifying and engaging key stakeho
 
 Analyzing requirements involves understanding their impact, dependencies, and feasibility. Techniques such as use cases, user stories, and prototypes assist in analyzing requirements and identifying potential conflicts or gaps. Prioritizing requirements is crucial to focus development efforts on delivering the highest business value. Business analysts collaborate with stakeholders to prioritize requirements based on their impact, urgency, and feasibility, considering resource constraints and project goals. Various tools and methodologies, such as MoSCoW prioritization or Kano analysis, can aid in requirements prioritization.
 
-### What Makes a Good Requirements?
+### What makes a good requirement?
 
 Common quality criteria for a single requirement: it is clear and unambiguous, complete, consistent with the rest, correct, feasible, necessary, testable (verifiable), traceable to its source, and modifiable without breaking neighbors. Different standards word these lists slightly differently; the test is whether a reader can implement and check the requirement without guessing.
 
@@ -154,86 +157,25 @@ As a memory aid, this guide uses a SMART variant tailored to requirements (other
 
 **SMART** = Specific, Measurable, Attainable, Reasonable (worth the effort), Traceable
 
-### What is a SMART Requirement?
+| Letter | What to check | Questions to ask | Practical guidance |
+|---|---|---|---|
+| **S** — Specific | Clear, unambiguous, consistent terminology, simple | What? Why? Who? Where? | Avoid "some", "several", and "many"; name pronouns clearly; give numbers with units; explain terms such as "transmitted" or "processed". |
+| **M** — Measurable | Progress can be measured and indicators are quantifiable | How much? How many? How will I know it is accomplished? | Define the measure during elicitation and name the test that will verify it. |
+| **A** — Attainable | The requirement is feasible within technical expertise, project scope, and budget | Is there a theoretical solution? Has it been done before? Are there environmental or political constraints? | Name who is responsible for delivering it, confirm time and resources, and reuse proven pieces where possible. |
+| **R** — Reasonable | The effort is worth the requirement | Is this worthwhile? Is the timing right? Does it fit our other efforts and needs? | Sanity-check the requirement in context before committing. |
+| **T** — Traceable | The requirement can be followed through design, implementation, and testing | Can I confirm it is met in the design? In the implementation? In testing? | Record originator, assumptions, business justification, dependencies, and importance. |
 
-    1. Specific:
-    Overall:
-    	○ Clear, no ambiguity
-    	○ Consistent, same terminology throughout
-    	○ Simple
+### SMART check example (fictional)
 
-    Question to Ask:
-    	○ What?
-    	○ Why?
-    	○ Who ?
-    	○ Where?
+| Check | Weak requirement | Stronger requirement |
+|---|---|---|
+| Specific | "The system should show the balance quickly." | "When a customer opens the balance screen, the system displays the current balance." |
+| Measurable | "The system should show the balance quickly." | "…within 3 seconds for 95% of requests." |
+| Attainable | "The balance must load instantly on any connection." | "…within 3 seconds for 95% of requests on the standard mobile network." |
+| Reasonable | "Every screen must load in under 1 second." | The scoped balance screen is checked first because it is the screen customers use most. |
+| Traceable | "Show the balance fast." | The requirement links to its origin (customer research), design, and the performance test that verifies it. |
 
-    Guidelines:
-    	○ Avoid "Some", "Several", "Many"
-    	○ State pronouns clearly "A calls B it is updated".
-    	○ Specify units all with numbers
-    	○ Use pictures to clarify understanding
-    	○ Provide explanations for terms like "Transmitted", "Sent", "Downloaded", and "Processed"
-
-    2. Measurable:
-    	Overall:
-    		○ Measure progress towards goal
-    		○ Indicators should be quantifiable
-
-    	Question to Ask:
-    		○ How much?
-    		○ How many?
-    		○ How will I know when it is accomplished?
-
-    	Guidelines:
-    		○ Ensure measurable during requirement elicitation
-    		○ Validate unequivocal success can be proven with that requirement
-    		○ Determine tests that will need to be used to verify the requirement was met.
-    3. Attainable :
-    	Overall:
-    		○ Validate requirement is feasible
-    			□ Within technical expertise
-    			□ Within scope of project
-    			□ Within budget
-    		○ Sanity check of the project
-
-    	Question to Ask:
-    		○ Is there a theoretical solution to the problem?
-    		○ Has it been before?
-    		○ Are there any known constraint (environment, political, etc.)?
-
-    	Guidelines:
-    		○ Determine who has responsibility for satisfying the requirement and validate they can deliver
-    		○ Ensure sufficient time, resources, and budget
-    		○ Reuse pieces from previous projects.
-    4. Reasonable:
-    	Overall:
-    		○ Validate the effort is worth the requirement
-
-    	Question to Ask:
-    		○ Is this worthwhile?
-    		○ Is the timing right?
-    		○ Does this match our other effort/ needs
-
-    	Guidelines:
-    		○ Run all requirements through a "sanity check'
-    		○ Ensure the requirement makes sense in context
-    5. Traceable:
-    	Overall:
-    		○ Trace requirement through design, implementation, and testing
-
-    	Question to Ask:
-    		○ Can I ensure this requirement has been met in the design solution?
-    		○ Can I ensure this requirement has been met in the implementation?
-    		○ Can I ensure this requirement has been met in during testing?
-
-    	Guidelines:
-    		○ Requirement should include:
-    			□ Originators
-    			□ Assumptions
-    			□  Business justifications
-    			□ Dependencies on other requirements
-    			□ Importance
+The targets above are illustrative placeholders, not benchmarks; replace them with your project's agreed numbers and source.
 
 ## Documenting Software Requirements:
 
@@ -253,30 +195,21 @@ Requirement Traceability Matrices (RTM) help establish traceability links betwee
 
 Requirements validation asks whether we captured the right needs: reviews, walkthroughs, and inspections with stakeholders check correctness, completeness, and alignment before build. Verification then checks the built software against those specified requirements, mainly through testing. Reviews can do a little of both — the distinction is the question being asked, not the meeting format.
 
-### Checklist for Producing Valid Requirement:
+### Requirement wording checklist
 
-- Should use the word shall
-- Only one shall per requirement
-- Written in short, simple sentences
-- Consistent terminology
-- Stated positively
-- Accompanied by notes and comments to support and clarify
-- Stated imperatively
-- Don’t use will and should
-      Tips for Producing Valid Requirement:
-- Or – Select one of the options
-- Can, should – Expresses desire or suggestion instead of requirement
-- Must – 100% reliability
-- Are, is, will – Descriptive part to lead into the requirement
-- Support, and/or – Confusing
-- But not limited to, etc. – Incomplete requirement/thought
-- Shall – dictates specification and functional capability
+Wording conventions vary between organizations. Agree one convention with your team and apply it consistently; ISO/IEC/IEEE 29148 is the reference standard many organizations cite for requirement statements.
 
-## Terms to Avoid while writing requirements :
+| Check | What good looks like | Why it matters |
+|---|---|---|
+| One requirement per sentence | "The system shall email a receipt within 1 minute of a successful payment." | It maps cleanly to one test. |
+| One obligation keyword | Use "shall" for binding requirements (or whichever keyword your team standardizes on); keep descriptive text such as "is" and "will" outside the requirement sentence. | Mixed "shall/should/will/must" makes the level of obligation unclear. |
+| Stated positively | State what the system does; add exceptions only where needed. | Negative-only statements are hard to test. |
+| Consistent terminology | Use the same term for the same thing throughout. | Prevents "customer" vs "client" drift. |
+| Short, simple, imperative | "The system shall lock the account after five failed logins." | Easier to implement and verify. |
+| No vague qualifiers | Replace "fast", "easy", or "efficient" with a measurable threshold. | Makes the requirement verifiable. |
+| Linked to its source | Note the originator, assumptions, justification, and any dependency. | Keeps traceability intact. |
 
-Words such as *adequate, approximately, easy, maintainable, maximize/minimize, normally, optimize, quick/rapid, substantial, sufficient,* and *timely* hide a measurable threshold. Replace them with the threshold: "within 2 seconds," "for 95% of users," "by the support lead's definition of maintainable (tasks X–Y)".
-
-## Business Rules
+Words and phrases such as *appropriate, adequate, approximately, easy, maintainable, maximize/minimize, normally, optimize, quick/rapid, substantial, sufficient,* and *timely* hide a measurable threshold. Replace them with the threshold: "within 2 seconds," "for 95% of users," or a definition agreed with the owner. Avoid open-ended phrases such as "and/or", "etc.", and "but not limited to" in a requirement statement; they make the requirement incomplete or ambiguous.
 
 ## Business Rules Explained
 
@@ -344,6 +277,7 @@ Then business requirement will help you to fulfill that rule. For the curfew rul
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Requirement layers: business (why), user (who/what), system (must-do behaviour).</figcaption>
 </figure>
+
 ## Try it on your project (30 minutes)
 
 Take five fuzzy requirements from your current work (copy the wording pattern only -- anonymize content, use "Requirement A" labels) and rewrite each into testable form. A testable requirement names: the actor/condition, the behavior, and a measurable criterion with its verification method.
@@ -356,6 +290,13 @@ Take five fuzzy requirements from your current work (copy the wording pattern on
 | 4 | | | |
 | 5 | | | |
 
+**Illustrative filled rows (fictional placeholders — format only, not benchmarks):**
+
+| # | Original (fuzzy) | Rewritten: condition + behavior + measure | Verification method |
+|---|---|---|---|
+| 1 | The system should be fast. | When a customer opens the balance screen, the system displays the current balance within 3 seconds for 95% of requests. | Test |
+| 2 | Users should find it easy to use. | When a new user opens the dashboard for the first time, they can locate the balances action within 30 seconds without help. | Usability test |
+
 Worked pattern (invented text, your content goes in the blanks): instead of "the system shall be fast," write "when ____ (condition), the system shall ____ (behavior) within ____ seconds in ____% of measured cases (measure), verified by ____ (method)." If you cannot fill the measure blank, the requirement is not ready for sign-off -- log it as an open question with an owner instead of passing it downstream.
 
 | Measurement | How to record it | What "good" looks like |
@@ -364,5 +305,15 @@ Worked pattern (invented text, your content goes in the blanks): instead of "the
 | Verification coverage | Requirements whose method is a real test vs review-only | Critical behavior verified by test, not by opinion |
 
 **Insight:** a "shall" without a measure is a wish wearing a uniform. Verification (built to spec?) and validation (right thing for the user?) need different evidence -- testable wording is what lets a tester prove the first and a stakeholder confirm the second, instead of both arguing from the same vague sentence.
+
+## Sources and further reading
+
+- ISO/IEC/IEEE 29148, *Systems and software engineering — Life cycle processes — Requirements engineering* — the reference standard for requirement statements and specification; check the current edition if your organization requires formal conformance.
+- The 1994 Standish Group CHAOS report (as noted above, early survey context; figures vary by year and method and are not reproduced here).
+- [How to Write an SRS Document That the Team Actually Uses](/2019-05-07-How-to-Write-SRS-Document/) — document structure and acceptance criteria.
+- [Requirements Elicitation: Practical Techniques and Guidelines](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gathering requirements from stakeholders.
+- [Requirements Analysis: A Practical Guide for Business Analysts](/2019-04-04-Requirement-Analysis-Guidelines/) — refining and modelling what you gathered.
+- [Requirement Traceability Matrices](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) — linking requirements through design and testing.
+- [Requirement Approval: Business, Technical, and Sponsor Sign-Off](/2019-06-06-Requirement-Approval-Process/) — validating and baselining requirements.
 
 {% include blog-footer.html %}

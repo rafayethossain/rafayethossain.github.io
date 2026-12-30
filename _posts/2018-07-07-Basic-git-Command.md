@@ -27,15 +27,9 @@ related_posts:
 topic: "Python & Tools"
 ---
 
-Git tracks changes to files so you can review history, work on branches, and undo mistakes. This guide covers the commands beginners use most: setting up a repository, staging and committing work, branching and merging, syncing with a remote, and undoing changes without losing work by accident.
+You staged a file by mistake, or committed to the wrong branch. Git can undo both without losing work — if you know which command keeps your changes and which discards them.
 
-## Key takeaways
-
-*   **Git tracks change history** so you can review what changed, when, and why.
-*   **The core workflow** moves work through the working directory, staging area, local repository, and remote repository.
-*   **Everyday commands** are `init`, `clone`, `add`, `commit`, `push`, and `pull`.
-*   **Branching and merging** are powerful features for managing parallel development and integrating new features.
-*   **Adopting best practices** like writing clear commit messages and using a `.gitignore` file will streamline your workflow.
+This guide covers the commands beginners use most: setting up a repository, staging and committing work, branching and merging, syncing with a remote, and undoing changes without losing work by accident.
 
 
 ## Why Git is Essential for Developers
@@ -88,7 +82,7 @@ A branch is a lightweight, movable pointer to a commit. It represents an indepen
 
 ### Merge
 
-Merging is the process of integrating changes from one branch into another. When you merge, Git combines the histories of two branches, creating a new commit that incorporates all the changes from both. This is how features developed on separate branches are brought back into the main project.
+Merging is the process of integrating changes from one branch into another. Git joins the two histories: if the target branch has not diverged (it is a direct ancestor), Git normally performs a fast-forward and just moves the branch pointer without creating a commit; if both branches have new commits, Git creates a merge commit that records the combination of both histories.
 
 ### The Staging Area (Index)
 
@@ -129,7 +123,7 @@ Before committing, you need to tell Git which changes you want to include in you
 
 -   **Stage all changes**: `git add .`
 -   **Stage a specific file**: `git add filename.txt`
--   **Stage files by extension**: `git add *.py` (your shell expands `*.py` before Git sees it)
+-   **Stage files by extension**: `git add '*.py'` (quote the pattern so Git expands it; an unquoted `*.py` is expanded by your shell first, and shells such as PowerShell or cmd.exe on Windows do not expand it the same way as bash)
 
 ```bash
 git add .
@@ -238,7 +232,7 @@ git fetch origin
 `git reset` is a powerful command used to undo changes. Be cautious with `git reset --hard` as it discards local changes.
 
 -   **Unstage a file**: `git restore --staged filename.txt`
--   **Undo last commit (soft)**: `git reset --soft HEAD~1` (keeps changes staged in the working directory)
+-   **Undo last commit (soft)**: `git reset --soft HEAD~1` (removes the commit but keeps its changes staged in the index)
 -   **Undo last commit (hard)**: `git reset --hard HEAD~1` (discards the commit and its changes)
 
 ```bash
@@ -274,6 +268,8 @@ git stash push -m "WIP: Feature X"
 ```bash
 git rebase main
 ```
+
+Rebase rewrites commit hashes. Avoid rebasing commits that other people have already pulled from a shared branch; rebase your own local work before pushing, or use merge for shared history.
 
 ### 19. `git tag` - Mark Milestones
 
@@ -342,7 +338,7 @@ When you merge branches that have conflicting changes, Git will pause the merge 
 2.  **Open the conflicting files**: You will see conflict markers (`<<<<<<<`, `=======`, `>>>>>>>`) in the files. The code between `<<<<<<<` and `=======` is from your current branch, and the code between `=======` and `>>>>>>>` is from the branch you are merging.
 3.  **Edit the files**: Manually edit the files to resolve the conflicts. You can choose to keep one version of the code, or combine them.
 4.  **Stage the changes**: Once you have resolved the conflicts, stage the changes using `git add`.
-5.  **Finish the operation:** stage the resolved files with `git add`, then commit to complete a merge. If you were rebasing, run `git rebase --continue` instead. To abandon the operation entirely, use `git merge --abort` or `git rebase --abort`.
+5.  **Finish the operation:** commit to complete the merge. If you were rebasing, run `git rebase --continue` instead. To abandon the operation entirely, use `git merge --abort` or `git rebase --abort`.
 
 
 ## Pro Tips for Mastering Git
@@ -364,11 +360,31 @@ A: `git fetch` downloads remote changes but does not merge them into your local 
 
 **Q: How do I undo my last commit?**
 
-A: It depends on what you want to keep. `git restore --staged <file>` unstages a file but keeps your edits. `git restore <file>` discards unstaged edits in that file. `git reset --soft HEAD~1` undoes the last commit and keeps its changes in the working directory, while `git reset --hard HEAD~1` discards them.
+A: It depends on what you want to keep. `git restore --staged <file>` unstages a file but keeps your edits. `git restore <file>` discards unstaged edits in that file. `git reset --soft HEAD~1` undoes the last commit and keeps its changes staged in the index, while `git reset --hard HEAD~1` discards them.
 
 **Q: What is a `.gitignore` file?**
 
-A: A `.gitignore` file specifies intentionally untracked files that Git should ignore. This is useful for avoiding clutter in your repository with files like build artifacts or local configuration files.
+A: A `.gitignore` file specifies intentionally untracked files that Git should ignore. This is useful for avoiding clutter in your repository with files like build artifacts or local configuration files. A minimal Python project example:
+
+```gitignore
+__pycache__/
+.venv/
+*.pyc
+.env
+```
+
+Never commit secrets such as API keys or passwords; `.gitignore` prevents accidental tracking only for files that are not already tracked, so add those patterns before your first commit.
+
+### Undo quick reference
+
+| Goal | Command | Keeps your changes? |
+|---|---|---|
+| Unstage a file, keep edits | `git restore --staged <file>` | Yes, in the working tree |
+| Discard unstaged edits in a file | `git restore <file>` | No |
+| Undo last commit, keep changes staged | `git reset --soft HEAD~1` | Yes, staged in the index |
+| Undo last commit, keep changes unstaged | `git reset HEAD~1` | Yes, in the working tree |
+| Undo last commit and discard its changes | `git reset --hard HEAD~1` | No |
+| Recover a commit after a mistaken reset | `git reflog`, then `git reset --soft <hash>` | Yes, if the commit is still in the reflog |
 
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
@@ -387,6 +403,7 @@ A: A `.gitignore` file specifies intentionally untracked files that Git should i
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Core Git flow from the drill: init, commit, branch, merge (resolving conflicts), push -- with status checks throughout.</figcaption>
 </figure>
+
 ## Try it on your project (30 minutes)
 
 Do this drill in a throwaway practice repository -- never on a real project, and use a placeholder name such as `practice-repo` instead of any real project name.
@@ -401,17 +418,6 @@ Do this drill in a throwaway practice repository -- never on a real project, and
 | Recovery time | Minutes from `git reset` to the commit being reachable again via reflog | Recovered without help; write the two commands you used |
 
 **Insight:** before any destructive command (`reset --hard`, `clean`, force-push), write the operation and its undo in one line first -- for example, "soft reset to HEAD~1; undo: `git reflog`, then `git reset --soft <hash>`." If you cannot write the undo, do not run the command yet.
-
-## Conclusion
-
-Git gets easier with daily use. Start with the workflow above on a small repository, put this page's commands to work, and add advanced topics (rebasing, reflog, tags) only when a real task needs them (see Sources for the official book).
-
-Now that you have learned the essential Git commands, it's time to put them into practice. Create a new repository on GitHub, clone it to your local machine, and start experimenting with the commands you have learned. The more you use Git, the more comfortable you will become with it.
-
-If you found this guide helpful, consider sharing it with your fellow developers. Do you have any favorite Git tips or commands that weren't covered? Share them in the comments below or connect with me on [LinkedIn](https://www.linkedin.com/in/rafayethossain/).
-
-Happy coding—and may your commits always be clean!
-
 
 ## Sources
 

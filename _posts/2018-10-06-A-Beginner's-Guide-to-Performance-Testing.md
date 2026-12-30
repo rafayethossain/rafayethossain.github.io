@@ -38,18 +38,6 @@ Performance testing helps you catch that before users do. It checks how a system
 
 If you're mapping out where this fits in your QA process, see [Software Testing Types](/software-testing-types-guide/) and the [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/). This guide explains the core concepts, why performance matters, the key metrics to monitor, and the different types of performance tests, then walks through a simplified process and common tools so you can start measuring instead of guessing.
 
-## Key takeaways
-
-*   Performance testing evaluates system responsiveness, stability, scalability, and resource utilization under load.
-*   It supports user satisfaction, bottleneck finding, and capacity planning. (Cost savings are possible when bottlenecks are removed, but they depend on results — see below.)
-*   Key metrics include response time, throughput, latency, error rate, and resource utilization (CPU, memory).
-*   Common types of tests are Load, Stress, Scalability, Spike, Endurance, and Volume testing.
-*   The process involves defining goals, designing scenarios, scripting, executing, monitoring, analyzing, and tuning.
-*   Popular tools include JMeter, LoadRunner, Gatling, k6, and Locust.
-
-
-
-
 ## What is Performance Testing?
 
 Performance testing is a non-functional test type that determines the [performance efficiency](https://glossary.istqb.org/en/search) of a component or system under a particular workload (ISTQB Glossary). It answers questions such as:

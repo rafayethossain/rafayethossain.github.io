@@ -30,7 +30,16 @@ related_posts:
   - url: "/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/"
     note: "process notation in depth."
 topic: "Business Analysis"
+permalink: "/2019-04-04-Requirement-Analysis-Guidelines/"
+date: 2019-04-04
+author: "Rafayet Hossain"
+description: "How business analysts turn elicited input into precise requirements using business and technical models, use cases, and process diagrams."
+categories: [business analysis, requirements]
+canonical_url: "https://rafayethossain.github.io/2019-04-04-Requirement-Analysis-Guidelines/"
+meta_keywords: "requirements analysis a practical guide for business analysts, requirements analysis, business analysis, software requirements, visual modeling, business models, technical models"
 ---
+An illustrative example (fictional): a stakeholder says managers should be able to approve leave "quickly." Analysis asks what "quickly" means, who counts as a manager, what happens when the manager is away, and which step of the current paper form the new system replaces. The output is a testable requirement plus a visible gap between today's process and the future one.
+
 After [elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) comes analysis: turning raw stakeholder input into requirements the team can build and test. Analysis is where vague wishes become precise, prioritized, and traceable needs.
 
 
@@ -55,21 +64,20 @@ It's a method of showing information visually rather than just through text. For
 
 Visual modeling offers several benefits:
 
-- Easily understand complex information
-- Gets all stakeholders involved
-- Receive requirements efficiently
+- Make complex information easier to understand
+- Get all stakeholders involved
+- Elicit requirements efficiently
 - Identify the underlying problem
-- Analyze ‘what if’ scenarios
-- Allows removal of irrelevant information
+- Analyze “what if” scenarios
+- Remove information that does not affect the decision
 
 ## What is being modeled?
 
-Visual models typically represent:
+Visual models typically represent three things, in order:
 
-1.  Current state: “as-is”
-2.  Future state: “to-be”
-
-- Requirements to fill the gaps
+- **Current state (“as-is”):** how the process or system works today.
+- **Future state (“to-be”):** how it should work after the change.
+- **Requirements to fill the gaps:** what must change between the two.
 
 ## Business Models
 
@@ -100,7 +108,7 @@ A commonly used model to show a process from start to finish. It can be a unit-l
 
 ## Technical Models
 
-These models are mostly used by IT Business Analysts who have a technical background.
+Technical models are used most often by business analysts working closely with system design; which model helps depends on the question, not the job title.
 
 1.  **System context diagram:** the system boundary and what external actors/systems exchange with it.
 2.  **Data flow diagram (DFD):** how data moves and transforms between processes, stores, and externals.
@@ -108,20 +116,20 @@ These models are mostly used by IT Business Analysts who have a technical backgr
 4.  **State diagram:** the states an object can be in, the events that move it, and the allowed transitions.
 5.  **Entity-relationship diagram (ERD):** entities, their attributes, and relationships (the data model's shape).
 
-## BPMN Vs UML
+## Choosing a model: BPMN or UML?
 
-BPMN (Business Process Model and Notation, maintained by OMG) is a flowchart-based visual language for business processes: activities connected by sequence flows, organized in pools and lanes by who performs them. It is designed so business and technical readers can share one picture. For a fuller walkthrough, see [BPMN basics for business analysis](/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/).
+Models answer different questions, so choose by the question and the audience rather than by habit.
 
-**Basic Components:**
+| Question you need to answer | Useful model | Where it is covered |
+|---|---|---|
+| How does this business process flow, step by step, and who does each step? | BPMN process map | [BPMN basics for business analysis](/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/) |
+| Who uses the system and what do they need to accomplish? | Use case diagram and use case descriptions | [Creating Effective Use Cases](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) |
+| Which roles can create, read, update, or delete each data entity? | CRUD matrix | — |
+| What states can an object be in, and what moves it between states? | State diagram | — |
+| What data does the system store, and how do entities relate? | Entity-relationship diagram | — |
+| Who is affected, and who decides? | Stakeholder map | [Stakeholder Management](/mastering-stakeholder-management-guide/) |
 
-1.  **Pool:** Represents a participant (team, system, organization) and the boundary of a process.
-2.  **Lane:** Subdivides a pool by role or responsibility.
-3.  **Event:** Marks something that happens — start, intermediate, or end (for example a timer or message).
-4.  **Gateway:** Controls divergence and convergence of flow based on conditions (for example, an exclusive gateway takes exactly one path).
-5.  **Activity:** Represents a process or sub-process. Naming conventions should use a verb and a noun.
-6.  **Sequence Flow:** A solid arrow that connects Events, Activities, and Gateways.
-
-**BPMN or UML?** Choose by question and audience. BPMN answers "how does this business process flow, step by step, and who does each step?" UML answers broader software questions (actors and use cases, classes and data, sequences and states). Many BA toolkits use both: BPMN for the business process, use-case/ERD/state models for the system that supports it.
+BPMN (maintained by the Object Management Group — see the [OMG BPMN specification](https://www.omg.org/spec/BPMN/)) fits business processes that business and technical readers must share. UML covers a wider set of software questions, including use cases, classes, sequences, and states. Many BA toolkits use both: BPMN for the business process, and use-case, ERD, or state models for the system that supports it.
 
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
@@ -130,23 +138,38 @@ BPMN (Business Process Model and Notation, maintained by OMG) is a flowchart-bas
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Analysis models answer named questions: current state, gaps, future state, validated.</figcaption>
 </figure>
+
 ## Try it on your project (35 minutes)
 
-Draw one current process at BPMN-lite level -- pool (one--two lanes), tasks, and one gateway -- using only generic labels ("Submit request," "Manager review," "System check"; no real organization or system names). Then token-walk three scenarios through your drawing and log every stuck point:
+Pick one requirement or process change from your current work and work through it in three columns: the as-is situation, the to-be situation, and the gap. Use generic labels only (no real organization or system names).
 
-| Scenario | Path taken (task names in order) | Stuck / missing path found | Fix to drawing |
-|---|---|---|---|
-| Happy path | | | |
-| Rejection at review | | | |
-| Timeout / no response | | | |
+**Illustrative example (fictional):**
 
-A stuck token means a missing branch: no rejection path, no timeout exit, or an event with no flow. Fix the drawing until all three tokens reach an end state.
+| Current state (as-is) | Future state (to-be) | Gap / requirement |
+|---|---|---|
+| Manager approves leave on a paper form; HR rekeys it into the payroll system. | Manager approves in the HR system; payroll is updated automatically. | The HR system needs an approval queue and must send approved leave to payroll; include a path for when the manager is absent. |
+
+Apply the same three-column analysis to your own requirement. For each gap, note which model would make the gap visible (process map, use case, state diagram, data model, or CRUD matrix) and who must validate it.
+
+| Current state (as-is) | Future state (to-be) | Gap / requirement | Model that shows the gap | Validator |
+|---|---|---|---|---|
+| | | | | |
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Walkthrough exceptions | Stuck points found across 3 scenarios (count) | Every exception fixed in the drawing; re-walk clean |
-| Model fitness | Each element answers the one question this model was drawn for (yes/no per element -- delete elements that don't) | No decorative elements survive |
+| Gap coverage | Gaps with a named model and validator / total gaps identified | Every gap tied to a requirement and a model that answers its question |
+| Model fitness | Each model chosen answers the question it was drawn for (yes/no per model) | No decorative models survive |
 
-**Insight:** sequence flow lives inside a pool; message flow crosses pool boundaries. Drawing an approval that spans teams with sequence arrows alone hides exactly the hand-off where delays and lost requests occur. The token walk is how you catch that on paper instead of in production.
+**Insight:** analysis is choosing the right model for the question and naming the gap it exposes, not drawing every model you know. As-is and to-be models are only useful when they lead to a requirement someone can build and test -- the gap column is where that requirement is born.
+
+## Sources and further reading
+
+- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/) — requirement types and quality criteria.
+- [BPMN basics for business analysis](/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/) — process notation in depth.
+- [Creating Effective Use Cases](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) — describing actor-system interactions.
+- [Requirements Elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/) — gathering the raw input for analysis.
+- [How to Prioritize Requirements with the MoSCoW Method](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) — prioritizing what analysis produces.
+- [How to Write an SRS Document](/2019-05-07-How-to-Write-SRS-Document/) — documenting analyzed requirements.
+- [OMG BPMN specification](https://www.omg.org/spec/BPMN/) — the official BPMN reference.
 
 {% include blog-footer.html %}

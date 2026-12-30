@@ -29,9 +29,9 @@ related_posts:
 topic: "Python & Tools"
 ---
 
-If you're just starting with Python, these small examples are a good place to begin.
+Type `print(7 / 2, 7 // 2, 7 % 2)` into a Python 3 prompt and you get `3.5 3 1`. The three results look similar in code and behave differently — which is why predicting output before running is the habit this page trains.
 
-This page covers the basics: variables, numbers, booleans, and strings. If you haven't installed Python yet, start with [How to Install Python on Windows](/how-to-install-python-on-windows/).
+This page covers the basics for new Python 3 learners: variables, numbers, booleans, and strings. If you haven't installed Python yet, start with [How to Install Python on Windows](/how-to-install-python-on-windows/).
 
 ## Part 1: Variables and reassignment
 
@@ -54,6 +54,17 @@ d=c
 
 print(c==d)
 print(d is c)
+```
+
+Output:
+
+```text
+dhaka
+123
+dhaka
+456
+True
+True
 ```
 
 Assignment binds a name to a value; rebinding the same name (`a = 123`) points it at a new value. And `d = c` makes `d` another name for the *same* object — that is why `d is c` is `True` here. Use `==` to compare values; reserve `is` for identity checks like `x is None`. (Whether two separately written `"dhaka"` literals are the same object is an implementation detail — do not rely on it.)
@@ -90,6 +101,23 @@ print(multi)
 
 div_mychoice = b / a
 print(div_mychoice)
+
+print(7 // 2)  # floor division: 3
+print(7 % 2)   # remainder: 1
+```
+
+Output:
+
+```text
+10
+20.0
+*******************
+30
+10
+200
+2.0
+3
+1
 ```
 
 Two division facts beginners trip on: `/` always returns a float in Python 3 (`20 / 10` is `2.0`, not `2`), while `//` is floor division (`7 // 2` is `3`) and `%` gives the remainder (`7 % 2` is `1`).
@@ -115,6 +143,19 @@ c = "Some Value"
 print(bool(c))
 ```
 
+Output:
+
+```text
+True
+False
+**************************
+False
+True
+True
+False
+True
+```
+
 Watch the common trap: *any* non-empty string is truthy — including `"False"` and `"0"`. Parse text into a real boolean/number before testing it.
 
 ## Part 4: Strings
@@ -137,6 +178,16 @@ a = "This is a single\
 print(a)
 ```
 
+Output:
+
+```text
+This is a simple string
+Using single quotes
+Need to use 'quotes' inside a string
+Another way to handle "quotes"
+This is a single string
+```
+
 ## Try it on your project (20 minutes)
 
 Predict-then-run drills. For each snippet, write your predicted output *before* running it. These have fixed answers -- check yourself honestly:
@@ -146,17 +197,23 @@ Predict-then-run drills. For each snippet, write your predicted output *before* 
 | 1 | `print(7 / 2, 7 // 2, 7 % 2)` | | |
 | 2 | `print(bool("False"), bool(""))` | | |
 | 3 | `a = 5; b = a; b += 1; print(a, b)` | | |
-| 4 | `l1 = [1, 2]; l2 = l1; l2.append(3); print(l1)` | | |
-| 5 | `print([1, 2] == [1, 2], [1, 2] is [1, 2])` | | |
+| 4 | `s = "Py"; s = s + "thon"; print(s, len(s))` | | |
+| 5 | `print(10 // 3, 10 % 3, float(10))` | | |
 
-**Answers:** 1) `3.5 3 1` -- `/` divides, `//` floors, `%` remainders. 2) `True False` -- any non-empty string is truthy, even the word "False". 3) `5 6` -- numbers are immutable, so rebinding `b` does not touch `a`. 4) `[1, 2, 3]` -- lists are mutable and `l2` names the *same* list. 5) `True False` -- equal values, different objects; `==` compares values, `is` compares identity.
+**Answers:** 1) `3.5 3 1` -- `/` divides, `//` floors, `%` remainders. 2) `True False` -- any non-empty string is truthy, even the word "False". 3) `5 6` -- numbers are immutable, so rebinding `b` does not touch `a`. 4) `Python 6` -- `+` joins strings and `len` counts characters. 5) `3 1 10.0` -- `//` and `%` work on integers, and `float()` converts to a decimal number. Lists, including mutability and copying, come in the [Python snippets collection](/2019-01-07-Python-Easy-Trick-Collected/) and the [free Python books list](/free-python-books/).
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Prediction accuracy | Correct predictions / 5 on first attempt | 4-5/5; every miss gets a one-line explanation in your own words |
-| Trap list | Which traps (truthiness, aliasing, identity) caught you | Re-drill those specific traps in a week; they are the ones that bite in real code |
+| Trap list | Which traps (truthiness, division, type conversion) caught you | Re-drill those specific traps in a week; they are the ones that bite in real code |
 
-**Insight:** `bool("False")` being `True` and a copied list changing under its original name are not Python trivia -- they are the two beginner bugs that survive code review because the code "looks right." Predicting output before running is the cheapest debugger you own.
+**Insight:** `bool("False")` being `True` and `7 / 2` returning `3.5` are not Python trivia -- they are the everyday surprises that make code "look right" while doing something else. Predicting output before running is a cheap way to catch them.
+
+## Sources
+
+- Python documentation, [Built-in Types: Numeric Types](https://docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex) — `/`, `//`, and `%` behaviour for integers and floats.
+- Python documentation, [Built-in Functions: `bool()`](https://docs.python.org/3/library/functions.html#bool) — truth-value testing for strings, numbers, and other objects.
+- Python documentation, [Expressions: Comparisons](https://docs.python.org/3/reference/expressions.html#comparisons) — `==` versus `is` and when identity comparison is appropriate.
 
 ## Practice resources
 

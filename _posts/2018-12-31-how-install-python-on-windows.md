@@ -37,15 +37,6 @@ This guide walks through the setup in a clean order so you can install Python, c
 
 If you're learning Python for test automation, the next step after this is [setting up Selenium with Python](/how-to-install-selenium-python-webdriver/).
 
-## Key takeaways
-
-*   **Use the Python install manager:** Current official guidance recommends installing Python on Windows via the install manager from [python.org/downloads](https://www.python.org/downloads/) or the Microsoft Store — not the older full installer still shown in many blogs.
-*   **PATH differs by method:** The install manager makes `python` and `py` available without the old "Add Python to PATH" checkbox. If you use the legacy full installer, check that box.
-*   **Verify Your Installation:** After installation, open a new command prompt and type `python --version` to verify that Python is installed correctly.
-*   **Use Virtual Environments:** Virtual environments are essential for managing project dependencies and avoiding conflicts. Learn how to create and activate virtual environments using the `venv` module.
-*   **Troubleshoot Common Problems:** Be prepared to troubleshoot common installation problems, such as PATH issues and package installation errors.
-
-
 ## Why Python Installation Matters More Than You Think
 
 Here's what most guides won't tell you: **How you install Python determines how easily you'll be able to use it later.**
@@ -57,7 +48,6 @@ A sloppy installation means:
 - Your first Python experience will be frustrating instead of exciting
 
 **A proper installation means:** Everything just works, and you can focus on learning Python instead of fighting your computer.
-
 
 ## Step 1: Get the Python install manager
 
@@ -72,7 +62,6 @@ Current official guidance (Python 3.15 docs, "Using Python on Windows"):
 - Python 2 is long out of support; do not install it for new work.
 
 Older guides show a full installer with an "Add Python to PATH" checkbox. That installer and the old `py.exe` launcher are now marked **deprecated** in the official docs, although existing installs keep working. This guide follows the current install-manager route; genuine legacy notes are marked *(legacy installer)*.
-
 
 ## Step 2: Install Python and verify it
 
@@ -129,7 +118,6 @@ If `python --version` doesn't work:
    - Click "OK" on all windows
 3. **Restart Command Prompt** and try `python --version` again
 
-
 ## Step 4: Test with Your First Python Code
 
 **Type `python` in Command Prompt.** You should see something like:
@@ -156,7 +144,6 @@ python -m pip --version
 
 (Use `.\.venv\Scripts\activate.bat` in Command Prompt instead of PowerShell.) The official [venv tutorial](https://docs.python.org/3/tutorial/venv.html) explains how environments work.
 
-
 ## Step 5: Choose Your Python Code Editor
 
 **Python IDLE works fine for learning basics,** but you'll quickly outgrow it. Here are your best options:
@@ -180,7 +167,6 @@ python -m pip --version
 - **Sublime Text:** Fast and customizable
 - **Notepad++:** Simple but effective for basic scripting
 
-
 ## What to Look for in Your Python Editor
 
 **Essential features:**
@@ -194,7 +180,6 @@ python -m pip --version
 - **Debugging tools:** Step through code line by line
 - **Git integration:** Version control for your projects
 - **Extension marketplace:** Add functionality as you grow
-
 
 ## Your First Python Project Setup
 
@@ -212,7 +197,6 @@ python -m pip --version
 
 **Success looks like:** The program asks for your name and greets you personally.
 
-
 ## Common Installation Problems (And How to Fix Them)
 
 ### **"Python is not recognized as an internal or external command"**
@@ -226,7 +210,6 @@ python -m pip --version
 
 ### **Packages won't install with pip**
 **Solution:** Use `python -m pip --version` — that runs pip belonging to the interpreter you just verified, even if a bare `pip` command is not on PATH.
-
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 170" width="680" role="img" aria-label="Installation flow: install Python, reopen terminal, create a virtual environment, install packages inside it, verify with an import test." style="max-width:100%;height:auto">

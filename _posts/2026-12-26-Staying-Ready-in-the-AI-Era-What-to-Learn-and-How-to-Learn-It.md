@@ -18,18 +18,18 @@ permalink: /ai-era-skills-guide/
 canonical_url: https://rafayethossain.github.io/ai-era-skills-guide/
 related_posts:
   - url: "/working-with-ai-agents-guide/"
-    note: "- the evidence on AI, judgment, and delegation in depth."
+    note: "The evidence on AI, judgment, and delegation in depth."
   - url: "/ai-in-project-management-guide/"
-    note: "- a weekly AI workflow for project managers."
+    note: "A weekly AI workflow for project managers."
   - url: "/ai-in-business-analysis-guide/"
-    note: "- traceable AI-assisted drafting for business analysts."
+    note: "Traceable AI-assisted drafting for business analysts."
   - url: "/stay-up-to-date-tech-trends/"
-    note: "- a light routine for staying current without chasing every release."
+    note: "A light routine for staying current without chasing every release."
   - url: "/leverage-open-source-ai-tools/"
-    note: "- open-source AI tools and verification gates."
+    note: "Open-source AI tools and verification gates."
 topic: "Career & Productivity"
+meta_keywords: "staying ready in the ai era what to learn and how to learn it, ai skills, ai era, career readiness, chatgpt, claude, gemini"
 ---
-
 AI tools change every few months. The worry underneath stays steadier: will my skills still matter in two years, and what should I learn now? BAs and PMs ask me this, and I ask it myself. "Learn to prompt" or ignore the noise are thin answers for a Monday morning.
 
 A smaller loop helps: pick one real task, learn a fitting tool, measure the output, and note what worked. This guide covers what to learn, the main tools, and how to keep improving.

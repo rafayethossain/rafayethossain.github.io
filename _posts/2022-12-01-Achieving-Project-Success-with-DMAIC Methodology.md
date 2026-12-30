@@ -24,8 +24,14 @@ related_posts:
   - url: "/2022-10-10-Project-Management-Beginner's-Guide/"
     note: "PM fundamentals."
 topic: "Project Management"
+permalink: "/2022-12-01-Achieving-Project-Success-with-DMAIC-Methodology/"
+date: 2022-12-01
+author: "Rafayet Hossain"
+description: "A beginner's guide to DMAIC (Define, Measure, Analyze, Improve, Control) and DMADV, with an ecommerce worked example and practice steps."
+categories: [project management]
+canonical_url: "https://rafayethossain.github.io/2022-12-01-Achieving-Project-Success-with-DMAIC-Methodology/"
+meta_keywords: "achieving project success with dmaic methodology - a beginners guide, project management, project manager"
 ---
-
 DMAIC is a Six Sigma improvement methodology — Define, Measure, Analyze, Improve, Control — for fixing an *existing* process whose results disappoint. It is not a general lifecycle for building a new website from scratch: use project management to launch, then DMAIC when a launched process (checkout conversion, ticket handling, returns) underperforms and you need evidence before changing it.
 
 This guide walks through each phase using one running example: improving an ecommerce website's checkout conversion.
@@ -46,14 +52,14 @@ Statistical SQA fits inside Measure and Analyze: (1) collect and categorise ever
 
 ## Define
 
-The first step in the DMAIC methodology is to define the problem you are trying to solve. In the context of your ecommerce website project, you need to clearly define the scope of the project and the goals you want to achieve. This includes identifying the target audience, the type of products or services you will offer, and the website's functionality and design.
+The first step in the DMAIC methodology is to define the problem you are trying to solve. In the running ecommerce example, that means describing the launched checkout process as it is today: which customer segment is affected, where the dropout happens, what a completed checkout means, and what is explicitly out of scope (for example, the marketing site or returns flow).
 
 **Key Activities:** Define the problem, identify the customer, establish project scope and goals, create a project charter
 **Popular Tools and Techniques:** Voice of the Customer (VoC) analysis, Project Charter, Process Maps, Stakeholder analysis, Affinity diagrams
 
 ## Measure
 
-The second step is to measure the current state of your ecommerce website project. This involves identifying the key performance indicators (KPIs) that will help you measure progress and success. Some KPIs that may be relevant to your ecommerce website project include website traffic, conversion rate, bounce rate, and revenue.
+The second step is to measure the current state of the checkout process. Identify the KPIs that tell you whether the process is healthy, and define each one so another person could collect it the same way. In the checkout example, useful measures include checkout completion rate, step-level abandonment, payment errors, and time to complete; website traffic or overall revenue only help once you know which part of the flow they reflect.
 
 **Key Activities:** Determine what data to collect, collect and analyze data, validate the measurement system
 **Popular Tools and Techniques:** Data collection plan, operational definitions for each metric, Pareto charts and histograms, and measurement validation (for web analytics: tracking QA and sample checks that the data means what you think; Gage R&R is the manufacturing-gauge analogue)
@@ -72,23 +78,24 @@ The second step is to measure the current state of your ecommerce website projec
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Pareto illustration with assumed counts: the first three causes reach about 85% cumulative — the vital few to correct first. Replace with your categorized defect data from the Measure phase.</figcaption>
 </figure>
+
 ## Analyze
 
-The third step is to analyze the data you collected in the previous step. This involves identifying any gaps or areas for improvement in your ecommerce website project. For example, if your website has a high bounce rate, you may need to improve the user experience or the content on your website.
+The third step is to analyze the data you collected in the previous step to find the vital few causes behind the gap. In the checkout example, test candidate causes against the evidence: does abandonment cluster on one step, device type, or payment method? Is a form field failing validation more often than the rest?
 
 **Key Activities:** Identify root causes, verify causes, prioritize solutions
 **Popular Tools and Techniques:** Fishbone diagram, 5 Whys analysis, Failure Mode and Effects Analysis (FMEA), Statistical analysis (hypothesis testing, regression analysis, etc.)
 
 ## Improve
 
-The fourth step is to improve the ecommerce website project based on your analysis. This can involve making changes to the website design, content, or functionality. It can also involve implementing new marketing strategies or improving customer service.
+The fourth step is to improve the process based on your analysis. In the checkout example, that could mean simplifying a confusing step, fixing a payment-method failure, or clarifying an error message. Match each change to a verified root cause rather than redesigning the whole site or launching unrelated marketing campaigns.
 
 **Key Activities:** Generate potential solutions, select the best solution, implement the solution
 **Popular Tools and Techniques:** Brainstorming, Lean Six Sigma tools (value stream mapping, waste elimination, etc.), Cost-benefit analysis, Pilot testing
 
 ## Control
 
-The final step is to control and monitor the progress of the ecommerce website project. This involves tracking the KPIs you identified in the second step and making adjustments as needed. It also involves putting processes and procedures in place to ensure that the improvements you made are sustainable.
+The final step is to control the improved process so the gain holds. Track the KPIs you identified in Measure over time, define what drift looks like, and put ownership, checks, and updated procedures in place so the improvement does not quietly erode.
 
 **Key Activities:** Develop a plan to sustain the improvements, monitor and control the process
 **Popular Tools and Techniques:** Control plan (metric, owner, frequency, reaction limits), run/control charts for the metric over time, training plan, updated standard work/documentation
@@ -117,22 +124,34 @@ DMAIC assumes a process already exists and disappoints. When there is nothing to
 
 ## Worked example (hypothetical)
 
-Suppose the (fictional) store's checkout conversion has stalled. Here is how DMAIC would structure the improvement — numbers below are illustrative, not reported results:
+Suppose the fictional store's checkout conversion has stalled. The numbers below are illustrative counts chosen to show the shape of the work, not reported results.
 
-## Define:
-Define the scope and goal. For example: "Raise checkout completion from the current baseline by an agreed amount within two quarters" — set the number from baseline capacity and seasonality, do not copy a round percentage from a blog.
+### Define
 
-## Measure: 
-Measure the current state of the ecommerce website project by identifying relevant KPIs. For example, you may track website traffic, bounce rate, and conversion rate.
+Problem statement: "Checkout completion on the store's mobile web flow fell below the level the team expects for its traffic mix, and most dropouts occur before payment confirmation." Scope: the checkout flow from cart to confirmation. Out of scope: pricing, catalogue, and post-purchase returns.
 
-## Analyze: 
-Analyze the data you collected to identify gaps or areas for improvement. For example, you may find that the website has a high bounce rate on the checkout page, indicating a problem with the user experience.
+### Measure
 
-## Improve: 
-Make changes to the ecommerce website project based on your analysis. For example, you may improve the checkout process by simplifying the steps and adding clear calls-to-action.
+Baseline from four weeks of analytics: 1,000 checkout sessions, 620 completed; 380 sessions dropped out. Records pass tracking QA checks before use. (Four weeks is the sample period here; use your own traffic and seasonality.)
 
-## Control: 
-Monitor the progress of the ecommerce website project and make adjustments as needed. For example, you may track the conversion rate weekly and make changes to the website design or marketing strategy if the conversion rate is not improving.
+| Step | Sessions reaching step | Dropped at step |
+|---|---|---|
+| Cart review | 1,000 | 120 |
+| Delivery details | 880 | 90 |
+| Payment details | 790 | 130 |
+| Confirmation | 660 | 40 |
+
+### Analyze
+
+The largest single loss is at payment details (130 sessions), and delivery details loses another 90. A check of error logs and a short sample of session recordings points to two candidate causes: card validation rejects a common card type on the payment step, and the delivery form rejects addresses with an apartment field left blank. Verify both with the actual records before changing anything.
+
+### Improve
+
+Fix card validation for the affected card type and make the apartment field optional or clearer. Pilot each change behind a feature flag for two weeks. Illustrative result: payment-step dropouts fall from 130 to 60 in the pilot, moving completion from 620 to 690 out of 1,000 sessions.
+
+### Control
+
+Add a weekly check of payment-step errors and checkout completion to the dashboard, assign an owner, and record the alert threshold and reaction plan. Re-check after any payment or form change so the old defect does not return unnoticed.
 
 
 DMAIC is useful when you need to improve an existing process with evidence, not guesses. Define the problem clearly, measure what matters, and only then decide what to change.

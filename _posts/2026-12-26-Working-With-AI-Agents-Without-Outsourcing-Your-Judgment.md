@@ -18,16 +18,16 @@ permalink: /working-with-ai-agents-guide/
 canonical_url: https://rafayethossain.github.io/working-with-ai-agents-guide/
 related_posts:
   - url: "/leverage-open-source-ai-tools/"
-    note: "- open-source AI tools and verification gates."
+    note: "Open-source AI tools and verification gates."
   - url: "/stay-up-to-date-tech-trends/"
-    note: "- a sustainable routine for staying current."
+    note: "A sustainable routine for staying current."
   - url: "/importance-of-soft-skills-tech-professionals/"
-    note: "- the human skills AI makes more valuable."
+    note: "The human skills AI makes more valuable."
   - url: "/ai-in-project-management-guide/"
-    note: "- an applied workflow for project managers."
+    note: "An applied workflow for project managers."
 topic: "Career & Productivity"
+meta_keywords: "working with ai agents without outsourcing your judgment, ai agents, human-ai collaboration, ai productivity, critical thinking, verification, ai skills"
 ---
-
 I have learned to be suspicious of relief. When an agent returns a clean draft or a green test run, part of me wants to file it and move on. That is when the real check is still ahead.
 
 How fast AI feels and how fast it makes us are not the same. The gap has been measured. In a July 2025 randomized trial by METR, 16 experienced open-source developers working on their own repositories took 19% longer when allowed to use early-2025 AI tools. Beforehand they expected a 24% speedup. Afterward they believed AI had made them 20% faster. The tools slowed the work and also hid the slowdown from the people doing it.

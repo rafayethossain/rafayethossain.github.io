@@ -7,7 +7,7 @@ last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "Learn Markdown headings, emphasis, lists, links, images, code blocks, tables, and task lists, and where extensions differ by platform."
-tags: [Markdown, Markdown Guide, Cheatsheet, Writing, Productivity, Technical Writing, Content Creation, Formatting]
+tags: [Markdown, Markdown Guide, Cheatsheet, Writing, productivity, Technical Writing, Content Creation, Formatting]
 categories: [Writing, Tools]
 cover-img: /assets/img/markdown-guide.png
 thumbnail-img: /assets/img/markdown-guide.png
@@ -28,31 +28,15 @@ related_posts:
     note: "Structure a document the way a use case structures a goal"
 topic: "Python & Tools"
 ---
+Write `## Meeting notes` in a plain text file and it becomes a second-level heading; write `- [x] Send draft` and a GFM renderer draws a checked checkbox. That is Markdown: simple punctuation on plain text that stays readable as source and converts cleanly to HTML. It is used for notes, documentation, README files, and blog posts. If you keep those files in Git, see [Basic Git Commands](/basic-git-commands/) for the workflow that goes with them.
 
-Markdown is a way to format plain text with simple punctuation, so the source stays readable and converts cleanly to HTML. It is used for notes, documentation, README files, and blog posts. If you keep those files in Git, see [Basic Git Commands](/basic-git-commands/) for the workflow that goes with them.
-
-Different tools support slightly different dialects. Core syntax — headings, lists, links, emphasis, and code — is portable. Tables, task lists, and strikethrough are extensions, common in GitHub Flavored Markdown (GFM) and in Kramdown (which this Jekyll blog uses), but they are not part of core CommonMark. When a document looks right in one preview and wrong in another, a dialect difference is usually the reason.
-
-## Key takeaways
-
-*   **What is Markdown?** A lightweight markup language for formatting plain text.
-*   **Why Use Markdown?** It's simple, portable, and widely supported across platforms like GitHub, Jupyter Notebooks, and static site generators.
-*   **Core Syntax:**
-    *   **Headings:** `#` for headings (e.g., `# Heading 1`, `## Heading 2`).
-    *   **Emphasis:** `*` or `_` for *italic* and `**` or `__` for **bold**.
-    *   **Lists:** `*`, `+`, or `-` for unordered lists and `1.` for ordered lists.
-    *   **Links:** `[link text](url)`.
-    *   **Images:** `![alt text](image url)`.
-    *   **Code:** `` `code` `` for inline code and ` ``` ` for code blocks.
-*   **Extensions:** tables, task lists, and strikethrough are widely supported, but they are not core CommonMark — check your renderer.
-
-
+Different tools support slightly different dialects. Core syntax — headings, lists, links, emphasis, and code — is portable. Tables, task lists, and strikethrough are extensions, common in GitHub Flavored Markdown (GFM). This blog's Jekyll/Kramdown pipeline is configured with GFM input, so it accepts those GFM extensions too; other renderers may not. When a document looks right in one preview and wrong in another, a dialect difference is usually the reason.
 
 ## Getting Started: The Basic Syntax
 
 ### Headings
 
-ATX-style headers use one to six hash characters (`#`) at the beginning of the line, corresponding to `<h1>` through `<h6>`.
+ATX headings use one to six hash characters (`#`) at the beginning of the line, corresponding to `<h1>` through `<h6>`.
 
 **Syntax:**
 
@@ -207,19 +191,6 @@ Tables are a GFM/Kramdown extension, not core CommonMark. Pipes (`|`) separate c
 | More Content |  More Content  |  More Content |
 ```
 
-### Fenced Code Blocks with Syntax Highlighting
-
-Fenced code blocks are created by wrapping your code in triple backticks (```) or triple tildes (~~~). You can enable syntax highlighting by adding a language identifier after the opening fence.
-
-**Syntax:**
-
-````markdown
-```python
-def greet(name):
-    print(f"Hello, {name}!")
-```
-````
-
 ### Task Lists
 
 Task lists are a GFM extension (also supported by Kramdown and many editors). They turn a Markdown file into a simple checklist.
@@ -252,6 +223,26 @@ I love Markdown! :heart:
 ```
 
 
+## Put it together: a small README
+
+Here is a complete short document that uses the syntax above. The raw Markdown is on the left of your editor; a GFM renderer shows a heading, a short paragraph, a two-column table, a task list, and a code block.
+
+````markdown
+# Release checklist
+
+Short notes for the **v1.2 release** of Project A.
+
+| Step | Owner (role) |
+|---|---|
+| Run smoke tests | QA lead |
+| Publish notes | PM |
+
+- [x] Tag the release
+- [ ] Update the changelog
+
+Run `git status` before tagging.
+````
+
 ## Pro Tips for Markdown Mastery
 
 *   **Preview in the target renderer.** Dialects differ, so check tables, task lists, and raw HTML where the document will actually be published.
@@ -280,6 +271,7 @@ A: Markdown is plain-text formatting that converts to HTML; the source is meant 
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Markdown document blocks stacked: headings outline the document; lists, tables, links and images with alt text complete it.</figcaption>
 </figure>
+
 ## Try it on your project (20 minutes)
 
 Take one plain-text note about your own work (a meeting note or task list -- anonymize names and links first; use "Project A" and role labels instead of real names) and turn it into a short README-style document:

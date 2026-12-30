@@ -20,6 +20,13 @@ related_posts:
   - url: "/project-monitoring-control-guide/"
     note: "keep delivery aligned with scope."
 topic: "Business Analysis"
+permalink: "/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/"
+date: 2019-04-13
+author: "Rafayet Hossain"
+description: "How to build and maintain a requirement traceability matrix linking requirements, design, tests, and delivery, with a template and example."
+categories: [business analysis, requirements]
+canonical_url: "https://rafayethossain.github.io/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/"
+meta_keywords: "requirement traceability matrix rtm a practical guide, business system analysis, system analysis, business analysis, rtm, traceability matrix, requirements"
 ---
 In any complex project, it's easy to lose track of what was requested, what was built, and what was tested. A **Requirement Traceability Matrix (RTM)** helps connect those dots.
 

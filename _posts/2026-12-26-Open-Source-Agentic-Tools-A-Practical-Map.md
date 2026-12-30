@@ -18,16 +18,16 @@ permalink: /open-source-agentic-tools-map/
 canonical_url: https://rafayethossain.github.io/open-source-agentic-tools-map/
 related_posts:
   - url: "/leverage-open-source-ai-tools/"
-    note: "- the 2025 guide to open-source AI tools beyond agents."
+    note: "The 2025 guide to open-source AI tools beyond agents."
   - url: "/stay-up-to-date-tech-trends/"
-    note: "- a routine for staying current without the noise."
+    note: "A routine for staying current without the noise."
   - url: "/working-with-ai-agents-guide/"
-    note: "- how to delegate to agents without losing judgment."
+    note: "How to delegate to agents without losing judgment."
   - url: "/future-of-software-testing-2025/"
-    note: "- where AI tools meet software testing."
+    note: "Where AI tools meet software testing."
 topic: "Python & Tools"
+meta_keywords: "open-source agentic tools a practical map for 2026, open source ai, ai agents, agent frameworks, model context protocol, local llms, licensing"
 ---
-
 I like open-source tools for a plain reason: a small team can try something without a procurement cycle. I have also seen the downside. A repository with a strong demo can be archived a few months later, and a license that looks open at a glance can carry a clause your client's legal team will not accept.
 
 This guide is a map, not a shopping list. It covers the layers of an agentic stack as checked on 2026-12-26, the license terms that matter in practice, and the checks I run before recommending one. If you work in business analysis or project management, start with the BA and PM section. Most of this stack solves problems you may not have.

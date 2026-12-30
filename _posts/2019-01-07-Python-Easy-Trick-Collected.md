@@ -4,7 +4,7 @@ title: "Python Snippets: A Small Collection of Useful Tricks"
 subtitle: "Short Python examples for quick reference and practice."
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
-tags: [software testing, test automation, python]
+tags: [Python, programming, code snippets]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/selenium-with-python.png
@@ -18,26 +18,26 @@ related_posts:
   - url: "/free-python-books/"
     note: "a curated reading list."
 topic: "Python & Tools"
+permalink: "/2019-01-07-Python-Easy-Trick-Collected/"
+date: 2019-01-07
+author: "Rafayet Hossain"
+description: "Short Python snippets for lists, math, objects, and strings, with examples and notes on standard-library alternatives for quick reference."
+categories: [Python, Development]
+canonical_url: "https://rafayethossain.github.io/2019-01-07-Python-Easy-Trick-Collected/"
+meta_keywords: "python snippets a small collection of useful tricks, python, programming, code snippets"
 ---
+This is a collection of short Python snippets you can use for quick practice and reference. The examples assume Python 3; run them on your installed version before relying on one.
 
-This is a collection of short Python snippets you can use for quick practice and reference.
+If you're new to Python, start with [How to Install Python on Windows](/how-to-install-python-on-windows/), [Beginner tips for learning Python](/beginner-tips-for-learning-python/), and [Basic Python Coding for Beginners](/basic-python-coding/) before diving into these. For a next step, see the [Selenium first-script walkthrough](/2019-01-09-My-First-Python-Selenium-Script/) and the [free Python books list](/free-python-books/).
 
-If you're new to Python, start with [How to Install Python on Windows](/how-to-install-python-on-windows/) and [Basic Python Coding for Beginners](/basic-python-coding/) before diving into these.
+**Note:** Many snippets are adapted from [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code/); check that project's current licence before reusing a snippet in your own work. Examples here were re-checked; prefer the standard-library equivalent where a note says one exists (for example `collections.Counter` or `statistics.mean`). Some sections repeat a small helper such as `spread` so a block can be copied and run on its own — define it once in your own file.
 
-**Note:** Many snippets are adapted from [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code/). Examples here were re-checked; prefer the standard-library equivalent where a note says one exists (for example `collections.Counter` or `statistics.mean`).
-
-### :books: List
-
-
-### :heavy_division_sign: Math
-
-
-### :card_file_box: Object
-
-
-### :scroll: String
-
-
+| Section | What it covers |
+|---|---|
+| List | Sorting, flattening, chunking, list differences and other list helpers |
+| Math | Averaging, digitising, GCD/LCM, random values |
+| Object | Working with dictionaries and objects |
+| String | Case checks, truncation, formatting and string helpers |
 
 ## :books: List
 
@@ -113,11 +113,11 @@ compact([0, 1, False, 2, '', 3, 'a', 's', 34]) # [ 1, 2, 3, 'a', 's', 34 ]
 
 ### count_by
 
-:information_source: Already implemented via `collections.Counter`
+:information_source: Similar to `collections.Counter`, but `Counter` does not apply a key function.
 
 Groups the elements of a list based on the given function and returns the count of elements in each group.
 
-Use `map()` to map the values of the list using the given function. Iterate over the map and increase the the elements count each time it occurs.
+Use `map()` to map the values of the list using the given function. Iterate over the map and increase the element count each time it occurs.
 
 ```py
 def count_by(arr, fn=lambda x: x):
@@ -141,11 +141,11 @@ count_by(['one', 'two', 'three'], len) # {3: 2, 5: 1}
 
 ### count_occurrences
 
-:information_source: Already implemented via `list.count()`.
+:information_source: Already implemented via `list.count()`; this version also requires the value types to match.
 
 Counts the occurrences of a value in a list.
 
-Uses the list comprehension to increment a counter each time you encounter the specific value inside the list.
+Builds a filtered list and returns its length; because it compares `type(x) == type(val)`, `1` and `True` are not counted as the same value.
 
 ```py
 def count_occurrences(lst, val):
@@ -231,7 +231,7 @@ def difference_by(a, b, fn):
 ```py
 from math import floor
 difference_by([2.1, 1.2], [2.3, 3.4],floor) # [1.2]
-difference_by([{ 'x': 2 }, { 'x': 1 }], [{ 'x': 1 }], lambda v : v['x']) # [ { x: 2 } ]
+difference_by([{ 'x': 2 }, { 'x': 1 }], [{ 'x': 1 }], lambda v : v['x']) # [{'x': 2}]
 ```
 
 </details>
@@ -262,7 +262,7 @@ has_duplicates(y) # False
 
 ### insertion_sort
 
-On a very basic level, an insertion sort algorithm contains the logic of shifting around and inserting elements in order to sort an unordered list of any size. The way that it goes about inserting elements, however, is what makes insertion sort so very interesting!
+Insertion sort builds a sorted prefix one item at a time, shifting larger elements right until the next item fits. The way that it goes about inserting elements, however, is what makes insertion sort so very interesting!
 
 ```py
 def insertion_sort(lst):
@@ -350,7 +350,7 @@ spread([1,2,3,[4,5,6],[7],8,9]) # [1,2,3,4,5,6,7,8,9]
 
 Creates a list of elements, grouped based on the position in the original lists.
 
-Use `max` combined with `list comprehension` to get the length of the longest list in the arguments. Loops for `max_length` times grouping elements. If lengths of `lists` vary `fill_value` is used. By default `fill_value` is `None`.
+Use `max` combined with `list comprehension` to get the length of the longest list in the arguments. Loops for `max_length` times grouping elements. If the input lists have different lengths, `fillvalue` is used. This snippet shadows Python's built-in `zip`; name it `zip_longest_lists` in shared code to avoid confusion. By default `fill_value` is `None`.
 
 ```py
 def zip(*args, fillvalue=None):
@@ -833,5 +833,7 @@ If a snippet crashes or its output differs from any comment beside it, you have 
 ## Credits
 
 _Icons made by [Smashicons](https://www.flaticon.com/authors/smashicons) from [www.flaticon.com](https://www.flaticon.com/) is licensed by [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)._
+
+Many snippets are adapted from [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code/); consult that repository's licence before republishing adapted code. Python standard-library alternatives are noted inline and can be checked in the [Python documentation](https://docs.python.org/3/library/).
 
 {% include blog-footer.html %}

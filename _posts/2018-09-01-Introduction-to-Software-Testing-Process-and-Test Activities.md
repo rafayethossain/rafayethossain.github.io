@@ -160,6 +160,7 @@ Why bother drawing the V? Four payoffs, especially where failure is expensive: t
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">The V-model: development descends on the left, testing ascends on the right, and each level verifies its partner.</figcaption>
 </figure>
+
 ## Benefits of STLC
 
 Implementing the STLC offers significant advantages:

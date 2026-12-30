@@ -37,21 +37,9 @@ Python is a good first language because you can start small and still build usef
 
 These tips are for the early stage, when the hardest part is staying consistent. If you haven't set up Python yet, start with [How to Install Python on Windows](/how-to-install-python-on-windows/).
 
-
-## Key takeaways
-
-*   **Code often, in small amounts:** A daily minimum you will actually keep (even 15–30 minutes) beats heroic weekend sessions you abandon.
-*   **Learn the Fundamentals:** Don't rush through the basics. Work through the [official Python Tutorial](https://docs.python.org/3/tutorial/) in order — variables, conditionals, loops, functions, and data structures — typing every example yourself. Advanced topics come much easier once these are solid.
-*   **Build Projects:** The best way to learn is by doing. Start with small projects and gradually work your way up to more complex ones.
-*   **Don't Be Afraid to Ask for Help:** There is a large and supportive community of Python developers who are always willing to help beginners.
-*   **Have Fun!** Learning to code should be an enjoyable experience. Find projects that you are passionate about and have fun with it.
-
-
-
 ## Why Python is a Great Language for Beginners
 
 Python's simplicity and readability are its biggest assets for new learners. It allows you to focus on programming concepts rather than getting bogged down by complex syntax. This means you can start building practical applications much faster, which is incredibly motivating.
-
 
 ## 10 Actionable Tips for Learning Python
 
@@ -95,14 +83,12 @@ There is a large and supportive community of Python developers who are always wi
 
 Learning to code should be an enjoyable experience. Find projects that you are passionate about and have fun with it.
 
-
 ## Resources for Learning Python
 
 *   **Start here (free):** The [official Python Tutorial](https://docs.python.org/3/tutorial/) — structured, current, and free. Work through it actively.
 *   **Project book (free online):** *Automate the Boring Stuff with Python* — good when you learn by building small useful scripts.
 *   **Structured book:** *Python Crash Course* — fuller theory plus projects, if you prefer a single text.
 *   **When stuck:** Search first, then ask with a minimal reproducible example on Stack Overflow or r/learnpython. A vague question gets vague answers.
-
 
 ## Frequently Asked Questions (FAQ)
 
@@ -118,13 +104,11 @@ A: Start with one primary resource and finish it — the [official Python Tutori
 
 A: The usual ones: tutorial-hopping without finishing anything, copy-typing examples without understanding them, only testing happy paths, and staying stuck alone instead of asking with a minimal reproducible example. Each tip in this guide targets one of these.
 
-
 ## Further Reading
 
 *   [How to Install Python on Windows](/how-to-install-python-on-windows/)
 *   [My First Python Selenium Script](/2019-01-09-My-First-Python-Selenium-Script/)
 *   [Python Resource Books and Recipe](/free-python-books/)
-
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 700 165" width="700" role="img" aria-label="Learning loop: learn one concept, run code, log the result, re-drill surprises, repeat daily." style="max-width:100%;height:auto">
@@ -132,6 +116,7 @@ A: The usual ones: tutorial-hopping without finishing anything, copy-typing exam
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Daily loop: executed or it did not happen -- surprises logged become the next drill.</figcaption>
 </figure>
+
 ## Try it on your project (7 days, 15-30 minutes a day)
 
 Keep a one-page learning log. Each day: one micro-goal (a single concept from one chosen resource -- finish that resource before starting another), one snippet you actually execute, and one line on what surprised you.

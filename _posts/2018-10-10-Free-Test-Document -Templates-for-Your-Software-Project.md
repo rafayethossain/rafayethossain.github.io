@@ -7,7 +7,7 @@ last-updated: 2026-12-26
 last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
 description: "Free software testing templates for QA teams: test plan, test case, bug report, and other useful documents to help you start faster."
-tags: [Software Testing, QA, Documentation, Templates, Test Plan, Test Strategy, Bug Report, Test Cases, Quality Assurance, Test Management, free software testing templates]
+tags: [software testing, QA, documentation, Templates, test plan, test strategy, bug report, Test Cases, quality assurance, test management, free software testing templates]
 categories: [Software Testing, QA]
 cover-img: /assets/img/test_documentation_cover.jpg
 thumbnail-img: /assets/img/test_documentation_thumb.jpg
@@ -27,7 +27,6 @@ related_posts:
     note: "link requirements to tests."
 topic: "Software Testing"
 ---
-
 Good test documentation saves you when the project gets busy, people change, or someone needs to pick up work quickly.
 
 This post collects the templates I use most often: test plan, test case, bug report, and a few others. Use them as a starting point, then trim what your team doesn't need.

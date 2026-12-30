@@ -36,17 +36,6 @@ A SWOT analysis is a simple way to separate what you control (internal strengths
 
 This guide explains each component, gives questions to ask, walks through running a workshop SWOT in seven steps, and ends with the mistakes that make SWOT sessions produce lists nobody uses.
 
-## Key takeaways
-
-*   SWOT analysis evaluates internal (Strengths, Weaknesses) and external (Opportunities, Threats) factors.
-*   It's a collaborative process best done with diverse team input.
-*   The analysis moves from brainstorming to prioritizing and developing strategic actions.
-*   Regular review and updates are crucial for its continued relevance.
-*   The ultimate goal is to leverage strengths, address weaknesses, capitalize on opportunities, and mitigate threats.
-
-
-
-
 ## What is SWOT Analysis?
 
 A SWOT analysis is a strategic planning and strategic management technique used to help an organization identify its Strengths, Weaknesses, Opportunities, and Threats related to business competition or project planning. It is designed for use in the preliminary stages of decision-making and can be used as a tool for evaluation of the strategic position of an organization or project.
@@ -165,7 +154,6 @@ Develop a clear action plan based on your strategic insights. Assign responsibil
 
 A SWOT analysis is not a one-time activity. The business environment is constantly evolving. It's crucial to review and update your SWOT analysis periodically (e.g., quarterly or annually) to ensure it remains relevant and reflects current conditions.
 
-
 ## Tools for SWOT Analysis
 
 While a pen and paper are often sufficient for a basic SWOT analysis, several tools can enhance the process, especially for larger teams or more complex scenarios:
@@ -185,7 +173,6 @@ To ensure your SWOT analysis is as effective as possible, be mindful of these co
 *   **Treating it as a One-Time Event:** The business landscape is dynamic. A SWOT analysis is a snapshot in time and should be revisited and updated regularly.
 *   **Failing to Translate Insights into Action:** The analysis itself is just the first step. The real value comes from developing and implementing actionable strategies based on your findings.
 *   **Over-Brainstorming without Prioritization:** While comprehensive brainstorming is good, too many factors can dilute focus. Prioritize the most impactful items.
-
 
 ## Try it on your project (45-minute workshop)
 

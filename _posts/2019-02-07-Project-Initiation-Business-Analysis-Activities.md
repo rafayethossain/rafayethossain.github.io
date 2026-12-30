@@ -22,27 +22,23 @@ related_posts:
   - url: "/2022-12-17-A-Step-by-Step-Guide-to-Developing-Your-First-Project-Charter/"
     note: "formalize the project start."
 topic: "Business Analysis"
+permalink: "/2019-02-07-Project-Initiation-Business-Analysis-Activities/"
+date: 2019-02-07
+author: "Rafayet Hossain"
+description: "What business analysts clarify during project initiation: business case, feasibility, charter, stakeholders, tools, challenges, and a practice exercise."
+categories: [business analysis, project management]
+canonical_url: "https://rafayethossain.github.io/2019-02-07-Project-Initiation-Business-Analysis-Activities/"
+meta_keywords: "project initiation activities for a business analyst, system analysis, business analysis, business analyst, project management, project initiation, business case"
 ---
-
 Project initiation is where a project is justified and authorized before significant resources are committed. For a Business Analyst (BA), this phase means understanding the core problem, defining a high-level solution direction, and aligning stakeholders.
 
 This guide walks through the essential initiation activities from a BA's perspective — why each step matters and what it should produce. Good initiation does not guarantee success, but it removes avoidable surprises.
-
-## Key takeaways
-
-*   **Project initiation is foundational:** It sets the direction and ensures viability before significant resources are committed.
-*   **BA's role is crucial:** Business Analysts drive clarity, define scope, and align stakeholders from the outset.
-*   **Key deliverables:** Business case, feasibility study, and project charter are essential outputs of this phase.
-*   **Stakeholder engagement early:** Identifying and involving key individuals early reduces later resistance and rework.
-*   **Proactive approach:** Surfacing risks, assumptions, and trade-offs in initiation is cheaper than discovering them mid-delivery.
-
 
 ## What is Project Initiation?
 
 Project initiation is the first phase of the project management life cycle. It's where a new project is formally started, and the business problem or opportunity is identified. During this phase, a high-level solution is defined, the project is formally authorized, and a project team begins to take shape to build and deliver the solution.
 
 In Agile delivery the same questions are answered more lightly and repeatedly — a product goal and outcomes for the next increment, rather than one fixed charter for the whole product. See [Agile methodologies for business analysts](/the-business-analysts-guide-to-agile-methodologies/) for how BA work adapts.
-
 
 ## Why is Project Initiation Important?
 
@@ -69,7 +65,6 @@ Before diving deep, a Business Analyst should always seek answers to these funda
     *   How will success be measured and validated?
     *   Have the key performance indicators (KPIs) and success metrics been defined?
 
-
 ## Goals of the Project Initiation Process
 
 The project initiation process aims to achieve several key objectives:
@@ -81,7 +76,6 @@ The project initiation process aims to achieve several key objectives:
 *   **Identify All Stakeholders:** Recognize everyone who will be directly or indirectly impacted by the project.
 *   **Estimate Budget:** Prepare a preliminary budget estimation for running the project.
 *   **Identify Risks and Dependencies:** Pinpoint potential risks, difficulties, and interdependencies that could affect the project.
-
 
 ## 06 Steps for the Project Initiation Process (BA's Perspective)
 
@@ -135,7 +129,6 @@ For a Business Analyst, the project initiation phase involves several critical a
 
 **Significance:** This step marks the formal conclusion of the initiation phase and provides a solid foundation for the subsequent planning phase. It ensures everyone is on the same page before significant development work begins.
 
-
 ## Tools and Techniques for Project Initiation (for BAs)
 
 Business Analysts utilize various tools and techniques during project initiation:
@@ -147,7 +140,6 @@ Business Analysts utilize various tools and techniques during project initiation
 *   **Cost-Benefit Analysis:** Evaluating the financial and non-financial benefits against the costs of a proposed solution.
 *   **Stakeholder Analysis Matrix:** A grid to map stakeholders by their influence and interest, guiding engagement strategies.
 *   **Process Mapping (As-Is/To-Be):** Visualizing current and future business processes to identify inefficiencies and opportunities for improvement.
-
 
 ## Common Challenges in Project Initiation (and How BAs Overcome Them)
 
@@ -164,7 +156,6 @@ Project initiation, while crucial, often comes with its own set of hurdles. A sk
 *   **Resource Constraints:** Insufficient budget, personnel, or technology to execute the project.
     *   **BA Solution:** Highlight resource needs in the business case and feasibility study, and work with management to secure necessary allocations.
 
-
 ## Practical Exercise: Initiate a Hypothetical Project
 
 Imagine you are the Business Analyst for a new project to implement an online feedback system for a local restaurant. Outline the key activities you would perform during the project initiation phase, focusing on the BA's role:
@@ -176,13 +167,13 @@ Imagine you are the Business Analyst for a new project to implement an online fe
 
 This exercise will help you apply the concepts of project initiation in a practical scenario.
 
-
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 105" width="680" role="img" aria-label="Initiation flow from problem statement through stakeholder and scope inputs to the sponsor charter decision." style="max-width:100%;height:auto">
 <defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="56" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="108.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Problem</text><text x="108.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">one sentence</text><line x1="160" y1="56" x2="172" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="172" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="224.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Stakeholders</text><text x="224.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">roles</text><line x1="276" y1="56" x2="288" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="288" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="340.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Scope</text><text x="340.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">in / out</text><line x1="392" y1="56" x2="404" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="404" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="456.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Charter</text><text x="456.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">inputs ready</text><line x1="508" y1="56" x2="520" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="520" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="572.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Decision</text><text x="572.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">sponsor</text>
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Initiation inputs converge on one sponsor decision; unknowns get owners and dates.</figcaption>
 </figure>
+
 ## Try it on your project (30 minutes)
 
 Draft the BA input list for your next project's initiation (call it "Project A"; roles only, no real names). The sponsor owns authorization -- your job is making sure the authorization decision has what it needs:

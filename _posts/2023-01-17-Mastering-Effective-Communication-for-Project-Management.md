@@ -22,8 +22,14 @@ related_posts:
   - url: "/2023-01-19-Powerful-Presentation-Techniques-for-Business-Analysts-in-Project-Management/"
     note: "present analysis so stakeholders decide."
 topic: "Project Management"
+permalink: "/2023-01-17-Mastering-Effective-Communication-for-Project-Management/"
+date: 2023-01-17
+author: "Rafayet Hossain"
+description: "Practical communication habits for business analysts and project managers: active listening, empathy, assertiveness, audience adaptation, and written clarity."
+categories: [business analysis, project management]
+canonical_url: "https://rafayethossain.github.io/2023-01-17-Mastering-Effective-Communication-for-Project-Management/"
+meta_keywords: "communication skills for business analysts in project management, project management, project manager, business analysis"
 ---
-
 Most project problems show up as communication problems first: unclear expectations, missed context, or people talking past each other.
 
 For business analysts and project managers, clear communication is part of the job. This guide covers practical habits that help teams stay aligned.
@@ -153,6 +159,7 @@ In your next stakeholder meeting, paraphrase requirements back before moving on,
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Listen - paraphrase - verify - document: understanding checked out loud, not assumed.</figcaption>
 </figure>
+
 ## Try it on your project (one week, in real meetings)
 
 Practice the two cheap checks from this post in your next stakeholder interactions, and log them (roles and topics only -- no real names, organizations, or confidential content):

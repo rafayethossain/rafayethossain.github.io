@@ -7,7 +7,7 @@ last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
 description: "A practical guide to installing Selenium with Python: prerequisites, package install, WebDriver setup, and a quick check that everything works."
-tags: [Selenium, Python, WebDriver, Test Automation, Web Automation, Automated Testing, Selenium Python, Installation Guide, QA, Software Testing]
+tags: [selenium, Python, WebDriver, test automation, Web Automation, Automated Testing, selenium Python, Installation Guide, QA, software testing]
 categories: [Software Testing, Test Automation]
 cover-img: /assets/img/selenium-with-python.png
 thumbnail-img: /assets/img/selenium-with-python.png
@@ -28,7 +28,6 @@ related_posts:
     note: "Where browser tests fit in front-end testing"
 topic: "Python & Tools"
 ---
-
 If you want to automate browser tests with Python, Selenium is a good place to start. The setup is simple once you know the order: install Python, install the Selenium package, and make sure a browser driver is available.
 
 If Python isn't installed yet, do that first with [How to Install Python on Windows](/how-to-install-python-on-windows/).
@@ -236,6 +235,7 @@ WebDriverWait(driver, 10).until(
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Selenium setup flow: venv first, Selenium Manager resolves the driver, script verifies against a local page.</figcaption>
 </figure>
+
 ## Try it on your project (25 minutes)
 
 Set up from a clean state and prove it with a verifying script against a harmless local page (a saved HTML file or `data:` page -- no real websites with logins, no production systems):

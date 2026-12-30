@@ -25,17 +25,15 @@ related_posts:
   - url: "/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/"
     note: "compare story detail with a full use case."
 topic: "Project Management"
+permalink: "/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/"
+date: 2022-11-15
+author: "Rafayet Hossain"
+description: "How to write clear user stories, epics, SMART goals, acceptance criteria, and INVEST checks, with examples and a 2026 AI review workflow."
+categories: [agile, requirements]
+canonical_url: "https://rafayethossain.github.io/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/"
+meta_keywords: "how to write smart user stories and epics, user stories, epics, agile, scrum, requirements, acceptance criteria"
 ---
-
 A good user story is short, but it still needs to be clear enough for a team to estimate, build, and test. This guide shows a practical way to write user stories and epics: state the user's goal, check the story with SMART, and agree on acceptance criteria before planning.
-
-
-
-## Key takeaways
-
-- Write a user story as "As a [user], I want [goal] so that [benefit]."
-- Keep stories small, clear, and testable, and add acceptance criteria.
-- Break epics into smaller stories and map each story back to its epic.
 
 ## What is a user story?
 
@@ -46,7 +44,6 @@ Treat the format as a prompt, not a form to fill mechanically. A clear sentence 
 ## What is an epic?
 
 An epic is a larger feature or outcome that is too big for one user story. The team breaks it into smaller user stories, each of which can be planned and delivered in an iteration. If a piece of work already needs several stories to explain it, it is probably still an epic.
-
 
 ## Stories, epics, and how they fit
 

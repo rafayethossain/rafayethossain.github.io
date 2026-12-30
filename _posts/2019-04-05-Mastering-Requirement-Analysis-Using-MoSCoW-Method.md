@@ -22,8 +22,14 @@ related_posts:
   - url: "/2019-04-07-Mastering-Requirement-Prioritizing-Using-Kano-Analysis/"
     note: "another prioritization technique."
 topic: "Business Analysis"
+permalink: "/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/"
+date: 2019-04-05
+author: "Rafayet Hossain"
+description: "How to prioritize requirements with MoSCoW (must, should, could, won't), including a worked example, common challenges, and practice steps."
+categories: [business analysis, requirements]
+canonical_url: "https://rafayethossain.github.io/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/"
+meta_keywords: "how to prioritize requirements with the moscow method, business system analysis, system analysis, business analysis, moscow method, requirements prioritization"
 ---
-
 As a business analyst or IT professional, understanding the needs of your stakeholders is crucial to the success of any project. This is where requirement analysis and prioritization come into play. By prioritizing requirements, you can ensure that the most critical needs are met first, and the project is aligned with stakeholder expectations. In this blog, we will explore the MoSCoW method, a popular technique for prioritizing project requirements.
 
 
@@ -110,6 +116,7 @@ MoSCoW works best when the team agrees on the rules before prioritizing. Keep "M
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">MoSCoW buckets: only Musts carry the no-workaround test.</figcaption>
 </figure>
+
 ## Try it on your project (30 minutes)
 
 Prioritize a real slice of your backlog -- 10 to 15 items, anonymized as "Item 1…15" with one-line descriptions. For every item you mark **Must**, write the test it must pass: *without this, the release fails its stated objective, and there is no workaround.* If a workaround exists, it is not a Must (it is a Should at best). Mark **Won't (this time)** explicitly with the release it is deferred to -- Won't never means never.

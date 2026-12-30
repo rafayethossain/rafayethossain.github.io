@@ -137,6 +137,7 @@ It depends on what you enjoy. Some BAs grow into senior BA roles, product roles,
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Transition roadmap: evidence artifacts first, applications second.</figcaption>
 </figure>
+
 ## Try it on your project (45 minutes)
 
 Build your skills-transfer inventory. QA work already produces BA evidence -- map it before you claim a skills gap:

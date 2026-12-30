@@ -34,18 +34,6 @@ topic: "Project Management"
 
 Earned Value Management (EVM) integrates scope, schedule, and cost so progress is measured in budget terms: how much work was planned, how much was actually completed, and what it actually cost. This beginner guide defines PV/EV/AC and the derived indicators, shows the formulas, and states the limits -- EVM is only as honest as its baseline and its percent-complete estimates.
 
-## Key takeaways
-
-*   EVM integrates project scope, schedule, and cost to objectively measure performance.
-*   Key metrics are Planned Value (PV), Earned Value (EV), and Actual Cost (AC).
-*   Derived KPIs like CPI and SPI indicate cost and schedule efficiency.
-*   Benefits include early problem identification, improved forecasting, and better decision-making.
-*   Implementation involves defining scope, planning, tracking progress, analyzing metrics, and taking action.
-
----
-
-
-
 ## Key Concepts and Metrics
 
 EVM relies on three fundamental metrics to assess project performance:
@@ -99,6 +87,7 @@ From these core metrics, several key performance indicators (KPIs) and variances
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Illustrative shape only (not project data): how the three curves separate when a project is both late and over budget. BAC = Budget at Completion.</figcaption>
 </figure>
+
 ## Benefits of EVM
 
 Implementing EVM offers numerous benefits for project managers and stakeholders:
@@ -122,8 +111,6 @@ Implementing Earned Value Management typically involves several steps:
 5.  **Analyze Performance Metrics:** Calculate and analyze the EVM metrics (PV, EV, AC, CV, SV, CPI, SPI, EAC, TCPI) to assess project performance against the baseline.
 6.  **Take Action and Communicate:** Based on the analysis, take corrective actions to bring the project back on track if deviations are identified. Communicate project health and performance to stakeholders.
 7.  **Review, Update Data, and Improve:** Continuously review and update EVM metrics, and use lessons learned to improve future project implementations.
-
----
 
 ## Limits to know
 
