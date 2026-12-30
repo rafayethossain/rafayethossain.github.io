@@ -34,7 +34,7 @@ meta_keywords: "agile vs waterfall - which project management methodology is rig
 ---
 One team must file a regulatory report by a fixed deadline against rules that will not change after the filing date. Another is rebuilding a customer portal that users will judge within weeks, while feature priorities shift as feedback arrives. Both are real project shapes (the examples are illustrative), and they point toward different ways of working.
 
-Agile and waterfall are two common methodologies, and neither is universally better. The choice is mainly about how much uncertainty you must absorb — and when you learn it. This guide compares the two on requirements, delivery cadence, risk, and team structure, then shows how a hybrid usually looks in practice.
+Agile and waterfall are two common methodologies, and neither is universally better. The choice is mainly about how much uncertainty you must absorb, and when you learn it. This guide compares the two on requirements, delivery cadence, risk, and team structure, then shows how a hybrid usually looks in practice.
 
 
 
@@ -47,7 +47,7 @@ One of the main benefits of the agile methodology is its emphasis on collaborati
 ## Waterfall Methodology
 Waterfall methodology is a linear approach to project management that follows a strict sequence of phases. Each phase must be completed before the next one can begin. This approach is often used for projects with well-defined requirements and a clear scope.
 
-Waterfall aims for predictability: each phase is planned before execution. That works when scope is stable — but late changes are expensive because earlier phases are treated as complete.
+Waterfall aims for predictability: each phase is planned before execution. That works when scope is stable, but late changes are expensive because earlier phases are treated as complete.
 
 ## Choosing the right methodology
 
@@ -60,10 +60,10 @@ Agile fits projects with flexible and evolving requirements; waterfall fits proj
 Size alone does not decide it. Large programs can run Agile with multiple teams and shared goals; small fixed-scope work can be plan-driven. Distribution (co-located vs many time zones) and dependency structure matter more than headcount.
 
 ### Project timeline
-Agile suits products that release often over a long life, learning each increment. Waterfall suits a single, well-bounded delivery with a fixed deadline — short or long.
+Agile suits products that release often over a long life, learning each increment. Waterfall suits a single, well-bounded delivery with a fixed deadline, short or long.
 
 ### Project team 
-Agile needs a cross-functional, self-organizing team that talks to stakeholders continuously. Waterfall teams are often role-specialized with the PM coordinating phase handoffs. Neither structure guarantees collaboration — staffing and incentives do.
+Agile needs a cross-functional, self-organizing team that talks to stakeholders continuously. Waterfall teams are often role-specialized with the PM coordinating phase handoffs. Neither structure guarantees collaboration; staffing and incentives do.
 
 ### Project risk
 Agile suits projects with high levels of uncertainty and risk, because short cycles expose problems early; waterfall suits projects with low uncertainty and a well-defined scope. [Risk management](/project-risk-management-guide/) applies in both; only the response cadence changes.
@@ -77,11 +77,11 @@ Agile suits projects with high levels of uncertainty and risk, because short cyc
 
 ### What a hybrid looks like (illustrative)
 
-A company must deliver a compliance reporting module by a regulator's fixed date. The submission format, audit rules, and sign-off body are frozen up front and tracked on a plan-driven milestone plan, because a late change there is expensive. Inside that boundary, the reporting dashboards and workflow screens are built in two-week increments with demos to the operations team, because their priorities will shift once they see real data. The team names the boundary in the charter: what is fixed and change-controlled, and what is re-planned each increment. That is a hybrid, and it is common — [Scrum](/agile-scrum-in-a-nutshell/) runs inside the fixed outer constraints.
+A company must deliver a compliance reporting module by a regulator's fixed date. The submission format, audit rules, and sign-off body are frozen up front and tracked on a plan-driven milestone plan, because a late change there is expensive. Inside that boundary, the reporting dashboards and workflow screens are built in two-week increments with demos to the operations team, because their priorities will shift once they see real data. The team names the boundary in the charter: what is fixed and change-controlled, and what is re-planned each increment. That is a hybrid, and it is common: [Scrum](/agile-scrum-in-a-nutshell/) runs inside the fixed outer constraints.
 
 ## Try it on your project (30 minutes)
 
-Score your current project (label it "Project A" -- no real names) on the five considerations from this post. Every score needs an evidence note; a score without evidence is a guess wearing a number.
+Score your current project (label it "Project A"; no real names) on the five considerations from this post. Every score needs an evidence note; a score without evidence is a guess wearing a number.
 
 | Consideration | Your score (plan-driven <-> iterative) | Evidence (one line: what you observed) |
 |---|---|---|
@@ -91,13 +91,20 @@ Score your current project (label it "Project A" -- no real names) on the five c
 | Timeline shape (single bounded delivery vs long-lived product releasing often) | | |
 | Risk profile (cost of late discovery vs cost of re-planning) | | |
 
-Place the project on the spectrum and write the hybrid you will actually run if it lands mid-way -- for example, plan-driven governance and milestones outside, iterative delivery inside, with the boundary named (what is frozen up front, what is re-planned each increment).
+Place the project on the spectrum and write the hybrid you will actually run if it lands mid-way, for example, plan-driven governance and milestones outside, iterative delivery inside, with the boundary named (what is frozen up front, what is re-planned each increment).
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Evidence completeness | Considerations with an evidence note / 5 | 5/5 -- an unevidenced score gets re-scored or marked unknown |
+| Evidence completeness | Considerations with an evidence note / 5 | 5/5; an unevidenced score gets re-scored or marked unknown |
 | Placement defensibility | One-paragraph justification a skeptic could audit (scores + evidence + boundary) | Written and dated; revisit trigger named (e.g., scope churn exceeds the rate assumed) |
 
-**Insight:** size alone never decides this choice -- large programs run Agile with multiple teams, and small fixed-scope work can be plan-driven. Distribution, dependency structure, and how often users must see increments to correct course matter more than headcount. The honest output of this exercise is often a deliberate hybrid with a named boundary, not a pure label.
+**Insight:** size alone never decides this choice: large programs run Agile with multiple teams, and small fixed-scope work can be plan-driven. Distribution, dependency structure, and how often users must see increments to correct course matter more than headcount. The honest output of this exercise is often a deliberate hybrid with a named boundary, not a pure label.
+
+## Sources and further reading
+
+- [Agile Project Management for Beginners](/2022-11-05-Agile-Project-Management-for-Beginners/)
+- [Agile Scrum in a Nutshell](/agile-scrum-in-a-nutshell/)
+- [Project Management Beginner's Guide](/2022-10-10-Project-Management-Beginner's-Guide/)
+- [5 Practical Tips for a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/)
 
 {% include blog-footer.html %}

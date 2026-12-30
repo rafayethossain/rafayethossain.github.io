@@ -4,28 +4,46 @@ layout: base
 
 {% include header.html type="post" %}
 
+{% assign schema_desc = page.description | default: page.subtitle %}
+{% assign schema_modified = page.last-updated | default: page.last_modified_at | default: page.date %}
+{% assign schema_image = page.cover-img %}
+{% if schema_image.first %}{% assign schema_image = schema_image.first %}{% endif %}
+{% assign schema_keywords = page.meta_keywords %}{% if schema_keywords == nil or schema_keywords == "" %}{% assign schema_keywords = page.tags | join: ", " %}{% endif %}
+{% assign schema_section = page.categories | first %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": {{ page.title | jsonify }},
+  "headline": {{ page.title | strip_html | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
   "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
-  {% if page.last-updated %}"dateModified": {{ page.last-updated | date_to_xmlschema | jsonify }},{% endif %}
+  "dateModified": {{ schema_modified | date_to_xmlschema | jsonify }},
   {% if page.author %}"author": {
     "@type": "Person",
-    "name": {{ page.author | jsonify }}
+    "name": {{ page.author | jsonify }},
+    "url": {{ '/aboutme/' | absolute_url | jsonify }},
+    "sameAs": ["https://www.linkedin.com/in/rafayethossain/"]
   },{% endif %}
-  {% assign schema_desc = page.share-description | default: page.subtitle %}{% if schema_desc %}"description": {{ schema_desc | jsonify }},{% endif %}
+  {% if schema_desc %}"description": {{ schema_desc | strip_html | jsonify }},{% endif %}
+  {% if schema_section %}"articleSection": {{ schema_section | jsonify }},{% endif %}
+  {% if schema_keywords %}"keywords": {{ schema_keywords | jsonify }},{% endif %}
+  "inLanguage": "en",
+  "wordCount": {{ page.content | strip_html | number_of_words }},
   {% if site.title %}"publisher": {
     "@type": "Organization",
     "name": {{ site.title | jsonify }},
-    "url": {{ '/' | absolute_url | jsonify }}{% if site.avatar %},
+    "url": {{ '/' | absolute_url | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": {{ site.avatar | absolute_url | jsonify }}
-    }{% endif %}
+      "url": {{ '/assets/img/my-avatar.png' | absolute_url | jsonify }}
+    }
   },{% endif %}
-  {% if page.cover-img %}"image": {{ page.cover-img | first | absolute_url | jsonify }},{% endif %}
+  {% if schema_image %}"image": {{ schema_image | absolute_url | jsonify }},{% endif %}
+  "isPartOf": {
+    "@type": "Blog",
+    "name": {{ site.title | append: ' Blog' | jsonify }},
+    "url": {{ '/' | absolute_url | jsonify }}
+  },
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": {{ page.url | absolute_url | jsonify }}

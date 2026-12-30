@@ -36,7 +36,7 @@ categories: [business analysis, requirements]
 canonical_url: "https://rafayethossain.github.io/2019-05-01-Requirement-Specification-Techniques/"
 meta_keywords: "requirement specification techniques for clear testable requirements, requirement specification, srs, functional requirements, non-functional requirements, business analysis, user stories"
 ---
-After capturing and analyzing requirements, the next step in [requirements work](/2019-03-03-What-is-Software-Requirements/) is **specification**: translating stakeholder needs into clear, detailed, checkable statements the team can build and test against. This guide covers the core techniques for producing a usable Software Requirements Specification (SRS) — or its Agile equivalents.
+After capturing and analyzing requirements, the next step in [requirements work](/2019-03-03-What-is-Software-Requirements/) is **specification**: translating stakeholder needs into clear, detailed, checkable statements the team can build and test against. This guide covers the core techniques for producing a usable Software Requirements Specification (SRS), or its Agile equivalents.
 
 For a foundational understanding of the Business Analysis domain, you can [learn more about Business Analysis here](/2019-01-22-Introduction-to-Business-Analysis/).
 
@@ -51,7 +51,7 @@ Categorizing requirements helps in organizing the SRS, prioritizing work, and es
 *   **Functional Requirements:** These define *what* the system must do. They describe the specific actions, behaviors, and functions of the software.
     *   **Example:** "The system shall allow users to register for a new account." or "The system shall calculate the total price of items in the shopping cart."
 *   **Non-Functional Requirements (NFRs):** These define *how* the system should perform. They describe the qualities of the system, such as performance, security, usability, and reliability.
-    *   **Example:** "The login page shall load in under 2 seconds for 95% of measured sessions." or "Passwords shall be stored only as strong salted hashes — never plaintext or reversible encryption." (Performance, Security)
+    *   **Example:** "The login page shall load in under 2 seconds for 95% of measured sessions." or "Passwords shall be stored only as strong salted hashes, never plaintext or reversible encryption." (Performance, Security)
 *   **Constraints:** These are global requirements or limitations that the project must adhere to, such as budget, timeline, or technology stack.
     *   **Example:** "The system must be developed using Python and Django." or "The project must be completed within 6 months."
 
@@ -59,10 +59,10 @@ Categorizing requirements helps in organizing the SRS, prioritizing work, and es
 
 Often, the initial requirements gathered from stakeholders are high-level and need to be broken down into more detailed, actionable items. Key techniques for deriving requirements include:
 
-*   **Parsing:** Breaking down complex requirements into smaller, more manageable ones. Aim for one testable behavior per requirement. The word "and" often signals a split candidate — check whether the parts can be approved and tested independently before splitting.
+*   **Parsing:** Breaking down complex requirements into smaller, more manageable ones. Aim for one testable behavior per requirement. The word "and" often signals a split candidate: check whether the parts can be approved and tested independently before splitting.
     *   **Example:** "The system shall allow users to register and log in." can be parsed into "The system shall allow users to register." and "The system shall allow users to log in."
 *   **Interpreting:** Removing ambiguity and adding clarity to general statements.
-    *   **Example:** Changing "The system should be fast" to a measurable form such as "The system shall respond to user queries within 3 seconds for 90% of measured requests." Agree the percentile and measurement method with stakeholders — do not invent thresholds in the document.
+    *   **Example:** Changing "The system should be fast" to a measurable form such as "The system shall respond to user queries within 3 seconds for 90% of measured requests." Agree the percentile and measurement method with stakeholders; do not invent thresholds in the document.
 *   **Focusing:** Combining overlapping or related requirements into a single, focused requirement.
 *   **Qualifying:** Adding details that specify how a requirement will be verified or tested.
 
@@ -83,7 +83,7 @@ Requirement attributes are metadata that provide additional information about ea
 It's rare that a project has the time and resources to implement every single desired feature. That's why prioritization is crucial. A simple three-step process can help (for a fuller method, see [MoSCoW prioritization](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/)):
 
 1.  **Define Business Value:** Categorize each requirement as "Critical," "Important," or "Nice to Have." This aligns with business objectives.
-2.  **Estimate Cost/Effort:** Use a simple relative scale (for example 1–5) estimated by the people who will do the work — developers size their own work; analysts should not guess effort alone. This helps in resource allocation.
+2.  **Estimate Cost/Effort:** Use a simple relative scale (for example 1–5) estimated by the people who will do the work. Developers size their own work; analysts should not guess effort alone. This helps in resource allocation.
 3.  **Determine Timeframe:** Estimate the time needed to implement the requirement. This aids in project scheduling.
 
 ### 5. Validating Requirements with the SMART Criteria
@@ -138,7 +138,7 @@ This exercise will help you apply the concepts of requirement specification in a
 
 ## Try it on your project (30 minutes)
 
-Take three vague specifications from your current work (paraphrase them; use "the system" and generic actors -- no real product names or figures) and rewrite each in this pattern: **When** [condition], **the system shall** [behavior], **within** [measure: threshold + percentile/window where relevant], **verified by** [test/review/analysis].
+Take three vague specifications from your current work (paraphrase them; use "the system" and generic actors, with no real product names or figures) and rewrite each in this pattern: **When** [condition], **the system shall** [behavior], **within** [measure: threshold + percentile/window where relevant], **verified by** [test/review/analysis].
 
 | # | Original (vague) | Rewritten (pattern applied) | Threshold agreed with whom? |
 |---|---|---|---|
@@ -146,17 +146,24 @@ Take three vague specifications from your current work (paraphrase them; use "th
 | 2 | | | |
 | 3 | | | |
 
-Rules while rewriting: numbers must be either (a) agreed with the stakeholder who owns the outcome, or (b) explicitly marked *provisional -- to be baselined after first measurement*. A threshold copied from another product or this blog is neither. For security requirements, specify the mechanism property correctly (for example, passwords stored as strong salted hashes -- never "encrypted passwords").
+Rules while rewriting: numbers must be either (a) agreed with the stakeholder who owns the outcome, or (b) explicitly marked *provisional, to be baselined after first measurement*. A threshold copied from another product or this blog is neither. For security requirements, specify the mechanism property correctly (for example, passwords stored as strong salted hashes, never "encrypted passwords").
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Pattern completeness | Rewrites containing all four elements / 3 | 3/3; missing measure = open question with owner, not a silent pass |
 | Threshold provenance | Thresholds agreed or marked provisional / total thresholds | 100% provenance-stated; zero borrowed numbers presented as requirements |
 
-**Insight:** specification quality is decided at the measure blank. "Fast," "secure," and "user-friendly" cannot be tested, estimated, or accepted -- each becomes a different argument at delivery time. Percentile + window + verification method turns adjectives into agreements a tester can actually execute.
+**Insight:** specification quality is decided at the measure blank. "Fast," "secure," and "user-friendly" cannot be tested, estimated, or accepted; each becomes a different argument at delivery time. Percentile + window + verification method turns adjectives into agreements a tester can actually execute.
 
 ## Conclusion
 
-Specification turns analyzed needs into statements a team can build, estimate, and test against. Categorize, derive, attribute, prioritize, and validate — and keep the current version in one agreed place. That discipline, not document length, is what reduces rework.
+Specification turns analyzed needs into statements a team can build, estimate, and test against. Categorize, derive, attribute, prioritize, and validate. Keep the current version in one agreed place. That discipline, not document length, is what reduces rework.
+
+## Sources and further reading
+
+- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/): requirement types and foundational concepts.
+- [Requirements Analysis: A Practical Guide for Business Analysts](/2019-04-04-Requirement-Analysis-Guidelines/): analyzing needs before specifying them.
+- [How to Write an SRS Document That the Team Actually Uses](/2019-05-07-How-to-Write-SRS-Document/): turning specifications into a usable document.
+- [How to Prioritize Requirements with the MoSCoW Method](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/): prioritizing requirements by business value.
 
 {% include blog-footer.html %}

@@ -27,13 +27,13 @@ related_posts:
 topic: "Business Analysis"
 ---
 
-Thinking about a career as a Business Analyst? It's a role with a lot of room to grow, especially if you like solving problems and working between business and technology.
+A career as a Business Analyst offers room to grow, especially if you like solving problems and working between business and technology.
 
 This guide covers the common BA career path, the skills that matter, and practical ways to move forward.
 
 ## What is a Business Analyst?
 
-A Business Analyst is a professional who works with organizations to help them improve their processes and systems. They act as a bridge between the business stakeholders and the IT team, ensuring that everyone is on the same page and that the solutions being developed meet the needs of the business. For a deeper dive, check out our [Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/).
+A Business Analyst is a professional who works with organizations to help them improve their processes and systems. They act as a bridge between the business stakeholders and the IT team, ensuring that everyone is on the same page and that the solutions being developed meet the needs of the business. For the basics, see our [Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/).
 
 ## A Day in the Life of a Business Analyst
 
@@ -49,8 +49,8 @@ These are working observations, not forecasts with dates attached:
 
 *   **AI-assisted analysis:** Generative tools can draft summaries, stories, and test scenarios for review. The BA skill is verification: checking outputs against sources and stakeholder intent before they enter a plan.
 *   **Data fluency:** Even non-data roles increasingly expect BAs to read dashboards, question metrics, and specify data clearly.
-*   **Customer experience:** Journey-level thinking (what happens before and after the feature) matters more, not only screen-level requirements.
-*   **Agile and delivery pipelines:** BAs who can work in short cycles — refining, accepting, and measuring in small increments — fit how most software teams now deliver.
+*   **Customer experience:** Journey-level thinking (what happens before and after the feature) matters more than screen-level requirements alone.
+*   **Agile and delivery pipelines:** BAs who can work in short cycles (refining, accepting, and measuring in small increments) fit how most software teams now deliver.
 
 ## Essential Skills for a Business Analyst
 
@@ -68,8 +68,8 @@ There is no single reliable "BA salary" number to quote here. Pay varies by coun
 Research pay for your target market instead:
 
 1. Save 5–10 current job ads at your level and note their salary ranges where disclosed.
-2. Cross-check with a dated source for a close occupation (for example, your national statistics office labour data) and one salary site — and record the access date in your own notes.
-3. Compare total compensation and contract type (permanent vs contract rates are not interchangeable), not only the headline figure.
+2. Cross-check with a dated source for a close occupation (for example, your national statistics office labour data) and one salary site, and record the access date in your own notes.
+3. Compare total compensation and contract type (permanent vs contract rates are not interchangeable), rather than the headline figure alone.
 
 Use ranges from current listings, not blog-post averages from another country or year.
 
@@ -85,7 +85,7 @@ The career path for a Business Analyst can vary, but it often looks something li
 
 Ready to start your career as a Business Analyst? Here are a few steps you can take:
 
-1.  **Get Educated:** Many postings list a bachelor's degree, but requirements vary — check your target listings. Courses, certifications, and portfolio projects can strengthen an application where experience is still thin.
+1.  **Get Educated:** Many postings list a bachelor's degree, but requirements vary, so check your target listings. Courses, certifications, and portfolio projects can strengthen an application where experience is still thin.
 2.  **Gain Experience:** Look for opportunities to gain practical experience, such as internships, volunteer work, or personal projects.
 3.  **Network:** Connect with other BAs on LinkedIn and attend industry events.
 
@@ -111,7 +111,7 @@ A3: The career path for a BA can vary, but it often leads to senior BA roles, pr
 
 ## Try it on your project (30 minutes)
 
-Salary figures are only comparable when their definitions match. Build your own comparison table from three dated sources you access yourself (official statistics where available, reputable salary surveys, or current job postings in your market) -- this post deliberately cites no wage figure, because an undated number from another market misleads more than it helps:
+Salary figures are only comparable when their definitions match. Build your own comparison table from three dated sources you access yourself (official statistics where available, reputable salary surveys, or current job postings in your market). This post deliberately cites no wage figure, because an undated number from another market misleads more than it helps:
 
 | Source (name + accessed date) | Geography/market | Role level matched | Figure (exact quote or range) | What it includes (base / total comp / median vs mean) |
 |---|---|---|---|---|
@@ -124,8 +124,15 @@ For each row, write one line on why you trust or distrust that source (sample, d
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Source-quality check | Rows with date + geography + level + definition all filled / 3 | 3/3 complete before any conclusion is drawn |
-| Comparability | Figures actually comparable to each other (same definition set) | At least 2 directly comparable, or an honest "not yet comparable -- more research needed" |
+| Comparability | Figures actually comparable to each other (same definition set) | At least 2 directly comparable, or an honest "not yet comparable, more research needed" |
 
 **Insight:** the useful salary question is never "what do BAs earn?" but "what does *this level, in this market, on this pay definition* earn, according to a dated source I can re-check?" Career-path decisions (domain switch, certification, location) made on a single undated number are decisions made on noise.
+
+## Sources and further reading
+
+- [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/): what the role looks like day to day.
+- [A Practical Business Analysis Curriculum for Beginners](/2019-01-20-A-Comprehensive-Curriculum-for-Beginners-IT-Business-Analysis-Course/): a learning roadmap.
+- [How to Prepare for a Business Analyst Job](/2019-01-26-Business-Analyst-Job-Preparation-Tips-and-Best-Practices/): interview and job-search prep.
+- [How to Transition from QA to Business Analysis](/qa-to-ba-transition-guide/): a common path into BA work.
 
 {% include blog-footer.html %}

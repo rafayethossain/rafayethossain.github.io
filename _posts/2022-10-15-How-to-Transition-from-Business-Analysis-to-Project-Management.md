@@ -36,7 +36,7 @@ related_posts:
 topic: "Project Management"
 ---
 
-An illustrative example: a business analyst who already runs requirements workshops offers to own the delivery plan and risk log for one small release, with an experienced PM coaching. The trial shows whether the BA wants the accountability — schedule, budget, team coordination — before either person changes a title. (Fictional example; the trial format is in "Run a small-project trial first" below.)
+An illustrative example: a business analyst who already runs requirements workshops offers to own the delivery plan and risk log for one small release, with an experienced PM coaching. The trial shows whether the BA wants the accountability (schedule, budget, team coordination) before either person changes a title. (Fictional example; the trial format is in "Run a small-project trial first" below.)
 
 Many BAs consider project management as an adjacent move: same project, wider accountability for delivery. This guide compares the roles, maps which BA skills transfer, and suggests a low-risk trial you can run before changing titles.
 
@@ -44,7 +44,7 @@ Many BAs consider project management as an adjacent move: same project, wider ac
 
 While the roles of a Business Analyst and a Project Manager are closely related, they are not the same. Here are the key differences:
 
-- **Focus (rough shorthand):** BAs lean toward the "what and why" (problem, needs, value); PMs lean toward "how and when" (plan, resources, sequencing). In practice both overlap — BAs shape solutions and PMs make scope trade-offs.
+- **Focus (rough shorthand):** BAs lean toward the "what and why" (problem, needs, value); PMs lean toward "how and when" (plan, resources, sequencing). In practice both overlap: BAs shape solutions and PMs make scope trade-offs.
 - **Responsibilities:** The BA is responsible for gathering and documenting requirements, while the PM is responsible for planning, executing, and closing the project.
 - **Skills:** The BA needs strong analytical and communication skills, while the PM needs strong organizational and leadership skills.
 
@@ -64,7 +64,7 @@ For the concepts behind that day, see the [Project Management Beginner's Guide](
 
 ## Your Transferable Skills
 
-You already have a wealth of skills that are highly valuable in a PM role. Here are a few of the most important ones:
+You already have skills that transfer directly to a PM role. Here are the most important ones:
 
 - **Communication Skills:** You're a clear and concise communicator, and you know how to tailor your message to your audience.
 - **Analytical Skills:** You're a natural problem-solver, and you know how to break down complex systems into smaller, more manageable parts.
@@ -116,12 +116,12 @@ A3: The career path for a PM can vary, but it often leads to senior PM roles, pr
 <svg viewBox="0 0 680 135" width="680" role="img" aria-label="Ninety-day transition roadmap: audit eligibility and evidence in the first month, produce artifacts in the second, verify eligibility and apply in the third." style="max-width:100%;height:auto">
 <defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><line x1="70" y1="80" x2="610" y2="80" stroke-width="2.5" style="stroke:var(--color-text-muted)"/><circle cx="70" cy="80" r="10" stroke-width="2" style="fill:var(--color-surface);stroke:var(--color-accent)"/><text x="70" y="58" text-anchor="middle" font-size="12" font-weight="700" style="fill:var(--color-heading)">Audit</text><text x="70" y="74" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">days 1-30</text><circle cx="340" cy="80" r="10" stroke-width="2" style="fill:var(--color-surface);stroke:var(--color-accent)"/><text x="340" y="112" text-anchor="middle" font-size="12" font-weight="700" style="fill:var(--color-heading)">Artifacts</text><text x="340" y="128" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">days 31-60</text><circle cx="610" cy="80" r="10" stroke-width="2" style="fill:var(--color-surface);stroke:var(--color-accent)"/><text x="610" y="58" text-anchor="middle" font-size="12" font-weight="700" style="fill:var(--color-heading)">Eligibility</text><text x="610" y="74" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">days 61-90</text>
 </svg>
-<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">90-day evidence roadmap: audit, artifacts, eligibility -- in that order.</figcaption>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">90-day evidence roadmap: audit, artifacts, eligibility, in that order.</figcaption>
 </figure>
 
 ## Try it on your project (45 minutes)
 
-Run an eligibility-and-evidence audit instead of a motivation inventory. Two columns: what a PMP/CAPM-track role formally requires (check the *current* [PMP](https://www.pmi.org/certifications/project-management-professional) and [CAPM](https://www.pmi.org/certifications/certified-associate-capm) pages yourself -- criteria change; eligibility is verified at application time, not from a blog) versus evidence you already hold (charters you contributed to, plans, risk registers, status reports -- described by type, anonymized, never confidential documents).
+Run an eligibility-and-evidence audit instead of a motivation inventory. Two columns: what a PMP/CAPM-track role formally requires (check the *current* [PMP](https://www.pmi.org/certifications/project-management-professional) and [CAPM](https://www.pmi.org/certifications/certified-associate-capm) pages yourself; criteria change, and eligibility is verified at application time, not from a blog) versus evidence you already hold (charters you contributed to, plans, risk registers, status reports, described by type, anonymized, never confidential documents).
 
 | Requirement element (from PMI's current page, with access date) | Evidence I hold (artifact type) | Gap? | 90-day evidence plan (artifact to produce, by when) |
 |---|---|---|---|
@@ -130,14 +130,14 @@ Run an eligibility-and-evidence audit instead of a motivation inventory. Two col
 | 3. | | | |
 | 4. | | | |
 
-For salary or demand claims, use the research method from the career-path post: dated source, market, level, and pay definition per figure -- or do not quote a number at all.
+For salary or demand claims, use the research method from the career-path post: dated source, market, level, and pay definition per figure. If you cannot, do not quote a number at all.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Evidence coverage | Requirement elements with held evidence / elements listed | Honest fraction recorded; gaps each converted into a dated artifact plan |
 | Artifact production | Planned artifacts produced in 90 days / planned | 100% of a *small* plan beats 20% of a heroic one |
 
-**Insight:** frame credentials by eligibility evidence, not by stand-out promises. The transition asset is a portable trail of PM-shaped artifacts from BA work (initiations you informed, risks you tracked, plans you shaped) -- employers and PMI both read artifacts. Build the trail first; the title follows the evidence.
+**Insight:** frame credentials by eligibility evidence, not by stand-out promises. The transition asset is a portable trail of PM-shaped artifacts from BA work (initiations you informed, risks you tracked, plans you shaped). Employers and PMI both read artifacts. Build the trail first; the title follows the evidence.
 
 ## Sources and further reading
 

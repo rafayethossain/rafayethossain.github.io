@@ -28,7 +28,7 @@ related_posts:
 topic: "Software Testing"
 meta_keywords: "software reviews and defect amplification catch errors before they multiply, software reviews, formal technical review, defect amplification, error density, quality assurance, testing"
 ---
-A two-hour review of a requirements document can stop an error before it is copied into design, code, and tests. Testing finds defects after code exists; reviews find them in the document where they start -- requirements, designs, code listings -- where fixing is cheapest. This guide covers formal technical reviews (FTRs), how reviews differ from audits, the metrics that make review effort visible, and the defect amplification model: a small arithmetic model of how errors carried into later steps multiply, and why catching them early changes the release count.
+A two-hour review of a requirements document can stop an error before it is copied into design, code, and tests. Testing finds defects after code exists; reviews find them in the document where they start (requirements, designs, code listings), where fixing is cheapest. This guide covers formal technical reviews (FTRs), how reviews differ from audits, the metrics that make review effort visible, and the defect amplification model: a small arithmetic model of how errors carried into later steps multiply, and why catching them early changes the release count.
 
 ## Review versus audit
 
@@ -41,20 +41,20 @@ A two-hour review of a requirements document can stop an error before it is copi
 
 ## The formal technical review
 
-An FTR is a structured meeting (often 3-5 people, depending on the product) with advance preparation: reviewers study the work product before the meeting (planning figures such as two hours of preparation for a two-hour meeting are rules of thumb -- scale them to the product), then examine it against a checklist. The meeting can end in one of three outcomes: **accept** without modification, **reject** because of serious errors, or **accept provisionally** (minor errors to fix, no further review). Every FTR ends with a review summary report and an issues list -- the record is what makes the next review better.
+An FTR is a structured meeting (often 3-5 people, depending on the product) with advance preparation: reviewers study the work product before the meeting (planning figures such as two hours of preparation for a two-hour meeting are rules of thumb; scale them to the product), then examine it against a checklist. The meeting can end in one of three outcomes: **accept** without modification, **reject** because of serious errors, or **accept provisionally** (minor errors to fix, no further review). Every FTR ends with a review summary report and an issues list; the record is what makes the next review better.
 
 Ten guidelines that keep reviews productive:
 
 1. Review the product, not the producer.
 2. Set an agenda and keep to it.
-3. Limit debate and rebuttal -- state problems, do not try to solve every one in the room.
+3. Limit debate and rebuttal: state problems, do not try to solve every one in the room.
 4. Take written notes.
 5. Limit participants and insist on advance preparation.
 6. Use a checklist for each product type.
 7. Allocate resources and schedule time for reviews deliberately.
 8. Train all reviewers.
-9. Review your early reviews -- inspect the process itself.
-10. Follow up provisional acceptances -- verify the minor fixes actually landed.
+9. Review your early reviews: inspect the process itself.
+10. Follow up provisional acceptances: verify the minor fixes actually landed.
 
 A short **sample requirements review checklist (illustrative ballpark; adapt to your product type)**:
 
@@ -73,13 +73,13 @@ Review effort splits into preparation (Ep, person-hours before), assessment (Ea,
 
 **Error density = (minor errors + major errors) / work product size**
 
-Worked arithmetic (illustrative inputs): 42 errors (minor + major) found in a 30-page document gives 42 / 30 = **1.4 errors per page**. Track density by document type over time (same counting rules!) and it shows whether review effectiveness or document quality is actually changing -- a falling density with rising effort tells a different story than falling density with flat effort.
+Worked arithmetic (illustrative inputs): 42 errors (minor + major) found in a 30-page document gives 42 / 30 = **1.4 errors per page**. Track density by document type over time (same counting rules!) and it shows whether review effectiveness or document quality is actually changing; a falling density with rising effort tells a different story than falling density with flat effort.
 
-**Sample-driven reviews** scale up when reviewing everything is too slow: sample a known fraction *a* of the product, count the faults *f* found in the sample, estimate total faults as **f / a**, then rank and focus re-review there. Example: 8 faults in a 20% sample (a = 0.2) estimates 8 / 0.2 = **40 faults overall**. The estimate is only as honest as the sample is representative -- sample across the whole product, not its easiest corner.
+**Sample-driven reviews** scale up when reviewing everything is too slow: sample a known fraction *a* of the product, count the faults *f* found in the sample, estimate total faults as **f / a**, then rank and focus re-review there. Example: 8 faults in a 20% sample (a = 0.2) estimates 8 / 0.2 = **40 faults overall**. The estimate is only as honest as the sample is representative; sample across the whole product, not its easiest corner.
 
 ## Defect amplification: why early reviews pay
 
-Errors do not merely pass downstream -- left in place, one requirements error can spawn several design and code errors (amplification). A simple model makes the trade-off computable:
+Errors do not merely pass downstream. Left in place, one requirements error can spawn several design and code errors (amplification). A simple model makes the trade-off computable:
 
 **Errors out of a step = (errors carried in x pass-through share x amplification factor) + newly generated errors**, then a review or test phase keeps only a fraction (1 - p) of what it receives, where p is that phase's detection efficiency. Repeat per step; keep decimals until the end.
 
@@ -97,7 +97,7 @@ Worked example (assumed inputs, shown so you can substitute your own): prelimina
 
 The with-reviews column applies the review factor to the step's whole output, including errors newly generated in that step; if your reviews only catch errors carried in from earlier phases, the numbers change. State that assumption whenever you rerun the model.
 
-Same project, same test phases: early reviews cut field escapes roughly five-fold in this illustration (3.19 -> 0.65), because they stop errors before amplification multiplies them. Substitute your own pass-through shares, factors, and detection rates -- measure detection efficiency per phase from your escaped-vs-caught history rather than assuming 50%.
+Same project, same test phases: early reviews cut field escapes roughly five-fold in this illustration (3.19 -> 0.65), because they stop errors before amplification multiplies them. Substitute your own pass-through shares, factors, and detection rates; measure detection efficiency per phase from your escaped-vs-caught history rather than assuming 50%.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 640 310" width="640" role="img" aria-label="Bar chart of errors released to the field in the worked example: 3.19 errors without reviews versus 0.65 errors with reviews, using the same test phases." style="max-width:100%;height:auto">
@@ -117,9 +117,9 @@ Same project, same test phases: early reviews cut field escapes roughly five-fol
 
 ## Try it on your project (40 minutes)
 
-1. Pick one recent document (requirements, design, test plan -- anonymized as "Doc A"; counts only). Compute its error density from your review records: (minor + major) / size, with the counting rule stated (what counts as one error?).
+1. Pick one recent document (requirements, design, test plan; anonymized as "Doc A"; counts only). Compute its error density from your review records: (minor + major) / size, with the counting rule stated (what counts as one error?).
 2. If you reviewed only a sample, estimate total faults (found / fraction sampled) and sanity-check the sample's representativeness.
-3. Run the amplification table with *your* project's rough rates (errors generated per phase is a guess at first -- label it assumed, then refine from defect-origin data in your tracker).
+3. Run the amplification table with *your* project's rough rates (errors generated per phase is a guess at first; label it assumed, then refine from defect-origin data in your tracker).
 
 | Document | Size (pages or items) | Minor + major errors | Error density | Sample fraction (if sampled) | Estimated total faults (found / fraction) |
 |---|---|---|---|---|---|
@@ -130,14 +130,14 @@ Same project, same test phases: early reviews cut field escapes roughly five-fol
 | Error density trend | Density per document type, same counting rules, per release | Comparable series over time; jumps investigated (better reviews? worse documents? changed counting?) |
 | Review yield | Errors found by review / (errors found by review + errors found later in testing/production for the same items) | Your own ratio, trending toward earlier detection |
 
-**Insight:** reviews are a filter placed where errors are cheapest to remove. The amplification model quantifies the intuition every experienced reviewer has -- an error removed at design costs one fix; the same error, amplified through code and tests, arrives in production as several. Measure your detection efficiency per phase and the model stops being an illustration and becomes a planning input.
+**Insight:** reviews are a filter placed where errors are cheapest to remove. The amplification model quantifies the intuition every experienced reviewer has: an error removed at design costs one fix; the same error, amplified through code and tests, arrives in production as several. Measure your detection efficiency per phase and the model stops being an illustration and becomes a planning input.
 
 ## Sources and further reading
 
-- Pressman, R. S., & Maxim, B. R. *Software Engineering: A Practitioner's Approach* -- the formal technical review guidelines, review metrics, and defect amplification model this post paraphrases; check the edition and chapter numbers in your copy before citing them elsewhere.
-- [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/) -- where reviews sit alongside test levels.
-- [How to Create a Test Plan That Actually Helps the Team](/create-comprehensive-test-plan/) -- entry/exit criteria and review gates.
-- [Halstead Complexity and LOC Metrics](/halstead-complexity-loc-metrics-guide/) -- another early-phase size measure.
-- [WebApp Testing Essentials](/webapp-testing-guide/) -- steps 1-3 of its strategy are reviews.
+- Pressman, R. S., & Maxim, B. R. *Software Engineering: A Practitioner's Approach*: the formal technical review guidelines, review metrics, and defect amplification model this post paraphrases; check the edition and chapter numbers in your copy before citing them elsewhere.
+- [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/): where reviews sit alongside test levels.
+- [How to Create a Test Plan That Actually Helps the Team](/create-comprehensive-test-plan/): entry/exit criteria and review gates.
+- [Halstead Complexity and LOC Metrics](/halstead-complexity-loc-metrics-guide/): another early-phase size measure.
+- [WebApp Testing Essentials](/webapp-testing-guide/): steps 1-3 of its strategy are reviews.
 
 {% include blog-footer.html %}

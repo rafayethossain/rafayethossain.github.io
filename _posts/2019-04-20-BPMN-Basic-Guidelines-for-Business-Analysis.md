@@ -28,7 +28,7 @@ categories: [business analysis, requirements]
 canonical_url: "https://rafayethossain.github.io/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/"
 meta_keywords: "bpmn for business analysts a practical guide, bpmn, business process modeling, business analysis, process mapping, workflow analysis"
 ---
-A request is submitted, an approver reviews it, and the decision goes back to the requester. Draw that in a meeting and the hand-offs between the two sides are easy to miss — which is why the two-pool diagram later in this post shows sequence flows inside each pool and dashed message flows crossing between them. **Business Process Model and Notation (BPMN)** is the notation that gives those processes a shared picture.
+A request is submitted, an approver reviews it, and the decision goes back to the requester. Draw that in a meeting and the hand-offs between the two sides are easy to miss, which is why the two-pool diagram later in this post shows sequence flows inside each pool and dashed message flows crossing between them. **Business Process Model and Notation (BPMN)** is the notation that gives those processes a shared picture.
 
 This guide covers the core elements and a practical way to use them when mapping real processes. For BA basics, see [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/).
 
@@ -37,13 +37,13 @@ This guide covers the core elements and a practical way to use them when mapping
 
 ## What is BPMN?
 
-BPMN (Business Process Model and Notation) is a standardized graphical language for visual models of business processes, often called **process mapping** or **workflow analysis**. It is designed so business and technical readers can share one picture of a process — although new readers still need a short legend walkthrough. Use it for both "as-is" (current) and "to-be" (future) states.
+BPMN (Business Process Model and Notation) is a standardized graphical language for visual models of business processes, often called **process mapping** or **workflow analysis**. It is designed so business and technical readers can share one picture of a process, although new readers still need a short legend walkthrough. Use it for both "as-is" (current) and "to-be" (future) states.
 
 ## Why Should a Business Analyst Use BPMN?
 
-*   **Clarity and Communication:** A shared notation reduces misreading between business and IT — especially when you agree symbol meanings before the workshop.
+*   **Clarity and Communication:** A shared notation reduces misreading between business and IT, especially when you agree symbol meanings before the workshop.
 *   **Identify Inefficiencies:** By mapping out a process, you can easily spot bottlenecks, redundancies, and areas for improvement (see [requirements analysis](/2019-04-04-Requirement-Analysis-Guidelines/)).
-*   **Standardization:** A consistent notation gives the team one agreed picture to maintain — accurate only if owners update it when the process changes.
+*   **Standardization:** A consistent notation gives the team one agreed picture to maintain, accurate only if owners update it when the process changes.
 
 ## The Basic Elements of BPMN 2.0
 
@@ -138,16 +138,16 @@ Map the "as-is" process before designing the "to-be" process, and walk stakehold
 <line x1="545" y1="218" x2="545" y2="126" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#bpmnArrowAccent)" style="stroke:var(--color-accent)"/>
 <text x="553" y="180" font-size="12" style="fill:var(--color-accent)">message: decision</text>
 </svg>
-<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Two-pool BPMN example: solid sequence flows stay inside each pool, while dashed message flows carry the request and the decision across the pool boundary -- the hand-offs where delays hide.</figcaption>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Two-pool BPMN example: solid sequence flows stay inside each pool, while dashed message flows carry the request and the decision across the pool boundary: the hand-offs where delays hide.</figcaption>
 </figure>
 
 ## Try it on your project (35 minutes)
 
-Model one approval flow from your own work (generic labels: "Requester," "Approver," "System" -- no real organization or tool names) and validate it by walking tokens:
+Model one approval flow from your own work (generic labels: "Requester," "Approver," "System"; no real organization or tool names) and validate it by walking tokens:
 
 1. Draw two pools (requester side, approver side) with lanes inside each. Connect steps *within* a pool with sequence flows; connect the hand-off between pools with a message flow.
 2. Use gateways deliberately: exclusive (XOR) where exactly one path is taken, parallel (AND) where all branches must complete. Write beside each gateway which type it is and why.
-3. Token-walk three scenarios -- approval, rejection, and timeout/no-response -- and log every point where a token gets stuck (no outgoing flow, missing event, gateway with no exit).
+3. Token-walk three scenarios (approval, rejection, and timeout/no-response) and log every point where a token gets stuck (no outgoing flow, missing event, gateway with no exit).
 
 | Scenario | Path taken | Stuck point found | Fix applied to the drawing |
 |---|---|---|---|
@@ -157,10 +157,10 @@ Model one approval flow from your own work (generic labels: "Requester," "Approv
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Flow-type correctness | Cross-pool connections using message flow / total cross-pool connections | 100% -- any sequence arrow crossing a pool boundary is redrawn |
+| Flow-type correctness | Cross-pool connections using message flow / total cross-pool connections | 100%; any sequence arrow crossing a pool boundary is redrawn |
 | Walkthrough closure | Scenarios reaching an end event / 3 walked | 3/3 after fixes; stuck points logged, not silently patched |
 
-**Insight:** in BPMN, sequence flow orders work inside one pool; message flow carries communication between pools. The boundary rule sounds pedantic until you count hand-offs: cross-pool sequence arrows hide exactly where requests wait, get lost, or bounce -- the points a process improvement most needs to see.
+**Insight:** in BPMN, sequence flow orders work inside one pool; message flow carries communication between pools. The boundary rule sounds pedantic until you count hand-offs: cross-pool sequence arrows hide exactly where requests wait, get lost, or bounce: the points a process improvement most needs to see.
 
 ## Sources and further reading
 

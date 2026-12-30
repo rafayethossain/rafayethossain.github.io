@@ -28,7 +28,7 @@ related_posts:
 topic: "Career & Productivity"
 ---
 
-The fastest debugger on a team takes a tech lead role and finds that throughput now depends on decisions, reviews, and unblocking other people — not on their own commits. Moving from a technical role toward leadership changes what "good work" means: less time producing, more time enabling others, deciding under uncertainty, and being accountable for outcomes beyond your own output.
+The fastest debugger on a team takes a tech lead role and finds that throughput now depends on decisions, reviews, and unblocking other people, not on their own commits. Moving from a technical role toward leadership changes what "good work" means: less time producing, more time enabling others, deciding under uncertainty, and being accountable for outcomes beyond your own output.
 
 Two paths are worth separating from the start: a technical leadership path (tech lead, staff, principal) that stays hands-on, and a people-management path with hiring, 1:1s, and performance conversations. The rest of this guide covers what the transition asks of you on either path.
 
@@ -36,7 +36,7 @@ Two paths are worth separating from the start: a technical leadership path (tech
 
 The most significant change in transitioning to leadership is a shift in mindset.
 
-*   **Shift from Individual Contributor to Enabler:** Your success will no longer be solely based on your individual technical output, but on your ability to empower, motivate, and guide your team to achieve collective goals.
+*   **Shift from Individual Contributor to Enabler:** Your success no longer rests only on your individual technical output; it also depends on how well you support, motivate, and guide your team toward collective goals.
 *   **Focus on the "Why":** Instead of just "how to build this," start thinking about "why are we building this?" and how it aligns with broader business objectives and strategic vision.
 *   **Strategic Thinking:** Develop the ability to see the bigger picture, anticipate future challenges, and make decisions that balance immediate needs with long-term impact.
 *   **Delegation:** Learn to effectively delegate tasks, trusting your team members to take ownership while providing them with the necessary support and guidance.
@@ -52,7 +52,7 @@ Technical expertise remains valuable, but leadership adds a small set of behavio
 
 ## 3. Practical steps to gain leadership experience
 
-You do not need a title to start acting like a leader -- but do not take on management duties informally without agreement; scope, authority, and compensation should follow responsibility.
+You do not need a title to start acting like a leader, but do not take on management duties informally without agreement; scope, authority, and compensation should follow responsibility.
 
 *   **Expand Your Responsibilities:** Proactively seek opportunities to widen your skillset and influence. Volunteer for new projects, especially those outside your usual focus, to collaborate with new people and expand your knowledge.
 *   **Seek Mentorship:** Find experienced leaders within or outside your organization who can provide guidance, advice, and help you identify areas for improvement.
@@ -71,7 +71,7 @@ You do not need a title to start acting like a leader -- but do not take on mana
 
 ## Choose your path deliberately
 
-Staying a senior individual contributor or staff/principal engineer is a legitimate end state — leadership influence does not require managing people, and pay ladders vary by organization, so check your own company's career framework rather than assuming one path pays more. Decide which path you want (technical depth, people management, or a hybrid tech-lead role) with your manager, using real openings and criteria in your organization rather than generic advice.
+Staying a senior individual contributor or staff/principal engineer is a legitimate end state; leadership influence does not require managing people, and pay ladders vary by organization, so check your own company's career framework rather than assuming one path pays more. Decide which path you want (technical depth, people management, or a hybrid tech-lead role) with your manager, using real openings and criteria in your organization rather than generic advice.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 275" width="680" role="img" aria-label="Career fork diagram: technical expertise leads either to a staff or principal individual-contributor path that deepens influence hands-on, or to people management that enables others and owns delivery." style="max-width:100%;height:auto">
@@ -82,7 +82,7 @@ Staying a senior individual contributor or staff/principal engineer is a legitim
 
 ## Try it on your project (45 minutes)
 
-Run a path audit on your actual week (roles and activity types only -- no real names, teams, or project details). Log your hours in three buckets for one representative week, then compare against the path you want:
+Run a path audit on your actual week (roles and activity types only; no real names, teams, or project details). Log your hours in three buckets for one representative week, then compare against the path you want:
 
 | Activity bucket | Examples (generic) | Your hours this week | Target path needs more/less? |
 |---|---|---|---|
@@ -90,19 +90,19 @@ Run a path audit on your actual week (roles and activity types only -- no real n
 | Technical leadership (design decisions, reviews, mentoring, unblocking others) | Reviewing a design, pairing with a teammate, clarifying a ticket | | |
 | People management (1:1s, hiring, performance, budgeting) | Weekly 1:1s, interview panels, goal setting | | |
 
-Compare your actual week with the path you want. If, for example, you want a technical leadership path but spend 80% of your week on IC work and none on reviews or mentoring, that gap is the thing to change first. A people-management path needs regular people-facing time before the title, not only after it.iled promotion. Decide deliberately with your manager which path the real openings in your organization reward -- criteria from postings and promotion evidence, not generic advice. Then pick *one* leadership rep for the next two weeks (mentor someone, lead a small initiative, run a planning session) and agree its scope in writing.
+Compare your actual week with the path you want. If, for example, you want a technical leadership path but spend 80% of your week on IC work and none on reviews or mentoring, that gap is the thing to change first. A people-management path needs regular people-facing time before the title, not only after it. Decide deliberately with your manager which path the real openings in your organization reward: criteria from postings and promotion evidence, not generic advice. Then pick *one* leadership rep for the next two weeks (mentor someone, lead a small initiative, run a planning session) and agree its scope in writing.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Week audit completeness | Buckets totalled to your working hours (all hours classified) | 100% classified; unclassifiable time named (that is data too) |
-| Rep completion | Planned leadership reps completed with feedback received / planned | Reps done *and* feedback collected -- doing management work informally without agreed scope, authority, or recognition is the trap to avoid |
+| Rep completion | Planned leadership reps completed with feedback received / planned | Reps done *and* feedback collected; doing management work informally without agreed scope, authority, or recognition is the trap to avoid |
 
-**Insight:** leadership starts before the title, but responsibility without agreed scope and recognition is a common route to overload. Expand scope deliberately: volunteer, mentor, lead something small -- with the scope written down and a manager's agreement on what authority and recognition come with it.
+**Insight:** leadership starts before the title, but responsibility without agreed scope and recognition is a common route to overload. Expand scope deliberately: volunteer, mentor, lead something small, with the scope written down and a manager's agreement on what authority and recognition come with it. Influence is the asset; the title is bookkeeping.
 
 ## Further reading
 
-- [Soft skills for tech professionals](/importance-of-soft-skills-tech-professionals/) — the behaviours behind this transition.
-- [Stakeholder management](/mastering-stakeholder-management-guide/) and [team collaboration](/project-manager-team-collaboration-guide/) — the day-to-day work of leading without a title.
-- [Business analyst to project manager transition](/business-analyst-to-project-manager-transition-guide/) — a related role move.er who knows. Influence is the asset; the title is bookkeeping.
+- [Soft skills for tech professionals](/importance-of-soft-skills-tech-professionals/): the behaviours behind this transition.
+- [Stakeholder management](/mastering-stakeholder-management-guide/) and [team collaboration](/project-manager-team-collaboration-guide/): the day-to-day work of leading without a title.
+- [Business analyst to project manager transition](/business-analyst-to-project-manager-transition-guide/): a related role move.
 
 {% include blog-footer.html %}

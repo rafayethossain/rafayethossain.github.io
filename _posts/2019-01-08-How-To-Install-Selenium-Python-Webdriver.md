@@ -36,11 +36,11 @@ If Python isn't installed yet, do that first with [How to Install Python on Wind
 
 Python syntax is readable for test code, and Selenium WebDriver controls real browsers (Chrome, Firefox, Safari, Edge) through the same WebDriver protocol.
 
-Python's clean, readable syntax means you'll spend more time writing tests and less time debugging cryptic code. Meanwhile, Selenium WebDriver gives you the power to control real browsers—Chrome, Firefox, Safari, Edge—just like a human user would.
+Python's clean, readable syntax means you'll spend more time writing tests and less time debugging cryptic code. Meanwhile, Selenium WebDriver gives you the power to control real browsers (Chrome, Firefox, Safari, Edge) just like a human user would.
 
 **The result?** Tests that actually reflect how your users interact with your application.
 
-Python's ecosystem also helps around the tests themselves — HTTP clients, data handling, and reporting libraries live in the same language. (Ignore unsourced “% faster” claims in view-source marketing for any framework; measure with your own team's first tests.)
+Python's ecosystem also helps around the tests themselves: HTTP clients, data handling, and reporting libraries live in the same language. (Ignore unsourced “% faster” claims in view-source marketing for any framework; measure with your own team's first tests.)
 
 
 ## What You'll Need Before We Start
@@ -48,7 +48,7 @@ Python's ecosystem also helps around the tests themselves — HTTP clients, data
 **You will need:**
 - A currently supported version of Windows, macOS, or Linux (check the [Python](https://docs.python.org/3/using/windows.html) and [Selenium](https://www.selenium.dev/documentation/webdriver/getting_started/) docs for supported versions)
 - One browser installed (Chrome, Firefox, Edge, or Safari)
-- Basic Python: variables, functions, and running a `.py` file. If that is new, do [Basic Python Coding for Beginners](/basic-python-coding/) first — Selenium setup alone will not teach Python.
+- Basic Python: variables, functions, and running a `.py` file. If that is new, do [Basic Python Coding for Beginners](/basic-python-coding/) first; Selenium setup alone will not teach Python.
 
 Expect about 15 minutes for the basic install; longer if downloads or PATH fixes are needed.
 
@@ -86,7 +86,7 @@ sudo apt install python3 python3-pip
 sudo yum install python3 python3-pip
 ```
 
-Modern Ubuntu/Debian marks the system Python as externally managed, so a global `pip install` may refuse to run. That is intentional — create a virtual environment (Step 2) instead of forcing packages into the system Python.
+Modern Ubuntu/Debian marks the system Python as externally managed, so a global `pip install` may refuse to run. That is intentional; create a virtual environment (Step 2) instead of forcing packages into the system Python.
 
 ### **Verify Your Installation**
 
@@ -124,7 +124,7 @@ python -c "import selenium; print(selenium.__version__)"
 
 ## Step 3: Your first script (no manual driver download)
 
-With Selenium 4.6+, **Selenium Manager downloads the correct browser driver for you** — you no longer need `webdriver-manager` or a manually downloaded `chromedriver`. Just ensure the browser itself is installed and Selenium is up to date. If you see an "Unable to locate driver" error, check the [official driver-location troubleshooting](https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location/) (update Selenium, enable logging, or specify a driver path explicitly).
+With Selenium 4.6+, **Selenium Manager downloads the correct browser driver for you**, so you no longer need `webdriver-manager` or a manually downloaded `chromedriver`. Just ensure the browser itself is installed and Selenium is up to date. If you see an "Unable to locate driver" error, check the [official driver-location troubleshooting](https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location/) (update Selenium, enable logging, or specify a driver path explicitly).
 
 Create `test_selenium.py`:
 
@@ -158,7 +158,7 @@ python test_selenium.py
 
 **What should happen:** Chrome opens automatically, searches for "Selenium Python," and closes after printing the page title.
 
-**If it works:** Congratulations! You've just automated your first web interaction.
+**If it works:** You have automated your first browser interaction.
 
 
 ## Step 4: Optimize Your Setup for Real-World Testing
@@ -218,7 +218,7 @@ element.click()
 **Solution:** Check that the installed app/binary is allowed in macOS security settings, and re-download tools from official sources. Do not disable Gatekeeper globally to work around one test.
 
 ### **Slow browser startup**
-**Solution:** First rule out extensions/profiles and machine load. `--no-sandbox` and `--disable-dev-shm-usage` are container/CI workarounds that weaken or alter sandbox behavior — use them only in isolated CI environments, never as a routine local fix.
+**Solution:** First rule out extensions/profiles and machine load. `--no-sandbox` and `--disable-dev-shm-usage` are container/CI workarounds that weaken or alter sandbox behavior; use them only in isolated CI environments, never as a routine local fix.
 
 ### **Tests fail randomly**
 **Solution:** Use explicit waits instead of time.sleep():
@@ -238,17 +238,24 @@ WebDriverWait(driver, 10).until(
 
 ## Try it on your project (25 minutes)
 
-Set up from a clean state and prove it with a verifying script against a harmless local page (a saved HTML file or `data:` page -- no real websites with logins, no production systems):
+Set up from a clean state and prove it with a verifying script against a harmless local page (a saved HTML file or `data:` page; no real websites with logins, no production systems):
 
 1. Create a fresh virtual environment, install Selenium into it with the venv's pip, and record the installed version.
 2. Write a five-line script that opens your local test page with Selenium Manager resolving the browser driver automatically (no manual driver downloads, no `chromedriver.exe` on your path), asserts the page title, prints PASS, and always quits the driver in a `finally` block.
-3. Run it twice: once normally, once with the page file temporarily renamed, and confirm the failure is a clear error -- not a hang.
+3. Run it twice: once normally, once with the page file temporarily renamed, and confirm the failure is a clear error, not a hang.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Setup verification | Driver resolved automatically? Title asserted? (pass/fail each) | Both pass with zero manual driver files |
 | Failure behavior | Missing-page run ends quickly with a readable error (time it) | 2/2 behaviors observed; no orphan browser processes left after either run |
 
-**Insight:** Selenium Manager removes the old "download a driver binary matching your exact browser version" chore -- but only if you let it. Manually installed legacy drivers beside a modern Selenium setup are the top cause of "works on my machine" version-mismatch errors. Keep one mechanism, inside the venv, and explicit waits instead of `sleep`.
+**Insight:** Selenium Manager removes the old "download a driver binary matching your exact browser version" chore, but only if you let it. Manually installed legacy drivers beside a modern Selenium setup are the top cause of "works on my machine" version-mismatch errors. Keep one mechanism, inside the venv, and explicit waits instead of `sleep`.
+
+## Sources and further reading
+
+- Selenium documentation, [WebDriver getting started](https://www.selenium.dev/documentation/webdriver/getting_started/).
+- Selenium documentation, [Driver location troubleshooting](https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location/).
+- [Using Python on Windows](https://docs.python.org/3/using/windows.html) and [How to Install Python on Windows](/how-to-install-python-on-windows/), for the Python setup this guide assumes.
+- [My First Selenium Python Script](/2019-01-09-My-First-Python-Selenium-Script/), a walkthrough of the first test you run here.
 
 {% include blog-footer.html %}

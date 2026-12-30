@@ -50,9 +50,9 @@ From those four counts, everything else follows:
 | Difficulty D | (n1 / 2) x (N2 / n2) |
 | Effort E | D x V |
 | Time T | E / 18 (seconds, in the original model) |
-| Delivered bugs B | V / 3000 (empirical estimate; this post uses the V / 3000 variant -- secondary sources differ, so state which form you use) |
+| Delivered bugs B | V / 3000 (empirical estimate; this post uses the V / 3000 variant; secondary sources differ, so state which form you use) |
 
-**Counting convention (state yours, always):** different counters treat keywords, brackets, commas, semicolons, and library calls differently, and two honest counts of the same program can differ. The worked example below uses this convention: keywords, operators, and punctuation symbols each count as operators; each parenthesis counts separately; a declared name counts as an operand at each use. Your numbers will differ from any other source's unless the convention matches -- which is precisely why the convention must travel with the result.
+**Counting convention (state yours, always):** different counters treat keywords, brackets, commas, semicolons, and library calls differently, and two honest counts of the same program can differ. The worked example below uses this convention: keywords, operators, and punctuation symbols each count as operators; each parenthesis counts separately; a declared name counts as an operand at each use. Your numbers will differ from any other source's unless the convention matches, which is precisely why the convention must travel with the result.
 
 ## Worked example
 
@@ -79,7 +79,7 @@ return s;
 | Time T | 1160 / 18 | about 64.5 s |
 | Delivered bugs B | 105.5 / 3000 | about 0.04 |
 
-Read the outputs as the model intends: volume is an information-size measure (bits to represent the program), difficulty rises with distinct operators and operand reuse, and effort/time/bugs are the original model's empirical extrapolations -- useful for comparing similar code under one convention, not measurements of your team. An estimated length far from actual length (44.8 vs 27 here) is itself a signal that the theoretical vocabulary model fits this tiny program poorly -- small programs strain every statistical model.
+Read the outputs as the model intends: volume is an information-size measure (bits to represent the program), difficulty rises with distinct operators and operand reuse, and effort/time/bugs are the original model's empirical extrapolations, useful for comparing similar code under one convention, not measurements of your team. An estimated length far from actual length (44.8 vs 27 here) is itself a signal that the theoretical vocabulary model fits this tiny program poorly; small programs strain every statistical model.
 
 ## LOC and KLOC: simple, comparable, language-bound
 
@@ -102,9 +102,9 @@ The trap is **language dependency**: the same function takes very different line
 
 ## Try it on your project (40 minutes)
 
-1. Take a short function from your own work (anonymized -- rename variables generically in your notes; never paste confidential code anywhere). State your counting convention in one line.
+1. Take a short function from your own work (anonymized: rename variables generically in your notes; never paste confidential code anywhere). State your counting convention in one line.
 2. Count n1, n2, N1, N2 in a table (distinct vs occurrences, operators vs operands), then derive V, D, E with arithmetic shown.
-3. Have a colleague recount the same function under the same convention. Every disagreement is a convention ambiguity -- resolve it in writing.
+3. Have a colleague recount the same function under the same convention. Every disagreement is a convention ambiguity; resolve it in writing.
 4. Separately, compute your project's errors per KLOC trend (one codebase, one counting rule) and write what decision, if any, it can legitimately feed.
 
 | Measurement | How to record it | What "good" looks like |
@@ -112,15 +112,15 @@ The trap is **language dependency**: the same function takes very different line
 | Count reproducibility | Counts agreed after convention clarification / 4 counts | 4/4; unresolved disagreements named as convention gaps |
 | Comparison validity | Comparisons made within same language + counting rule (yes/no per comparison) | No cross-language LOC ranking anywhere in your notes |
 
-**Insight:** complexity metrics describe code; they do not judge it. Cyclomatic complexity counts decision paths, Halstead counts symbol information -- use them to find refactor candidates and to size testing effort, then confirm with coverage and defect data from your own project. A metric whose convention nobody can reproduce is numerology with decimals.
+**Insight:** complexity metrics describe code; they do not judge it. Cyclomatic complexity counts decision paths, Halstead counts symbol information: use them to find refactor candidates and to size testing effort, then confirm with coverage and defect data from your own project. A metric whose convention nobody can reproduce is numerology with decimals.
 
 ## Sources and further reading
 
-- Halstead, M. H. (1977). *Elements of Software Science*. Elsevier -- the original model for the operator/operand counts and the effort and delivered-bug estimates.
-- [How to Write Test Cases](/how-to-write-test-cases-guide/) -- cyclomatic complexity and basis path testing.
-- [Software Reviews and Defect Amplification](/software-reviews-defect-amplification-guide/) -- defect origin and why early removal changes the release count.
-- [State-Based and Object-Oriented Testing](/state-based-oo-testing-guide/) -- another structural way to choose tests.
-- [Introduction to Software Testing](/introduction-to-software-testing-guide/) -- where metrics sit in the wider quality picture.
+- Halstead, M. H. (1977). *Elements of Software Science*. Elsevier: the original model for the operator/operand counts and the effort and delivered-bug estimates.
+- [How to Write Test Cases](/how-to-write-test-cases-guide/): cyclomatic complexity and basis path testing.
+- [Software Reviews and Defect Amplification](/software-reviews-defect-amplification-guide/): defect origin and why early removal changes the release count.
+- [State-Based and Object-Oriented Testing](/state-based-oo-testing-guide/): another structural way to choose tests.
+- [Introduction to Software Testing](/introduction-to-software-testing-guide/): where metrics sit in the wider quality picture.
 
 {% include blog-footer.html %}
 ml %}

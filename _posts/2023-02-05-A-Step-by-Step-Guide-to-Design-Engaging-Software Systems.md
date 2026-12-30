@@ -34,15 +34,15 @@ A customer abandons a checkout form because the next step is not obvious. Visual
 
 ## Why UI design matters
 
-UI design decides whether users can complete their tasks without friction. Claims that a good interface automatically produces engagement, satisfaction, and business success are too broad: those outcomes depend on the product's value as well as its interface. Measure them in your own product -- task success rate, completion time, support ticket themes, retention -- instead of assuming a redesign will deliver them.
+UI design decides whether users can complete their tasks without friction. Claims that a good interface automatically produces engagement, satisfaction, and business success are too broad: those outcomes depend on the product's value as well as its interface. Measure them in your own product (task success rate, completion time, support ticket themes, retention) instead of assuming a redesign will deliver them.
 
-Strong UI design starts from core principles -- simplicity, consistency, clarity, and responsiveness -- and ends at an interface that works with a keyboard, screen reader, or touch screen as well as a mouse. For accessibility, work to the [W3C Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG22/); AA conformance is the common target.
+Strong UI design starts from core principles (simplicity, consistency, clarity, and responsiveness) and ends at an interface that works with a keyboard, screen reader, or touch screen as well as a mouse. For accessibility, work to the [W3C Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG22/); AA conformance is the common target.
 
 ## Start with research and a plan
 
 ### Ground personas in evidence
 
-User research -- interviews, user observation, support records, and analytics -- shows who uses the system, what they need, and where they get stuck. Use it to build personas: fictional characters representing user groups. Ground each persona trait in observed data (interviews, analytics, support records) and revisit it as evidence changes, because personas built on stereotypes mislead design.
+User research (interviews, user observation, support records, and analytics) shows who uses the system, what they need, and where they get stuck. Use it to build personas: fictional characters representing user groups. Ground each persona trait in observed data (interviews, analytics, support records) and revisit it as evidence changes, because personas built on stereotypes mislead design.
 
 ### Define goals, requirements, and a plan
 
@@ -58,7 +58,7 @@ Wireframes and prototypes show the interface before development so the team can 
 <svg viewBox="0 0 680 295" width="680" role="img" aria-label="Low-fidelity wireframe mock of a generic screen: header navigation on top, primary content zone, secondary zone, one dominant primary action button, and quieter secondary actions." style="max-width:100%;height:auto">
 <defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="90" y="25" width="500" height="250" rx="10" stroke-width="2" style="fill:var(--color-surface);stroke:var(--color-text-muted)"/><rect x="90" y="25" width="500" height="34" rx="10" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="110" y="47" font-size="12" style="fill:var(--color-text-main)">Header, navigation</text><rect x="115" y="80" width="290" height="70" rx="6" stroke-width="1.5" style="fill:var(--color-surface-alt);stroke:var(--color-border)"/><text x="260" y="112" text-anchor="middle" font-size="12" style="fill:var(--color-text-main)">Primary content zone</text><text x="260" y="132" text-anchor="middle" font-size="11" style="fill:var(--color-text-muted)">hierarchy: first thing seen</text><rect x="425" y="80" width="140" height="70" rx="6" stroke-width="1.5" style="fill:var(--color-surface-alt);stroke:var(--color-border)"/><text x="495" y="112" text-anchor="middle" font-size="12" style="fill:var(--color-text-main)">Secondary zone</text><text x="495" y="132" text-anchor="middle" font-size="11" style="fill:var(--color-text-muted)">supporting info</text><rect x="115" y="170" width="170" height="44" rx="7" stroke-width="2.5" style="fill:var(--color-accent);fill-opacity:0.85;stroke:var(--color-accent)"/><text x="200" y="197" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Primary action</text><rect x="305" y="170" width="260" height="44" rx="7" stroke-width="1.5" stroke-dasharray="5 4" style="fill:var(--color-surface);stroke:var(--color-text-muted)"/><text x="435" y="197" text-anchor="middle" font-size="12" style="fill:var(--color-text-main)">Secondary actions (quieter)</text><text x="340" y="260" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)">One dominant action per screen; layout and hierarchy before visual polish</text>
 </svg>
-<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Low-fi wireframe schematic (generic labels): hierarchy and the single primary action first -- colours and branding come later.</figcaption>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Low-fi wireframe schematic (generic labels): hierarchy and the single primary action first; colours and branding come later.</figcaption>
 </figure>
 
 ## Validate with usability testing
@@ -75,13 +75,13 @@ Design accessibility and responsiveness into each component: keyboard order, lab
 
 ### Give developers what they need to build
 
-Document the specifications developers need -- elements, behavior, states, and animations -- and supply assets with the handoff. Hold regular design reviews against the built UI, address implementation constraints together, and run QA checks on the interface. [Front-End Testing Fundamentals](/2018-09-30-Front-End-Testing-Fundamentals/) and [WebApp Testing Essentials](/webapp-testing-guide/) cover what to check.
+Document the specifications developers need (elements, behavior, states, and animations) and supply assets with the handoff. Hold regular design reviews against the built UI, address implementation constraints together, and run QA checks on the interface. [Front-End Testing Fundamentals](/2018-09-30-Front-End-Testing-Fundamentals/) and [WebApp Testing Essentials](/webapp-testing-guide/) cover what to check.
 
 ### Treat launch as another feedback loop
 
 After release, monitor user feedback and usage analytics to find where the interface still causes friction. Use what you learn to prioritize iterative improvements, and keep the layout flexible enough for new features without breaking existing flows. Reassess user needs periodically rather than treating the original design as final.
 
-Designing engaging software systems is iterative: research, prototype, test with real users, hand off clearly, then keep measuring. A UI supports business outcomes when it removes friction from tasks users actually value -- validate that with usability testing and usage data, not aesthetics alone.
+Designing engaging software systems is iterative: research, prototype, test with real users, hand off clearly, then keep measuring. A UI supports business outcomes when it removes friction from tasks users actually value; validate that with usability testing and usage data, not aesthetics alone.
 
 
 
@@ -89,7 +89,7 @@ Designing engaging software systems is iterative: research, prototype, test with
 
 ## Try it on your project (40 minutes)
 
-Sketch one screen of your own product at low fidelity on paper (label the product generically -- "App A" -- and describe users by role, never real names or client data). Focus only on layout, hierarchy, and the user's main action:
+Sketch one screen of your own product at low fidelity on paper (label the product generically, "App A", and describe users by role, never real names or client data). Focus only on layout, hierarchy, and the user's main action:
 
 | Sketch element | Your entry |
 |---|---|
@@ -97,23 +97,23 @@ Sketch one screen of your own product at low fidelity on paper (label the produc
 | Primary action (exactly one, visually dominant) | |
 | Information hierarchy (what the eye hits first, second, third) | |
 | Navigation in/out (where users arrive from, where they go next) | |
-| Persona evidence behind this design (research source + date -- or "assumption, to validate") | |
+| Persona evidence behind this design (research source + date, or "assumption, to validate") | |
 
 Then run the 3-user check: give the sketch (or a clickable low-fi version) to three people matching that role, ask them to complete the main task without coaching, and record successes, time, and every hesitation point.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Task success | Users completing the main task unaided / 3 | 3/3 unaided on the primary action; every assist/hesitation logged with its location |
-| Evidence grounding | Design decisions tied to research (source+date) vs assumption (count) | Assumptions visibly listed with a validation owner -- personas built on stereotypes mislead design |
+| Evidence grounding | Design decisions tied to research (source+date) vs assumption (count) | Assumptions visibly listed with a validation owner; personas built on stereotypes mislead design |
 
-**Insight:** ground every persona trait in observed data (interviews, analytics, support records) and revisit as evidence changes. And separate the claims: a clean UI removes friction from tasks users value -- validate retention or conversion effects by measuring them in your product, not by assuming aesthetics caused them.
+**Insight:** ground every persona trait in observed data (interviews, analytics, support records) and revisit as evidence changes. And separate the claims: a clean UI removes friction from tasks users value; validate retention or conversion effects by measuring them in your product, not by assuming aesthetics caused them.
 
 ## Sources and further reading
 
 - W3C Web Content Accessibility Guidelines (WCAG) 2.2. <https://www.w3.org/TR/WCAG22/>
-- [Wireframing for UI Design](/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/) -- fidelity levels, controls, and validation.
-- [Front-End Testing Fundamentals](/2018-09-30-Front-End-Testing-Fundamentals/) -- checking the built interface.
-- [WebApp Testing Essentials](/webapp-testing-guide/) -- layered web testing from interface to configuration.
-- [Software Testing Glossary](/the-ultimate-software-testing-glossary/) -- usability and acceptance testing terms.
+- [Wireframing for UI Design](/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/): fidelity levels, controls, and validation.
+- [Front-End Testing Fundamentals](/2018-09-30-Front-End-Testing-Fundamentals/): checking the built interface.
+- [WebApp Testing Essentials](/webapp-testing-guide/): layered web testing from interface to configuration.
+- [Software Testing Glossary](/the-ultimate-software-testing-glossary/): usability and acceptance testing terms.
 
 {% include blog-footer.html %}

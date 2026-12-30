@@ -27,7 +27,7 @@ related_posts:
 topic: "Python & Tools"
 ---
 
-You staged a file by mistake, or committed to the wrong branch. Git can undo both without losing work — if you know which command keeps your changes and which discards them.
+You staged a file by mistake, or committed to the wrong branch. Git can undo both without losing work, if you know which command keeps your changes and which discards them.
 
 This guide covers the commands beginners use most: setting up a repository, staging and committing work, branching and merging, syncing with a remote, and undoing changes without losing work by accident.
 
@@ -74,7 +74,7 @@ A Git repository is essentially a project's database, containing all the files, 
 
 ### Commit
 
-A commit is a snapshot of your repository at a specific point in time. Think of it as saving your work, but with a detailed log of what changes were made, by whom, and when. Each commit has a unique hash identifier and a descriptive message.
+A commit records a snapshot of your repository at a specific point in time, including who made the change and when. Each commit has a unique hash identifier and a descriptive message.
 
 ### Branch
 
@@ -341,7 +341,7 @@ When you merge branches that have conflicting changes, Git will pause the merge 
 5.  **Finish the operation:** commit to complete the merge. If you were rebasing, run `git rebase --continue` instead. To abandon the operation entirely, use `git merge --abort` or `git rebase --abort`.
 
 
-## Pro Tips for Mastering Git
+## Tips for Using Git
 
 To truly become proficient with Git, consider these best practices:
 
@@ -349,7 +349,7 @@ To truly become proficient with Git, consider these best practices:
 -   **Write Clear Commit Messages**: A good commit message explains *why* the change was made, not just *what* was changed. Future readers, including you in six months, will understand the history faster.
 -   **Learn undo commands in a test repository:** try `restore`, `reset`, and `reflog` on a throwaway repo first. Some commands discard work (`git reset --hard`) or rewrite shared history (force push), so check `git status` and your branch before running them.
 -   **Utilize Branching Strategies**: Adopt a branching strategy (e.g., Git Flow, GitHub Flow) that suits your team's needs to manage complex development cycles effectively.
--   **Leverage `.gitignore`**: Use a `.gitignore` file to prevent unnecessary files (like build artifacts, node modules, or personal configurations) from being tracked by Git.
+-   **Keep noise out with `.gitignore`**: A `.gitignore` file prevents unnecessary files (like build artifacts, node modules, or personal configurations) from being tracked by Git.
 
 
 ## Frequently Asked Questions (FAQ)
@@ -401,12 +401,12 @@ Never commit secrets such as API keys or passwords; `.gitignore` prevents accide
 <rect x="549" y="35" width="110" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="604" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Push</text><text x="604" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">share work</text>
 <text x="340" y="100" text-anchor="middle" font-size="12" style="fill:var(--color-accent)">Safety net at every step: git status speaks; reflog recovers</text>
 </svg>
-<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Core Git flow from the drill: init, commit, branch, merge (resolving conflicts), push -- with status checks throughout.</figcaption>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Core Git flow from the drill: init, commit, branch, merge (resolving conflicts), push, with status checks throughout.</figcaption>
 </figure>
 
 ## Try it on your project (30 minutes)
 
-Do this drill in a throwaway practice repository -- never on a real project, and use a placeholder name such as `practice-repo` instead of any real project name.
+Do this drill in a throwaway practice repository, never on a real project, and use a placeholder name such as `practice-repo` instead of any real project name.
 
 1. Initialize the repo, make two commits, then create a branch and change the same line on both branches to force a conflict.
 2. Resolve the conflict, merge, and record the exact `git status` output at each stage in a small log: stage / expected status / matched (yes or no).
@@ -417,14 +417,14 @@ Do this drill in a throwaway practice repository -- never on a real project, and
 | Drill steps passed | Steps matching expected `git status` output / 9 steps | 9/9 before you touch a real repository |
 | Recovery time | Minutes from `git reset` to the commit being reachable again via reflog | Recovered without help; write the two commands you used |
 
-**Insight:** before any destructive command (`reset --hard`, `clean`, force-push), write the operation and its undo in one line first -- for example, "soft reset to HEAD~1; undo: `git reflog`, then `git reset --soft <hash>`." If you cannot write the undo, do not run the command yet.
+**Insight:** before any destructive command (`reset --hard`, `clean`, force-push), write the operation and its undo in one line first. For example, "soft reset to HEAD~1; undo: `git reflog`, then `git reset --soft <hash>`." If you cannot write the undo, do not run the command yet.
 
 ## Sources
 
-- Chacon, S. and Straub, B. *Pro Git* (2nd edition, updated online edition), git-scm.com — repository and commit basics, branching and merging, and undoing things. <https://git-scm.com/book/en/v2>
-- Git manual, `git-switch` (git-scm.com) — switch branches and create a branch with `-c` in one step. <https://git-scm.com/docs/git-switch>
-- Git manual, `git-restore` (git-scm.com) — restore working-tree and index files, including unstaging with `--staged`. <https://git-scm.com/docs/git-restore>
-- Git manual, `git-stash` (git-scm.com) — `stash push` is the current form; `stash save` is deprecated. <https://git-scm.com/docs/git-stash>
+- Chacon, S. and Straub, B. *Pro Git* (2nd edition, updated online edition), git-scm.com: repository and commit basics, branching and merging, and undoing things. <https://git-scm.com/book/en/v2>
+- Git manual, `git-switch` (git-scm.com): switch branches and create a branch with `-c` in one step. <https://git-scm.com/docs/git-switch>
+- Git manual, `git-restore` (git-scm.com): restore working-tree and index files, including unstaging with `--staged`. <https://git-scm.com/docs/git-restore>
+- Git manual, `git-stash` (git-scm.com): `stash push` is the current form; `stash save` is deprecated. <https://git-scm.com/docs/git-stash>
 
 Sources checked on 2026-12-12.
 

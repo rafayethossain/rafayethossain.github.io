@@ -43,7 +43,7 @@ Traceability is the ability to establish explicit relationships between related 
 
 ## Why is an RTM Crucial for Project Success?
 
-*   **Coverage visibility:** An RTM shows which requirements have no test link yet. A link alone does not guarantee coverage quality — a weak or wrong test still leaves risk, so review adequacy, not only counts.
+*   **Coverage visibility:** An RTM shows which requirements have no test link yet. A link alone does not guarantee coverage quality: a weak or wrong test still leaves risk, so review adequacy, not only counts.
 *   **Impact Analysis:** It makes it easy to assess the impact of a proposed change. If a requirement changes, the RTM shows you exactly which design elements and test cases will be affected.
 *   **Prevents Scope Creep:** By tracing all work back to a specific requirement, an RTM helps prevent unapproved features from being added to the project.
 *   **Improved Communication:** It provides a single source of truth for all stakeholders, improving communication and reducing misunderstandings.
@@ -85,14 +85,14 @@ Here is a simple RTM template for an e-commerce website:
 | LI-02 | User can log in with email and password. | BRD §1.2 | DS-02 | TC-02 | Pass | — |
 | SP-03 | User can search for products. | BRD §2.1 | DS-03 | TC-03 | Fail | BUG-123 |
 
-Use statuses such as Not run / Pass / Fail / Blocked — a "Fail" without a defect link is an unfinished row.
+Use statuses such as Not run / Pass / Fail / Blocked; a "Fail" without a defect link is an unfinished row.
 
 ## Best Practices for Maintaining Your RTM
 
-*   **Update at change points:** when a requirement is approved or changed, a test is executed, or a defect is verified — not necessarily "in real time," but never so late that the team plans from a stale matrix.
+*   **Update at change points:** when a requirement is approved or changed, a test is executed, or a defect is verified, not necessarily "in real time," but never so late that the team plans from a stale matrix.
 *   **Assign Ownership:** Designate a specific person (usually the business analyst or project manager) to be responsible for maintaining the RTM.
 *   **Use Clear and Concise Language:** Ensure that all descriptions are easy to understand.
-*   **Automate links where possible:** tools such as Jira (with a test-management app) can maintain requirement↔test links automatically. Automation cannot invent missing links — IDs and discipline still come first.
+*   **Automate links where possible:** tools such as Jira (with a test-management app) can maintain requirement↔test links automatically. Automation cannot invent missing links; IDs and discipline still come first.
 
 An RTM doesn't need to be fancy. It just needs to be accurate, current, and easy for the team to use.
 
@@ -130,7 +130,7 @@ Data: ...
 - Every ID in the output exists in the source tracker; no invented rows or links.
 - Every link gets a human adequacy check against the requirement behavior.
 - Orphan requirements, unlinked failures, and weak links have an owner and due date.
-- The source RTM is updated with a timestamp and version, not just the chat output.
+- The source RTM is updated with a timestamp and version, not merely the chat output.
 
 ## Try it on your project (35 minutes)
 
@@ -144,14 +144,23 @@ Build an RTM slice for five requirements from your current work (anonymized as R
 | REQ-4 | | | | | |
 | REQ-5 | | | | | |
 
-Then audit adequacy, not just presence: for each linked test, ask "does this test actually verify *this* requirement (its condition, behavior, and measure), or is it merely nearby?" Mark links pass/fail on adequacy. Any requirement changed since the matrix was last touched gets re-verified the same day -- traceability maintained in batches is traceability abandoned.
+Then audit adequacy, not merely presence: for each linked test, ask "does this test actually verify *this* requirement (its condition, behavior, and measure), or is it merely nearby?" Mark links pass/fail on adequacy. Any requirement changed since the matrix was last touched gets re-verified the same day; traceability maintained in batches is traceability abandoned.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Orphan requirements | Requirements with no linked test / 5 in your slice | 0 -- or a dated coverage task per orphan |
+| Orphan requirements | Requirements with no linked test / 5 in your slice | 0, or a dated coverage task per orphan |
 | Link adequacy | Links passing the "actually verifies this requirement" check / total links | 100% adequate; inadequate links rewritten or removed, not left as decoration |
 | Update lag | Days between a requirement change and its RTM update (track your next 5 changes) | Same-day updates at change points |
 
-**Insight:** a link is not coverage. RTMs fail quietly when links accumulate faster than verification -- every row filled, nothing actually checked. The adequacy column is the difference between a traceability matrix and a very organized rumor.
+**Insight:** a link is not coverage. RTMs fail quietly when links accumulate faster than verification: every row filled, nothing actually checked. The adequacy column is the difference between a traceability matrix and a very organized rumor.
+
+## Sources and further reading
+
+- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/): what goes into the matrix.
+- [How to Write Test Cases](/how-to-write-test-cases-guide/): the test side of traceability.
+- [Requirements Analysis: A Practical Guide for Business Analysts](/2019-04-04-Requirement-Analysis-Guidelines/): refine requirements before tracing them.
+- [Project Monitoring and Control Guide](/project-monitoring-control-guide/): keep delivery aligned with scope.
 
 {% include blog-footer.html %}
+}
+}

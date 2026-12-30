@@ -32,7 +32,7 @@ topic: "Software Testing"
 ---
 A tester files a bug report that says "login broken" while the requirements document calls the same thing a defect and the acceptance test calls it a failure. Software testing comes with a lot of overlapping terms, and this glossary is a quick reference for the ones you'll see most often in QA work, interviews, and project docs.
 
-If you're new to the field, read [Introduction to Software Testing](/introduction-to-software-testing-guide/) first, then return here whenever a term feels fuzzy. Terms are grouped by topic rather than alphabetically — use your browser's find (Ctrl+F) to jump to a term quickly.
+If you're new to the field, read [Introduction to Software Testing](/introduction-to-software-testing-guide/) first, then return here whenever a term feels fuzzy. Terms are grouped by topic rather than alphabetically; use your browser's find (Ctrl+F) to jump to a term quickly.
 
 
 
@@ -106,7 +106,7 @@ These are the documents and other items that are created during the testing proc
 
 **Q: What is the difference between a bug, a defect, and an error?**
 
-A: Think of a chain. An **error** is the human action (a mistake). It can create a **defect** in a work product — ISTQB lists bug, fault, and flaw as synonyms of defect. A **failure** is what you observe at runtime when the system does not meet requirements within limits. Example: a developer misreads a tax rule (error), writes the wrong formula (defect/fault), and checkout shows the wrong total (failure).
+A: Think of a chain. An **error** is the human action (a mistake). It can create a **defect** in a work product (ISTQB lists bug, fault, and flaw as synonyms of defect). A **failure** is what you observe at runtime when the system does not meet requirements within limits. Example: a developer misreads a tax rule (error), writes the wrong formula (defect/fault), and checkout shows the wrong total (failure).
 
 **Q: What is the difference between QA and QC?**
 
@@ -119,7 +119,7 @@ A: Black-box (specification-based) testing designs tests from specified behavior
 
 ## Try it on your project (15 minutes)
 
-This is an audit, not a reading exercise. Take five terms your team actually writes in documents or tickets (for example: *defect, incident, regression, severity, exit criteria* -- anonymize the documents; copy terms only, no project names or links).
+This is an audit, not a reading exercise. Take five terms your team actually writes in documents or tickets (for example: *defect, incident, regression, severity, exit criteria*; anonymize the documents; copy terms only, no project names or links).
 
 For each term, fill in:
 
@@ -136,12 +136,12 @@ For each term, fill in:
 | Mismatch count | Terms marked narrower/wider/different / 5 | 0 unexplained mismatches; every mismatch has an action |
 | Re-audit result | Repeat after aligning wording, next documentation update | Mismatches trending to zero |
 
-**Insight:** the common failure is not ignorance of terms but *glossary drift* -- the same word quietly meaning different things in test reports, bug trackers, and contracts. Define each term once in your project glossary, link to it, and reuse the wording; where local usage legitimately differs, say so in a local note instead of silently diverging.
+**Insight:** the common failure is not ignorance of terms but *glossary drift*: the same word quietly meaning different things in test reports, bug trackers, and contracts. Define each term once in your project glossary, link to it, and reuse the wording; where local usage legitimately differs, say so in a local note instead of silently diverging.
 
 ## Sources
 
-- ISTQB Glossary (glossary.istqb.org), official API definitions checked on 2026-12-12 — defect (bug/fault/flaw synonyms), error, failure, verification, validation, quality assurance, quality control, ad hoc and exploratory testing, regression testing, white-box testing, and test case wording is paraphrased here for beginners. <https://glossary.istqb.org/en/search>
-- Atlassian, "Software testing in continuous delivery" — practical overview of manual/automated testing in a delivery pipeline. <https://www.atlassian.com/continuous-delivery/software-testing>
+- ISTQB Glossary (glossary.istqb.org), official API definitions checked on 2026-12-12: defect (bug/fault/flaw synonyms), error, failure, verification, validation, quality assurance, quality control, ad hoc and exploratory testing, regression testing, white-box testing, and test case wording is paraphrased here for beginners. <https://glossary.istqb.org/en/search>
+- Atlassian, "Software testing in continuous delivery": practical overview of manual/automated testing in a delivery pipeline. <https://www.atlassian.com/continuous-delivery/software-testing>
 
 Definitions were simplified for beginners; where exact ISTQB wording matters (exams, audits), use the glossary itself.
 

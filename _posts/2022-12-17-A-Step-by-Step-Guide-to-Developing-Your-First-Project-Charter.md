@@ -32,7 +32,7 @@ categories: [project management]
 canonical_url: "https://rafayethossain.github.io/2022-12-17-A-Step-by-Step-Guide-to-Developing-Your-First-Project-Charter/"
 meta_keywords: "how to prepare your first project charter effectively, project management, project manager"
 ---
-A project charter is the short authorizing document that formally starts a project: why it exists, what success looks like, who is accountable, and how much authority and funding the project manager has. It is deliberately brief — detailed plans come after authorization. This guide walks through each charter section with one worked example.
+A project charter is the short authorizing document that formally starts a project: why it exists, what success looks like, who is accountable, and how much authority and funding the project manager has. It is deliberately brief: detailed plans come after authorization. This guide walks through each charter section with one worked example.
 
 
 
@@ -40,7 +40,7 @@ A project charter is the short authorizing document that formally starts a proje
 
 A project charter is a formal document, issued by the sponsor or authorizing body, that authorizes the start of a project (or a phase) and records its purpose, objectives, high-level scope, key stakeholders, high-level milestones, budget summary, assumptions, constraints, and success criteria. It also names the project manager and the authority delegated to them.
 
-The charter is not a contract and not the detailed plan — procurement contracts and the project management plan carry those roles. Its job is to align expectations early and give later planning a stable reference. If circumstances change materially, the charter is re-issued or amended through change control, not quietly edited.
+The charter is not a contract and not the detailed plan; procurement contracts and the project management plan carry those roles. Its job is to align expectations early and give later planning a stable reference. If circumstances change materially, the charter is re-issued or amended through change control, not quietly edited.
 
 
 ## Importance of Project Charter
@@ -53,7 +53,7 @@ By defining the project's scope, objectives, timelines, budget, and team, the pr
 
 ## Key Elements of a Project Charter
 
-To develop a comprehensive project charter, it is essential to include the following key elements:
+A complete project charter includes the following key elements:
 
 
 ### Executive Summary:
@@ -83,10 +83,10 @@ The key stakeholders section outlines the stakeholders involved in the project a
 Depending on the purpose and organizational practices, key elements can be changed. 
 
 ## How to Prepare a Project Charter
-Now that you have an understanding of the importance of a project charter, let's dive into the steps to develop your first IT project charter.
+With that context, here are the steps to develop your first IT project charter.
 
 
-Imagine a project manager tasked with implementing a new customer relationship management (CRM) system (hypothetical example — figures are illustrative, not benchmarks). Suppose the approved envelope is $100,000 with a target finish within six months. Your project will involve the entire sales and marketing team, as well as IT and customer support. You need to create a project charter that clearly defines the project’s objectives, scope, and stakeholders, while also outlining the potential benefits, risks, and costs.
+Imagine a project manager tasked with implementing a new customer relationship management (CRM) system (hypothetical example; figures are illustrative, not benchmarks). Suppose the approved envelope is $100,000 with a target finish within six months. Your project will involve the entire sales and marketing team, as well as IT and customer support. You need to create a project charter that clearly defines the project’s objectives, scope, and stakeholders, while also outlining the potential benefits, risks, and costs.
 
 
 ### Define the executive summary
@@ -94,7 +94,7 @@ The executive summary is a brief overview of the project that provides context f
 
 “The purpose of this project is to implement a new customer relationship management system for our organization. The primary goal is to improve the customer experience by streamlining our sales and marketing processes. The project will involve the sales and marketing team, as well as IT and customer support. The expected outcome is increased customer satisfaction and retention.”
 
-Write the executive summary last, once the other sections are settled — it summarizes them for decision makers.
+Write the executive summary last, once the other sections are settled; it summarizes them for decision makers.
 
 ### Identify project objectives
 The project objective defines what you hope to achieve through the project. It should be specific, measurable, achievable, relevant, and time-bound (SMART). For your CRM project, your objective might read:
@@ -153,7 +153,7 @@ For instance, the success of the project will be measured using the following KP
 - System uptime
 - Project completion within budget and timeline
 
-consistently with the objective above, success could be judged on whether sales rose by the agreed 10% by year-end — measured against an agreed baseline, not asserted after the fact.
+consistently with the objective above, success could be judged on whether sales rose by the agreed 10% by year-end, measured against an agreed baseline rather than asserted after the fact.
 
 ### Project Timelines and Milestones
 The project timeline is an essential part of the project charter. It outlines the key activities and milestones that must be achieved to deliver the project on time. The timeline should be created using a Gantt chart, which visually shows the project tasks, dependencies, and durations. It's also important to identify the critical path, which is the longest sequence of tasks that must be completed to deliver the project on time. High-level milestones for this hypothetical might be:
@@ -197,7 +197,7 @@ Your project objectives should be SMART – specific, measurable, achievable, re
 The project charter should clearly define the roles and responsibilities of each team member. This will help ensure that everyone understands their role in the project and can work together effectively.
 
 ### Keep it flexible:
-Say so this way: the charter is the baseline authorization. Material changes to scope, budget, or success criteria go through change control and, where needed, charter amendment — “flexible” must not mean silently rewritten.
+Say so this way: the charter is the baseline authorization. Material changes to scope, budget, or success criteria go through change control and, where needed, charter amendment; “flexible” must not mean silently rewritten.
 
 ### Use it as a reference:
 Use the project charter as a reference document throughout the project's life cycle, referring back to it frequently to ensure the project stays on track.
@@ -249,7 +249,7 @@ Sponsor inputs: ...
 
 ## Try it on your project (40 minutes)
 
-Draft a 1-2 page charter for a real forthcoming effort (label it "Project A"; roles and generic deliverables only -- no real names, figures, or dates you cannot share; use indexed amounts if needed). Fill every row; write the executive summary *last*:
+Draft a 1-2 page charter for a real forthcoming effort (label it "Project A"; roles and generic deliverables only, with no real names, figures, or dates you cannot share; use indexed amounts if needed). Fill every row; write the executive summary *last*:
 
 | Charter section | Your entry |
 |---|---|
@@ -257,7 +257,7 @@ Draft a 1-2 page charter for a real forthcoming effort (label it "Project A"; ro
 | Objective: measurable, with baseline + target + date | |
 | Scope included / explicitly excluded | |
 | Key stakeholders (roles) and sponsor | |
-| High-level milestones (no detailed task schedule -- that comes after authorization) | |
+| High-level milestones (no detailed task schedule; that comes after authorization) | |
 | Budget summary (envelope and basis, no confidential detail) | |
 | High-level risks and assumptions | |
 | Success criteria (each: metric + threshold + measurement point) | |
@@ -266,8 +266,15 @@ Draft a 1-2 page charter for a real forthcoming effort (label it "Project A"; ro
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Completeness | Sections filled / 9 rows | 9/9 before sponsor review; empty rows become pre-approval questions with owners |
-| Success-criteria testability | Criteria with all three elements (metric, threshold, measurement point) / total criteria | 100% -- a criterion missing its measurement point cannot be judged at closure |
+| Success-criteria testability | Criteria with all three elements (metric, threshold, measurement point) / total criteria | 100%; a criterion missing its measurement point cannot be judged at closure |
 
-**Insight:** a charter is a sponsor-issued baseline authorization -- not a contract and not the detailed plan. High-level milestones belong here; tasks, durations, and dependencies wait for the schedule after authorization. And treat the charter as the baseline it is: material changes go through change control and, where needed, charter amendment, never a quiet edit.
+**Insight:** a charter is a sponsor-issued baseline authorization, not a contract and not the detailed plan. High-level milestones belong here; tasks, durations, and dependencies wait for the schedule after authorization. And treat the charter as the baseline it is: material changes go through change control and, where needed, charter amendment, never a quiet edit.
+
+## Sources and further reading
+
+- [Project Initiation Activities for a Business Analyst](/2019-02-07-Project-Initiation-Business-Analysis-Activities/)
+- [Understanding Project Scope and Requirements](/2022-12-12-Understanding-Project-Scope-and-Requirements/)
+- [How to Prepare a Business Case for a Project](/2019-02-25-How-to-Prepare-Business-Case-Business-Analyst/)
+- [5 Practical Tips for a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/)
 
 {% include blog-footer.html %}

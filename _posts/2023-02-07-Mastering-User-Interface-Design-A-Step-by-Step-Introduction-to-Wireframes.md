@@ -33,7 +33,7 @@ date: 2023-02-07
 description: "Wireframing for UI design: fidelity levels, controls, reusable patterns, design principles, tools, a 30-day plan, and validation steps."
 meta_keywords: "master wireframing for ui design step-by-step guide for beginners to pros, business analysis, project management, ui design, wireframing"
 ---
-Sketching a checkout flow on paper takes twenty minutes; changing the same flow after visual design and code exist costs a redesign and a regression pass. A wireframe fixes layout, hierarchy, and flow while changes are still cheap. This guide covers fidelity levels, common UI controls, reusable patterns, accessibility basics, and a validation step with users -- with tool names as examples, not endorsements.
+Sketching a checkout flow on paper takes twenty minutes; changing the same flow after visual design and code exist costs a redesign and a regression pass. A wireframe fixes layout, hierarchy, and flow while changes are still cheap. This guide covers fidelity levels, common UI controls, reusable patterns, accessibility basics, and a validation step with users, with tool names as examples, not endorsements.
 
 ## Why wireframe before building
 
@@ -43,7 +43,7 @@ Sketching a checkout flow on paper takes twenty minutes; changing the same flow 
 | Feature blindness | Make hierarchy and primary action explicit | Users can locate key features in tests |
 | Mobile chaos | Design responsive layouts before code | Layout holds at target breakpoints |
 
-No universal percentage gains are promised -- measure your own baseline (task success, conversion, support tickets) before and after.
+No universal percentage gains are promised; measure your own baseline (task success, conversion, support tickets) before and after.
 
 ## The wireframing workflow: from sketch to handoff
 
@@ -154,7 +154,7 @@ If you use `aria-label` on a button that also has visible text, the accessible n
    - Ensure AA contrast compliance  
 
 6. **Test Early, Test Often**  
-   - Discount usability testing with a small group (commonly cited as about five users) can surface many major issues, but the share of issues found depends on the interface and the diversity of users -- test more when risk is high
+   - Discount usability testing with a small group (commonly cited as about five users) can surface many major issues, but the share of issues found depends on the interface and the diversity of users; test more when risk is high
 
 ---
 
@@ -208,7 +208,7 @@ Tool names are examples, not endorsements, and time to proficiency varies with y
    - Audit 3 competitor UIs  
    - Sketch 5 low-fi wireframes  
 
-2. **Week 2: Tool Deep Dive**  
+2. **Week 2: Hands-On Tool Practice**
    - Master Figma components  
    - Build button library  
 
@@ -236,28 +236,28 @@ Treat the plan as a starting cadence, not a certification: the artifact that mat
 
 ## Try it on your project (45 minutes)
 
-Wireframe one flow at low fidelity before touching visual design (generic labels only -- "User," "Checkout button," no real product names or analytics):
+Wireframe one flow at low fidelity before touching visual design (generic labels only; "User," "Checkout button," no real product names or analytics):
 
 1. **Map the flow:** list the screens the user passes through and the one primary action per screen.
 2. **Block content zones:** boxes + labels only. Annotate each zone with its purpose in one phrase.
-3. **Place controls:** use the control choices from this post (button for the primary action, dropdown only for 5-10 options, toggle only for true binary states). Note empty/loading/error states for each control -- wireframes that show only the happy state hide the work.
+3. **Place controls:** use the control choices from this post (button for the primary action, dropdown only for 5-10 options, toggle only for true binary states). Note empty/loading/error states for each control; wireframes that show only the happy state hide the work.
 4. **Hallway test (about 5 minutes):** give the wireframe to 3-5 people, ask them to complete the main task thinking aloud, and record where they hesitate or go wrong.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Task success | Users completing the main task unaided / people tested (3-5), plus time per user | Every participant unaided; hesitation points logged by screen/control |
 | Touch-target check | Primary controls vs WCAG 2.2 AA minimum target size (24 CSS px, with stated exceptions; 44px is a safer platform guideline where feasible) | All primary actions meet at least the AA minimum; failures listed, not eyeballed |
-| State coverage | Controls with loading/error/empty states annotated / total controls | Every interactive control annotated -- happy-path-only wireframes fail this by design |
+| State coverage | Controls with loading/error/empty states annotated / total controls | Every interactive control annotated; happy-path-only wireframes fail this by design |
 
-**Insight:** fidelity follows the question you are answering. Low-fi asks "is the flow and hierarchy right?" -- answering it with pixel-polished screens invites feedback about colors instead of structure, which is the most expensive feedback to get. Validate structure cheaply first; spend fidelity only where the question requires it.
+**Insight:** fidelity follows the question you are answering. Low-fi asks "is the flow and hierarchy right?" Answering it with pixel-polished screens invites feedback about colors instead of structure, which is the most expensive feedback to get. Validate structure cheaply first; spend fidelity only where the question requires it.
 
 ## Sources and further reading
 
-- W3C Web Content Accessibility Guidelines (WCAG) 2.2 -- Target Size (Minimum) SC 2.5.8, Contrast (Minimum) SC 1.4.3, Non-text Contrast SC 1.4.11, Label in Name SC 2.5.3, and Timing Adjustable SC 2.2.1. <https://www.w3.org/TR/WCAG22/>
-- [Design Engaging Software Systems](/2023-02-05-A-Step-by-Step-Guide-to-Design-Engaging-Software-Systems/) -- the broader UI design process around wireframing.
-- [Front-End Testing Fundamentals](/2018-09-30-Front-End-Testing-Fundamentals/) -- testing the UI you wireframe.
-- [WebApp Testing Essentials](/webapp-testing-guide/) -- from wireframe to layered web testing.
-- [Software Testing Glossary](/the-ultimate-software-testing-glossary/) -- usability testing and acceptance testing terms.
+- W3C Web Content Accessibility Guidelines (WCAG) 2.2: Target Size (Minimum) SC 2.5.8, Contrast (Minimum) SC 1.4.3, Non-text Contrast SC 1.4.11, Label in Name SC 2.5.3, and Timing Adjustable SC 2.2.1. <https://www.w3.org/TR/WCAG22/>
+- [Design Engaging Software Systems](/2023-02-05-A-Step-by-Step-Guide-to-Design-Engaging-Software-Systems/): the broader UI design process around wireframing.
+- [Front-End Testing Fundamentals](/2018-09-30-Front-End-Testing-Fundamentals/): testing the UI you wireframe.
+- [WebApp Testing Essentials](/webapp-testing-guide/): from wireframe to layered web testing.
+- [Software Testing Glossary](/the-ultimate-software-testing-glossary/): usability testing and acceptance testing terms.
 
 {% include blog-footer.html %}
 

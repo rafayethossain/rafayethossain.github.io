@@ -37,7 +37,7 @@ Before you start, make sure your setup is ready: [How to Install Selenium with P
 
 ## Why Selenium Python Matters for Modern Testing
 
-A script can repeat the same checks on every run, in several browsers, without getting tired — which makes it useful for regression checks after changes. It does not replace exploratory testing: someone still has to decide what is worth checking.
+A script can repeat the same checks on every run, in several browsers, without getting tired, which makes it useful for regression checks after changes. It does not replace exploratory testing: someone still has to decide what is worth checking.
 
 - Same steps, same order, every run
 - Regression checks after each change
@@ -58,7 +58,7 @@ You do not need to download a browser driver yourself: current Selenium (4.6+) u
 
 ## Your First Selenium Test: Step by Step
 
-Ready to write some code? Here's the complete script we'll build together:
+Here is the full script, built line by line below:
 
 ```python
 from selenium import webdriver
@@ -96,7 +96,7 @@ A successful run exits without an assertion error, closes the browser, and print
 
 ## Breaking down the script
 
-Let's dissect this script so you understand exactly what's happening:
+The sections below explain the script.
 
 ### Importing the Tools
 
@@ -108,7 +108,7 @@ from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
 ```
 
-Think of this as grabbing your toolbox. `webdriver` controls the browser, `Keys` handles special keyboard inputs like Enter or Tab, `By` specifies how to find an element, and `WebDriverWait` with `EC` waits for a condition instead of guessing a fixed sleep.
+These imports load the tools the script needs. `webdriver` controls the browser, `Keys` handles special keyboard inputs like Enter or Tab, `By` specifies how to find an element, and `WebDriverWait` with `EC` waits for a condition instead of guessing a fixed sleep.
 
 ### Launching Your Browser
 
@@ -118,7 +118,7 @@ driver = webdriver.Firefox()
 
 This line opens a fresh Firefox window. You could swap `Firefox()` for `Chrome()` or `Edge()` depending on your preference.
 
-**Pro tip:** The browser will stay open until your script closes it.
+**Note:** The browser stays open until your script closes it.
 
 ### Navigating to a Website
 
@@ -126,7 +126,7 @@ This line opens a fresh Firefox window. You could swap `Firefox()` for `Chrome()
 driver.get("https://www.python.org")
 ```
 
-Just like typing a URL in your address bar, except now Python does it for you. `get()` waits for the initial page load to finish, but it does not know which dynamic element or search result you need next — that is why the script uses explicit waits below.
+Just like typing a URL in your address bar, except now Python does it for you. `get()` waits for the initial page load to finish, but it does not know which dynamic element or search result you need next, which is why the script uses explicit waits below.
 
 ### Finding Elements on the Page
 
@@ -136,13 +136,13 @@ elem = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.NAME, 
 
 Selenium needs to locate the search box before it can type in it. The `name="q"` attribute identifies Python.org's search field.
 
-**Other ways to find elements** (modern `By` locators — the old `find_element_by_*` shortcuts were removed in Selenium 4):
+**Other ways to find elements** (modern `By` locators; the old `find_element_by_*` shortcuts were removed in Selenium 4):
 
 - `find_element(By.ID, "search")`
 - `find_element(By.CLASS_NAME, "search-box")`
 - `find_element(By.XPATH, "//input[@type='search']")`
 
-Prefer locators users would recognize (role, label, visible text) over brittle CSS/XPath paths — see Selenium's [locator strategies](https://www.selenium.dev/documentation/webdriver/elements/locators/).
+Prefer locators users would recognize (role, label, visible text) over brittle CSS/XPath paths; see Selenium's [locator strategies](https://www.selenium.dev/documentation/webdriver/elements/locators/).
 
 ### Performing the Search
 
@@ -160,7 +160,7 @@ WebDriverWait(driver, 10).until(EC.url_contains("pycon"))
 assert "Python" in driver.title
 ```
 
-Waiting for the URL to reflect the search verifies navigation happened; the title assert confirms we landed on a Python.org page. Checking `page_source` text would be brittle — page wording changes often.
+Waiting for the URL to reflect the search verifies navigation happened; the title assert confirms we landed on a Python.org page. Checking `page_source` text would be brittle, because page wording changes often.
 
 ### Closing the Browser
 
@@ -176,14 +176,14 @@ Always clean up in a `finally` block, even if an assert fails halfway. `quit()` 
 _Solution:_ Current Selenium Manager downloads the matching driver automatically (Selenium 4.6+). Update both browser and Selenium, and check the official [Selenium troubleshooting docs](https://www.selenium.dev/documentation/webdriver/troubleshooting/) if launch fails.
 
 **Mistake #2:** Not waiting for elements to load
-_Solution:_ Delete `time.sleep()` habits — use explicit waits (`WebDriverWait` + expected conditions) for elements, titles, and URLs.
+_Solution:_ Delete `time.sleep()` habits and use explicit waits (`WebDriverWait` + expected conditions) for elements, titles, and URLs.
 
 **Mistake #3:** Using outdated element locator methods
 _Solution:_ Modern Selenium uses `find_element(By.NAME, "q")` instead of `find_element_by_name("q")`
 
 ## Taking Your Skills Further
 
-This basic test opens the door to endless possibilities:
+From this first test you can extend the same script in several directions:
 
 - **Form automation:** Fill out registration forms automatically
 - **UI regression testing:** Verify your website works after updates
@@ -201,10 +201,10 @@ This basic test opens the door to endless possibilities:
 
 ## Sources
 
-- Selenium documentation, [WebDriver](https://www.selenium.dev/documentation/webdriver/) — browser sessions, `get()`, navigation, and cleanup.
-- Selenium documentation, [Locators](https://www.selenium.dev/documentation/webdriver/elements/locators/) — `By` strategies and preferring user-facing locators.
-- Selenium documentation, [Waits](https://www.selenium.dev/documentation/webdriver/waits/) — explicit waits and expected conditions.
-- Selenium documentation, [Troubleshooting](https://www.selenium.dev/documentation/webdriver/troubleshooting/) — driver and launch errors.
+- Selenium documentation, [WebDriver](https://www.selenium.dev/documentation/webdriver/): browser sessions, `get()`, navigation, and cleanup.
+- Selenium documentation, [Locators](https://www.selenium.dev/documentation/webdriver/elements/locators/): `By` strategies and preferring user-facing locators.
+- Selenium documentation, [Waits](https://www.selenium.dev/documentation/webdriver/waits/): explicit waits and expected conditions.
+- Selenium documentation, [Troubleshooting](https://www.selenium.dev/documentation/webdriver/troubleshooting/): driver and launch errors.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 105" width="680" role="img" aria-label="Flow of a robust first Selenium script, from launch to guaranteed cleanup." style="max-width:100%;height:auto">
@@ -217,13 +217,13 @@ This basic test opens the door to endless possibilities:
 
 Extend this post's walkthrough script on your local test page (no real logins, no production systems):
 
-1. Add a **second assertion** about something visible happening after your action -- for example, after clicking a button, an element's text changes. Wait for it explicitly (`WebDriverWait` with an expected condition), never with `time.sleep`.
-2. Wrap the body in `try/finally` so the driver always quits, and in an `except` path save a screenshot to a local file with a timestamped name (placeholder names only -- screenshots of test pages, never of real user data).
+1. Add a **second assertion** about something visible happening after your action, for example after clicking a button, an element's text changes. Wait for it explicitly (`WebDriverWait` with an expected condition), never with `time.sleep`.
+2. Wrap the body in `try/finally` so the driver always quits, and in an `except` path save a screenshot to a local file with a timestamped name (placeholder names only; screenshots of test pages, never of real user data).
 3. Deliberately break the second assertion (assert text that does not exist) and confirm: the test fails fast, a screenshot file appears, and no browser window is left open.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Assertions | Both assertions evaluated (pass/fail each) on the good run | 2/2 pass using explicit waits only -- zero `sleep` calls in the file |
+| Assertions | Both assertions evaluated (pass/fail each) on the good run | 2/2 pass using explicit waits only; zero `sleep` calls in the file |
 | Failure path | Forced-failure run: screenshot created? browser closed? (y/n each, time to fail) | Screenshot yes, orphan browser no, failure in seconds not timeout-minutes |
 
 **Insight:** the `try/finally` quit is not decoration. A leaked driver locks its profile directory and leaves zombie browser processes, so your *next* run fails for reasons that look like flakiness. A common cause of "random" Selenium failures in beginner suites is an unclosed driver from the previous test, not timing.

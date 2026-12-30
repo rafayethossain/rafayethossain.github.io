@@ -34,9 +34,9 @@ categories: [business analysis, communication]
 canonical_url: "https://rafayethossain.github.io/2023-01-19-Powerful-Presentation-Techniques-for-Business-Analysts-in-Project-Management/"
 meta_keywords: "presentation techniques for business analysts, business analysis, project management, project manager"
 ---
-An illustrative example (fictional): Sarah opens her portal review with the shared goal — "Three months ago, we launched the customer portal project to reduce support calls by 40%" — then frames the tension, lays out two options with costs and timelines, recommends one, and closes on the expected outcome. Her deck has seven slides and asks for one decision. The structure is called STORY; this post walks through it slide by slide.
+An illustrative example (fictional): Sarah opens her portal review with the shared goal ("Three months ago, we launched the customer portal project to reduce support calls by 40%"), then frames the tension, lays out two options with costs and timelines, recommends one, and closes on the expected outcome. Her deck has seven slides and asks for one decision. The structure is called STORY; this post walks through it slide by slide.
 
-The example, names, and figures throughout this guide are illustrative placeholders showing format — not benchmarks or reported results.
+The example, names, and figures throughout this guide are illustrative placeholders showing format, not benchmarks or reported results.
 
 ## Why BA presentations lose the room
 
@@ -51,7 +51,7 @@ The result is a deck that informs nobody and a decision made without your input.
 
 ## The STORY framework
 
-A simple five-part structure — Situation, Tension, Options, Recommendation, Yield — that moves an audience from context to decision:
+A simple five-part structure (Situation, Tension, Options, Recommendation, Yield) that moves an audience from context to decision:
 
 ### **S** - Situation (Set the Scene)
 ### **T** - Tension (Identify the Problem)
@@ -64,10 +64,10 @@ A simple five-part structure — Situation, Tension, Options, Recommendation, Yi
 ### Slide 1: The Situation (60 seconds)
 **What Sarah said:** "Three months ago, we launched the customer portal project to reduce support calls by 40%. Today, I want to show you exactly where we stand and what needs to happen next."
 
-**Why it worked:** She immediately reminded everyone of the shared goal—not her analysis process.
+**Why it worked:** She immediately reminded everyone of the shared goal, not her analysis process.
 
 ### Slides 2-3: The Tension (90 seconds)  
-**What Sarah said:** "Here's what we discovered: Our original assumption was wrong. Customers aren't struggling with complex processes—they're struggling with finding the right information."
+**What Sarah said:** "Here's what we discovered: Our original assumption was wrong. Customers aren't struggling with complex processes; they're struggling with finding the right information."
 
 She showed two simple charts:
 - Current user journey: 8 steps to find account info
@@ -93,7 +93,7 @@ She showed two simple charts:
 **Why it worked:** She gave stakeholders real choices with clear trade-offs, not just technical specifications.
 
 ### Slide 6: The Recommendation (2 minutes)
-**What Sarah said:** "I recommend Option 2, and here's why: Our user research shows that 78% of support calls come from information-finding issues. The strategic redesign doesn't just fix our portal—it prevents $300K in annual support costs."
+**What Sarah said:** "I recommend Option 2, and here's why: Our user research shows that 78% of support calls come from information-finding issues. The strategic redesign fixes our portal and prevents $300K in annual support costs."
 
 **Why it worked:** She connected her recommendation to business impact, not technical elegance.
 
@@ -115,7 +115,7 @@ After every slide, ask yourself: "So what does this mean for my audience?"
 **Strong:** "We found three critical user needs. Addressing them is expected to raise adoption, and the next slide shows the baseline we will measure it against."
 
 ### The Rule of Three
-Groupings of three are often easier to remember and present cleanly — useful, but not a rule. Use threes only where the content genuinely fits:
+Groupings of three are often easier to remember and present cleanly, though this is a useful habit rather than a rule. Use threes only where the content genuinely fits:
 - Three main problems
 - Three potential solutions
 - Three outcome measures
@@ -130,7 +130,7 @@ Start with a statement that creates curiosity, but keep it honest and tied to ev
 
 ## Adapting STORY to common decks
 
-Figures in these outlines are placeholders showing where *your* measured numbers and sources belong — replace them with your project data and state baselines.
+Figures in these outlines are placeholders showing where *your* measured numbers and sources belong. Replace them with your project data and state baselines.
 
 | Deck | Situation (Slide 1) | Tension (Slides 2-3) | Options (Slides 4-5) | Recommendation (Slide 6) | Yield (Slide 7) |
 |---|---|---|---|---|---|
@@ -188,7 +188,7 @@ Track what the meeting produced, not how it felt:
 
 ## Try it on your project (45 minutes)
 
-Build a 7-slide STORY outline for one real decision you need (label the project generically -- "Decision A"; every figure must be *your* measured number with its source and period, or a bracketed placeholder like `[baseline support calls, last quarter]` -- never a copied percentage):
+Build a 7-slide STORY outline for one real decision you need (label the project generically, "Decision A"). Every figure must be *your* measured number with its source and period, or a bracketed placeholder like `[baseline support calls, last quarter]`, never a copied percentage:
 
 | Slide | STORY element | Your one-line content | Figure + source (or placeholder) |
 |---|---|---|---|
@@ -198,7 +198,7 @@ Build a 7-slide STORY outline for one real decision you need (label the project 
 | 6 | Recommendation (one, with the reason tied to impact) | | |
 | 7 | Yield (expected outcome + how/when it will be measured) | | |
 
-**Illustrative filled rows (fictional placeholders — not measured data):**
+**Illustrative filled rows (fictional placeholders, not measured data):**
 
 | Slide | STORY element | One-line content | Figure + source |
 |---|---|---|---|
@@ -210,10 +210,10 @@ Apply the "so what?" test to every slide: after each slide's content, write the 
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Decision readiness | Recommendation + expected outcome + measurement plan all present (yes/no each) | 3/3 before you present -- a deck without a measurable yield cannot succeed, only end |
+| Decision readiness | Recommendation + expected outcome + measurement plan all present (yes/no each) | 3/3 before you present; a deck without a measurable yield cannot succeed, only end |
 | Placeholder discipline | Bracketed placeholders remaining at rehearsal / total figures | 0 at presentation time; placeholders are planning aids, presenting one is announcing unfinished work |
 
-**Insight:** a presentation succeeds when the audience can decide, not when the slides impress. Sarah's deck and every number in it are fictional placeholders showing format -- your numbers, sources, and baselines are what make the same format trustworthy in your room.
+**Insight:** a presentation succeeds when the audience can decide, not when the slides impress. Sarah's deck and every number in it are fictional placeholders showing format. Your numbers, sources, and baselines are what make the same format trustworthy in your room.
 
 ## Sources and further reading
 

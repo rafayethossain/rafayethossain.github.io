@@ -37,17 +37,17 @@ This guide walks through the setup in a clean order so you can install Python, c
 
 If you're learning Python for test automation, the next step after this is [setting up Selenium with Python](/how-to-install-selenium-python-webdriver/).
 
-## Why Python Installation Matters More Than You Think
+## Why Python Installation Matters
 
-Here's what most guides won't tell you: **How you install Python determines how easily you'll be able to use it later.**
+**How you install Python decides how easily you can use it later.**
 
 A sloppy installation means:
 - Python commands won't work from anywhere on your system
 - Package installations will fail mysteriously  
 - You'll waste hours troubleshooting basic setup issues
-- Your first Python experience will be frustrating instead of exciting
+- Your first Python experience will be frustrating instead of productive
 
-**A proper installation means:** Everything just works, and you can focus on learning Python instead of fighting your computer.
+**A proper installation means** Python and pip work from the terminal, so you can focus on learning instead of troubleshooting setup.
 
 ## Step 1: Get the Python install manager
 
@@ -56,7 +56,7 @@ Go to [python.org/downloads](https://www.python.org/downloads/) and install the 
 Current official guidance (Python 3.15 docs, "Using Python on Windows"):
 
 - The install manager makes the global `python` and `py` commands available and can install/update runtimes over time.
-- You do **not** need to pick 32-bit vs 64-bit installers yourself — the manager handles your platform.
+- You do **not** need to pick 32-bit vs 64-bit installers yourself; the manager handles your platform.
 - Avoid pinned version advice from old blog posts (for example, guides telling you to install specifically "3.11.x or 3.12.x"). Use the latest stable release the manager offers, unless your project or a library you depend on requires a specific version.
 - Skip pre-release/beta builds for learning unless you are deliberately testing them.
 - Python 2 is long out of support; do not install it for new work.
@@ -98,15 +98,15 @@ Double-click it, choose **Customize installation** if offered, and check **Add P
 2. Type `cmd` and press Enter
 3. Type `python --version` and press Enter
 
-**You should see:** something like `Python 3.14.x` — the exact version depends on what you installed. Also run `py list` to see installed runtimes and which one is current.
+**You should see:** something like `Python 3.14.x`; the exact version depends on what you installed. Also run `py list` to see installed runtimes and which one is current.
 
-**If you see an error:** Your PATH wasn't set correctly. Don't panic—we'll fix this.
+**If you see an error:** Your PATH wasn't set correctly. Don't panic. We'll fix this.
 
 ### **Quick Fix for PATH Issues**
 
 If `python --version` doesn't work:
 
-1. **Find your Python installation folder** (run `py list` — or `where python` in a terminal — to see where it actually is; do not guess the path)
+1. **Find your Python installation folder** (run `py list`, or `where python` in a terminal, to see where it actually is; do not guess the path)
 2. **Add it to PATH manually:**
    - Press `Windows + X` and select "System"
    - Click "Advanced system settings"
@@ -130,9 +130,9 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 **Now type:** `print("Hello, Python World!")`
 
-**Hit Enter.** If you see your message printed back, congratulations! Python is working perfectly.
+**Hit Enter.** If you see your message printed back, Python is working.
 
-**Type `exit()` to return to Command Prompt.** Then create a project folder and a virtual environment — one environment per project keeps packages from colliding:
+**Type `exit()` to return to Command Prompt.** Then create a project folder and a virtual environment; one environment per project keeps packages from colliding:
 
 ```powershell
 mkdir PythonProjects\hello
@@ -156,12 +156,12 @@ python -m pip --version
 ### **For Larger Projects: PyCharm**
 - **Why:** Full IDE with debugging, testing, and project tools built in
 - **Download:** [jetbrains.com/pycharm](https://www.jetbrains.com/pycharm/)
-- **Versions/licensing:** check the current editions on the JetBrains site — offerings change.
+- **Versions/licensing:** check the current editions on the JetBrains site; offerings change.
 
 ### **For Data Science: Anaconda (optional)**
 - **Why:** Bundles Python with common data-science packages
 - **Download:** [anaconda.com](https://www.anaconda.com/products/individual)
-- **Note:** This installs its own Python distribution. Beginners learning basics do not need it — it adds a second Python to reason about.
+- **Note:** This installs its own Python distribution. Beginners learning basics do not need it; it adds a second Python to reason about.
 
 ### **Lightweight Options:**
 - **Sublime Text:** Fast and customizable
@@ -209,7 +209,7 @@ python -m pip --version
 **Solution:** Use `py list` to see runtimes and `py -V:3.14` (replace the version) to launch a specific one. `python` launches the current default or your active virtual environment.
 
 ### **Packages won't install with pip**
-**Solution:** Use `python -m pip --version` — that runs pip belonging to the interpreter you just verified, even if a bare `pip` command is not on PATH.
+**Solution:** Use `python -m pip --version`, because that runs pip belonging to the interpreter you just verified, even if a bare `pip` command is not on PATH.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 170" width="680" role="img" aria-label="Installation flow: install Python, reopen terminal, create a virtual environment, install packages inside it, verify with an import test." style="max-width:100%;height:auto">
@@ -228,9 +228,16 @@ Run this clean-room drill and record every output (outputs contain no personal d
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Verification checklist | Version command works? venv created and activated? package imports inside venv? (pass/fail each) | 3/3 -- if the venv check fails, fix it now, not mid-project |
+| Verification checklist | Version command works? venv created and activated? package imports inside venv? (pass/fail each) | 3/3; if the venv check fails, fix it now, not mid-project |
 | Global-install check | Package importable *outside* the venv? (it should not be, unless installed globally on purpose) | "No" confirms your installs are isolated |
 
-**Insight:** always create the virtual environment before installing anything, and always install with the environment's own pipe (`py -m pip` inside the venv) so you can see which Python you are actually talking to. Most beginner setup failures are not Python failures -- they are "the package went into a different interpreter than the one running my script" failures, and the venv discipline makes that class of error structurally impossible.
+**Insight:** always create the virtual environment before installing anything, and always install with the environment's own pipe (`py -m pip` inside the venv) so you can see which Python you are actually talking to. Most beginner setup failures are not Python failures; they are "the package went into a different interpreter than the one running my script" failures, and the venv discipline makes that class of error structurally impossible.
+
+## Sources and further reading
+
+- [Using Python on Windows](https://docs.python.org/3/using/windows.html): official guidance on the install manager, `py`, and PATH.
+- [Python downloads](https://www.python.org/downloads/): current installers from python.org.
+- [Python venv tutorial](https://docs.python.org/3/tutorial/venv.html): creating and activating virtual environments.
+- [How to install Selenium with Python](/how-to-install-selenium-python-webdriver/) and [Basic Python Coding for Beginners](/basic-python-coding/): next steps after setup.
 
 {% include blog-footer.html %}

@@ -41,7 +41,7 @@ These three terms are used interchangeably in too many teams, which is how quali
 | When | Throughout, before/during/after build | On every work product, early and late | Once code (or a build) exists to run |
 | Example | Auditing that every module actually received a code review | A code review that finds a logic error | Running checkout tests that expose a totals bug |
 
-Containment helps: QA contains QC, and QC contains testing -- testing is one QC technique, and QC is one QA concern. QA prevents, QC and testing detect; a team with excellent testing and no QA keeps rediscovering the same defect classes release after release.
+Containment helps: QA contains QC, and QC contains testing: testing is one QC technique, and QC is one QA concern. QA prevents, QC and testing detect; a team with excellent testing and no QA keeps rediscovering the same defect classes release after release.
 
 What SQA (software quality assurance) looks like phase by phase:
 
@@ -66,7 +66,7 @@ Quality assurance is not insurance against every failure, but systematic checkin
 
 ### Risk profile
 
-Without QA, defects surface late, when fixes are most disruptive. With checking built into each phase, problems shift from production incidents to planned corrections. (No universal percentage improvement is claimed here -- measure defect escape rate and rework in your own project.)
+Without QA, defects surface late, when fixes are most disruptive. With checking built into each phase, problems shift from production incidents to planned corrections. (No universal percentage improvement is claimed here; measure defect escape rate and rework in your own project.)
 
 ### Reputation
 
@@ -76,7 +76,7 @@ Without QA, defects surface late, when fixes are most disruptive. With checking 
 
 QA does add time and cost up front. The argument for it is that those costs are smaller than fixing the same defects after release.
 
-**The cost-of-change heuristic:** defects found late generally cost more to fix than defects found early, because late fixes disturb released behavior, data, and users. Popular rules of thumb (for example "10x in production") are heuristics from specific studies, not laws -- use the direction, measure your own costs, and do not promise a CFO a fixed multiplier.
+**The cost-of-change heuristic:** defects found late generally cost more to fix than defects found early, because late fixes disturb released behavior, data, and users. Popular rules of thumb (for example "10x in production") are heuristics from specific studies, not laws; use the direction, measure your own costs, and do not promise a CFO a fixed multiplier.
 
 ## Four QA practices that matter
 
@@ -98,7 +98,7 @@ Testing only at the end of development finds problems when they are most expensi
 
 Your definition of "done" has to match the stakeholders' definition, or sign-off becomes a negotiation.
 
-**Write testable acceptance criteria together.** Not just business requirements: actual, testable conditions that everyone agrees define success.
+**Write testable acceptance criteria together.** Beyond business requirements, write actual, testable conditions that everyone agrees define success.
 
 **Example:** Instead of "login should be secure," write "users must authenticate with username, password, and 2FA code, with account lockout after 3 failed attempts."
 
@@ -126,7 +126,7 @@ QA does not end at deployment. Set up monitoring so issues surface before users 
 - **Week 9-12:** User acceptance testing with real customers using beta products
 - **Week 13-16:** Performance testing under Black Friday-level load conditions
 
-**What to measure in a real launch:** defect escape rate after go-live, support ticket themes, performance under expected peak load, and rework hours -- each against a baseline agreed before launch.
+**What to measure in a real launch:** defect escape rate after go-live, support ticket themes, performance under expected peak load, and rework hours, each against a baseline agreed before launch.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 105" width="680" role="img" aria-label="SQA lifecycle flow from requirements review through design, coding, testing and release audits to maintenance trend feedback." style="max-width:100%;height:auto">
@@ -137,7 +137,7 @@ QA does not end at deployment. Set up monitoring so issues surface before users 
 
 ## Try it on your project (40 minutes)
 
-Apply this QA checklist to your current release (generic labels only -- "Release A," feature names paraphrased, counts instead of confidential details):
+Apply this QA checklist to your current release (generic labels only; "Release A," feature names paraphrased, counts instead of confidential details):
 
 | QA practice | Present this release? (y/n) | Evidence (where a reviewer can check it) |
 |---|---|---|
@@ -153,18 +153,18 @@ Then take the one practice marked "no" and write the smallest version you can ad
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Practice coverage | Practices present / 6 rows | Rising release over release; every "no" has a dated small step |
-| Defect escape rate | Post-release defects found by users / features released (your counts, per release) | Your own trend line -- the direction that matters is *your* escapes falling, not a borrowed benchmark |
+| Defect escape rate | Post-release defects found by users / features released (your counts, per release) | Your own trend line; the direction that matters is *your* escapes falling, not a borrowed benchmark |
 | Rework share | Rework hours / total delivery hours in the release (your tracking) | Visible and falling after the adopted practice lands |
 
-**Insight:** defects found late generally cost more to fix than defects found early -- that direction is reliable, but fixed multipliers ("10x," "100x") are heuristics from specific studies, not laws. Measure your own escape rate and rework, and QA investment argues for itself with your numbers.
+**Insight:** defects found late generally cost more to fix than defects found early; that direction is reliable, but fixed multipliers ("10x," "100x") are heuristics from specific studies, not laws. Measure your own escape rate and rework, and QA investment argues for itself with your numbers.
 
 ## Sources and further reading
 
-- ISTQB Glossary -- definitions of quality assurance, quality control, testing, and acceptance criteria. <https://glossary.istqb.org/en/search>
-- [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/) -- the phases QA activities fit into.
-- [How to Create a Test Plan That Actually Helps the Team](/create-comprehensive-test-plan/) -- entry/exit criteria and risk planning.
-- [Software Reviews and Defect Amplification](/software-reviews-defect-amplification-guide/) -- why early reviews pay.
-- [Software Testing Glossary](/the-ultimate-software-testing-glossary/) -- shared terms for QA, QC, and testing.
-- [AI in Project Management](/ai-in-project-management-guide/) -- where tools help and where judgment stays with the team.
+- ISTQB Glossary: definitions of quality assurance, quality control, testing, and acceptance criteria. <https://glossary.istqb.org/en/search>
+- [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/): the phases QA activities fit into.
+- [How to Create a Test Plan That Actually Helps the Team](/create-comprehensive-test-plan/): entry/exit criteria and risk planning.
+- [Software Reviews and Defect Amplification](/software-reviews-defect-amplification-guide/): why early reviews pay.
+- [Software Testing Glossary](/the-ultimate-software-testing-glossary/): shared terms for QA, QC, and testing.
+- [AI in Project Management](/ai-in-project-management-guide/): where tools help and where judgment stays with the team.
 
 {% include blog-footer.html %}

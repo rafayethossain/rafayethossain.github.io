@@ -38,7 +38,7 @@ Key aspects of Agile relevant to BAs include:
 *   **Responding to Change:** Agile processes are designed to adapt to changes, even late in development.
 *   **Individuals and Interactions:** Emphasis on self-organizing teams and effective communication over rigid processes and tools.
 
-This section lays the groundwork for how BAs can integrate into and excel within these dynamic environments.
+These four ideas shape how a BA works in every sprint.
 
 ## The Business Analyst's Role in Agile Frameworks
 
@@ -86,7 +86,7 @@ BAs are responsible for:
 This is an ongoing process where the Product Owner and development team, often facilitated by the BA, review and refine Product Backlog items. Activities include:
 
 *   **Adding Detail:** Breaking down larger stories into smaller ones.
-*   **Estimating Effort:** Facilitating sizing discussions — Developers do the sizing; the BA/PO clarify value, scope, and order.
+*   **Estimating Effort:** Facilitating sizing discussions. Developers do the sizing; the BA/PO clarify value, scope, and order.
 *   **Ordering:** Prioritizing stories based on business value and dependencies.
 *   **Clarifying Requirements:** Answering questions and resolving ambiguities.
 
@@ -117,10 +117,10 @@ Embracing Agile methodologies offers numerous advantages for Business Analysts, 
 
 While Agile offers many benefits, BAs may encounter specific challenges. Here's how to address them:
 
-*   **Challenge: Lack of Detailed Documentation.** Agile prioritizes working software over comprehensive documentation, which can be a shift for BAs accustomed to detailed specifications.
+*   **Challenge: Lack of Detailed Documentation.** Agile values working software over detailed documentation, which can be a shift for BAs accustomed to full specifications.
     *   **Solution:** Focus on 'just enough' documentation. Use tools like wikis, shared documents, and well-defined user stories with acceptance criteria as living documentation. Prioritize communication over static documents.
 *   **Challenge: Managing Evolving Requirements.** The fluid nature of Agile means requirements can change frequently.
-    *   **Solution:** Embrace change. Implement robust backlog refinement processes. Use techniques like story mapping to visualize the product roadmap and understand the impact of changes. Communicate changes transparently and frequently.
+    *   **Solution:** Embrace change and keep backlog refinement consistent. Use techniques like story mapping to visualize the product roadmap and understand the impact of changes. Communicate changes transparently and frequently.
 *   **Challenge: Stakeholder Availability and Engagement.** Getting consistent and timely input from busy stakeholders can be difficult.
     *   **Solution:** Educate stakeholders on their role in Agile. Schedule regular, short, and focused meetings. Demonstrate progress frequently to keep them engaged and show the value of their input.
 *   **Challenge: Technical Debt and Non-Functional Requirements.** These can sometimes be overlooked in the push for new features.
@@ -130,7 +130,7 @@ While Agile offers many benefits, BAs may encounter specific challenges. Here's 
 
 ## Best Practices for Business Analysts in Agile
 
-To excel as a Business Analyst in an Agile environment, consider adopting these best practices:
+Habits that help a BA in an Agile team:
 
 *   **Be a Facilitator, Not Just a Documenter:** Your role is to facilitate understanding and collaboration, not just to write documents. Lead discussions, ask probing questions, and ensure alignment.
 *   **Master User Story Writing:** Focus on writing clear, concise, and valuable user stories with well-defined acceptance criteria.
@@ -144,7 +144,7 @@ To excel as a Business Analyst in an Agile environment, consider adopting these 
 ## Frequently Asked Questions (FAQ)
 
 **Q1: What is the difference between a Product Owner and a Business Analyst in Agile?**
-A1: Their work overlaps, but accountability differs. In Scrum the Product Owner is accountable for maximizing value and for effective Product Backlog management — ordering, transparency, and the Product Goal. A BA typically supports that accountability: research, analysis, story elaboration, acceptance criteria, and stakeholder clarity. Titles and local arrangements vary, so agree who decides what before assuming the BA owns backlog calls.
+A1: Their work overlaps, but accountability differs. In Scrum the Product Owner is accountable for maximizing value and for effective Product Backlog management: ordering, transparency, and the Product Goal. A BA typically supports that accountability: research, analysis, story elaboration, acceptance criteria, and stakeholder clarity. Titles and local arrangements vary, so agree who decides what before assuming the BA owns backlog calls.
 
 **Q2: How do BAs handle non-functional requirements in Agile?**
 A2: Non-functional requirements (e.g., performance, security, usability) should be treated like any other requirement in Agile. They can be written as user stories, included in acceptance criteria, or defined as separate backlog items. The key is to make them visible, discuss them with the team, and ensure they are prioritized and tested.
@@ -181,13 +181,21 @@ Then check your refinement habit: for the stories entering the next sprint, what
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Accountability match | Activities with correct owner / 5 rows | 5/5 after one correction round -- mismatches become explicit working agreements, not silent workarounds |
+| Accountability match | Activities with correct owner / 5 rows | 5/5 after one correction round; mismatches become explicit working agreements, not silent workarounds |
 | Refinement readiness | Stories with clear acceptance criteria before planning / stories planned (your last sprint) | Rising sprint over sprint; use your own counts as the baseline |
 
-**Insight:** the BA in Agile does not own the backlog, do the sizing, or approve the work -- the Product Owner owns value and ordering, Developers size and build, and the Scrum Master owns the process effectiveness. The BA's leverage is clarification quality: ready stories with testable criteria are what let those accountabilities actually function.
+**Insight:** the BA in Agile does not own the backlog, do the sizing, or approve the work. The Product Owner owns value and ordering, Developers size and build, and the Scrum Master owns the process effectiveness. The BA's value is clarification quality: ready stories with testable criteria are what let those accountabilities actually function.
 
 ## Conclusion
 
-Agile does not remove BA work; it moves it into the increment loop — clarify, slice, refine, accept, measure, repeat. BAs who understand the problem deeply and make decisions visible help teams build the right increments, not just more of them.
+Agile does not remove BA work; it moves it into the increment loop: clarify, slice, refine, accept, measure, repeat. BAs who understand the problem deeply and make decisions visible help teams build the right increments, not just more of them.
+
+## Sources and further reading
+
+- [The Scrum Guide](https://scrumguides.org/scrum-guide.html): accountabilities and events referenced in this guide.
+- [How to Write SMART User Stories and Epics](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/): practical Agile requirement writing.
+- [Agile Scrum in a Nutshell: A Beginner's Guide](/agile-scrum-in-a-nutshell/): the Scrum context behind these ceremonies.
+- [Requirements Analysis: A Practical Guide for Business Analysts](/2019-04-04-Requirement-Analysis-Guidelines/): core analysis skills.
 
 {% include blog-footer.html %}
+l %}

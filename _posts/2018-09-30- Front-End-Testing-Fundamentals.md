@@ -66,7 +66,7 @@ No test suite proves a flawless experience. The practical goal is to find issues
 
 ## Types of Front-End Testing
 
-To achieve comprehensive coverage, front-end testing typically involves a combination of different [testing types](/software-testing-types-guide/):
+To achieve broad coverage, front-end testing typically involves a combination of different [testing types](/software-testing-types-guide/):
 
 ### 1. Unit Testing
 
@@ -74,7 +74,7 @@ To achieve comprehensive coverage, front-end testing typically involves a combin
 
 **Why it's important:** Catches bugs early, provides fast feedback, and helps maintain code quality.
 
-**Tools:** Jest or Vitest for logic; React Testing Library for components (its guiding principle: test like the user — by role, label, and visible text, not component internals).
+**Tools:** Jest or Vitest for logic; React Testing Library for components (its guiding principle: test like the user: by role, label, and visible text, not component internals).
 
 ### 2. Integration Testing
 
@@ -154,13 +154,13 @@ In manual GUI testing, human testers meticulously interact with the application'
 
 ### Record and Replay Testing
 
-Record/replay tools capture clicks and typing and play them back as tests. They can generate a starting draft quickly, but treat generated scripts as code you own: recorded steps often depend on brittle selectors (CSS classes, coordinates) and lack meaningful assertions, so they break on harmless UI changes. Prefer coded tests that find elements by user-facing role, label, or text and assert visible outcomes — the approach Playwright and Testing Library both recommend (see Sources).
+Record/replay tools capture clicks and typing and play them back as tests. They can generate a starting draft quickly, but treat generated scripts as code you own: recorded steps often depend on brittle selectors (CSS classes, coordinates) and lack meaningful assertions, so they break on harmless UI changes. Prefer coded tests that find elements by user-facing role, label, or text and assert visible outcomes, the approach Playwright and Testing Library both recommend (see Sources).
 
 ### Model-Based Testing
 
 Model-based testing involves creating abstract, visual models that describe the system's behavior and user interactions. These models are then used to automatically generate test cases. This can help with complex stateful systems (for example order or approval flows), but modeling effort is real: the model must be designed, maintained, and kept honest. For most beginner UI work, direct tests plus exploratory charters give better return.
 
-## Comprehensive Web Application Testing Checklist
+## Web Application Testing Checklist
 
 This checklist provides a detailed overview of essential test areas for web applications, ensuring thorough coverage of functionality, usability, and performance.
 
@@ -168,13 +168,13 @@ This checklist provides a detailed overview of essential test areas for web appl
 *   **Input Field Behavior**: Test numeric fields to ensure they do not accept alphabetic characters and display relevant error messages. Check for proper handling of negative integers and division by zero in calculations.
 *   **Length Limits**: Fields with a maximum length should enforce it visibly (counter or message). Never silently truncate saved data unless truncation is the specified behavior.
 *   **Confirmation Messages**: Ensure that confirmation messages appear for critical actions like updates and removals, providing clear feedback to the user.
-*   **Number, Date, and Currency Formatting**: Check grouping, decimals, currency symbols, and date formats for the user's locale — and that values round-trip without changing meaning.
+*   **Number, Date, and Currency Formatting**: Check grouping, decimals, currency symbols, and date formats for the user's locale, and that values round-trip without changing meaning.
 *   **Session Management**: Test timeout functionality to ensure sessions expire securely and users are handled appropriately upon re-authentication.
 *   **Sorting and Filtering**: Verify the functionality of sorting and filtering features in data tables or lists.
 *   **Accessibility**: Every interactive element works with keyboard alone, focus is visible, controls have accessible names (labels), and text contrast meets WCAG AA (see Sources).
 *   **Scrollbar Behavior**: Verify that scrollbars appear only when necessary and function correctly.
 *   **Legal and Informational Pages**: Ensure that Privacy Policy, Terms of Service, FAQ, and other informational pages are well-described, easily accessible, and up-to-date.
-*   **Error Handling**: Failures show a clear, recoverable message in context and preserve entered data where appropriate. Do not redirect every failure to a generic error page — users lose their place and their input.
+*   **Error Handling**: Failures show a clear, recoverable message in context and preserve entered data where appropriate. Do not redirect every failure to a generic error page; users lose their place and their input.
 *   **File Uploads/Downloads**: Test that all uploaded documents can be opened successfully and that downloads proceed as planned.
 *   **Multitasking and Background Behavior**: Verify that the web application behaves as expected when the browser is minimized or other applications are running concurrently.
 *   **Search Functionality**: Ensure the search function works properly, providing accurate and relevant results.
@@ -189,7 +189,7 @@ This checklist provides a detailed overview of essential test areas for web appl
 
 ## Best Practices for Front-End Testing
 
-To ensure a robust and high-quality front-end, consider these best practices:
+To ensure a reliable, high-quality front-end, consider these best practices:
 
 *   **Shift Left:** Integrate testing early in the development cycle. Defects found early usually need less rework than defects found after release.
 *   **Automate Repetitive Tests:** Use automation frameworks for unit, integration, and regression tests to save time and increase efficiency.
@@ -210,23 +210,23 @@ To ensure a robust and high-quality front-end, consider these best practices:
 
 On a small practice page or a safe test page of your own (never a production system with real user data):
 
-1. **Component test:** render one interactive component (for example, a form field with validation) and assert its behavior from the user's point of view -- type text, submit, check the message the user sees.
+1. **Component test:** render one interactive component (for example, a form field with validation) and assert its behavior from the user's point of view: type text, submit, check the message the user sees.
 2. **Browser test:** automate one real browser flow (load page, perform the main action, assert the resulting state) using role/label-based locators rather than brittle CSS selectors.
 3. **Accessibility spot-check:** navigate the same flow with keyboard only, and check text/background contrast against WCAG AA (4.5:1 for normal text, 3:1 for large text). Record failures by type, anonymized.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Flakiness | Run the full suite 5 times; count tests that pass sometimes and fail others | 0 flaky tests tolerated silently -- each one is either fixed or quarantined with an owner |
+| Flakiness | Run the full suite 5 times; count tests that pass sometimes and fail others | 0 flaky tests tolerated silently; each one is either fixed or quarantined with an owner |
 | Locator quality | Locators based on role/label/text / total locators | Role/label first; CSS/XPath only where semantics truly don't exist |
 | Accessibility failures | Keyboard traps, missing focus, contrast failures found (counts by type) | All keyboard-path failures fixed; contrast measured, not eyeballed |
 
-**Insight:** recorded or copy-generated tests break whenever the page structure changes, because they encode *how the page is built* instead of *what the user does*. Tests written against roles, labels, and visible text survive redesigns -- which is why the locator choice is a maintenance-budget decision, not a style preference.
+**Insight:** recorded or copy-generated tests break whenever the page structure changes, because they encode *how the page is built* instead of *what the user does*. Tests written against roles, labels, and visible text survive redesigns, which is why the locator choice is a maintenance-budget decision, not a style preference.
 
 ## Sources
 
-- Testing Library, "Guiding Principles" (testing-library.com) — "The more your tests resemble the way your software is used, the more confidence they can give you"; query by role, label, and text rather than component internals. <https://testing-library.com/docs/guiding-principles/>
-- Playwright Docs, "Best Practices" (playwright.dev) — test user-visible behavior, isolate tests, prefer user-facing locators and web-first assertions, and avoid testing third-party dependencies. <https://playwright.dev/docs/best-practices>
-- W3C, Understanding WCAG 2.2 — Contrast (Minimum): at least 4.5:1 for normal text, 3:1 for large text. <https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html>
+- Testing Library, "Guiding Principles" (testing-library.com): "The more your tests resemble the way your software is used, the more confidence they can give you"; query by role, label, and text rather than component internals. <https://testing-library.com/docs/guiding-principles/>
+- Playwright Docs, "Best Practices" (playwright.dev): test user-visible behavior, isolate tests, prefer user-facing locators and web-first assertions, and avoid testing third-party dependencies. <https://playwright.dev/docs/best-practices>
+- W3C, Understanding WCAG 2.2, Contrast (Minimum): at least 4.5:1 for normal text, 3:1 for large text. <https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html>
 
 Sources checked on 2026-12-12. Tool names are examples, not endorsements; choose by your stack and team skills.
 

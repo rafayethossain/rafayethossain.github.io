@@ -55,13 +55,13 @@ After identifying the project tasks, the next step is to determine the dependenc
 
 ## Step 4: Estimate task duration
 
-Once dependencies are set, estimate duration for each task — ideally with the people who will do the work, using past actuals where available. Exact accuracy is not achievable up front; what matters is a stated basis (analogous work, three-point range) you can revisit. In our scenario, the design task is estimated at four weeks with that basis recorded.
+Once dependencies are set, estimate duration for each task, ideally with the people who will do the work and using past actuals where available. Exact accuracy is not achievable up front; what matters is a stated basis (analogous work, three-point range) you can revisit. In our scenario, the design task is estimated at four weeks with that basis recorded.
 
 Then add resources and calendars: who is available when, holidays, part-time allocation. A network of tasks with no resource check produces dates nobody can staff.
 
 ## Step 5: Create the project schedule
 
-Now assemble the schedule: start/end dates, durations, dependencies, resources, and calendars together. Identify the [critical path](/critical-path-method-guide/) — the longest sequence controlling the finish date — agree it with the team, and save this version as the **schedule baseline**. Later changes are compared against the baseline and handled through [change control](/2019-07-07-Change-Control-Process-in-SDLC/), not by quietly moving dates.
+Now assemble the schedule: start/end dates, durations, dependencies, resources, and calendars together. Identify the [critical path](/critical-path-method-guide/) (the longest sequence controlling the finish date), agree it with the team, and save this version as the **schedule baseline**. Later changes are compared against the baseline and handled through [change control](/2019-07-07-Change-Control-Process-in-SDLC/), not by quietly moving dates.
 
 #<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 300" width="680" role="img" aria-label="Schematic Gantt chart over 26 relative weeks: Requirements weeks 1 to 4, Design 5 to 8, Development 9 to 18, Testing 17 to 22 overlapping development, Deployment 23 to 26." style="max-width:100%;height:auto">
@@ -120,7 +120,7 @@ Tasks, durations and basis, dependencies, availability: ...
 
 ## Try it on your project (45 minutes)
 
-Build a schedule slice for one deliverable of your current project (label tasks generically -- "Design," "Build," "Test" -- no real project names or dates you cannot share; use relative weeks):
+Build a schedule slice for one deliverable of your current project (label tasks generically, such as "Design," "Build," and "Test"; no real project names or dates you cannot share; use relative weeks):
 
 | Task | Duration + basis (who estimated, from what past work) | Predecessors | Resource (role) + availability/calendar notes | Start-Finish (relative) |
 |---|---|---|---|---|
@@ -129,14 +129,21 @@ Build a schedule slice for one deliverable of your current project (label tasks 
 | | | | | |
 | | | | | |
 
-Then: (1) mark the critical path (longest dependency chain) and compute float for non-critical tasks; (2) check resources -- does any person/role exceed availability in any week? Level or re-sequence; (3) agree the schedule with the people who will do the work, save it as the **baseline**, and from then on compare actuals against it through change control.
+Then: (1) mark the critical path (longest dependency chain) and compute float for non-critical tasks; (2) check resources: does any person/role exceed availability in any week? Level or re-sequence; (3) agree the schedule with the people who will do the work, save it as the **baseline**, and from then on compare actuals against it through change control.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Estimate basis coverage | Tasks with a stated basis / total tasks | 100% -- a bare number nobody can defend is a guess with a date |
+| Estimate basis coverage | Tasks with a stated basis / total tasks | 100%; a bare number nobody can defend is a guess with a date |
 | Baseline discipline | Baseline saved and changes since handled via change control (yes/no, count of silent date edits) | Baseline exists; silent edits = 0 |
 | Critical-path protection | Critical tasks with owner + buffer/review point (count) | Every critical task owned; float on non-critical tasks known, not assumed |
 
-**Insight:** a schedule is only useful if the team believes it -- build it *with* the people doing the work, include calendars and availability (a network with no resource check produces dates nobody can staff), and update it when reality changes. The baseline is what makes variance visible; without it every delay is just an opinion.
+**Insight:** a schedule is only useful if the team believes it: build it *with* the people doing the work, include calendars and availability (a network with no resource check produces dates nobody can staff), and update it when reality changes. The baseline is what makes variance visible; without it every delay is just an opinion.
+
+## Sources and further reading
+
+- [How to Create a Work Breakdown Structure (WBS)](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/)
+- [The Critical Path Method (CPM)](/critical-path-method-guide/)
+- [Project Monitoring and Control: A Practical Guide](/project-monitoring-control-guide/)
+- [5 Practical Tips for a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/)
 
 {% include blog-footer.html %}

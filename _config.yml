@@ -25,6 +25,7 @@ url: "https://rafayethossain.github.io"
 
 navbar-links:
   Blogs: "/"
+  Topics: "topics/"
   About Me: "aboutme"
   Index: "tags"
   Free Books: "books"

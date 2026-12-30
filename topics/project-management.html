@@ -1,0 +1,15 @@
+---
+layout: page
+title: "Project Management Guides"
+subtitle: "Practical guides to project planning, schedules, budgets, risk, stakeholders, and delivery."
+description: "Plan projects, schedules, budgets, and risks, and work with teams and stakeholders."
+permalink: /topics/project-management/
+---
+
+<p>Plan projects, schedules, budgets, and risks, and work with teams and stakeholders.</p>
+
+<ul>
+{% for post in site.posts %}{% if post.topic == "Project Management" %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title | strip_html }}</a>: {{ post.description | default: post.subtitle | strip_html }} <span>(Updated {{ post.last-updated | default: post.date | date: "%b %-d, %Y" }})</span></li>
+{% endif %}{% endfor %}
+</ul>

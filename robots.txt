@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://rafayethossain.github.io/sitemap.xml
+
+# Curated index for AI agents and LLM tools:
+# https://rafayethossain.github.io/llms.txt

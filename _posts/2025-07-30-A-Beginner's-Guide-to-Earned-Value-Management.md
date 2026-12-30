@@ -32,7 +32,7 @@ related_posts:
 topic: "Project Management"
 ---
 
-Earned Value Management (EVM) integrates scope, schedule, and cost so progress is measured in budget terms: how much work was planned, how much was actually completed, and what it actually cost. This beginner guide defines PV/EV/AC and the derived indicators, shows the formulas, and states the limits -- EVM is only as honest as its baseline and its percent-complete estimates.
+Earned Value Management (EVM) integrates scope, schedule, and cost so progress is measured in budget terms: how much work was planned, how much was actually completed, and what it actually cost. This beginner's guide defines PV/EV/AC and the derived indicators, shows the formulas, and states the limits: EVM is only as honest as its baseline and its percent-complete estimates.
 
 ## Key Concepts and Metrics
 
@@ -44,7 +44,7 @@ Also known as Budgeted Cost of Work Scheduled (BCWS), PV represents the budgeted
 
 ### Earned Value (EV)
 
-Also known as Budgeted Cost of Work Performed (BCWP), EV represents the budgeted value of the work that has actually been completed to date. It answers the question: "How much work *has* been done by now, in in terms of budget?"
+Also known as Budgeted Cost of Work Performed (BCWP), EV represents the budgeted value of the work that has actually been completed to date. It answers the question: "How much work *has* been done by now, in terms of budget?"
 
 ### Actual Cost (AC)
 
@@ -67,7 +67,7 @@ From these core metrics, several key performance indicators (KPIs) and variances
     *   SPI > 1: Ahead of schedule
     *   SPI < 1: Behind schedule
 *   **Budget at Completion (BAC):** The total planned budget for the entire project.
-*   **Estimate at Completion (EAC):** Forecast total cost. The common EAC = BAC / CPI assumes future cost efficiency equals past efficiency -- state that assumption, and use a different formula (for example AC + bottom-up re-estimate) when the future work differs from the past.
+*   **Estimate at Completion (EAC):** Forecast total cost. The common EAC = BAC / CPI assumes future cost efficiency equals past efficiency; state that assumption, and use a different formula (for example AC + bottom-up re-estimate) when the future work differs from the past.
 *   **To-Complete Performance Index (TCPI):** Cost efficiency required on remaining work to hit a target budget: TCPI = (BAC - EV) / (BAC - AC) for the original BAC. A TCPI far above past CPI means the target is unrealistic.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
@@ -90,13 +90,13 @@ From these core metrics, several key performance indicators (KPIs) and variances
 
 ## Benefits of EVM
 
-Implementing EVM offers numerous benefits for project managers and stakeholders:
+EVM has several benefits for project managers and stakeholders:
 
-*   **Quantified performance view:** Integrates scope, schedule, and cost data -- though EV still depends on how percent-complete is estimated, so it is structured judgment, not pure objectivity.
+*   **Quantified performance view:** Integrates scope, schedule, and cost data, though EV still depends on how percent-complete is estimated, so it is structured judgment, not pure objectivity.
 *   **Early Problem Identification:** Helps identify cost overruns and schedule delays early, allowing for timely corrective actions before issues escalate.
-*   **Structured forecasting:** EAC formulas project final cost from current efficiency (see caveat below), aiding planning -- forecasts improve only if the underlying performance pattern persists.
+*   **Structured forecasting:** EAC formulas project final cost from current efficiency (see caveat below), aiding planning; forecasts improve only if the underlying performance pattern persists.
 *   **Enhanced Accountability:** By measuring progress against clear targets, EVM increases accountability among team members.
-*   **Better Decision-Making:** Provides real-time, data-driven insights into project health, empowering managers to make informed decisions.
+*   **Better Decision-Making:** Gives managers clearer, data-driven evidence to make informed decisions.
 *   **Streamlined Communication:** Simplifies reporting and provides clear, data-backed reports to stakeholders, fostering better communication and confidence.
 *   **Risk Management:** Facilitates early identification of risks by consistently comparing planned versus actual performance.
 
@@ -106,7 +106,7 @@ Implementing Earned Value Management typically involves several steps:
 
 1.  **Define Project Scope and Objectives:** Clearly define the project's scope and objectives, often using a Work Breakdown Structure (WBS) to break down work into measurable packages.
 2.  **Planning, Scheduling, and Budgeting:** Develop a detailed project plan, schedule tasks, and allocate budgets (Planned Value) to each work package.
-3.  **Establish Progress Tracking Mechanisms:** Implement robust methods for tracking progress and actual costs incurred for each work package.
+3.  **Establish Progress Tracking Mechanisms:** Put reliable methods in place for tracking progress and actual costs incurred for each work package.
 4.  **Track Progress and Actual Costs:** Regularly collect data on the actual work completed (Earned Value) and the actual costs incurred (Actual Cost).
 5.  **Analyze Performance Metrics:** Calculate and analyze the EVM metrics (PV, EV, AC, CV, SV, CPI, SPI, EAC, TCPI) to assess project performance against the baseline.
 6.  **Take Action and Communicate:** Based on the analysis, take corrective actions to bring the project back on track if deviations are identified. Communicate project health and performance to stakeholders.
@@ -115,7 +115,7 @@ Implementing Earned Value Management typically involves several steps:
 ## Limits to know
 
 - EVM needs a baselined WBS, schedule, and budget; without them PV is fiction.
-- Percent-complete is often estimated subjectively -- prefer objective rules (0/100, 50/50, weighted milestones).
+- Percent-complete is often estimated subjectively; prefer objective rules (0/100, 50/50, weighted milestones).
 - SPI trends to 1.0 at completion even on late projects, so track schedule slip against baseline dates as well.
 - Small projects may not repay the reporting overhead; scale the cadence to project size.
 
@@ -151,7 +151,7 @@ Data and rules: ...
 
 ## Try it on your project (40 minutes)
 
-Compute EVM for one active week of your current project (label it "Project A"; index costs to a neutral scale or use proportions if real figures are confidential -- the ratios are what matter). You need a baselined WBS/schedule/budget first; without PV the indices are fiction.
+Compute EVM for one active week of your current project (label it "Project A"; index costs to a neutral scale or use proportions if real figures are confidential; the ratios are what matter). You need a baselined WBS/schedule/budget first; without PV the indices are fiction.
 
 | Input | Your value | How obtained |
 |---|---|---|
@@ -159,13 +159,20 @@ Compute EVM for one active week of your current project (label it "Project A"; i
 | Earned Value (EV) | | Budgeted value of work actually completed (state your percent-complete rule: 0/100, 50/50, weighted milestones) |
 | Actual Cost (AC) | | Actual spend for that completed work |
 
-Then compute and interpret, showing arithmetic: CV = EV - AC; SV = EV - PV; CPI = EV / AC; SPI = EV / PV. Forecast: EAC = BAC / CPI *only under the stated assumption* that future cost efficiency equals past efficiency -- if remaining work differs (new team, new technology), use AC + a fresh bottom-up estimate instead and say so. Realism check: TCPI = (BAC - EV) / (BAC - AC) is the cost efficiency the remaining work must achieve to hit the original BAC; compare it with your CPI to date.
+Then compute and interpret, showing arithmetic: CV = EV - AC; SV = EV - PV; CPI = EV / AC; SPI = EV / PV. Forecast: EAC = BAC / CPI *only under the stated assumption* that future cost efficiency equals past efficiency; if remaining work differs (new team, new technology), use AC + a fresh bottom-up estimate instead and say so. Realism check: TCPI = (BAC - EV) / (BAC - AC) is the cost efficiency the remaining work must achieve to hit the original BAC; compare it with your CPI to date.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Formula verification | Each index recomputed from PV/EV/AC and cross-checked (CV/SV signs match CPI/SPI sides of 1.0) | Internally consistent before any interpretation is quoted |
 | Forecast honesty | EAC assumption written in one sentence beside the number | Assumption stated; TCPI-vs-CPI gap named, so an unrealistic BAC is flagged early |
 
-**Insight:** EVM is only as honest as its baseline and its percent-complete rule -- EV estimated by feel produces precise-looking fiction. Prefer objective completion rules, and remember SPI converges to 1.0 at completion even on late projects: track schedule slip against baseline dates alongside SPI.
+**Insight:** EVM is only as honest as its baseline and its percent-complete rule; EV estimated by feel produces precise-looking fiction. Prefer objective completion rules, and remember SPI converges to 1.0 at completion even on late projects: track schedule slip against baseline dates alongside SPI.
+
+## Sources and further reading
+
+- [Project Monitoring and Control: A Practical Guide](/project-monitoring-control-guide/)
+- [A Beginner's Guide to Developing and Managing a Project Budget](/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/)
+- [How to Develop a Project Schedule as a Beginner Project Manager](/2023-01-05-How-to-Develop-a-Project-Schedule-as-a-Beginner-Project-Manager/)
+- [The Critical Path Method (CPM)](/critical-path-method-guide/)
 
 {% include blog-footer.html %}

@@ -28,7 +28,7 @@ related_posts:
 topic: "Career & Productivity"
 ---
 
-A developer subscribes to a dozen newsletters, opens them on Monday morning, and still cannot say which release changed the stack they use daily. Staying current is not a coverage problem; it is a triage problem. This guide sets up a small routine -- a few primary sources in your domain, community discussion to filter hype, and occasional hands-on trials -- and warns about its failure modes: vendor hype, paywalled enterprise reports you cannot verify, and tools that shut down.
+A developer subscribes to a dozen newsletters, opens them on Monday morning, and still cannot say which release changed the stack they use daily. Staying current is not a coverage problem; it is a triage problem. This guide sets up a small routine (a few primary sources in your domain, community discussion to filter hype, and occasional hands-on trials) and warns about its failure modes: vendor hype, paywalled enterprise reports you cannot verify, and tools that shut down.
 
 ## 1. Learn continuously, selectively
 
@@ -43,14 +43,14 @@ Make it a habit to consume information from primary sources where possible (vend
 
 *   **News sites:** Follow outlets that link to their sources so you can check the original announcement, report, or documentation.
 *   **Industry blogs:** Subscribe to engineering and research blogs from the companies whose products you rely on (for example, cloud provider engineering blogs) and to practitioners in your niche.
-*   **News aggregators:** Use an RSS reader such as Feedly to curate feeds. (Pocket was discontinued by Mozilla in 2025 -- a reminder to prefer exportable formats and not lock your reading list into one service.)
+*   **News aggregators:** Use an RSS reader such as Feedly to curate feeds. (Pocket was discontinued by Mozilla in 2025, a reminder to prefer exportable formats and not lock your reading list into one service.)
 
 ## 3. Follow practitioners and analysts selectively
 
 People on social media can surface news early, but they are a filter, not a primary source.
 
 *   **Twitter/X and LinkedIn:** Follow engineers, researchers, and practitioners in your field who link to their evidence. Check the underlying release notes or documentation before repeating a claim.
-*   **Industry analysts:** Firms such as Gartner, Forrester, and IDC publish useful market framing, but full reports are usually paywalled and vendor-influenced -- treat summaries and press snippets as claims to verify, not findings.
+*   **Industry analysts:** Firms such as Gartner, Forrester, and IDC publish useful market framing, but full reports are usually paywalled and vendor-influenced; treat summaries and press snippets as claims to verify, not findings.
 
 ## 4. Join communities and forums
 
@@ -97,9 +97,9 @@ Ask of any new source or trend: Does it affect my current stack or next role? Is
 
 | Candidate | Affects my stack or next role? | Primary source or data behind the claim? | Who benefits if I believe it? | Decision |
 |---|---|---|---|---|
-| Vendor blog announcing a new testing feature ("10x faster") | Yes -- we run that stack | No -- marketing post with no method or numbers | The vendor selling the feature | Trial later, after release notes and a small check on our suite |
-| Release notes for the same feature | Yes | Yes -- describes the actual change and limits | Vendor, but the claims are checkable | Read now; decide whether to trial |
-| Conference keynote predicting "every team will use agents" | Unclear | No -- prediction with no data | Speaker's employer and the attention economy | Skip; revisit if a primary source appears |
+| Vendor blog announcing a new testing feature ("10x faster") | Yes: we run that stack | No: marketing post with no method or numbers | The vendor selling the feature | Trial later, after release notes and a small check on our suite |
+| Release notes for the same feature | Yes | Yes: describes the actual change and limits | Vendor, but the claims are checkable | Read now; decide whether to trial |
+| Conference keynote predicting "every team will use agents" | Unclear | No: prediction with no data | Speaker's employer and the attention economy | Skip; revisit if a primary source appears |
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 191" width="680" role="img" aria-label="Source diet stacked from primary sources at the base through one community filter to a quarterly hands-on trial at the top." style="max-width:100%;height:auto">
@@ -110,7 +110,7 @@ Ask of any new source or trend: Does it affect my current stack or next role? Is
 
 ## Try it on your project (45 minutes to set up, then quarterly)
 
-Build your source diet deliberately instead of accumulating subscriptions. For each candidate source, answer the three triage questions from this post (affects my stack/next role? primary source or data behind claims? who benefits if I believe it?) -- two yeses earn a trial, hype alone earns none:
+Build your source diet deliberately instead of accumulating subscriptions. For each candidate source, answer the three triage questions from this post (affects my stack/next role? primary source or data behind claims? who benefits if I believe it?): two yeses earn a trial, hype alone earns none:
 
 | Source (name + type: primary/newsletter/community) | Triage answers (3 questions) | Decision (keep / trial 1 quarter / drop) | Exportable? (can I leave with my list/data?) |
 |---|---|---|---|
@@ -119,21 +119,21 @@ Build your source diet deliberately instead of accumulating subscriptions. For e
 | Community channel (one, not five) | | | |
 | Hands-on trial this quarter (one technology, tied to real work) | | | |
 
-Prefer exportable formats (RSS/opml, plain lists) over single-service lock-in -- Pocket's 2025 shutdown is the standing lesson that reading lists die with services. Treat paywalled analyst summaries as claims to verify, and judge secondary coverage against primary sources (release notes, specs, engineering blogs).
+Prefer exportable formats (RSS/opml, plain lists) over single-service lock-in; Pocket's 2025 shutdown is the standing lesson that reading lists die with services. Treat paywalled analyst summaries as claims to verify, and judge secondary coverage against primary sources (release notes, specs, engineering blogs).
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Triage discipline | Sources passing triage and kept / total sources subscribed | A short list (roughly 2 primary + 1 community) actually read -- measure kept÷subscribed each quarter and prune |
+| Triage discipline | Sources passing triage and kept / total sources subscribed | A short list (roughly 2 primary + 1 community) actually read; measure kept÷subscribed each quarter and prune |
 | Trial conversion | Hands-on trials completed per quarter (built/tested something, however small) | At least 1 per quarter; reading about a technology twice without touching it counts as 0 |
 
-**Insight:** staying current is triage under abundance. A small routine -- few primary sources, one-filter community, quarterly hands-on trial -- beats total coverage attempts, because the goal is judgment about your own stack, not awareness of everything.
+**Insight:** staying current is triage under abundance. A small routine of a few primary sources, one-filter community, and a quarterly hands-on trial beats total coverage attempts, because the goal is judgment about your own stack, not awareness of everything.
 
 ## Sources and further reading
 
-- [Staying Ready in the AI Era](/ai-era-skills-guide/) -- evaluating AI tools without outsourcing judgment.
-- [Working with AI Agents](/working-with-ai-agents-guide/) -- a current example of a trend worth trialling.
-- [Open-Source AI Tools](/leverage-open-source-ai-tools/) -- a practical way to keep up with AI through hands-on use.
-- [Software Testing Trends](/future-of-software-testing-2025/) -- an example of tracking one domain's changes.
-- [Share What You Learn](/build-personal-brand-tech-professional/) -- turning study into a visible artifact.
+- [Staying Ready in the AI Era](/ai-era-skills-guide/): evaluating AI tools without outsourcing judgment.
+- [Working with AI Agents](/working-with-ai-agents-guide/): a current example of a trend worth trialling.
+- [Open-Source AI Tools](/leverage-open-source-ai-tools/): a practical way to keep up with AI through hands-on use.
+- [Software Testing Trends](/future-of-software-testing-2025/): an example of tracking one domain's changes.
+- [Share What You Learn](/build-personal-brand-tech-professional/): turning study into a visible artifact.
 
 {% include blog-footer.html %}

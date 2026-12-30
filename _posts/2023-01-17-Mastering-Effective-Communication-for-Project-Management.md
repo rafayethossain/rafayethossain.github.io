@@ -46,7 +46,7 @@ When it breaks down, teams spend time and money correcting avoidable misundersta
 
 ## The analyst as translator
 
-As a business analyst, you often translate between business stakeholders — who know the problem but may struggle to articulate it — and technical teams — who know how to build but need clear direction. That position carries responsibility for accuracy in both directions.
+As a business analyst, you often translate between business stakeholders, who know the problem but may struggle to articulate it, and technical teams, who know how to build but need clear direction. That position carries responsibility for accuracy in both directions.
 
 **Your success depends on your ability to:**
 - Extract real requirements from vague business requests
@@ -76,15 +76,15 @@ Most analysts rush to solutions before fully understanding problems. Active list
 
 **Try this technique:** After a stakeholder explains a requirement, paraphrase it back using different words. "So what I'm hearing is..." This simple practice catches misunderstandings immediately.
 
-**Pro tip:** Ask "What would success look like?" instead of "What do you want?" The first question reveals outcomes; the second often gets you features that don't matter.
+**Tip:** Ask "What would success look like?" instead of "What do you want?" The first question reveals outcomes; the second often gets you features that don't matter.
 
 ### 2. Empathy
 
-**Empathy isn't touchy-feely nonsense—it's strategic intelligence.**
+**Empathy is practical, not sentimental.**
 
-When you understand what motivates each stakeholder, you can frame your communication in ways that resonate with them.
+When you understand what motivates each stakeholder, you can frame your communication in terms they care about.
 
-The CFO cares about ROI. The operations manager worries about disruption. The end-users fear complexity. **Speak to their specific concerns**, and watch resistance melt away.
+The CFO cares about ROI. The operations manager worries about disruption. The end-users fear complexity. **Speak to their specific concerns** and resistance usually drops.
 
 ### 3. Assertiveness
 
@@ -98,13 +98,13 @@ Practice saying: "I understand your urgency, and here's what's possible given ou
 
 **Not everyone communicates like you do.** Some stakeholders want detailed documentation; others prefer quick conversations. Some need data and charts; others respond to stories and examples.
 
-**The secret:** Mirror their preferred communication style, not yours. Email-heavy stakeholders get detailed written updates. Relationship-focused stakeholders get face-to-face check-ins.
+**Match their preferred style, not yours.** Email-heavy stakeholders get detailed written updates. Relationship-focused stakeholders get face-to-face check-ins.
 
 ## Common communication challenges
 
 ### Language and Cultural Barriers
 
-**Don't assume understanding—verify it.** Ask for examples, use visual aids, and check comprehension regularly. "Can you give me an example of when this would happen?" works in any language.
+**Don't assume understanding; verify it.** Ask for examples, use visual aids, and check comprehension regularly. "Can you give me an example of when this would happen?" works in any language.
 
 ### Remote Communication
 
@@ -123,13 +123,13 @@ Practice saying: "I understand your urgency, and here's what's possible given ou
 3. **Provide the details** (how to implement it)
 4. **Include next steps** (what happens now)
 
-**Use visual aids where they clarify.** Flowcharts, diagrams, and screenshots often communicate a complex process faster than paragraphs of text — and expose gaps the text hid.
+**Use visual aids where they clarify.** Flowcharts, diagrams, and screenshots often communicate a complex process faster than paragraphs of text, and they expose gaps the text hid.
 
 ## Verbal communication
 
 ### Presentations
 
-**Structure beats spontaneity every time.** Use the "Tell them what you're going to tell them, tell them, then tell them what you told them" approach.
+**Structure matters more than spontaneity.** Use the "Tell them what you're going to tell them, tell them, then tell them what you told them" approach.
 
 **Engage your audience:** Ask questions, use real examples, and leave time for discussion. Monologues put people to sleep; conversations keep them engaged.
 
@@ -137,11 +137,11 @@ Practice saying: "I understand your urgency, and here's what's possible given ou
 
 **Come prepared with clear objectives.** Start every meeting by stating what you hope to accomplish and end by confirming next steps and owners.
 
-**Practice the pause.** After asking a question, count to five before jumping in. Most people need processing time—give it to them.
+**Practice the pause.** After asking a question, count to five before jumping in. Most people need processing time; give it to them.
 
 ## Improving over time
 
-**Seek feedback actively.** After important conversations or presentations, ask: "What could I have explained more clearly?" You'll be surprised by the insights you gain.
+**Seek feedback actively.** After important conversations or presentations, ask: "What could I have explained more clearly?" The answers often point to the sentence that was unclear.
 
 **Record yourself.** During your next virtual meeting, record yourself presenting (with permission). Watch it back and notice your filler words, pacing, and clarity.
 
@@ -162,21 +162,28 @@ In your next stakeholder meeting, paraphrase requirements back before moving on,
 
 ## Try it on your project (one week, in real meetings)
 
-Practice the two cheap checks from this post in your next stakeholder interactions, and log them (roles and topics only -- no real names, organizations, or confidential content):
+Practice the two cheap checks from this post in your next stakeholder interactions, and log them (roles and topics only, no real names, organizations, or confidential content):
 
-| Interaction (role + topic in generic terms) | Paraphrase used? ("So what I'm hearing is…") | What success would look like -- asked? (quote their outcome words) | Misunderstanding caught (what + when) |
+| Interaction (role + topic in generic terms) | Paraphrase used? ("So what I'm hearing is…") | What success would look like, asked? (quote their outcome words) | Misunderstanding caught (what + when) |
 |---|---|---|---|
 | | | | |
 | | | | |
 | | | | |
 
-Paraphrase *before* responding, in different words than theirs. Ask "what would success look like?" instead of "what do you want?" -- the first reveals outcomes, the second often collects features the speaker later regrets.
+Paraphrase *before* responding, in different words than theirs. Ask "what would success look like?" instead of "what do you want?" The first reveals outcomes; the second often collects features the speaker later regrets.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Paraphrase habit | Interactions where you paraphrased before responding / logged interactions | Trending to habit (most interactions); count is yours, not a benchmark |
 | Misunderstandings caught early | Misunderstandings caught by paraphrase/example *in the meeting* vs discovered later as rework (your log) | Early catches rising; each late discovery names the check that would have caught it |
 
-**Insight:** verify understanding, do not assume it -- ask for an example ("can you give me a time when this would happen?"), use a visual, and check comprehension out loud. In remote and cross-language settings, "overcommunicating intentionally" usually means documenting the paraphrase where everyone can see it, not sending more messages.
+**Insight:** verify understanding, do not assume it: ask for an example ("can you give me a time when this would happen?"), use a visual, and check comprehension out loud. In remote and cross-language settings, "overcommunicating intentionally" usually means documenting the paraphrase where everyone can see it, not sending more messages.
+
+## Sources and further reading
+
+- [Mastering Stakeholder Management](/mastering-stakeholder-management-guide/): communicating with the right people in the right way.
+- [Mastering Effective Email Communication for Project Management](/2023-01-18-Mastering-Effective-Email-Communication-for-Project-Management/): writing clearer project emails.
+- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/): collaboration beyond meetings.
+- [The Power of Collaboration Between Business Analysts and Project Managers](/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/): making the BA/PM partnership work.
 
 {% include blog-footer.html %}

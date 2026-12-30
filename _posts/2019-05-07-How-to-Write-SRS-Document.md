@@ -61,7 +61,7 @@ Skipping proper requirements documentation tends to produce predictable problems
 - **Projects spiral over budget** due to scope creep and miscommunication
 - **Quality suffers** because acceptance criteria were never defined
 
-A well-crafted SRS reduces these problems by making expectations explicit early — it cannot eliminate them.
+A well-crafted SRS reduces these problems by making expectations explicit early; it cannot eliminate them.
 
 ## Who Should Write Your SRS Document?
 
@@ -101,7 +101,7 @@ While there's no universal template, usable SRS documents share these core eleme
 - **Data dictionary**: Information your system will handle
 - **Reports**: Output requirements and formats
 
-*This is a starting framework. Adapt it to your organization — and, where formal conformance is required, align sections with [ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html) (requirements engineering; verify the current edition with ISO before citing it).*
+*This is a starting framework. Adapt it to your organization. Where formal conformance is required, align sections with [ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html) (requirements engineering; verify the current edition with ISO before citing it).*
 
 **Template tip:** If your organization mandates a template, use it consistently; consistency across team documents matters more than which template you pick.
 
@@ -121,7 +121,7 @@ Skip the corporate jargon. Use **clear language** a new team member could unders
 
 ### Prioritize explicitly
 
-Not all requirements carry equal value. **Clearly mark** must-haves versus nice-to-haves (see [MoSCoW prioritization](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/)). Explicit priorities prevent scope creep and support budget decisions — a vague "everything is important" list does neither.
+Not all requirements carry equal value. **Clearly mark** must-haves versus nice-to-haves (see [MoSCoW prioritization](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/)). Explicit priorities prevent scope creep and support budget decisions; a vague "everything is important" list does neither.
 
 ### Treat your SRS as a living document
 
@@ -142,7 +142,7 @@ Every requirement should have **only one possible interpretation**. If two peopl
 ### Write in Active Voice
 
 **Passive**: "Data will be processed by the system."
-**Active**: "The system processes user data within 2 seconds." (Thresholds in examples are illustrative format only — use values agreed with stakeholders for your product.)
+**Active**: "The system processes user data within 2 seconds." (Thresholds in examples are illustrative format only; use values agreed with stakeholders for your product.)
 
 ### Break Complex Requirements Down
 
@@ -150,7 +150,7 @@ Instead of one massive requirement, create **several smaller, testable pieces**.
 
 ### Include Clear Acceptance Criteria
 
-Define exactly how you'll know when a requirement is complete. **"The login page loads"** isn't enough. **"The login page loads in under 3 seconds with all form fields visible"** gives your team a clear target — again, the 3 seconds is a format example; your agreed target may differ.
+Define exactly how you'll know when a requirement is complete. **"The login page loads"** isn't enough. **"The login page loads in under 3 seconds with all form fields visible"** gives your team a clear target. Again, the 3 seconds is a format example; your agreed target may differ.
 
 ## Your SRS quality checklist
 
@@ -210,7 +210,7 @@ Before an SRS row reaches the baseline, check it against the [SRS quality checkl
 
 ## Try it on your project (45 minutes)
 
-Assemble a mini-SRS outline for one real feature in your work (call it "Feature A"; anonymize everything). Structure it as: purpose and scope (including explicit exclusions), functional requirements with IDs, non-functional requirements with measures, and a traceability note. Write FRs in the pattern: *ID -- When [condition], the system shall [behavior], verified by [method]*.
+Assemble a mini-SRS outline for one real feature in your work (call it "Feature A"; anonymize everything). Structure it as: purpose and scope (including explicit exclusions), functional requirements with IDs, non-functional requirements with measures, and a traceability note. Write FRs in the pattern: *ID: When [condition], the system shall [behavior], verified by [method]*.
 
 | Element | Your mini-SRS entry |
 |---|---|
@@ -222,7 +222,7 @@ Assemble a mini-SRS outline for one real feature in your work (call it "Feature 
 | NFR-2 … | |
 | Traceability: each FR -> source requirement -> planned test | |
 
-**Illustrative mini-SRS rows (fictional placeholders — format only, not benchmarks):**
+**Illustrative mini-SRS rows (fictional placeholders, format only, not benchmarks):**
 
 | Element | Example entry |
 |---|---|
@@ -231,14 +231,14 @@ Assemble a mini-SRS outline for one real feature in your work (call it "Feature 
 | NFR-1 | Only the invoice owner can view or pay the invoice, verified by access-control test. |
 | Traceability | FR-1 links to the customer research note and the planned performance test. |
 
-Any threshold you cannot yet source from agreement or baseline must be marked *provisional -- baselined after first measurement* with an owner and date. Illustrative numbers from examples (including this blog) are format demonstrations, never requirements.
+Any threshold you cannot yet source from agreement or baseline must be marked *provisional: baselined after first measurement* with an owner and date. Illustrative numbers from examples (including this blog) are format demonstrations, never requirements.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| FR completeness | FRs with ID + verification method / total FRs | 100% -- an FR without a method is a wish with a number attached |
+| FR completeness | FRs with ID + verification method / total FRs | 100%: an FR without a method is a wish with a number attached |
 | NFR quantification | NFRs with measure and provenance stated / total NFRs | 100% stated (agreed or provisional-with-owner); zero borrowed thresholds |
 
-**Insight:** an SRS earns its keep at verification time, not at writing time. Structure aligned to ISO/IEC/IEEE 29148 qualities (unambiguous, verifiable, traceable) is useful precisely because each requirement can then be estimated, built, and tested without reinterpretation -- the expensive kind of agreement is the one renegotiated item by item during testing.
+**Insight:** an SRS earns its keep at verification time, not at writing time. Structure aligned to ISO/IEC/IEEE 29148 qualities (unambiguous, verifiable, traceable) is useful precisely because each requirement can then be estimated, built, and tested without reinterpretation. The expensive kind of agreement is the one renegotiated item by item during testing.
 
 ## Sources and further reading
 

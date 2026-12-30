@@ -49,9 +49,9 @@ Project monitoring and control is the process of overseeing a project's executio
 
 ## Why monitoring and control matter
 
-Effective monitoring and control are crucial for project success for several reasons:
+Monitoring and control support project success in several ways:
 
-*   **Visibility against the plan:** Comparing actuals with baselines shows whether objectives, dates, budget, and quality standards are being met -- monitoring reveals drift; it does not by itself guarantee success.
+*   **Visibility against the plan:** Comparing actuals with baselines shows whether objectives, dates, budget, and quality standards are being met; monitoring reveals drift but does not by itself guarantee success.
 *   **Early Issue Identification:** It allows project managers to identify issues and variances sooner, enabling timely corrective actions before they escalate into larger problems.
 *   **Resource visibility:** Over- and under-utilization become visible early enough to rebalance.
 *   **Accountability:** It encourages accountability within teams by solidifying individual tasks and responsibilities.
@@ -114,7 +114,7 @@ To maximize the effectiveness of project monitoring and control:
 *   **Establish Clear Team Roles:** Ensure all team members understand their responsibilities, expectations, and timelines.
 *   **Designate a Point of Contact:** Have a clear person responsible for communication and coordination.
 *   **Set Variance Thresholds:** Define acceptable limits for deviations in schedule, budget, and cost.
-*   **Review Change Orders Diligently:** Implement a robust process for managing and approving changes to the project.
+*   **Review Change Orders Diligently:** Implement a clear process for managing and approving changes to the project.
 *   **Control Scope Creep:** Actively manage and prevent unauthorized additions to the project scope.
 *   **Emphasize Soft Skills:** Foster strong communication, negotiation, and problem-solving skills within the team.
 
@@ -246,7 +246,7 @@ Data: ...
 
 ## Try it on your project (40 minutes this week, then weekly)
 
-Apply the checklist from this post to one active project (label it "Project A"; variances as percentages/counts only, no confidential figures). First define thresholds *before* looking at this week's numbers -- thresholds set after seeing data are rationalizations:
+Apply the checklist from this post to one active project (label it "Project A"; variances as percentages/counts only, no confidential figures). First define thresholds *before* looking at this week's numbers; thresholds set after seeing data are rationalizations:
 
 | Signal | Baseline (plan) | Threshold agreed (e.g., schedule slip > X days, cost variance > Y%) | This week actual | Breached? | Cause (one line) | Corrective action + owner + date |
 |---|---|---|---|---|---|---|
@@ -255,13 +255,20 @@ Apply the checklist from this post to one active project (label it "Project A"; 
 | Open risks (count high-impact, unmitigated) | | | | | | |
 | Scope changes pending/underway (count) | | | | | | |
 
-Work only the breached rows into decisions: monitoring reveals drift, control decides -- report one without the other and the exercise is incomplete. Changes to plan, schedule, or budget go through your change control, then baselines update; never rebasing silently to make variance disappear.
+Work only the breached rows into decisions: monitoring reveals drift, control decides. Report one without the other and the exercise is incomplete. Changes to plan, schedule, or budget go through your change control, then baselines update; never rebasing silently to make variance disappear.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Threshold discipline | Signals with thresholds written *before* this week's data was read / 4 signals | 4/4; a threshold invented after seeing the number is marked as such |
 | Action conversion | Breaches with cause + owned corrective action / total breaches | 100% converted; unbreached weeks still log the check (evidence of monitoring, not absence of it) |
 
-**Insight:** projects rarely derail all at once -- they drift. The weekly habit above is the whole guide in miniature: baseline, threshold, actual, decision. Earned value (see the EVM guide) formalizes schedule/cost variance when the data supports it; the habit matters more than the tooling.
+**Insight:** projects rarely derail all at once; they drift. The weekly habit above is the whole guide in miniature: baseline, threshold, actual, decision. Earned value (see the EVM guide) formalizes schedule/cost variance when the data supports it; the habit matters more than the tooling.
+
+## Sources and further reading
+
+- [The Ultimate Guide to Project Risk Management](/project-risk-management-guide/)
+- [A Beginner's Guide to Earned Value Management (EVM)](/earned-value-management-guide/)
+- [The Critical Path Method (CPM)](/critical-path-method-guide/)
+- [A Beginner's Guide to Developing and Managing a Project Budget](/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/)
 
 {% include blog-footer.html %}

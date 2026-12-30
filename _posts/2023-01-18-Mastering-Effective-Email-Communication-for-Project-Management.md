@@ -83,7 +83,7 @@ Use these visual elements:
 Don't hope people will figure out what you need. Spell it out:
 - "Please confirm your availability for Tuesday's requirements review"
 - "I need your input on questions 2 and 4 by end of day Friday"  
-- "No action needed—this is purely informational"
+- "No action needed. This is purely informational."
 
 ### 6. Close With Confidence, Not Apology
 **Weak:** "Sorry for bothering you with this, but if you could maybe..."
@@ -134,7 +134,7 @@ I'm finalizing the payment module requirements and need clarification on three p
 
 **Need by:** End of day Wednesday to keep development on schedule.
 
-Thanks for your quick input on this—it'll save us significant time down the road.
+Thanks for your quick input on this; it will save us significant time later.
 
 Best,
 [Your Name]
@@ -182,10 +182,10 @@ When tensions rise, your email tone becomes critical:
 
 ### The follow-up that doesn't annoy
 
-The timing below is a suggested heuristic, not a rule — adjust it to your team's norms and the urgency of the request:
+The timing below is a suggested heuristic, not a rule; adjust it to your team's norms and the urgency of the request:
 
 **Day 3:** "Following up on my Tuesday email about the database schema approval..."
-**Day 7:** "Bumping this up in your inbox—still need your input on the payment module questions..."
+**Day 7:** "Bumping this up in your inbox; I still need your input on the payment module questions..."
 **Day 10:** "Should I connect with someone else about the schema approval? Happy to loop in whoever can help move this forward."
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
@@ -197,23 +197,23 @@ The timing below is a suggested heuristic, not a rule — adjust it to your team
 
 ## Try it on your project (25 minutes)
 
-Take one real email you recently sent that generated confusion or follow-up (anonymize completely: generic names/project label, no quotes from real threads, no links or figures). Rewrite it with the six-part structure from this post -- purpose in the subject/first line, needed context only, scannable structure, explicit action with owner and date (or an explicit "no action needed"). The four audit questions below double as the pre-send checklist; there is no separate checklist to maintain. For a starting point, pick the template that matches your message and keep it short.
+Take one real email you recently sent that generated confusion or follow-up (anonymize completely: generic names/project label, no quotes from real threads, no links or figures). Rewrite it with the six-part structure from this post: purpose in the subject or first line, needed context only, scannable structure, and an explicit action with an owner and date (or an explicit "no action needed"). The four audit questions below double as the pre-send checklist; there is no separate checklist to maintain. For a starting point, pick the template that matches your message and keep it short.
 
 | Audit question (before sending) | Original email | Your rewrite |
 |---|---|---|
 | Would a reader who knows nothing about the project understand why this was sent? | | |
-| Is the action crystal clear -- who does what by when, or "no action needed"? | | |
+| Is the action crystal clear: who does what by when, or "no action needed"? | | |
 | Can the key points be scanned in 30 seconds (subject line states purpose, bullets/white space)? | | |
 | Does the subject line tell the whole story ("[Project] Status: one blocker needs Thursday decision" beats "Update")? | | |
 
-Score both versions, then send only the rewrite pattern forward -- keep the original private (do not publish either version).
+Score both versions, then use only the rewrite pattern going forward. Keep the original private and do not publish either version.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Audit pass | Questions answered yes / 4, per version | Rewrite 4/4; original scored honestly for contrast |
 | Clarification load (following week) | "What do you mean?" replies + clarification meetings caused by your project emails (your count) | Trending down as the pattern sticks; each clarification traces to a missing element you can name |
 
-**Insight:** follow up once with reference ("following up on Tuesday's note on X -- need your input on questions 2 and 4 by Friday"), then escalate the *channel* (short call, loop in the owner) rather than resending louder. And only attribute a project delay to email when you can trace that specific delay to that specific misunderstanding -- everything else is guesswork.
+**Insight:** follow up once with reference ("following up on Tuesday's note on X; need your input on questions 2 and 4 by Friday"), then escalate the *channel* (short call, loop in the owner) rather than resending louder. And only attribute a project delay to email when you can trace that specific delay to that specific misunderstanding; everything else is guesswork.
 
 ## Sources and further reading
 

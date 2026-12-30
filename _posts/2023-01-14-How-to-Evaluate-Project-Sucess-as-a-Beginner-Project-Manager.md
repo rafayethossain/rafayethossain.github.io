@@ -53,7 +53,7 @@ Schedule and budget metrics say little about whether the result is used, liked, 
 
 Track these alongside the [monitoring and control routine](/project-monitoring-control-guide/) so variances surface while you can still act on them.
 
-**Illustrative failure mode:** A website launches on schedule but crashes under traffic on day one — on-time delivery, failed outcome.
+**Illustrative failure mode:** A website launches on schedule but crashes under traffic on day one: on-time delivery, failed outcome.
 
 ---
 
@@ -70,7 +70,7 @@ A perfect delivery timeline means little if the output does not work.
 
 **Practical approach:** Define quality standards *before* you start building, not after you finish.
 
-**Illustrative example:** A CRM meets its written requirements but takes users far longer per task than the old process — low usability undermines adoption even though “requirements” were met.
+**Illustrative example:** A CRM meets its written requirements but takes users far longer per task than the old process; low usability undermines adoption even though “requirements” were met.
 
 ---
 
@@ -82,12 +82,12 @@ A perfect delivery timeline means little if the output does not work.
 
 **Measurement tactics:**
 - Send post-project surveys to all stakeholder groups
-- Use a short satisfaction survey tailored to each group (NPS measures customer loyalty/recommendation intent — it is not a generic stakeholder-satisfaction score)
+- Use a short satisfaction survey tailored to each group (NPS measures customer loyalty and recommendation intent; it is not a generic stakeholder-satisfaction score)
 - Conduct informal check-ins 30-60 days post-launch
 
 **A useful question:** "Would you want to work with this PM again on future projects?"
 
-Record *which* stakeholders are dissatisfied and why — an executive worried about ROI and users struggling with usability are different problems needing different fixes.
+Record *which* stakeholders are dissatisfied and why: an executive worried about ROI and users struggling with usability are different problems needing different fixes.
 
 ---
 
@@ -95,16 +95,16 @@ Record *which* stakeholders are dissatisfied and why — an executive worried ab
 
 **What it measures:** How effectively you used time, money, and people throughout the project.
 
-Efficient resource use isn't just about saving money—it's about building repeatable processes that scale.
+Efficient resource use is not only about saving money. It also builds repeatable processes that scale.
 
 **Track these efficiency metrics:**
 - **Team productivity rate:** Output per person per sprint/phase
 - **Resource allocation accuracy:** How well did you predict needs?
 - **Waste identification:** Where did you overconsume resources?
 
-Compare planned vs actual hours by role/activity to find estimating bias and waste — keep it as a learning metric, not a league table (unused capacity and discovery work are legitimate uses of hours).
+Compare planned vs actual hours by role/activity to find estimating bias and waste, and keep it as a learning metric, not a league table (unused capacity and discovery work are legitimate uses of hours).
 
-**Illustrative example:** Two teams deliver similar websites; one reuses components and automates testing and finishes with fewer hours. Before crediting individuals, check scope, quality, and support burden — hours alone prove little.
+**Illustrative example:** Two teams deliver similar websites; one reuses components and automates testing and finishes with fewer hours. Before crediting individuals, check scope, quality, and support burden; hours alone prove little.
 
 ---
 
@@ -121,7 +121,7 @@ New project managers often assume they need full access to financial data. You d
 
 **The 6-month test:** Set calendar reminders to check back on ROI 6 months post-launch. Real value often takes time to materialize.
 
-**Worked arithmetic (illustrative):** An inventory system saving 2 hours/day for 10 employees over 260 working days saves 5,200 hours/year. Convert hours to money only with a stated loaded hourly rate agreed with finance — the dollar value follows from that assumption, not from the hours alone.
+**Worked arithmetic (illustrative):** An inventory system saving 2 hours/day for 10 employees over 260 working days saves 5,200 hours/year. Convert hours to money only with a stated loaded hourly rate agreed with finance; the dollar value follows from that assumption, not from the hours alone.
 
 ---
 
@@ -133,7 +133,7 @@ Use this simple framework to evaluate any project:
 **Tier 2 (Execution):** Quality + Resource Efficiency ✓✓  
 **Tier 3 (Impact):** Stakeholder Satisfaction + ROI ✓✓
 
-**Using the tiers:** Treat this as a discussion prompt, not a validated score. A project strong on delivery but weak on adoption is a partial result — name the gap and the follow-up owner.
+**Using the tiers:** Treat this as a discussion prompt, not a validated score. A project strong on delivery but weak on adoption is a partial result; name the gap and the follow-up owner.
 
 ---
 
@@ -152,23 +152,30 @@ Ask both questions at closure: *"Did we build what we planned?"* and *"Did we so
 
 ## Try it on your project (40 minutes)
 
-Score your most recently completed project (label it "Project A"; counts and periods only, no names or financial actuals you cannot share -- index money to 100 if needed) on the five measures from this post. Every score needs its evidence: source, period, and definition. A score without evidence is an opinion with a label.
+Score your most recently completed project (label it "Project A"; counts and periods only, no names or financial actuals you cannot share; index money to 100 if needed) on the five measures from this post. Every score needs its evidence: source, period, and definition. A score without evidence is an opinion with a label.
 
 | Measure | Your evidence (source + period + definition) | Score (strong / mixed / weak) | Follow-up owner |
 |---|---|---|---|
 | Completion (time, scope, budget vs baseline tolerances agreed with sponsor) | | | |
 | Quality (escaped defects, rework, acceptance results) | | | |
-| Stakeholder satisfaction (per group -- sponsor, users, team separately; survey or structured feedback, not NPS-as-substitute) | | | |
+| Stakeholder satisfaction (per group: sponsor, users, and team separately; survey or structured feedback, not NPS-as-substitute) | | | |
 | Resource use (estimate-vs-actual by major activity; where did hours go?) | | | |
 | Business value (benefit realised vs business case, with stated rate assumptions for time savings) | | | |
 
-Use the tiers from this post as discussion prompts, not a validated score: a project strong on delivery but weak on adoption is a partial result -- name the gap and its follow-up owner in the table.
+Use the tiers from this post as discussion prompts, not a validated score: a project strong on delivery but weak on adoption is a partial result; name the gap and its follow-up owner in the table.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Evidence completeness | Measures with source + period + definition stated / 5 | 5/5 before any verdict is quoted |
-| Gap ownership | Weak/mixed measures with a follow-up owner + date / total weak-or-mixed | 100% owned -- an unowned gap is a repeated lesson |
+| Gap ownership | Weak/mixed measures with a follow-up owner + date / total weak-or-mixed | 100% owned; an unowned gap is a repeated lesson |
 
 **Insight:** on-time/on-budget is the baseline verdict, never the whole verdict. The two questions that widen it cheapest: "is it being used as intended?" (quality/adoption evidence) and "who would choose to work with this team again, and why?" (stakeholder evidence per group). If your evidence column cannot answer either, that gap in measurement is itself the finding.
+
+## Sources and further reading
+
+- [Project Monitoring and Control: A Practical Guide](/project-monitoring-control-guide/)
+- [A Beginner's Guide to Earned Value Management (EVM)](/earned-value-management-guide/)
+- [The Ultimate Guide to Project Risk Management](/project-risk-management-guide/)
+- [5 Practical Tips for a Project Management Plan That Works](/2022-12-14-Tips-for-Creating-a-Project-Management-Plan-that-Works/)
 
 {% include blog-footer.html %}

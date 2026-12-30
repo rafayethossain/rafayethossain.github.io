@@ -1,0 +1,15 @@
+---
+layout: page
+title: "Career and Productivity Guides"
+subtitle: "Practical guides to interviews, soft skills, personal branding, leadership, and staying current in tech."
+description: "Build soft skills, prepare for interviews, lead without a title, and keep skills current."
+permalink: /topics/career-productivity/
+---
+
+<p>Build soft skills, prepare for interviews, lead without a title, and keep skills current.</p>
+
+<ul>
+{% for post in site.posts %}{% if post.topic == "Career & Productivity" %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title | strip_html }}</a>: {{ post.description | default: post.subtitle | strip_html }} <span>(Updated {{ post.last-updated | default: post.date | date: "%b %-d, %Y" }})</span></li>
+{% endif %}{% endfor %}
+</ul>

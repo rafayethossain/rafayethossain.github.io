@@ -90,7 +90,7 @@ In Given/When/Then form, the same criteria read:
 ## Best practices (the short version)
 
 - Keep each story simple and in the user's words; avoid technical jargon in the story statement itself.
-- Collaborate with the customer/product owner while writing — stories are conversation starters, not tickets thrown over a wall.
+- Collaborate with the customer/product owner while writing; stories are conversation starters, not tickets thrown over a wall.
 - Refine continuously (backlog refinement, sprint planning) rather than polishing stories in isolation.
 
 The checks that matter most are covered above: SMART for the goal and plan, INVEST for story readiness, acceptance criteria for "done."
@@ -176,7 +176,7 @@ Story and inputs: ...
 
 ## Try it on your project (35 minutes)
 
-Rewrite three weak stories from your current backlog (paraphrased; generic roles like "customer" or "support agent" -- no real product names). For each, apply both checks from this post and add acceptance criteria in Given/When/Then form:
+Rewrite three weak stories from your current backlog (paraphrased; generic roles like "customer" or "support agent", with no real product names). For each, apply both checks from this post and add acceptance criteria in Given/When/Then form:
 
 | # | Original story (weak) | SMART check: specific goal? measurable? achievable? relevant? time-bound where it matters? | INVEST check: independent, negotiable, valuable, estimable, small, testable | Rewritten story + Given/When/Then criteria |
 |---|---|---|---|---|
@@ -191,7 +191,7 @@ Then hand each rewritten story to someone who was not in the refinement conversa
 | Checklist score | Stories passing SMART + INVEST (each criterion named, not assumed) / 3 | 3/3 with failures written as fixes, not waived |
 | Stranger-test questions | Questions the fresh reader still needed answered (count per story) | 0 after one revision round |
 
-**Insight:** SMART and INVEST do different jobs -- SMART disciplines the goal and plan (specific, measurable, achievable, relevant, time-bound), INVEST disciplines story readiness (independent, negotiable, valuable, estimable, small, testable). A story can be SMART and still untestable; run both checks because they catch different defects. And keep epics phrased as outcomes ("customers can purchase products online"), with stories as the slices that deliver them.
+**Insight:** SMART and INVEST do different jobs. SMART disciplines the goal and plan (specific, measurable, achievable, relevant, time-bound), while INVEST disciplines story readiness (independent, negotiable, valuable, estimable, small, testable). A story can be SMART and still untestable; run both checks because they catch different defects. And keep epics phrased as outcomes ("customers can purchase products online"), with stories as the slices that deliver them.
 
 ## Sources
 

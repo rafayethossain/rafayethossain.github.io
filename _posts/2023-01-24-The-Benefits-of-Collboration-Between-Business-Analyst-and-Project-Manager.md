@@ -42,7 +42,7 @@ The same example shows how customer insight sharpens a generic requirement.
 
 **The collaborative insight:** "Build a shopping cart that addresses fit anxiety through virtual try-on technology and detailed sizing guides."
 
-In the illustration, the team therefore builds sizing guidance into the cart. (Any conversion or revenue result would need the store's own measured baseline -- none is claimed here.)
+In the illustration, the team therefore builds sizing guidance into the cart. (Any conversion or revenue result would need the store's own measured baseline; none is claimed here.)
 
 ### Shared risk detection
 
@@ -63,7 +63,7 @@ Scope changes are often treated as threats to timeline and budget. When BAs and 
 
 ## A three-phase collaboration pattern
 
-A repeatable pattern across the project life cycle -- alignment up front, validation during delivery, optimization after launch:
+A repeatable pattern runs across the project life cycle: alignment up front, validation during delivery, and optimization after launch:
 
 ### **Phase 1: Strategic Alignment (Before Development Begins)**
 
@@ -103,7 +103,7 @@ A repeatable pattern across the project life cycle -- alignment up front, valida
 
 ## Worked illustration (fictional)
 
-Marcus (PM) and Sarah (BA) take on a struggling B2B marketplace. *Illustrative situation:* churn is high and support is overwhelmed by complaints about a confusing ordering process. Figures in this illustration are placeholders showing what to measure -- not reported results.
+Marcus (PM) and Sarah (BA) take on a struggling B2B marketplace. *Illustrative situation:* churn is high and support is overwhelmed by complaints about a confusing ordering process. Figures in this illustration are placeholders showing what to measure, not reported results.
 
 **The traditional approach would have been:**
 
@@ -119,16 +119,16 @@ Marcus (PM) and Sarah (BA) take on a struggling B2B marketplace. *Illustrative s
 
 **Week 5-8:** Iterative development with weekly customer validation sessions guided by both BA insights and PM execution feedback.
 
-**What to measure in a real version of this:** churn trend against baseline, order completion, satisfaction before/after, and revenue -- each with its data source stated, so improvement claims can be checked.
+**What to measure in a real version of this:** churn trend against baseline, order completion, satisfaction before/after, and revenue, each with its data source stated, so improvement claims can be checked.
 
 **What made the difference:** Marcus and Sarah made decisions together, combining customer evidence with execution constraints at each step.
 
 ## Putting it into practice (first month)
 
-- **Week 1 — Foundation:** agree shared goals and a joint planning slot; open one shared decision log for both roles.
-- **Week 2 — Stakeholders:** run joint stakeholder interviews and draft the [project charter](/2022-12-17-A-Step-by-Step-Guide-to-Developing-Your-First-Project-Charter/) with business goals and delivery parameters.
-- **Week 3 — Process:** prioritise requirements with [MoSCoW](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) and delivery complexity, and route scope changes through [change control](/2019-07-07-Change-Control-Process-in-SDLC/).
-- **Week 4 — Review:** check decisions against the [requirement approval](/2019-06-06-Requirement-Approval-Process/) record, review shared measures, and document lessons for the next cycle.
+- **Week 1 (Foundation):** agree shared goals and a joint planning slot; open one shared decision log for both roles.
+- **Week 2 (Stakeholders):** run joint stakeholder interviews and draft the [project charter](/2022-12-17-A-Step-by-Step-Guide-to-Developing-Your-First-Project-Charter/) with business goals and delivery parameters.
+- **Week 3 (Process):** prioritise requirements with [MoSCoW](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/) and delivery complexity, and route scope changes through [change control](/2019-07-07-Change-Control-Process-in-SDLC/).
+- **Week 4 (Review):** check decisions against the [requirement approval](/2019-06-06-Requirement-Approval-Process/) record, review shared measures, and document lessons for the next cycle.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 700 160" width="700" role="img" aria-label="Weekly BA-PM sync cycle: review scope changes, review joint risks, agree one stakeholder message, record decisions, repeat weekly." style="max-width:100%;height:auto">
@@ -147,12 +147,12 @@ Marcus (PM) and Sarah (BA) take on a struggling B2B marketplace. *Illustrative s
 <path d="M599,82 L599,122 L101,122 L101,86" fill="none" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#visArrow)" style="stroke:var(--color-accent)"/>
 <text x="350" y="146" text-anchor="middle" font-size="12" font-weight="700" style="fill:var(--color-accent)">Repeat weekly</text>
 </svg>
-<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Weekly sync loop: scope changes, joint risks, one stakeholder message, decisions recorded -- then repeat the next week.</figcaption>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Weekly sync loop: scope changes, joint risks, one stakeholder message, decisions recorded, then repeat the next week.</figcaption>
 </figure>
 
 ## Try it on your project (set up this week, run weekly)
 
-Set up one short weekly BA-PM sync with a fixed agenda that forces the two joint questions -- *are we building the right thing?* and *can we deliver it well?* -- using anonymized working material only (generic item labels, no real client data or project names in shared notes beyond your team's own tools):
+Set up one short weekly BA-PM sync with a fixed agenda built around two joint questions: *are we building the right thing?* and *can we deliver it well?* Use anonymized working material only (generic item labels, no real client data or project names in shared notes beyond your team's own tools):
 
 | Agenda block (15-20 min total) | BA brings | PM brings | Output written down |
 |---|---|---|---|
@@ -164,7 +164,7 @@ Agree the shared metrics list in week one: pick 2-3 business-side measures (BA-o
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Sync discipline | Syncs held / syncs scheduled (your calendar, 4 weeks) | 4/4 or rescheduled same-week with both attendees -- cancelled syncs are how silos reform |
+| Sync discipline | Syncs held / syncs scheduled (your calendar, 4 weeks) | 4/4 or rescheduled same-week with both attendees; cancelled syncs are how silos reform |
 | Joint decisions | Scope changes decided jointly with written output / scope changes raised | Trending to 100%; unilateral scope accepts are logged as process defects, not blamed |
 
 **Insight:** collaboration is joint ownership of two questions, asked continuously: are we building the right thing, and can we deliver it well? The BA protects "right thing" (evidence: user feedback, outcome metrics); the PM protects "deliverable" (evidence: capacity, dependencies, remaining work). When either question goes unasked for weeks, the project optimizes one at the expense of the other.

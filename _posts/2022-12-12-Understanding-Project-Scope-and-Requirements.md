@@ -42,21 +42,21 @@ Scope and requirements are related but not interchangeable. **Scope** is the bou
 
 ## What is Project Scope?
 
-Project scope defines the boundaries of a project, outlining what is included and what is not. It helps project managers understand the purpose and goals of the project, as well as the specific deliverables that need to be produced. Constraints such as time, budget, and resources bound that scope — they are recorded alongside it, not part of the deliverables themselves.
+Project scope defines the boundaries of a project, outlining what is included and what is not. It helps project managers understand the purpose and goals of the project, as well as the specific deliverables that need to be produced. Constraints such as time, budget, and resources bound that scope; they are recorded alongside it, not treated as deliverables themselves.
 
 ## Why is Project Scope Important?
 
-A clear scope gives stakeholders a shared picture of what success includes — and excludes. That shared picture helps prevent misunderstandings that become delays and rework, and makes scope creep visible: new work can be compared against an agreed boundary instead of absorbed silently.
+A clear scope gives stakeholders a shared picture of what success includes, and what it excludes. That shared picture helps prevent misunderstandings that become delays and rework, and makes scope creep visible: new work can be compared against an agreed boundary instead of absorbed silently.
 
 ## How to Define Project Scope?
 
-The first step in defining project scope is to identify the project objectives, goals, and deliverables. You should also consider the project constraints, such as the project timeline, budget, and available resources. Once you have identified these elements, develop a scope statement covering boundaries, goals, and deliverables — with **exclusions written explicitly** ("this project will not do X") and key assumptions recorded. Then break the scope into work packages (see [Work Breakdown Structure](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/)) so it can be estimated and tracked.
+The first step in defining project scope is to identify the project objectives, goals, and deliverables. You should also consider the project constraints, such as the project timeline, budget, and available resources. Once you have identified these elements, develop a scope statement covering boundaries, goals, and deliverables, with **exclusions written explicitly** ("this project will not do X") and key assumptions recorded. Then break the scope into work packages (see [Work Breakdown Structure](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/)) so it can be estimated and tracked.
 
 Involve the project sponsor and the people who will do or receive the work. A scope statement written by one person is a draft, not an agreement.
 
 ## What are Project Requirements?
 
-Project requirements are the specific conditions a project deliverable must satisfy to meet the project objectives. They usually include **functional requirements** (what the system must do), **non-functional requirements** (quality attributes the system must meet — how well it performs, how secure and usable it is, its reliability and maintainability), and **constraints** (limits such as fixed dates, budget ceilings, platforms, or regulatory rules). The same distinction appears in [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/).
+Project requirements are the specific conditions a project deliverable must satisfy to meet the project objectives. They usually include **functional requirements** (what the system must do), **non-functional requirements** (quality attributes the system must meet: how well it performs, how secure and usable it is, its reliability and maintainability), and **constraints** (limits such as fixed dates, budget ceilings, platforms, or regulatory rules). The same distinction appears in [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/).
 
 ## Why are Project Requirements Important?
 
@@ -77,25 +77,25 @@ Effective requirements management requires careful planning, stakeholder involve
 
 ## Try it on your project (35 minutes)
 
-Draft a scope statement for a current project (label it "Project A"; generic deliverable names only). Keep scope (the boundary of work) and requirements (conditions deliverables must meet) in separate sections -- mixing them is how teams agree on a boundary but never on what "good" means:
+Draft a scope statement for a current project (label it "Project A"; generic deliverable names only). Keep scope (the boundary of work) and requirements (conditions deliverables must meet) in separate sections; mixing them is how teams agree on a boundary but never on what "good" means:
 
 **Scope statement**
 - Objective in one sentence, with its measure:
 - Deliverables included:
-- **Explicitly excluded** (write at least the items stakeholders most commonly assume are included -- exclusions are scope's immune system):
-- Constraints bounding the work (date, budget envelope, compliance) -- recorded *alongside* scope, not as deliverables:
+- **Explicitly excluded** (write at least the items stakeholders most commonly assume are included; exclusions are scope's immune system):
+- Constraints bounding the work (date, budget envelope, compliance), recorded *alongside* scope, not as deliverables:
 - Key assumptions, each with an owner:
 
 **Requirements sketch** (top 5): for each, condition + behavior + measure, linked forward to the WBS work package that will deliver it.
 
-### Illustrative example (fictional — format only)
+### Illustrative example (fictional, format only)
 
-**Scope statement — "Project A: Customer Portal Payment Update"**
+**Scope statement: "Project A: Customer Portal Payment Update"**
 
 - **Objective:** let registered customers pay an existing invoice online; example success measure: a customer completes payment without contacting support (define your own baseline and target).
 - **Deliverables included:** payment page, payment confirmation email, finance reconciliation report.
 - **Explicitly excluded:** saved-card vault, customer self-service refunds, mobile app payments.
-- **Constraints:** fixed launch window, existing payment provider, data-protection rules — recorded alongside scope, not as deliverables.
+- **Constraints:** fixed launch window, existing payment provider, data-protection rules, recorded alongside scope, not as deliverables.
 - **Key assumptions:** finance owns reconciliation sign-off (owner: finance lead).
 
 **Requirements sketch (illustrative):**
@@ -113,7 +113,7 @@ The numbers and system names above are illustrative placeholders, not benchmarks
 | Boundary explicitness | Exclusions written (count) and assumptions owned (count / total assumptions) | Exclusions present and agreed; every assumption has an owner |
 | Scope-requirement trace | Top requirements linked to a WBS package / 5 | 5/5 linked; an unlinked requirement is either out of scope or missing a package |
 
-**Insight:** constraints (time, budget, resources) bound scope -- they are not scope. And scope creep becomes debatable only against a written boundary: "which exclusion does this new idea violate, or which requirement does it change?" is a five-minute conversation with this statement on the table, and a five-week argument without it.
+**Insight:** constraints (time, budget, resources) bound scope; they are not scope. And scope creep becomes debatable only against a written boundary: "which exclusion does this new idea violate, or which requirement does it change?" is a five-minute conversation with this statement on the table, and a five-week argument without it.
 
 ## Sources and further reading
 
@@ -125,3 +125,4 @@ The numbers and system names above are illustrative placeholders, not benchmarks
 - ISO/IEC/IEEE 29148 (requirements engineering) — reference standard if your organization mandates formal requirements conformance.
 
 {% include blog-footer.html %}
+%}

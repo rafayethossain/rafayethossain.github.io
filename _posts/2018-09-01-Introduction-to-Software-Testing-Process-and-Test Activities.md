@@ -97,7 +97,7 @@ ISTQB names similar work differently, which is why guides do not always match wo
 
 ### Phase 6: Test Cycle Closure
 
-**Goal:** To formally conclude the testing process, evaluate the overall testing effort, and prepare a comprehensive report for stakeholders.
+**Goal:** To formally conclude the testing process, evaluate the overall testing effort, and prepare a complete report for stakeholders.
 
 **Activities:** Evaluate Test Cycle Completion, Prepare Test Summary Report, Archive Test Artifacts, Conduct Lessons Learned Meeting, Handover Documentation.
 
@@ -117,7 +117,7 @@ Read the six phases above as the right side of a V. On the left (development) si
 | Architecture / module design | Integration testing | Do the assembled modules interface as designed? |
 | Module design | Unit testing | Does each module do what its design specifies? |
 
-Why bother drawing the V? Four payoffs, especially where failure is expensive: test planning starts at requirements time (not after code); verification happens at every level, not only at the end; traceability runs down one side and up the other (requirement -> acceptance test is a straight line); and entry/exit criteria per level become concrete ("no integration testing until module tests pass their exit criteria"). UAT itself differs from earlier levels in who decides (customers/end users, against business requirements and real scenarios, in a realistic environment) -- unit through system testing ask "does it work as built?", UAT asks "is it what we asked for, and can we accept it?"
+Why bother drawing the V? Four payoffs, especially where failure is expensive: test planning starts at requirements time (not after code); verification happens at every level, not only at the end; traceability runs down one side and up the other (requirement -> acceptance test is a straight line); and entry/exit criteria per level become concrete ("no integration testing until module tests pass their exit criteria"). UAT itself differs from earlier levels in who decides (customers/end users, against business requirements and real scenarios, in a realistic environment). Unit through system testing ask "does it work as built?"; UAT asks "is it what we asked for, and can we accept it?"
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 360" width="680" role="img" aria-label="V-model diagram: development goes down Requirements, System design, Architecture design, Module design on the left; testing comes up Unit, Integration, System, Acceptance on the right. Each development level pairs horizontally with its test partner." style="max-width:100%;height:auto">
@@ -165,7 +165,7 @@ Why bother drawing the V? Four payoffs, especially where failure is expensive: t
 
 Implementing the STLC offers significant advantages:
 
-*   **Improved Quality:** A defined process makes testing more thorough and consistent, which helps quality — it does not guarantee it.
+*   **Improved Quality:** A defined process makes testing more thorough and consistent, which helps quality, but it does not guarantee it.
 *   **Reduced Costs:** Defects found early usually need less rework than defects found after release. The saving depends on the project; treat it as a direction, not a fixed multiplier.
 *   **Enhanced Efficiency:** Provides a structured approach, optimizing testing efforts.
 *   **Better Planning:** Facilitates accurate test planning and resource allocation.
@@ -192,7 +192,7 @@ A1: Yes. In Agile the same activities shrink into each sprint or release: accept
 A2: SDLC (Software Development Life Cycle) is the overall process of software development, while STLC (Software Testing Life Cycle) is a subset of SDLC, focusing specifically on testing activities.
 
 **Q3: How do I measure the success of my STLC implementation?**
-A3: Pick a small set and define each one. Escaped defects (production defects found by users) trending down is a strong signal. Requirements coverage from the RTM — the share of requirements with executed, passing tests — shows breadth. Defects found by phase show whether early checks are catching problems sooner. Be careful with pass rate or code-coverage percentages alone: both can look healthy while important risks remain untested.
+A3: Pick a small set and define each one. Escaped defects (production defects found by users) trending down is a strong signal. Requirements coverage from the RTM (the share of requirements with executed, passing tests) shows breadth. Defects found by phase show whether early checks are catching problems sooner. Be careful with pass rate or code-coverage percentages alone: both can look healthy while important risks remain untested.
 
 
 ## Where AI fits in the STLC (2026 update)
@@ -228,11 +228,11 @@ Artifacts: ...
 - The phase owner has reviewed every AI-drafted finding against its source.
 - No status, pass/fail result, or gate approval is generated without evidence.
 - Inputs are sanitized and the approved tool is recorded.
-- Track setup, prompting, review, and rework time, not just drafting time.
+- Track setup, prompting, review, and rework time, not merely drafting time.
 
 ## Try it on your project (30 minutes)
 
-Map your most recent release (call it "Release A" -- no real names or dates needed) onto the life cycle. For each phase, record the artifact that proves the phase happened and whether its entry criteria were actually met before work started.
+Map your most recent release (call it "Release A"; no real names or dates needed) onto the life cycle. For each phase, record the artifact that proves the phase happened and whether its entry criteria were actually met before work started.
 
 | Phase | Artifact produced (name or "none") | Entry criteria met? (y/n) | Gap carried into next phase |
 |---|---|---|---|
@@ -243,18 +243,18 @@ Map your most recent release (call it "Release A" -- no real names or dates need
 | Test execution | | | |
 | Test closure | | | |
 
-Then pick the single largest gap and write the smallest fix for the next release -- for example, "no entry check on environment readiness; add a 5-item readiness confirmation to the execution kickoff."
+Then pick the single largest gap and write the smallest fix for the next release; for example, "no entry check on environment readiness; add a 5-item readiness confirmation to the execution kickoff."
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Artifact completeness | Phases with a produced artifact / 6 phases | 6/6, or a conscious "not applicable because…" per gap |
 | Entry-criteria failures | Phases started without entry criteria met (count) | Trending to 0; every failure has a named cause |
 
-**Insight:** a requirements traceability matrix is drafted early and finalized when test design completes -- not reconstructed at closure. A matrix built at the end only proves someone can draw lines after the fact; built during design, it exposes uncovered requirements while covering them is still cheap.
+**Insight:** a requirements traceability matrix is drafted early and finalized when test design completes, not reconstructed at closure. A matrix built at the end only proves someone can draw lines after the fact; built during design, it exposes uncovered requirements while covering them is still cheap.
 
 ## Sources
 
-- ISTQB Glossary (official API, glossary.istqb.org), checked on 2026-12-12 — entry criteria, exit criteria, test planning, test control, test analysis, test design, test implementation, test execution, and test completion definitions are paraphrased here. <https://glossary.istqb.org/en/search>
-- Atlassian, "Software testing in continuous delivery" — how testing activities run inside a delivery pipeline week to week. <https://www.atlassian.com/continuous-delivery/software-testing>
+- ISTQB Glossary (official API, glossary.istqb.org), checked on 2026-12-12: entry criteria, exit criteria, test planning, test control, test analysis, test design, test implementation, test execution, and test completion definitions are paraphrased here. <https://glossary.istqb.org/en/search>
+- Atlassian, "Software testing in continuous delivery": how testing activities run inside a delivery pipeline week to week. <https://www.atlassian.com/continuous-delivery/software-testing>
 
 {% include blog-footer.html %}

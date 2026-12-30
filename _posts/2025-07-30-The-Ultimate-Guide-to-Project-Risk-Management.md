@@ -32,7 +32,7 @@ topic: "Project Management"
 
 A supplier misses a delivery date by two weeks. If the team recorded that risk with an owner and a fallback supplier in week one, it becomes a schedule adjustment; if they find out on the delivery day, it becomes a crisis. That difference is project risk management: identify uncertain events, analyze likelihood and impact, plan responses with owners, and review as facts change.
 
-The process covers threats and opportunities. Done lightly ? one register, reviewed regularly ? it prevents surprises; done as paperwork theater it prevents nothing. This guide gives the full process in proportionate form.
+The process covers threats and opportunities. Done lightly (one register, reviewed regularly), it prevents surprises; done as paperwork theater, it prevents nothing. This guide gives the full process in proportionate form.
 
 ## What is Project Risk?
 
@@ -55,7 +55,7 @@ This initial step involves recognizing and documenting all potential risks that 
 *   **Stakeholder Interviews:** Ask key stakeholders about their concerns and potential risks.
 *   **Reviewing Project Documentation:** Analyze project plans, scope, objectives, and deliverables to pinpoint areas of uncertainty.
 
-**Output:** A comprehensive list of identified risks, often recorded in a **risk register**. The risk register typically includes fields for the risk description, likelihood, impact, owner, response, and status.
+**Output:** A full list of identified risks, often recorded in a **risk register**. The risk register typically includes fields for the risk description, likelihood, impact, owner, response, and status.
 
 ### Step 2: Risk Analysis
 
@@ -63,14 +63,14 @@ Once risks are identified, the next step is to analyze their potential impact an
 
 *   **Likelihood:** The probability of the risk event happening (e.g., low, medium, high).
 *   **Impact:** The potential effect the risk would have on project objectives (e.g., schedule delays, cost overruns, quality issues) if it materializes.
-*   **Qualitative Analysis:** Assessing likelihood and impact on a defined low/medium/high scale -- define what each band means in days, cost, or quality before rating, or ratings drift between raters.
+*   **Qualitative Analysis:** Assessing likelihood and impact on a defined low/medium/high scale: define what each band means in days, cost, or quality before rating, or ratings drift between raters.
 *   **Quantitative Analysis:** For more critical risks, this involves numerical analysis to determine the financial or schedule impact.
 
 ### Step 3: Risk Evaluation & Prioritization
 
 After analysis, risks are evaluated and prioritized to determine which ones require the most attention.
 
-*   **Risk matrix:** Plots likelihood vs impact for prioritization. Caveat: multiplying ordinal labels (low/med/high scored 1-3) produces pseudo-numbers -- use the matrix to order discussion, define each band in concrete terms (for example impact bands tied to days/cost), and record reasoning.
+*   **Risk matrix:** Plots likelihood vs impact for prioritization. Caveat: multiplying ordinal labels (low/med/high scored 1-3) produces pseudo-numbers; use the matrix to order discussion, define each band in concrete terms (for example impact bands tied to days/cost), and record reasoning.
 *   **Prioritization:** Risks are typically categorized as high, medium, or low priority, allowing the project manager to focus resources on the most significant threats and opportunities.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
@@ -99,8 +99,8 @@ This step involves developing strategies and action plans to address the identif
 **Strategies for Threats (Negative Risks):**
 *   **Avoid:** Eliminate the threat entirely by changing the project plan, scope, or objectives.
 *   **Mitigate:** Reduce the probability or impact of the risk to an acceptable level.
-*   **Transfer:** Shift financial/coverage consequences to a third party (e.g., insurance) -- accountability for delivery usually stays with you, and contracts never transfer reputation.
-*   **Accept:** Decide consciously to live with the risk -- actively (monitor with a trigger and contingency) or passively (no plan). Record which, and why.
+*   **Transfer:** Shift financial/coverage consequences to a third party (e.g., insurance); accountability for delivery usually stays with you, and contracts never transfer reputation.
+*   **Accept:** Decide consciously to live with the risk, either actively (monitor with a trigger and contingency) or passively (no plan). Record which, and why.
 
 **Strategies for Opportunities (Positive Risks):**
 *   **Exploit:** Take action to ensure the opportunity occurs and its benefits are realized.
@@ -143,7 +143,7 @@ For related practices, see [schedule risk and the critical path](/critical-path-
 
 ## Try it on your project (45 minutes, then monthly)
 
-Build or refresh a risk register for your current project (generic risk descriptions and role owners only -- no real names, systems, clients, or confidential figures). Define your bands *first*, in concrete terms tied to your project (for example: Impact high = slips the committed milestone or exceeds the contingency the sponsor agreed; Probability high = has already happened twice this project, or a named dependency confirms it -- write your own definitions):
+Build or refresh a risk register for your current project, with generic risk descriptions and role owners only (no real names, systems, clients, or confidential figures). Define your bands *first*, in concrete terms tied to your project (for example: Impact high = slips the committed milestone or exceeds the contingency the sponsor agreed; Probability high = has already happened twice this project, or a named dependency confirms it; write your own definitions):
 
 | ID | Risk / opportunity (cause -> event -> consequence) | Probability band + reasoning | Impact band + reasoning | Owner (role) | Response (threat: avoid/mitigate/transfer/accept; opportunity: exploit/enhance/share/accept) | Trigger | Contingency | Review date |
 |---|---|---|---|---|---|---|---|---|
@@ -153,13 +153,20 @@ Build or refresh a risk register for your current project (generic risk descript
 | R3 | | | | | | | | |
 | O1 | | | | | | | | |
 
-Two honesty rules while filling it: (1) multiplying ordinal labels (1-3 x 1-3) produces pseudo-numbers -- use scores only to order discussion, with reasoning recorded beside every rating; (2) "accept" must say *active* (monitor with trigger + contingency) or *passive* (consciously no plan) -- and transfer shifts financial coverage, never delivery accountability.
+Two honesty rules while filling it: (1) multiplying ordinal labels (1-3 x 1-3) produces pseudo-numbers; use scores only to order discussion, with reasoning recorded beside every rating; (2) "accept" must say *active* (monitor with trigger + contingency) or *passive* (consciously no plan); and transfer shifts financial coverage, never delivery accountability.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Register completeness | Rows with all fields filled (especially trigger + contingency) / total rows | 100%; rows missing triggers are not yet managed risks |
-| Review discipline | Reviews held / reviews scheduled (monthly minimum habit) | 100% held; stale registers are archaeology -- at each review, close dead risks and add new ones |
+| Review discipline | Reviews held / reviews scheduled (monthly minimum habit) | 100% held; stale registers are archaeology; at each review, close dead risks and add new ones |
 
-**Insight:** effective risk management is proportionate: one living register, reviewed on cadence, beats a comprehensive document nobody opens. And effectiveness is judged retrospectively -- major risks caught early, responses triggered on time, foreseeable-but-unowned issues (there should be none) -- not by comparing outcomes "with and without" the plan, a comparison no single project can honestly make.
+**Insight:** effective risk management is proportionate: one living register, reviewed on cadence, beats a long document nobody opens. And effectiveness is judged retrospectively: major risks caught early, responses triggered on time, foreseeable-but-unowned issues (there should be none), not by comparing outcomes "with and without" the plan, a comparison no single project can honestly make.
+
+## Sources and further reading
+
+- [How to Identify and Manage Project Risk as a Beginner](/2023-01-12-How-to-Identify-and-Manage-Project-Risk-as-a-Beginner/)
+- [Project Monitoring and Control: A Practical Guide](/project-monitoring-control-guide/)
+- [A Beginner's Guide to Developing and Managing a Project Budget](/2023-01-10-How-to-Develop-and-Manage-a-Project-Budget-for-as-a-Beginner/)
+- [The Critical Path Method (CPM)](/critical-path-method-guide/)
 
 {% include blog-footer.html %}

@@ -40,11 +40,9 @@ If you're not sure when to use each document, these guides help: [Software Testi
 
 
 
-## What Makes Test Documentation Your Project's Lifeline?
+## Why Test Documentation Matters
 
-Test documentation isn't just paperwork. It's your safety net.
-
-Think of it as your project's GPS system. Without it, you're driving blind through complex software releases, hoping you'll somehow reach your destination without crashing.
+Test documentation records what you planned to test, what you found, and what was agreed. Without it, decisions during a release rest on memory and guesswork.
 
 **Professional test documentation serves as:**
 - Your team's knowledge repository when key members are unavailable
@@ -79,7 +77,7 @@ Strategy comes first; the plan turns it into project specifics. See [How to Crea
 
 ### 3. **Test Plan Document**
 
-This comprehensive document transforms your strategy into actionable steps.
+This detailed template turns your strategy into actionable steps.
 
 **Must-have sections:**
 - Scope definition and feature coverage
@@ -100,7 +98,7 @@ This critical document ensures no requirements slip through the cracks.
 Scenarios describe what users actually do with your software in realistic situations. A scenario names the situation and intended outcome; a test case (next) turns it into executable steps, data, and expected results.
 
 **Best practices:**
-- Focus on end-user workflows, not just features
+- Focus on end-user workflows, not features alone
 - Include both positive and negative scenarios
 - Consider edge cases and boundary conditions
 
@@ -136,7 +134,7 @@ Effective bug reports turn chaos into actionable development tasks.
 These high-level reports keep stakeholders informed and confident.
 
 **Key metrics to include:**
-- Test execution progress and coverage (state which coverage: requirements traced and executed, or code coverage — they answer different questions)
+- Test execution progress and coverage (state which coverage: requirements traced and executed, or code coverage; they answer different questions)
 - Defect discovery and resolution trends
 - Risk assessment and go/no-go recommendations
 
@@ -225,7 +223,7 @@ Template: ...
 
 ## Try it on your project (30 minutes)
 
-Use the starter templates above on a miniature slice of your own work (anonymize: "Requirement A", "Test case TC-1" -- no real project names or links):
+Use the starter templates above on a miniature slice of your own work (anonymize: "Requirement A", "Test case TC-1"; no real project names or links):
 
 1. Enter three requirements from a current feature into the RTM starter: ID, source, test case link, status.
 2. Write two test cases in the test-case starter for the first requirement, one positive and one negative.
@@ -234,9 +232,16 @@ Use the starter templates above on a miniature slice of your own work (anonymize
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Template completeness | Required fields filled / total required fields across both templates | 3/3 requirements traced; 2/2 test cases complete |
-| Orphan requirements | Requirements with no linked test case (count) | 0 in your slice -- or a dated plan to cover each orphan |
-| Dead columns | Columns with no decision attached (count) | 0 retained -- cut or justify each one |
+| Orphan requirements | Requirements with no linked test case (count) | 0 in your slice, or a dated plan to cover each orphan |
+| Dead columns | Columns with no decision attached (count) | 0 retained; cut or justify each one |
 
-**Insight:** a template earns its fields by feeding decisions: traceability feeds coverage judgments, status feeds gate reviews, severity rationale feeds triage. Fields collected "because the template has them" become copy-paste theater within one release cycle -- prune them while the template is still starter-sized.
+**Insight:** a template earns its fields by feeding decisions: traceability feeds coverage judgments, status feeds gate reviews, severity rationale feeds triage. Fields collected "because the template has them" become copy-paste theater within one release cycle; prune them while the template is still starter-sized.
+
+## Sources and further reading
+
+- ISTQB Glossary: definitions of testing terms used in these templates. <https://glossary.istqb.org/en/search>
+- [How to Create a Test Plan That Actually Helps the Team](/create-comprehensive-test-plan/): what a useful test plan contains.
+- [How to Write Test Cases](/how-to-write-test-cases-guide/): the fields behind the test case template.
+- [How to Write a Bug Report Developers Will Actually Use](/how-to-write-effective-bug-report/): the fields behind the bug report template.
 
 {% include blog-footer.html %}

@@ -42,7 +42,7 @@ Agile project management offers several benefits for software development projec
 
 ### Faster time-to-market:
 
-Delivering small increments early *can* shorten time to first value — if scope, feedback, and release mechanics are ready. It is not automatic.
+Delivering small increments early *can* shorten time to first value, provided scope, feedback, and release mechanics are ready. It is not automatic.
 
 ### Improved quality:
 
@@ -101,7 +101,7 @@ There are several Agile frameworks that project managers can use to implement Ag
 
 1.  **Scrum:**
     *   **Overview:** Scrum is an iterative framework that uses fixed-length sprints (one month or less) to deliver increments of working software. See the [official Scrum Guide](https://scrumguides.org/scrum-guide.html) and this site's [Scrum in a nutshell](/agile-scrum-in-a-nutshell/) overview.
-    *   **Key Elements:** Accountabilities (Product Owner, Scrum Master, Developers — one Scrum Team, no sub-teams), events (Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective), and artifacts with commitments (Product Backlog/Product Goal, Sprint Backlog/Sprint Goal, Increment/Definition of Done).
+    *   **Key Elements:** Accountabilities (Product Owner, Scrum Master, Developers; one Scrum Team, no sub-teams), events (Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective), and artifacts with commitments (Product Backlog/Product Goal, Sprint Backlog/Sprint Goal, Increment/Definition of Done).
 
 2.  **Kanban:**
     *   **Overview:** A visual system for managing work that emphasizes continuous flow and limiting work in progress. It uses a **Kanban board** to visualize tasks and their progress.
@@ -154,7 +154,7 @@ To address these challenges, project managers should build trust and collaborati
 Run one real sprint-planning session shape on a backlog slice from your current work (story titles anonymized as "Story 1...8" with sizes in your team's own units):
 
 1. **Sprint Goal first:** the Product Owner proposes why this sprint is valuable; the team agrees one sentence as the Sprint Goal. Write it before selecting any story.
-2. **What can be Done:** Developers (not the PO or BA) select and size items, forecasting from past performance and capacity -- write the forecast basis beside the selection.
+2. **What can be Done:** Developers (not the PO or BA) select and size items, forecasting from past performance and capacity; write the forecast basis beside the selection.
 3. **How:** Developers sketch the plan to reach the Definition of Done, breaking items into day-sized tasks where useful.
 
 | Planning output | Present? (y/n) | Evidence (where written) |
@@ -167,9 +167,16 @@ Run one real sprint-planning session shape on a backlog slice from your current 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Commitment completeness | Outputs present / 4 rows | 4/4 before the sprint starts; a missing Sprint Goal is the first fix |
-| Forecast honesty | Stories completed by sprint end / stories forecast (your last 3 sprints, counts only) | Trending toward a stable ratio you can plan with -- not 100% by heroic overtime |
+| Forecast honesty | Stories completed by sprint end / stories forecast (your last 3 sprints, counts only) | Trending toward a stable ratio you can plan with, not 100% by heroic overtime |
 
-**Insight:** planning answers three questions in order -- why is this sprint valuable (goal), what can be done (selection with commitments), how (the build plan). Teams that start from the backlog list and never write the goal get busy sprints that deliver motion instead of value; the goal is what lets scope be clarified or renegotiated mid-sprint without the sprint collapsing.
+**Insight:** planning answers three questions in order: why is this sprint valuable (goal), what can be done (selection with commitments), and how (the build plan). Teams that start from the backlog list and never write the goal get busy sprints that deliver motion instead of value; the goal is what lets scope be clarified or renegotiated mid-sprint without the sprint collapsing.
+
+## Sources and further reading
+
+- [Agile Scrum in a Nutshell](/agile-scrum-in-a-nutshell/)
+- [Agile vs. Waterfall: Choosing the Right Methodology](/2022-11-28-Agile-vs-Waterfall-Choosing-the-Right-Methodology-for-Your-Project/)
+- [How to Write SMART User Stories and Epics](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/)
+- [The Business Analyst's Guide to Agile Methodologies](/the-business-analysts-guide-to-agile-methodologies/)
 
 {% include blog-footer.html %}
 

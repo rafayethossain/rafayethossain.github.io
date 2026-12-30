@@ -32,23 +32,23 @@ categories: [project management]
 canonical_url: "https://rafayethossain.github.io/2022-12-01-Achieving-Project-Success-with-DMAIC-Methodology/"
 meta_keywords: "achieving project success with dmaic methodology - a beginners guide, project management, project manager"
 ---
-DMAIC is a Six Sigma improvement methodology — Define, Measure, Analyze, Improve, Control — for fixing an *existing* process whose results disappoint. It is not a general lifecycle for building a new website from scratch: use project management to launch, then DMAIC when a launched process (checkout conversion, ticket handling, returns) underperforms and you need evidence before changing it.
+DMAIC is a Six Sigma improvement methodology (Define, Measure, Analyze, Improve, Control) for fixing an *existing* process whose results disappoint. It is not a general lifecycle for building a new website from scratch: use project management to launch, then DMAIC when a launched process (checkout conversion, ticket handling, returns) underperforms and you need evidence before changing it.
 
 This guide walks through each phase using one running example: improving an ecommerce website's checkout conversion.
 
 
-## The core is DMA -- then the path splits
+## The core is DMA, then the path splits
 
-Six Sigma is a statistical quality strategy built on three core steps that apply to every project: **Define** the customer requirements and goals, **Measure** the existing process and its output to learn the current quality level, and **Analyze** the defect data to find the vital few causes. Its quality target is at most **3.4 defects per million opportunities** -- where an "opportunity" is each chance for a defect (per transaction, per field, per step, defined by you before counting).
+Six Sigma is a statistical quality strategy built on three core steps that apply to every project: **Define** the customer requirements and goals, **Measure** the existing process and its output to learn the current quality level, and **Analyze** the defect data to find the vital few causes. Its quality target is at most **3.4 defects per million opportunities**, where an "opportunity" is each chance for a defect (per transaction, per field, per step, defined by you before counting).
 
 Then the method splits by what you are doing:
 
 | Situation | Added steps | Name |
 |---|---|---|
-| Improving an *existing* process | Improve (remove root causes), Control (hold the gains) | DMAIC -- the rest of this guide |
+| Improving an *existing* process | Improve (remove root causes), Control (hold the gains) | DMAIC, covered in the rest of this guide |
 | Creating a *new* process | Design (prevent root causes by design), Verify (confirm the design meets requirements) | DMADV |
 
-Statistical SQA fits inside Measure and Analyze: (1) collect and categorise every error/defect, (2) trace each to its underlying cause (incomplete specification, misread communication, design logic error, violated standard, and so on), (3) apply the Pareto principle -- roughly 80% of defects typically trace to about 20% of causes -- to isolate the vital few, and (4) correct those causes, then re-measure to confirm. Fixing the vital few first is why this sequence beats generic "try harder" quality drives.
+Statistical SQA fits inside Measure and Analyze: (1) collect and categorise every error/defect, (2) trace each to its underlying cause (incomplete specification, misread communication, design logic error, violated standard, and so on), (3) apply the Pareto principle (roughly 80% of defects typically trace to about 20% of causes) to isolate the vital few, and (4) correct those causes, then re-measure to confirm. Fixing the vital few first is why this sequence beats generic "try harder" quality drives.
 
 ## Define
 
@@ -76,7 +76,7 @@ The second step is to measure the current state of the checkout process. Identif
 <text x="90" y="30" font-size="12" style="fill:var(--color-text-muted)">Defects (bars) · cumulative share (line)</text>
 <text x="360" y="300" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)">Cause category (illustrative assumed counts, total 103)</text>
 </svg>
-<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Pareto illustration with assumed counts: the first three causes reach about 85% cumulative — the vital few to correct first. Replace with your categorized defect data from the Measure phase.</figcaption>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Pareto illustration with assumed counts: the first three causes reach about 85% cumulative; these are the vital few to correct first. Replace with your categorized defect data from the Measure phase.</figcaption>
 </figure>
 
 ## Analyze
@@ -102,13 +102,13 @@ The final step is to control the improved process so the gain holds. Track the K
 
 ## DMADV: designing a new process or product that does not exist yet
 
-DMAIC assumes a process already exists and disappoints. When there is nothing to measure yet -- a new product, service, or workflow being created -- the path after Analyze is **Design** and **Verify** (DMADV):
+DMAIC assumes a process already exists and disappoints. When there is nothing to measure yet (a new product, service, or workflow being created), the path after Analyze is **Design** and **Verify** (DMADV):
 
-1. **Define** -- as in DMAIC: customer requirements translated into Critical-to-Quality (CTQ) characteristics with measurable targets, project charter, and scope.
-2. **Measure** -- establish the measurement system for those CTQs and benchmark what comparable existing solutions achieve (your target must come from customer evidence and benchmarks, not aspiration).
-3. **Analyze** -- generate and evaluate design concepts against the CTQs; assess risks (failure modes, technical feasibility) before committing to one concept.
-4. **Design** -- develop the detailed design, then simulate, prototype, or pilot it at small scale; iterate on the design where the pilot misses CTQ targets.
-5. **Verify** -- demonstrate at pilot or production scale that the design meets its CTQ targets with capable measurements, then hand over a control plan (the Control discipline from DMAIC takes over from here).
+1. **Define**: as in DMAIC: customer requirements translated into Critical-to-Quality (CTQ) characteristics with measurable targets, project charter, and scope.
+2. **Measure**: establish the measurement system for those CTQs and benchmark what comparable existing solutions achieve (your target must come from customer evidence and benchmarks, not aspiration).
+3. **Analyze**: generate and evaluate design concepts against the CTQs; assess risks (failure modes, technical feasibility) before committing to one concept.
+4. **Design**: develop the detailed design, then simulate, prototype, or pilot it at small scale; iterate on the design where the pilot misses CTQ targets.
+5. **Verify**: demonstrate at pilot or production scale that the design meets its CTQ targets with capable measurements, then hand over a control plan (the Control discipline from DMAIC takes over from here).
 
 | | DMAIC | DMADV |
 |---|---|---|
@@ -118,9 +118,9 @@ DMAIC assumes a process already exists and disappoints. When there is nothing to
 | Ending state | Improved process under statistical control | Verified design launched with a control plan |
 | Typical failure if misapplied | Redesigning around a process nobody has measured | "Improving" a process that was never baselined to begin with |
 
-*Hypothetical illustration:* a company designing a brand-new digital onboarding flow (nothing to DMAIC yet) would define completion-time and error-rate CTQs from customer research, benchmark comparable flows, analyze concept risks, design and pilot the flow on a small cohort, and verify completion/error targets in the pilot before full launch. Any numbers in such a pilot are the company's own measurements -- set targets from its CTQs and benchmarks, never from a blog's example.
+*Hypothetical illustration:* a company designing a brand-new digital onboarding flow (nothing to DMAIC yet) would define completion-time and error-rate CTQs from customer research, benchmark comparable flows, analyze concept risks, design and pilot the flow on a small cohort, and verify completion/error targets in the pilot before full launch. Any numbers in such a pilot are the company's own measurements; set targets from its CTQs and benchmarks, never from a blog's example.
 
-**Choosing between them:** if you can measure a current process's output, you are in DMAIC territory. If the honest answer to "what is the current defect rate?" is "there is no current process," you are in DMADV territory -- and skipping Define/Measure/Analyze because they feel slow is how new designs launch unverified.
+**Choosing between them:** if you can measure a current process's output, you are in DMAIC territory. If the honest answer to "what is the current defect rate?" is "there is no current process," you are in DMADV territory. Skipping Define/Measure/Analyze because they feel slow is how new designs launch unverified.
 
 ## Worked example (hypothetical)
 
@@ -158,11 +158,11 @@ DMAIC is useful when you need to improve an existing process with evidence, not 
 
 ## Try it on your project (45 minutes)
 
-DMAIC improves an *existing* process -- so pick one running process in your work that underperforms (label it "Process A"; aggregate counts only, no real names, systems, or customer data) and work the first two phases properly:
+DMAIC improves an *existing* process, so pick one running process in your work that underperforms (label it "Process A"; aggregate counts only, no real names, systems, or customer data) and work the first two phases properly:
 
 **Define:** write a one-paragraph problem statement (process, defect measure, business impact in your own terms) and a scope boundary (what is in, what is explicitly out).
 
-**Measure:** for your defect measure, write an operational definition a second person could apply identically (what counts, what does not, where the data comes from). Then take a baseline sample and validate the measurement itself before trusting it -- for web/analytics data that means tracking checks and spot-verifying records; the manufacturing analogue is gauge repeatability. Record sample size and period.
+**Measure:** for your defect measure, write an operational definition a second person could apply identically (what counts, what does not, where the data comes from). Then take a baseline sample and validate the measurement itself before trusting it; for web/analytics data that means tracking checks and spot-verifying records; the manufacturing analogue is gauge repeatability. Record sample size and period.
 
 | Phase output | Your entry |
 |---|---|
@@ -177,6 +177,13 @@ DMAIC improves an *existing* process -- so pick one running process in your work
 | Definition reproducibility | A colleague counting 10 sample cases with your definition vs your counts (agreements / 10) | High agreement; disagreements named and definition clarified |
 | Baseline integrity | Sample size and period stated, validation checks listed | Baseline is trustworthy enough to judge Analyze/Improve against |
 
-**Insight:** DMAIC is for fixing a launched process whose results disappoint -- not a lifecycle for building something new (use project management to launch, DMAIC when the launched process underperforms). And set improvement targets from your baseline, capacity, and seasonality; a round percentage copied from a blog is a guess, however confidently formatted.
+**Insight:** DMAIC is for fixing a launched process whose results disappoint, not a lifecycle for building something new (use project management to launch, DMAIC when the launched process underperforms). And set improvement targets from your baseline, capacity, and seasonality; a round percentage copied from a blog is a guess, however confidently formatted.
+
+## Sources and further reading
+
+- [Project Monitoring and Control: A Practical Guide](/project-monitoring-control-guide/)
+- [How to Measure Project Success: 5 Practical Metrics](/2023-01-14-How-to-Evaluate-Project-Sucess-as-a-Beginner-Project-Manager/)
+- [The Ultimate Guide to Project Risk Management](/project-risk-management-guide/)
+- [Project Management Beginner's Guide](/2022-10-10-Project-Management-Beginner's-Guide/)
 
 {% include blog-footer.html %}

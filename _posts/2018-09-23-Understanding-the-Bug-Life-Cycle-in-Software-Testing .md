@@ -45,14 +45,14 @@ New → Triage → Assigned / In progress → Fixed → Retest → Closed
                           ↑________ Reopen ________|
 ```
 
-At triage — or later, when discovered — a defect can also exit as **Duplicate** (link to the original), **Deferred** (owner + review date recorded), or **Not a bug / Enhancement** (reclassified).
+At triage, or later when discovered, a defect can also exit as **Duplicate** (link to the original), **Deferred** (owner + review date recorded), or **Not a bug / Enhancement** (reclassified).
 
 ### New/Open Status
 
 This is the initial stage in the Bug Life Cycle. It begins when a test engineer or end-user discovers a defect and logs it into a bug tracking system (e.g., Jira, Bugzilla, Azure DevOps). At this point, the bug is typically given a 'New' status. Key actions in this stage include:
 
 *   **Bug Discovery & Reporting**: The tester identifies an anomaly, gathers relevant information (steps to reproduce, expected vs. actual results, environment details, screenshots/videos), and creates a detailed bug report.
-*   **Initial Review & Validation**: Triage — usually the tester, a developer or team lead, and the product owner together — confirms it is a defect (not a duplicate or misunderstanding) and sets initial severity and priority.
+*   **Initial Review & Validation**: Triage (usually the tester, a developer or team lead, and the product owner together) confirms it is a defect (not a duplicate or misunderstanding) and sets initial severity and priority.
 *   **Status Transition**: If validated, the bug's status transitions to 'Open' or 'Active,' signifying that it's a confirmed issue ready for further action. It's now in the queue for a developer to investigate and resolve. At this point, it might also be assigned to a specific developer or development team, or remain unassigned until a team lead allocates it.
 
 ### Assigned Status
@@ -69,7 +69,7 @@ Once a bug is assigned, the developer begins working on its resolution. During t
 
 ### Retest/Verify Status
 
-After the developer marks a bug as 'Fixed', it moves to the 'Retest/Verify' stage. Here, the QA tester re-examines the functionality to confirm that the bug has indeed been resolved and that no new issues (regressions) have been introduced. This involves executing the original test case that identified the bug, along with any related test cases. If the expected behavior now passes in the same setup, the bug can proceed to the 'Closed' stage. "Cannot reproduce today" in a different setup is not enough — note the build and conditions you tested. If the bug is still present, it will be reopened and sent back to the developer.
+After the developer marks a bug as 'Fixed', it moves to the 'Retest/Verify' stage. Here, the QA tester re-examines the functionality to confirm that the bug has indeed been resolved and that no new issues (regressions) have been introduced. This involves executing the original test case that identified the bug, along with any related test cases. If the expected behavior now passes in the same setup, the bug can proceed to the 'Closed' stage. "Cannot reproduce today" in a different setup is not enough; note the build and conditions you tested. If the bug is still present, it will be reopened and sent back to the developer.
 
 ### Reopen Status
 
@@ -97,7 +97,7 @@ When a bug is rejected, the developer should provide a clear explanation for the
 
 ### Duplicate Status
 
-A bug is marked as 'Duplicate' when it is found to be identical to an issue that has already been reported and is either active, fixed, or closed. This often happens in larger projects with multiple testers or when different users encounter the same problem independently. When a bug is marked as duplicate, link it to the original report instead of working it separately — and add any new symptoms or evidence to the original, so nothing is lost. This helps in maintaining a clean bug tracking system and avoids redundant efforts.
+A bug is marked as 'Duplicate' when it is found to be identical to an issue that has already been reported and is either active, fixed, or closed. This often happens in larger projects with multiple testers or when different users encounter the same problem independently. When a bug is marked as duplicate, link it to the original report instead of working it separately, and add any new symptoms or evidence to the original, so nothing is lost. This helps in maintaining a clean bug tracking system and avoids redundant efforts.
 
 ### Closed Status
 
@@ -129,7 +129,7 @@ To ensure a smooth and efficient bug life cycle, consider implementing these bes
 
 ## Measure the cycle, gently
 
-Track trends to improve the process — not to blame individuals:
+Track trends to improve the process, not to blame individuals:
 
 *   **Reopen rate:** defects reopened divided by defects closed in the period. A rising rate often means fixes were verified too narrowly or the root cause was missed.
 *   **Aging / work in progress:** how long bugs sit in New or Assigned. Long queues usually point to a triage or assignment bottleneck.
@@ -177,17 +177,17 @@ The life-cycle statuses above track a defect's journey, but the vocabulary under
 
 | Term | Meaning | Where it lives |
 |---|---|---|
-| Error (mistake) | A human action that produces something incorrect -- e.g., misreading a requirement | In a person's reasoning |
-| Fault (defect) | The incorrect step, instruction, or data that results -- e.g., code that checks `qty > 100` when the rule says "100 or more" | In the work product (code, design, document) |
-| Failure | The visible deviation when the fault executes -- e.g., an order of exactly 100 gets no discount | In running software, seen by user or tester |
+| Error (mistake) | A human action that produces something incorrect, e.g., misreading a requirement | In a person's reasoning |
+| Fault (defect) | The incorrect step, instruction, or data that results, e.g., code that checks `qty > 100` when the rule says "100 or more" | In the work product (code, design, document) |
+| Failure | The visible deviation when the fault executes, e.g., an order of exactly 100 gets no discount | In running software, seen by user or tester |
 
-Worked chain (invented illustration): the requirement says "discount for orders of 100 or more." A developer misreads it as "more than 100" (error), writes `if (qty > 100)` (fault), and an order of exactly 100 is charged full price (failure). Bug reports then enter the life cycle above at New. Two practical corollaries: fixing the *failure* without the *fault* (patching the symptom) guarantees recurrence; and root-cause work aims at the *error* (why was it misread -- ambiguous requirement? missing example?), which is where prevention lives. Note that textbooks vary in how they label these terms -- this blog follows the glossary definitions in [Software Testing Glossary: Common QA Terms Explained](/the-ultimate-software-testing-glossary/); align your team's tracker vocabulary to one consistent set and write it down.
+Worked chain (invented illustration): the requirement says "discount for orders of 100 or more." A developer misreads it as "more than 100" (error), writes `if (qty > 100)` (fault), and an order of exactly 100 is charged full price (failure). Bug reports then enter the life cycle above at New. Two practical corollaries: fixing the *failure* without the *fault* (patching the symptom) guarantees recurrence; and root-cause work aims at the *error* (why was it misread: ambiguous requirement? missing example?), which is where prevention lives. Note that textbooks vary in how they label these terms; this blog follows the glossary definitions in [Software Testing Glossary: Common QA Terms Explained](/the-ultimate-software-testing-glossary/); align your team's tracker vocabulary to one consistent set and write it down.
 
 ## Try it on your project (30 minutes)
 
-**Part A -- simulate one defect.** On paper, walk a single defect (call it "DEF-1" -- invented for the exercise) through every status your team uses, from New to Closed, and write at each transition: who acts, what evidence moves it forward, and what makes it bounce back (for example, failed retest sends it to Reopened, not back to New).
+**Part A: simulate one defect.** On paper, walk a single defect (call it "DEF-1", invented for the exercise) through every status your team uses, from New to Closed, and write at each transition: who acts, what evidence moves it forward, and what makes it bounce back (for example, failed retest sends it to Reopened, not back to New).
 
-**Part B -- audit your real tracker (counts only, no names or titles).** For the last completed release cycle, export or count:
+**Part B: audit your real tracker (counts only, no names or titles).** For the last completed release cycle, export or count:
 
 | Measurement | Formula | Your value |
 |---|---|---|
@@ -197,12 +197,12 @@ Worked chain (invented illustration): the requirement says "discount for orders 
 
 Set your threshold from your own history: if your reopen rate is, say, consistently the highest status-bounce in your trap, the fix is in retest evidence quality, not in exhorting people to be careful. Record the baseline now; re-measure next cycle.
 
-**Insight:** "deferred" and "rejected" are different decisions. Deferred means *real, but not now* -- it needs a revisit trigger (release, date, or condition). Rejected means *not a defect as reported* -- it needs a reason the reporter can check. Collapsing the two is how known problems silently become accepted risks nobody chose.
+**Insight:** "deferred" and "rejected" are different decisions. Deferred means *real, but not now*: it needs a revisit trigger (release, date, or condition). Rejected means *not a defect as reported*: it needs a reason the reporter can check. Collapsing the two is how known problems silently become accepted risks nobody chose.
 
 ## Sources
 
-- ISTQB Glossary (official API, glossary.istqb.org), checked on 2026-12-12 — defect management (recognizing, recording, classifying, investigating, fixing, and disposing of defects), defect report, and failure definitions are paraphrased here. <https://glossary.istqb.org/en/search>
-- Atlassian, "Software testing in continuous delivery" — how defect fixes and regression checks run inside a delivery pipeline. <https://www.atlassian.com/continuous-delivery/software-testing>
+- ISTQB Glossary (official API, glossary.istqb.org), checked on 2026-12-12: defect management (recognizing, recording, classifying, investigating, fixing, and disposing of defects), defect report, and failure definitions are paraphrased here. <https://glossary.istqb.org/en/search>
+- Atlassian, "Software testing in continuous delivery": how defect fixes and regression checks run inside a delivery pipeline. <https://www.atlassian.com/continuous-delivery/software-testing>
 
 Status names and workflows vary by organization; this post describes one common model, not a mandated one.
 

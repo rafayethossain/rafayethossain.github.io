@@ -30,13 +30,13 @@ categories: [project management, communication]
 canonical_url: "https://rafayethossain.github.io/2023-01-15-Effective-Communcation-Strategies-for-Project-Management/"
 meta_keywords: "effective communication strategies for project management, project management, project manager"
 ---
-A client learns from a chat message that a release date slipped. The message was true, but nobody had planned how or when the client would hear it — so the project manager spends the next meeting repairing trust instead of discussing the plan.
+A client learns from a chat message that a release date slipped. The message was true, but nobody had planned how or when the client would hear it, so the project manager spends the next meeting repairing trust instead of discussing the plan.
 
-A project communication strategy prevents that scene by answering four questions for each audience: what information they need, when, through which channel, and who sends it. This guide builds that strategy in five steps — goals, stakeholder mapping, channel choice, a recurring calendar, and feedback — using a small e-commerce launch as the running example.
+A project communication strategy prevents that scene by answering four questions for each audience: what information they need, when, through which channel, and who sends it. This guide builds that strategy in five steps (goals, stakeholder mapping, channel choice, a recurring calendar, and feedback), using a small e-commerce launch as the running example.
 
 ## What poor communication actually costs
 
-When developers, designers, and the client work from different assumptions, rework follows: the wrong thing gets built, then rebuilt. The cost depends on how late the mismatch surfaces — which is why agreeing goals, audiences, and cadence before execution matters.
+When developers, designers, and the client work from different assumptions, rework follows: the wrong thing gets built, then rebuilt. The cost depends on how late the mismatch surfaces, which is why agreeing goals, audiences, and cadence before execution matters.
 
 ## A five-step framework
 
@@ -51,7 +51,7 @@ Before choosing tools or scheduling meetings, decide what the communication is m
 - **Identifying risks early** before they become expensive problems
 - **Building trust** among all stakeholders through transparency
 
-**Pro tip:** Write down your communication goals and share them with your team. When everyone understands the "why" behind your communication approach, they're more likely to participate actively.
+**Practical tip:** Write down your communication goals and share them with your team. When everyone understands the "why" behind your communication approach, they're more likely to participate actively.
 
 ### Step 2: Map stakeholders
 
@@ -73,13 +73,13 @@ Each stakeholder has different needs, preferences, and communication styles. For
 
 ### Step 3: Choose channels to fit the purpose
 
-**The right tool for the right job makes all the difference.** Your communication channels should match your stakeholders' preferences and the type of information you're sharing.
+**Match the tool to the job.** Your communication channels should match your stakeholders' preferences and the type of information you're sharing.
 
 **Match channels to purposes:**
 
 **For client updates:** Email reports work great for formal progress updates, but video calls are better for discussing complex issues or changes.
 
-**For team coordination:** A task board (for example Jira, Asana, or your organization's tool) holds assignments and status where everyone can see them; chat suits quick questions — but decisions found in chat should be written back to the board/record.
+**For team coordination:** A task board (for example Jira, Asana, or your organization's tool) holds assignments and status where everyone can see them; chat suits quick questions, but decisions found in chat should be written back to the board/record.
 
 **For decision-making:** Face-to-face or video meetings ensure everyone can discuss, debate, and reach consensus.
 
@@ -97,7 +97,7 @@ Each stakeholder has different needs, preferences, and communication styles. For
 
 **Weekly:** Client progress reports highlighting completed work, upcoming milestones, and any issues requiring attention
 
-**Fortnightly (every two weeks):** Deeper stakeholder reviews to assess project health and make strategic adjustments
+**Fortnightly (every two weeks):** Wider stakeholder reviews to assess project health and make strategic adjustments
 
 **Monthly:** Executive briefings focusing on high-level progress, budget status, and major risks or opportunities
 
@@ -169,7 +169,7 @@ Before launching your strategy, ensure you've covered these bases:
 
 ## Try it on your project (35 minutes)
 
-Draft the one-page communication plan for your current project (audiences as roles only -- "Sponsor," "Dev team," "Support lead" -- no real names or organizations). Columns come straight from the four questions in the introduction:
+Draft the one-page communication plan for your current project (audiences as roles only, such as "Sponsor," "Dev team," and "Support lead"; no real names or organizations). Columns come straight from the four questions in the introduction:
 
 | Audience (role) | Information they need | Channel matched to purpose | Cadence | Sender (role) | Escalation path if urgent |
 |---|---|---|---|---|---|
@@ -179,13 +179,19 @@ Draft the one-page communication plan for your current project (audiences as rol
 | | | | | | |
 | | | | | | |
 
-Channel discipline while you fill it: task boards/records for assignments and decisions (chat is for questions; decisions taken in chat get written back to the record the same day), email/video for formal updates and complex discussion, shared dashboard for status visibility. Then ask two stakeholders whether the cadence and format fit their needs -- a plan nobody was consulted on rarely survives first contact.
+Channel discipline while you fill it: task boards/records for assignments and decisions (chat is for questions; decisions taken in chat get written back to the record the same day), email/video for formal updates and complex discussion, shared dashboard for status visibility. Then ask two stakeholders whether the cadence and format fit their needs; a plan nobody was consulted on rarely survives first contact.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Audience coverage | Audiences mapped / stakeholders identified in your stakeholder list | 100% mapped; unmapped audiences get a row or a conscious "monitor only" note |
-| Decision-recording habit | Decisions taken in chat this week that were written back to the record / total chat decisions (your count next week) | Trending to 100% -- the audit trail is the point |
+| Decision-recording habit | Decisions taken in chat this week that were written back to the record / total chat decisions (your count next week) | Trending to 100%; the audit trail is the point |
 
-**Insight:** communication failure is usually mismatch, not volume -- flooding people with low-value updates buries what matters, while withholding decision-relevant information forces guessing. Mapping need -> channel -> cadence -> sender resolves the apparent over/under-communication contradiction audience by audience.
+**Insight:** communication failure is usually mismatch, not volume: flooding people with low-value updates buries what matters, while withholding decision-relevant information forces guessing. Mapping need -> channel -> cadence -> sender resolves the apparent over/under-communication contradiction audience by audience.
+
+## Sources and further reading
+
+- [Practical Communication Habits for Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/)
+- [Email Communication for Project Management](/2023-01-18-Mastering-Effective-Email-Communication-for-Project-Management/)
+- [Stakeholder Management: A Practical Guide for BAs and Project Teams](/mastering-stakeholder-management-guide/)
 
 {% include blog-footer.html %}

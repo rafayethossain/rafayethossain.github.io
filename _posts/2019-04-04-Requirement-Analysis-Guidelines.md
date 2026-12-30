@@ -51,7 +51,7 @@ Requirements analysis is crucial for several reasons:
 2.  **Client Comprehension:** Help the client articulate the need and prioritize demands against business value.
 3.  **Team Alignment:** Enable your designers, developers, and team to create and construct a solution that precisely meets the requirements.
 
-Requirements quality strongly influences whether a project succeeds — unclear or missing requirements surface later as rework, scope disputes, and testing gaps. Requirements should be documented, actionable, quantifiable, testable, traceable, tied to recognized business needs or opportunities, and stated with sufficient detail for system design.
+Requirements quality strongly influences whether a project succeeds: unclear or missing requirements surface later as rework, scope disputes, and testing gaps. Requirements should be documented, actionable, quantifiable, testable, traceable, tied to recognized business needs or opportunities, and stated with sufficient detail for system design.
 
 
 ## What is Visual Modeling?
@@ -101,8 +101,8 @@ Helps identify who will use your system and what they will do with it. ([Creatin
 
 A commonly used model to show a process from start to finish. It can be a unit-level (extremely high-level) view or a more detailed task-level view.
 
-- **Unit level:** the whole process in a few boxes — useful for stakeholder agreement on scope.
-- **Task level:** each step, decision, and handoff — useful for detailed requirements and testing.
+- **Unit level:** the whole process in a few boxes, useful for stakeholder agreement on scope.
+- **Task level:** each step, decision, and handoff, useful for detailed requirements and testing.
 
 **User interface and wireframes:** sketches or mock-ups of screens. They elicit feedback on layout and flow before code exists; see the [wireframing guide](/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/).
 
@@ -112,7 +112,7 @@ Technical models are used most often by business analysts working closely with s
 
 1.  **System context diagram:** the system boundary and what external actors/systems exchange with it.
 2.  **Data flow diagram (DFD):** how data moves and transforms between processes, stores, and externals.
-3.  **CRUD matrix:** which user roles can Create, Read, Update, or Delete each data entity — a quick authorization/permission check.
+3.  **CRUD matrix:** which user roles can Create, Read, Update, or Delete each data entity, a quick authorization/permission check.
 4.  **State diagram:** the states an object can be in, the events that move it, and the allowed transitions.
 5.  **Entity-relationship diagram (ERD):** entities, their attributes, and relationships (the data model's shape).
 
@@ -129,7 +129,7 @@ Models answer different questions, so choose by the question and the audience ra
 | What data does the system store, and how do entities relate? | Entity-relationship diagram | — |
 | Who is affected, and who decides? | Stakeholder map | [Stakeholder Management](/mastering-stakeholder-management-guide/) |
 
-BPMN (maintained by the Object Management Group — see the [OMG BPMN specification](https://www.omg.org/spec/BPMN/)) fits business processes that business and technical readers must share. UML covers a wider set of software questions, including use cases, classes, sequences, and states. Many BA toolkits use both: BPMN for the business process, and use-case, ERD, or state models for the system that supports it.
+BPMN (maintained by the Object Management Group; see the [OMG BPMN specification](https://www.omg.org/spec/BPMN/)) fits business processes that business and technical readers must share. UML covers a wider set of software questions, including use cases, classes, sequences, and states. Many BA toolkits use both: BPMN for the business process, and use-case, ERD, or state models for the system that supports it.
 
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
@@ -160,7 +160,7 @@ Apply the same three-column analysis to your own requirement. For each gap, note
 | Gap coverage | Gaps with a named model and validator / total gaps identified | Every gap tied to a requirement and a model that answers its question |
 | Model fitness | Each model chosen answers the question it was drawn for (yes/no per model) | No decorative models survive |
 
-**Insight:** analysis is choosing the right model for the question and naming the gap it exposes, not drawing every model you know. As-is and to-be models are only useful when they lead to a requirement someone can build and test -- the gap column is where that requirement is born.
+**Insight:** analysis is choosing the right model for the question and naming the gap it exposes, not drawing every model you know. As-is and to-be models are only useful when they lead to a requirement someone can build and test; the gap column is where that requirement is born.
 
 ## Sources and further reading
 

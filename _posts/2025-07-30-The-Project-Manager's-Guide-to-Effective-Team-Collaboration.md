@@ -32,7 +32,7 @@ topic: "Project Management"
 
 A decision sits waiting in a chat thread for three days because nobody is sure who is allowed to make it. The team is talking constantly, yet the work has stalled.
 
-Collaboration is not a mood; it is working conditions: shared goals and roles, channels people actually use, trust that speaking up is safe, and tools matched to the work. This guide covers how a project manager sets those conditions, the common obstacles, and the trade-off to watch -- collaboration done badly (too many meetings, unclear ownership) costs more time than it saves.
+Collaboration is not a mood; it is working conditions: shared goals and roles, channels people actually use, trust that speaking up is safe, and tools matched to the work. This guide covers how a project manager sets those conditions, the common obstacles, and the trade-off to watch: collaboration done badly (too many meetings, unclear ownership) costs more time than it saves.
 
 ## What team collaboration means in practice
 
@@ -44,7 +44,7 @@ Team collaboration in project management is the collective effort of people who 
 
 ## Challenges to Team Collaboration
 
-Despite its benefits, fostering collaboration can be challenging. Common obstacles include:
+Collaboration runs into a few familiar obstacles:
 
 *   **Geographical Dispersion:** Remote teams can struggle with communication and connection.
 *   **Communication Breakdowns:** Lack of clear channels, misinterpretations, or information silos.
@@ -82,7 +82,7 @@ Trust is the foundation of effective collaboration. In behavioral terms: people 
 
 ### Choose collaboration tools
 
-Choose tools by need, team size, and data rules -- then train everyone on them. More tools usually means more fragmentation.
+Choose tools by need, team size, and data rules, then train everyone on them. More tools usually means more fragmentation.
 
 *   **Project Management Software:** Tools like Jira, Asana, Trello, or Monday.com for task tracking and progress visibility.
 *   **Document Sharing and Co-editing Platforms:** Google Docs, Microsoft 365, or SharePoint for real-time collaboration on documents.
@@ -121,23 +121,30 @@ The project manager's part is mostly in the strategies above: model the behaviou
 
 ## Try it on your project (two weeks: baseline, fix, re-measure)
 
-Pick exactly one collaboration pain point on your team (generic label: "unclear ownership," "slow decisions," or "meeting overload" -- roles and counts only, no real names or project details) and work it as a measured experiment:
+Pick exactly one collaboration pain point on your team (generic label: "unclear ownership," "slow decisions," or "meeting overload"; roles and counts only, no real project names or details) and work it as a measured experiment:
 
 | Step | Your entry |
 |---|---|
 | Pain point in one observable sentence | |
-| Baseline (week 1 counts: meeting hours per person, decisions waiting >2 days, ownerless tasks -- pick the metric matching your pain) | |
+| Baseline (week 1 counts: meeting hours per person, decisions waiting >2 days, ownerless tasks; pick the metric matching your pain) | |
 | One working-agreement change (e.g., every task gets a named owner; decisions over X move to async-with-deadline; recurring meetings capped or converted to written updates) | |
 | Owner of the change + team agreement date | |
 | Re-measurement (week 2, same definition) | |
 
-Collaboration done badly costs more than it saves -- too many meetings, unclear ownership, and tool sprawl are collaboration problems too. Choose tools by need, team size, and data rules, train everyone on them, and remember psychological safety is behavioral: admitting mistakes and disagreeing without punishment, visibly rewarded by how leaders respond to bad news.
+Collaboration done badly costs more than it saves: too many meetings, unclear ownership, and tool sprawl are collaboration problems too. Choose tools by need, team size, and data rules, train everyone on them, and remember psychological safety is behavioral: admitting mistakes and disagreeing without punishment, visibly rewarded by how leaders respond to bad news.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Before/after delta | Same metric, same definition, week 1 vs week 2 (your counts) | Movement in the intended direction, or an honest "no effect -- revert and try the next lever" |
+| Before/after delta | Same metric, same definition, week 1 vs week 2 (your counts) | Movement in the intended direction, or an honest "no effect; revert and try the next lever" |
 | Agreement adherence | Instances the new agreement was followed / instances it applied (your tally) | Rising adherence; violations treated as process defects, not personal failures |
 
 **Insight:** small improvements in how the team works usually beat adding more process. Change one working agreement at a time, measure the same way before and after, and keep what demonstrably helps.
+
+## Sources and further reading
+
+- [Practical Communication Habits for Project Management](/2023-01-17-Mastering-Effective-Communication-for-Project-Management/)
+- [Email Communication for Project Management](/2023-01-18-Mastering-Effective-Email-Communication-for-Project-Management/)
+- [The Benefits of Collaboration Between Business Analyst and Project Manager](/2023-01-24-The-Benefits-of-Collboration-Between-Business-Analyst-and-Project-Manager/)
+- [Project Monitoring and Control: A Practical Guide](/project-monitoring-control-guide/)
 
 {% include blog-footer.html %}

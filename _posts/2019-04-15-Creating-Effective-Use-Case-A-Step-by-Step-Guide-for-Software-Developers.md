@@ -43,7 +43,7 @@ A use case is a detailed description of how a user (or "actor") interacts with a
 
 While both are used to capture requirements, they serve different purposes:
 
-*   **User Story:** A short statement of a feature from the user's perspective (for example, "As a user, I want to log in so that I can access my account"). Stories are deliberately brief — they are placeholders for a conversation, not specifications.
+*   **User Story:** A short statement of a feature from the user's perspective (for example, "As a user, I want to log in so that I can access my account"). Stories are deliberately brief: they are placeholders for a conversation, not specifications.
 *   **Use Case:** A structured description of one actor goal's flows (main, alternative, exception). They complement each other: the story points to the conversation; the use case specifies the behavior when the detail matters.
 
 ## The Core Components of an Effective Use Case
@@ -126,7 +126,7 @@ Here is a simple template you can use to structure your use cases:
 *   **Use Clear Language:** Write in simple, unambiguous terms that a non-technical stakeholder can understand.
 *   **One Goal per Use Case:** Keep each use case focused on a single, specific goal.
 *   **Collaborate:** Work with both business stakeholders and developers to ensure the use cases are accurate and feasible.
-*   **Make rules explicit:** state validations and limits in the flows (password policy, lockout rules) — sourced from stakeholders/specifications, never invented inside the use case.
+*   **Make rules explicit:** state validations and limits in the flows (password policy, lockout rules), sourced from stakeholders or specifications and never invented inside the use case.
 
 Good use cases don't need fancy wording. They need a clear actor, a clear goal, and the main paths (including what can go wrong).
 
@@ -139,7 +139,7 @@ Good use cases don't need fancy wording. They need a clear actor, a clear goal, 
 
 ## Try it on your project (35 minutes)
 
-Write one use case from your current work using this template (generic labels only -- "Customer," "Support Agent," "System" -- no real product or company names):
+Write one use case from your current work using this template (generic labels only, such as "Customer," "Support Agent," or "System"; no real product or company names):
 
 | Element | Your entry |
 |---|---|
@@ -151,13 +151,20 @@ Write one use case from your current work using this template (generic labels on
 | Postcondition on success AND on failure | |
 | Linked business rules (IDs) and acceptance criteria | |
 
-Now swap documents with a colleague who did not write it: they play the system, following only your steps. Every place they must guess is a defect in the use case -- fix the text, not their imagination.
+Now swap documents with a colleague who did not write it: they play the system, following only your steps. Every place they must guess is a defect in the use case; fix the text, not their imagination.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Template completeness | Elements filled / 7 rows | 7/7, failure postcondition included (the row most often missing) |
 | Stranger test | Guesses the role-playing colleague needed (count) | 0 after one revision round |
 
-**Insight:** a use case describes one user goal end to end -- not one click, and not a whole module. If your draft needs "then repeat for each screen" or splits into unrelated goals, it is two use cases wearing one title. The failure postcondition matters as much as the success one: it is what support and testing rely on when step 4 goes wrong.
+**Insight:** a use case describes one user goal end to end, not one click and not a whole module. If your draft needs "then repeat for each screen" or splits into unrelated goals, it is two use cases wearing one title. The failure postcondition matters as much as the success one: it is what support and testing rely on when step 4 goes wrong.
+
+## Sources and further reading
+
+- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/): where use cases fit.
+- [Requirements Analysis: A Practical Guide for Business Analysts](/2019-04-04-Requirement-Analysis-Guidelines/): refine the requirements behind the use case.
+- [Mastering User Interface Design: A Step-by-Step Introduction to Wireframes](/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/): visualize the flow after defining it.
+- [BPMN for Business Analysts: A Practical Guide](/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/): map the process around the use case.
 
 {% include blog-footer.html %}

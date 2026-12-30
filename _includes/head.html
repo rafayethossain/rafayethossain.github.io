@@ -14,7 +14,7 @@
     })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="google-site-verification" content="zGjyKdPbb8oCsPDIJS86l_ebOfm1STMnoJj4_gSCozU" />
   <meta name="msvalidate.01" content="990BFF863097D835613ABD4E27BA1627" />
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
@@ -41,10 +41,10 @@
   {% capture description %}
     {%- if page.share-description -%}
       {{ page.share-description | strip_html | xml_escape }}
-    {%- elsif page.subtitle -%}
-      {{ page.subtitle | strip_html | xml_escape }}
     {%- elsif page.description -%}
       {{ page.description | strip_html | xml_escape }}
+    {%- elsif page.subtitle -%}
+      {{ page.subtitle | strip_html | xml_escape }}
     {%- else -%}
       {%- assign excerpt_length = site.excerpt_length | default: 50 -%}
       {{ page.content | strip_html | xml_escape | truncatewords: excerpt_length | strip }}
@@ -70,7 +70,9 @@
   <meta name="theme-color" content="{{ site.mobile-theme-col }}">
   {% endif %}
 
-  {% if site.keywords %}
+  {% if page.meta_keywords %}
+  <meta name="keywords" content="{{ page.meta_keywords | strip_html }}">
+  {% elsif site.keywords %}
   <meta name="keywords" content="{{ site.keywords }}">
   {% endif %}
 
@@ -124,6 +126,7 @@
   {% if site.title %}
   <meta property="og:site_name" content="{{ site.title }}">
   {% endif %}
+  <meta property="og:locale" content="en_US">
 
   {%- capture img -%}
     {%- if page.share-img -%}
@@ -155,6 +158,9 @@
   <meta property="og:article:author" content="{{ author }}">
   {% endif %}
   <meta property="og:article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  {% if page.last-updated %}
+  <meta property="og:article:modified_time" content="{{ page.last-updated | date_to_xmlschema }}">
+  {% endif %}
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {% else %}
@@ -195,4 +201,36 @@
     {% endfor %}
   {% endif %}
 
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ site.title | jsonify }},
+  "url": {{ '/' | absolute_url | jsonify }},
+  "description": {{ site.rss-description | jsonify }},
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Rafayet Hossain",
+    "url": {{ '/aboutme/' | absolute_url | jsonify }},
+    "sameAs": ["https://www.linkedin.com/in/rafayethossain/"]
+  }
+}
+</script>
+{% endif %}
+{% if page.url == "/aboutme" or page.url == "/aboutme/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Rafayet Hossain",
+  "url": {{ '/aboutme/' | absolute_url | jsonify }},
+  "image": {{ '/assets/img/my-avatar.png' | absolute_url | jsonify }},
+  "jobTitle": "Business Systems Analyst, Project Manager, and SQA Professional",
+  "description": "Rafayet Hossain writes practical guides on business analysis, project management, software testing, Python, and career skills.",
+  "sameAs": ["https://www.linkedin.com/in/rafayethossain/"]
+}
+</script>
+{% endif %}
 </head>

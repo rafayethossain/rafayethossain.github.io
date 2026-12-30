@@ -31,7 +31,7 @@ topic: "Software Testing"
 
 A bug in production is annoying when it's a typo. It's a much bigger problem when it breaks checkout, leaks data, or blocks users from doing their job.
 
-Software testing is how teams reduce that risk. It's not just "finding bugs." It's checking whether the software does what it should, handles bad input safely, and works well enough for real people to use.
+Software testing is how teams reduce that risk. Catching bugs is only part of the job: testing checks whether the software does what it should, handles bad input safely, and works well enough for real people to use.
 
 If you're starting out in QA, or you work with developers and want to understand the testing side better, this guide gives you the basics.
 
@@ -48,10 +48,10 @@ Software testing is the process of evaluating a software application to identify
 
 ## Why is Software Testing So Important?
 
-Investing in robust software testing offers numerous benefits:
+Investing in disciplined software testing offers several benefits:
 
 *   **Cost Reduction:** Defects are usually easier and cheaper to correct before release than after users depend on the broken behavior. No single multiplier fits every project, so treat this as a direction, not a formula.
-*   **Improved Quality:** Testing helps check reliability, performance, and usability against requirements — it does not guarantee them.
+*   **Improved Quality:** Testing helps check reliability, performance, and usability against requirements, but it does not guarantee them.
 *   **Enhanced Security:** It helps identify vulnerabilities that could lead to data breaches or system failures.
 *   **Customer Satisfaction:** A high-quality, bug-free product leads to happier users and a stronger brand reputation.
 *   **Compliance:** Testing provides evidence that the software was checked against applicable standards and regulatory requirements.
@@ -63,7 +63,7 @@ These two terms are often used interchangeably, but they represent distinct aspe
 *   **Verification:** "Are we building the product right?" This focuses on whether the software meets its specifications and design. It's about checking documents, code, and designs.
 *   **Validation:** "Are we building the right product?" This focuses on whether the software meets the user's actual needs and expectations. It's about testing the finished product.
 
-To put it simply, imagine you're building a house. 
+A building project shows the difference:
 
 *   **Verification** is checking the blueprints, making sure the wiring is up to code, and confirming that the right materials are being used. It's all about adhering to the plan.
 *   **Validation** is showing the finished house to the homeowner to make sure it’s what they wanted and that it’s a comfortable, functional living space.
@@ -76,7 +76,7 @@ To put it simply, imagine you're building a house.
 
 In practice the two overlap. Acceptance testing usually checks agreed criteria (verification) and confirms the result is fit to use (validation) at the same time.
 
-### Reliability is not availability -- and neither is correctness
+### Reliability is not availability, and neither is correctness
 
 Three different questions, often collapsed into one vague "is it stable?":
 
@@ -86,11 +86,11 @@ Three different questions, often collapsed into one vague "is it stable?":
 | Reliable? | Will it run *without failure for a period of time* in a stated environment? | R(t) = e^(-t / MTTF), where MTTF = mean time to failure |
 | Available? | Is it operating *right now*, when asked? | Availability = MTTF / (MTTF + MTTR) x 100%, where MTTR = mean time to repair |
 
-Worked numbers (illustrative): with MTTF = 200 hours and MTTR = 4 hours, availability = 200 / 204 x 100% = about 98.0% -- the system is up at a randomly chosen moment about 98% of the time. Reliability over a 50-hour run is R(50) = e^(-50/200) = e^-0.25 = about 0.78 -- a roughly 78% chance of no failure across that whole period. Same system: high availability (fails fast, recovers in seconds) yet modest reliability (it *does* fail within the window). A program can also be correct on every specified case yet unreliable in real use, because real inputs, load, and time expose failure modes the specification never exercised. Correctness is about matching the spec; reliability is about surviving real operation.
+Worked numbers (illustrative): with MTTF = 200 hours and MTTR = 4 hours, availability = 200 / 204 x 100% = about 98.0%, meaning the system is up at a randomly chosen moment about 98% of the time. Reliability over a 50-hour run is R(50) = e^(-50/200) = e^-0.25 = about 0.78, a roughly 78% chance of no failure across that whole period. Same system: high availability (fails fast, recovers in seconds) yet modest reliability (it *does* fail within the window). A program can also be correct on every specified case yet unreliable in real use, because real inputs, load, and time expose failure modes the specification never exercised. Correctness is about matching the spec; reliability is about surviving real operation.
 
 ### What makes a test good, and software testable
 
-A good test (four characteristics worth checking your suite against): it has a **high probability of finding an error**; it is **not redundant** (two tests finding the same error waste time); it is **"best of breed"** within a group of similar tests (the one most likely to expose a whole class of errors); and it is **neither too simple nor too complex** (combined mega-tests hide which step failed). Testability -- how easily the software *can* be tested -- improves with operability (works well enough to test efficiently), observability (wrong results are easy to see), controllability (inputs/state can be driven), decomposability (parts testable separately), simplicity, stability (changes don't invalidate old tests), and understandability. When a feature resists testing, complain in these terms -- they point at the fix.
+A good test (four characteristics worth checking your suite against): it has a **high probability of finding an error**; it is **not redundant** (two tests finding the same error waste time); it is **"best of breed"** within a group of similar tests (the one most likely to expose a whole class of errors); and it is **neither too simple nor too complex** (combined mega-tests hide which step failed). Testability (how easily the software *can* be tested) improves with operability (works well enough to test efficiently), observability (wrong results are easy to see), controllability (inputs/state can be driven), decomposability (parts testable separately), simplicity, stability (changes don't invalidate old tests), and understandability. When a feature resists testing, complain in these terms; they point at the fix.
 
 ## The Software Testing Life Cycle (STLC)
 
@@ -105,7 +105,7 @@ The STLC is a common name for the test process stages many teams use. ISTQB's fu
 
 ## Levels of Testing
 
-Software is tested at different levels to ensure comprehensive coverage:
+Software is tested at different levels to ensure broad coverage:
 
 *   **Unit Testing:** This is the first level of testing, where individual components or modules of the software are tested in isolation. The goal is to validate that each unit of the software performs as designed. Developers usually perform unit testing during the development phase.
 *   **Integration Testing:** After unit testing, the individual modules are integrated and tested as a group. This level of testing is crucial for identifying faults in the interaction between integrated units.
@@ -166,7 +166,7 @@ A1: QA covers the planned, process-level activities that give confidence quality
 A2: Entry-level roles exist, but hiring varies by market. Employers usually look for fundamentals plus evidence of practice: clear test cases, well-written bug reports, and basic technical fluency (for example APIs, logs, and browser developer tools). Certifications can help you structure the learning, but they do not replace practice.
 
 **Q3: What are the most important skills for a software tester?**
-A3: Attention to detail, critical thinking about risk, strong communication, and a curious mindset — plus enough technical fluency to investigate a failure instead of only reporting it.
+A3: Attention to detail, critical thinking about risk, strong communication, and a curious mindset, plus enough technical fluency to investigate a failure instead of only reporting it.
 
 ## Where to go next
 
@@ -186,7 +186,7 @@ Once the basics are clear, learn testing as a workflow:
 
 ## Try it on your project (15 minutes)
 
-Classify each activity below as **verification** (are we building the product right? -- checking work products against specs) or **validation** (are we building the right product? -- confirming the product meets user needs in use). Write one justification line per row before checking the key.
+Classify each activity below as **verification** (are we building the product right? Checking work products against specs) or **validation** (are we building the right product? Confirming the product meets user needs in use). Write one justification line per row before checking the key.
 
 | # | Activity | Your call | Why |
 |---|---|---|---|
@@ -201,19 +201,19 @@ Classify each activity below as **verification** (are we building the product ri
 | 9 | Executing regression tests after a fix | | |
 | 10 | Reviewing test results with stakeholders to confirm priorities | | |
 
-**Answer key:** Verification: 1, 3, 5, 7, 9. Validation: 2, 4, 6, 8. Item 10 is validation when stakeholders confirm the product meets their needs, verification when it only checks process compliance -- note which reading you picked and why.
+**Answer key:** Verification: 1, 3, 5, 7, 9. Validation: 2, 4, 6, 8. Item 10 is validation when stakeholders confirm the product meets their needs, verification when it only checks process compliance; note which reading you picked and why.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Classification score | Correct calls / 10, justifications written before peeking | 8+/10 with defensible reasons on the rest |
-| Defect escape baseline | Defects found after release in your last release (from your tracker, anonymized counts only) | A number recorded -- you now have a baseline to improve |
+| Defect escape baseline | Defects found after release in your last release (from your tracker, anonymized counts only) | A number recorded, giving you a baseline to improve |
 
 **Insight:** level (unit, integration, system, acceptance) answers *when* testing happens; type (functional, security, usability) answers *what focus* it has. Mixing the two axes is how test plans end up with gaps that nobody owns.
 
 ## Sources
 
-- ISTQB, *Certified Tester Foundation Level* (official certification page) — the framework covering test fundamentals, levels, types, and process. <https://www.istqb.org/certifications/certified-tester-foundation-level>
-- Atlassian, "Software testing in continuous delivery" — manual vs. automated testing, test levels in practice, and testing in a delivery pipeline. <https://www.atlassian.com/continuous-delivery/software-testing>
+- ISTQB, *Certified Tester Foundation Level* (official certification page): the framework covering test fundamentals, levels, types, and process. <https://www.istqb.org/certifications/certified-tester-foundation-level>
+- Atlassian, "Software testing in continuous delivery": manual vs. automated testing, test levels in practice, and testing in a delivery pipeline. <https://www.atlassian.com/continuous-delivery/software-testing>
 
 Sources checked on 2026-12-12. Exact ISTQB syllabus wording was not quoted; see the project tracker for the access note.
 

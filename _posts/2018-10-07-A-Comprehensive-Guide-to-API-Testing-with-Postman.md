@@ -36,7 +36,7 @@ APIs connect the parts of a system that users don't see. When an API fails, the 
 
 Postman is a handy tool for testing APIs by hand and building repeatable checks. This guide covers the basics: how to send requests, what to verify in responses, and how to keep your tests organized.
 
-If you need a refresher on where API testing fits, see [Software Testing Types](/software-testing-types-guide/). This guide covers sending requests, verifying responses, organizing collections, and running repeatable checks — whether you do them as a developer, QA engineer, or business analyst.
+If you need a refresher on where API testing fits, see [Software Testing Types](/software-testing-types-guide/). This guide covers sending requests, verifying responses, organizing collections, and running repeatable checks, whether you do them as a developer, QA engineer, or business analyst.
 
 ## What is API Testing?
 
@@ -47,7 +47,7 @@ API testing involves testing the functionality, reliability, performance, and se
 *   **Early Bug Detection:** APIs are the backbone of many applications. Testing them early in the development cycle can catch issues before they propagate to the UI, making them cheaper and easier to fix.
 *   **Improved Test Coverage:** It allows for testing of business logic and data layers that might not be easily accessible through the UI.
 *   **Faster Feedback Loop:** API tests are generally faster to execute than UI tests, providing quicker feedback to developers.
-*   **Clearer Contracts:** Explicit status/body checks make expected behavior visible — failures point at the exact clause that broke.
+*   **Clearer Contracts:** Explicit status/body checks make expected behavior visible: failures point at the exact clause that broke.
 *   **Easier Automation:** APIs are designed for programmatic interaction, making them ideal for automated testing.
 
 ## Introducing Postman
@@ -115,7 +115,7 @@ Postman lets you write JavaScript in the Scripts area (post-response scripts; ol
         pm.expect(jsonData.id).to.eql(123);
     });
     ```
-*   **Pre-request scripts:** Code that runs *before* the request is sent — useful for generating a timestamp, signing a request, or setting up data. See the [Postman docs on scripts](https://learning.postman.com/docs/tests-and-scripts/write-scripts/test-scripts).
+*   **Pre-request scripts:** Code that runs *before* the request is sent, useful for generating a timestamp, signing a request, or setting up data. See the [Postman docs on scripts](https://learning.postman.com/docs/tests-and-scripts/write-scripts/test-scripts).
 
 ### 7. Running Collections (Collection Runner)
 
@@ -127,7 +127,7 @@ The Collection Runner allows you to run all requests in a collection or folder s
 
 ### 8. Mock Servers (Brief Mention)
 
-Where your plan allows, Postman mock servers can return saved example responses — useful for frontend development and for simulating error codes without a live backend.
+Where your plan allows, Postman mock servers can return saved example responses, useful for frontend development and for simulating error codes without a live backend.
 
 ### 9. Monitoring (Brief Mention)
 
@@ -140,9 +140,9 @@ Postman tests can be integrated into CI/CD pipelines using Newman (its command-l
 ## Best Practices for API Testing with Postman
 
 *   **Organize Collections:** Use logical grouping for requests.
-*   **Use Environments — safely:** Separate dev/staging/prod URLs and non-secret variables. Never commit secrets (tokens, passwords) in exported collections; keep them in vault/environment secrets, and never run destructive write tests against production.
-*   **Test authorization negatively:** With User A's token, request User B's object and expect 403/404 — broken access control (see the [OWASP API Security Top 10](https://owasp.org/www-project-api-security/)) is the API flaw teams most often miss.
-*   **Write Comprehensive Tests:** Cover positive, negative, and edge cases — status code, key body fields, error body shape, and auth failures, not only the happy path.
+*   **Use environments safely:** Separate dev/staging/prod URLs and non-secret variables. Never commit secrets (tokens, passwords) in exported collections; keep them in vault/environment secrets, and never run destructive write tests against production.
+*   **Test authorization negatively:** With User A's token, request User B's object and expect 403/404; broken access control (see the [OWASP API Security Top 10](https://owasp.org/www-project-api-security/)) is the API flaw teams most often miss.
+*   **Write thorough tests:** Cover positive, negative, and edge cases: status code, key body fields, error body shape, and auth failures, rather than only the happy path.
 *   **Data-Driven Testing:** Utilize data files with the Collection Runner for varied test scenarios.
 *   **Automate with Newman:** Integrate tests into your CI/CD pipeline for continuous testing.
 *   **Version Control:** Export collections and environments and store them in a version control system (like Git).
@@ -189,7 +189,7 @@ Contract: ...
 Build a small Postman collection for one endpoint of a sandbox, mock, or local API (never a production API with write operations; use placeholder names like "Endpoint A" and dummy tokens):
 
 1. **Happy path:** one request with valid input; assert status code and the key fields in the response body.
-2. **Negative authorization (BOLA check):** request a resource belonging to a different dummy user with the first user's token. The expected result is a refusal (401/403) -- if the API returns the other user's data, you have found a real defect class, not a test problem.
+2. **Negative authorization (BOLA check):** request a resource belonging to a different dummy user with the first user's token. The expected result is a refusal (401/403). If the API returns the other user's data, you have found a real defect class, not a test problem.
 3. **Boundary/validation:** one case per input rule (missing field, wrong type, limit value) with the expected error shape asserted.
 
 Store base URL and tokens in environments/variables (Postman now uses Scripts/post-response tabs for assertions), never hard-coded in requests or shared collections.
@@ -199,6 +199,13 @@ Store base URL and tokens in environments/variables (Postman now uses Scripts/po
 | Assertion pass count | Passing assertions / total assertions in the collection run | All green against the sandbox; failures triaged as product defect vs test defect |
 | Negative-test enforcement | Unauthorized cross-user request actually refused (yes/no) | "No" stops the release conversation until fixed or risk-accepted in writing |
 
-**Insight:** a 200 status code proves almost nothing. Assert the body contract (fields, types, values that encode business rules) and the refusal cases -- APIs fail silently by returning the wrong *data* with the right status.
+**Insight:** a 200 status code proves almost nothing. Assert the body contract (fields, types, values that encode business rules) and the refusal cases: APIs fail silently by returning the wrong *data* with the right status.
+
+## Sources and further reading
+
+- Postman documentation: overview of the API client, collections, and environments. <https://learning.postman.com/docs/introduction/overview>
+- Postman documentation: writing pre-request and post-response scripts. <https://learning.postman.com/docs/tests-and-scripts/write-scripts/test-scripts>
+- OWASP API Security Top 10. <https://owasp.org/www-project-api-security/>
+- [Software Testing Types](/software-testing-types-guide/): where API testing fits among other test types.
 
 {% include blog-footer.html %}

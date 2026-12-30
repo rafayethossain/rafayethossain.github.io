@@ -49,7 +49,7 @@ Performance testing is a non-functional test type that determines the [performan
 
 ## Why is Performance Testing Important?
 
-*   **User Satisfaction:** Slow applications frustrate users and can increase abandonment. Performance testing helps catch slow paths before release — it cannot guarantee a smooth experience for every device and network.
+*   **User Satisfaction:** Slow applications frustrate users and can increase abandonment. Performance testing helps catch slow paths before release, but it cannot guarantee a smooth experience for every device and network.
 *   **Scalability Planning:** It helps organizations understand the system's capacity and how much load it can handle before needing additional resources, aiding in future infrastructure planning.
 *   **Bottleneck Identification:** Performance tests pinpoint specific areas (e.g., inefficient code, slow database queries, network latency) that are causing performance issues, allowing developers to optimize them.
 *   **Cost Savings (possible, not promised):** Removing a bottleneck may let you serve the same load with less capacity. Measure before and after; savings depend on architecture and pricing.
@@ -75,17 +75,17 @@ For web pages, also track **Core Web Vitals** ([web.dev](https://web.dev/article
 
 Different types of performance tests serve specific purposes:
 
-*   **Load Testing:** Evaluates behavior under varying loads — usually low, typical, and expected peak usage.
+*   **Load Testing:** Evaluates behavior under varying loads: usually low, typical, and expected peak usage.
 *   **Stress Testing:** Evaluates the system at or beyond anticipated/specified workload limits (or with reduced resources) to see behavior and recovery, not only the breaking point.
 *   **Scalability Testing:** Determines the system's ability to scale up or down to handle increasing or decreasing user loads. This often involves gradually increasing the number of users or transactions over time.
 *   **Spike Testing:** Tests the system's reaction to sudden, large increases in load over a short period, simulating events like flash sales or viral content.
-*   **Endurance (Soak) Testing:** Checks performance and stability over a long period (for example, an overnight or 24-hour run — choose the duration from your risk, not habit) to detect leaks, resource exhaustion, or gradual degradation.
+*   **Endurance (Soak) Testing:** Checks performance and stability over a long period (for example, an overnight or 24-hour run; choose the duration from your risk, not habit) to detect leaks, resource exhaustion, or gradual degradation.
 *   **Volume Testing:** Tests the system with a large amount of data in the database or files to assess its performance under real-world data volumes.
 
 ## Performance Testing Process (Simplified)
 
 1.  **Identify Test Environment:** Set up a test environment that closely mimics the production environment in terms of hardware, software, and network configuration.
-2.  **Define Performance Goals/SLAs:** Establish clear, measurable objectives agreed with stakeholders (examples only — pick yours from requirements and capacity plans: "90% of login requests within 2 seconds," "supports 1,000 concurrent users at peak").
+2.  **Define Performance Goals/SLAs:** Establish clear, measurable objectives agreed with stakeholders (examples only; pick yours from requirements and capacity plans: "90% of login requests within 2 seconds," "supports 1,000 concurrent users at peak").
 3.  **Design Test Scenarios:**
     *   Identify critical business processes (e.g., user login, product search, checkout).
     *   Determine realistic user concurrency patterns (how many users will perform each action simultaneously).
@@ -127,7 +127,7 @@ Different types of performance tests serve specific purposes:
 <text x="340" y="278" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)">Load increases -&gt;</text>
 <text x="35" y="145" text-anchor="middle" font-size="12" style="fill:var(--color-text-muted)" transform="rotate(-90 35 145)">Response time</text>
 </svg>
-<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Schematic percentile behaviour (not measured data): flat near the origin, then a sharp rise past the knee. Objectives are written at p95/p99 with a measurement window -- averages hide the tail users feel.</figcaption>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Schematic percentile behaviour (not measured data): flat near the origin, then a sharp rise past the knee. Objectives are written at p95/p99 with a measurement window; averages hide the tail users feel.</figcaption>
 </figure>
 
 ## Using AI tools for performance testing (2026 update)
@@ -163,8 +163,8 @@ Inputs: ...
 
 Design one performance scenario for a safe test environment (never production with real user data; anonymize system names):
 
-1. **Workload model:** write your expected concurrent users, request mix, and ramp-up in blanks -- derive them from your own analytics or stakeholder-agreed estimates, and state the source of each number.
-2. **Thresholds before running:** pick response-time percentiles and error-rate limits from your service objectives. For web vitals, compare against the published field thresholds (LCP 2.5s, INP 200ms, CLS 0.1 at the 75th percentile) only where they apply -- otherwise set thresholds from your baseline and record why.
+1. **Workload model:** write your expected concurrent users, request mix, and ramp-up in blanks; derive them from your own analytics or stakeholder-agreed estimates, and state the source of each number.
+2. **Thresholds before running:** pick response-time percentiles and error-rate limits from your service objectives. For web vitals, compare against the published field thresholds (LCP 2.5s, INP 200ms, CLS 0.1 at the 75th percentile) only where they apply; otherwise set thresholds from your baseline and record why.
 3. **Run and read percentiles:** record p50, p95, p99 response time, error rate, and throughput at your target load. Decide load vs stress purpose in advance: load asks "does it meet the objective at expected peak?"; stress asks "where does it break, and how?"
 
 | Measurement | Formula / definition | Your result and threshold |
@@ -173,6 +173,13 @@ Design one performance scenario for a safe test environment (never production wi
 | Error rate | Failed requests / total requests at target load | |
 | Headroom | Load where errors first breach the limit / target load | |
 
-**Insight:** averages hide pain. A system with a fine average and a terrible p99 feels broken to the users at the tail -- which is why objectives are written as percentiles with a measurement window, never as a single average or a best-case run.
+**Insight:** averages hide pain. A system with a fine average and a terrible p99 feels broken to the users at the tail, which is why objectives are written as percentiles with a measurement window, never as a single average or a best-case run.
+
+## Sources and further reading
+
+- web.dev, "Web Vitals": Core Web Vitals metrics and thresholds. <https://web.dev/articles/vitals>
+- ISTQB Glossary: performance efficiency and related testing terms. <https://glossary.istqb.org/en/search>
+- [Software Testing Types](/software-testing-types-guide/): where performance testing fits among other test types.
+- [Mobile App Testing Fundamentals](/2018-10-05-Mobile-App-Testing-Fundamentals/): performance under real mobile conditions.
 
 {% include blog-footer.html %}

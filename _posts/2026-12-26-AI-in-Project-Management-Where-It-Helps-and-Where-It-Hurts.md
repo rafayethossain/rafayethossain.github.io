@@ -32,7 +32,7 @@ Most of the projects I work on are in public-sector automation, factory operatio
 
 A status report that once took a morning can now be drafted in a minute. That speed helps. What goes wrong is treating the neat draft as the truth instead of one version of it. I still write the headline sentence by hand before I open any AI tool. It forces me to answer a simple question: what actually changed, and does it need a decision? The tool can help with the rest.
 
-## Where AI helps on a project -- and where it misleads
+## Where AI helps on a project, and where it misleads
 
 Most project work repeats a few tasks. Each one has a useful AI role and a different way of going wrong:
 
@@ -160,11 +160,11 @@ If you only have 10 minutes, run steps 2 and 3 once. The claim traceability scor
 
 ## Sources
 
-- DORA, [State of AI-assisted Software Development (2025)](https://dora.dev/research/2025/dora-report/) -- AI as an amplifier of organizational strengths and weaknesses.
-- Boston Consulting Group, [How People Can Create -- and Destroy -- Value with Generative AI](https://www.bcg.com/publications/2023/how-people-create-and-destroy-value-with-gen-ai) (September 21, 2023) -- the 750+ consultant experiment on task fit and over-trust.
-- NIST, [AI Risk Management Framework (AI RMF 1.0)](https://www.nist.gov/itl/ai-risk-management-framework) -- voluntary framework released January 2023.
+- DORA, [State of AI-assisted Software Development (2025)](https://dora.dev/research/2025/dora-report/): AI as an amplifier of organizational strengths and weaknesses.
+- Boston Consulting Group, [How People Can Create -- and Destroy -- Value with Generative AI](https://www.bcg.com/publications/2023/how-people-create-and-destroy-value-with-gen-ai) (September 21, 2023): the 750+ consultant experiment on task fit and over-trust.
+- NIST, [AI Risk Management Framework (AI RMF 1.0)](https://www.nist.gov/itl/ai-risk-management-framework), a voluntary framework released January 2023.
 - NIST, [Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) (July 26, 2024).
-- OpenAI, [A Practical Guide to Building Agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf) -- guardrails and human oversight for high-risk actions.
+- OpenAI, [A Practical Guide to Building Agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf): guardrails and human oversight for high-risk actions.
 - Sources checked on 2026-12-26.
 
 {% include blog-footer.html %}

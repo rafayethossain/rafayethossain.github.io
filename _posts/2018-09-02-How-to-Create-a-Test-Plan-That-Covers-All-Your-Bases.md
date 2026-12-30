@@ -45,7 +45,7 @@ A test plan documents the test objectives, the means to achieve them, and the sc
 *   **Clarity and Alignment:** Provides a clear understanding of the testing goals and strategy to all stakeholders, ensuring everyone is on the same page.
 *   **Risk Mitigation:** Helps identify potential risks early in the project lifecycle and outlines strategies to mitigate them.
 *   **Resource Optimization:** Facilitates efficient allocation of human, hardware, and software resources.
-*   **Better coverage decisions:** A plan makes coverage gaps visible early, while there is still time to fix the plan — testing itself finds the defects.
+*   **Better coverage decisions:** A plan makes coverage gaps visible early, while there is still time to fix the plan; testing itself finds the defects.
 *   **Measurable Progress:** Establishes baselines and metrics for tracking testing progress and evaluating success.
 *   **Accountability:** Clearly defines roles and responsibilities, promoting accountability within the testing team.
 
@@ -62,7 +62,7 @@ A test plan typically includes the following sections:
 
 *   **In-Scope Items:** Define precisely what will be tested (e.g., specific modules, features, functionalities, integrations, platforms, operating systems).
 *   **Out-of-Scope Items:** Equally important, clearly state what will *not* be tested and provide justifications. This helps manage expectations and prevent scope creep.
-*   **Dependencies and Assumptions:** Record what testing depends on — test data, environments, third-party services, entry builds — and what you are assuming. Most schedule surprises start here.
+*   **Dependencies and Assumptions:** Record what testing depends on (test data, environments, third-party services, entry builds) and what you are assuming. Most schedule surprises start here.
 
 ### 3. Test Strategy and Approach
 
@@ -112,7 +112,7 @@ To ensure your test plan covers all its bases, consider these additional aspects
 
 ### Requirements Traceability
 
-Establish a clear link between every requirement and at least one test case. This ensures that all functionalities are covered and helps track testing progress against requirements. A [Requirement Traceability Matrix (RTM)](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) is an excellent tool for this — keep it as a living record, not a one-off spreadsheet.
+Establish a clear link between every requirement and at least one test case. This ensures that all functionalities are covered and helps track testing progress against requirements. A [Requirement Traceability Matrix (RTM)](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) is an excellent tool for this; keep it as a living record, not a one-off spreadsheet.
 
 ### Risk-Based Testing
 
@@ -133,7 +133,7 @@ Beyond functional requirements, ensure your plan addresses non-functional aspect
 
 ### Regression Strategy
 
-Plan for how you will ensure that new changes or bug fixes don't break existing functionalities. Maintain a selected automated regression suite for high-risk and repeatedly changed areas; cover new behavior with targeted manual and exploratory testing. Re-check the selection each release — a suite nobody updates becomes a liability.
+Plan for how you will ensure that new changes or bug fixes don't break existing functionalities. Maintain a selected automated regression suite for high-risk and repeatedly changed areas; cover new behavior with targeted manual and exploratory testing. Re-check the selection each release; a suite nobody updates becomes a liability.
 
 ### User Acceptance Testing (UAT)
 
@@ -155,7 +155,7 @@ The diagram shows the core decision gates, not an exhaustive list: a working pla
 
 ## Using AI tools to draft a test plan (2026 update)
 
-AI helps with structure, a first pass, and a critique of gaps. It cannot know your release scope, staffing, dates, risk appetite, or entry and exit thresholds. Follow the [AI-era tools guide](/ai-era-skills-guide/) and use an assistant approved for your organization's data. Tools differ in which documents they can read, what they retain, and which features your licence includes -- verify current capabilities and permissions before using any assistant on work content, and never upload unapproved project documents.
+AI helps with structure, a first pass, and a critique of gaps. It cannot know your release scope, staffing, dates, risk appetite, or entry and exit thresholds. Follow the [AI-era tools guide](/ai-era-skills-guide/) and use an assistant approved for your organization's data. Tools differ in which documents they can read, what they retain, and which features your licence includes. Verify current capabilities and permissions before using any assistant on work content, and never upload unapproved project documents.
 
 1. **Assemble five sanitized inputs.** Release scope, test approach, environments and data, team constraints, and previous defect or incident notes if sharing them is allowed.
 2. **Ask for a one-page draft with open questions.** Require `MISSING` or `OWNER TBD` instead of invented dates, headcount, thresholds, or risks.
@@ -184,7 +184,7 @@ Inputs: ...
 
 ## Try it on your project (40 minutes)
 
-Draft a one-page test plan for your next real release (call it "Release A" -- anonymize names, dates, and links). One line per field is enough:
+Draft a one-page test plan for your next real release (call it "Release A"; anonymize names, dates, and links). One line per field is enough:
 
 | Field | Your entry |
 |---|---|
@@ -199,7 +199,7 @@ Draft a one-page test plan for your next real release (call it "Release A" -- an
 | Top 3 risks with mitigation owner | |
 | Deliverables and review cadence | |
 
-*Illustrative entry/exit and suspension wording (fictional Release A -- adapt thresholds with your team, these are examples of measurable phrasing, not universal rules):* entry -- "all severity-1 defects from the previous cycle are closed or have an agreed workaround, and the test environment build matches the release candidate"; suspension -- "more than 2 severity-1 blockers open"; exit -- "all planned critical-path tests executed, no open severity-1 defects, and every accepted risk signed off by the product owner."
+*Illustrative entry/exit and suspension wording (fictional Release A; adapt thresholds with your team, these are examples of measurable phrasing, not universal rules):* entry: "all severity-1 defects from the previous cycle are closed or have an agreed workaround, and the test environment build matches the release candidate"; suspension: "more than 2 severity-1 blockers open"; exit: "all planned critical-path tests executed, no open severity-1 defects, and every accepted risk signed off by the product owner."
 
 Then apply the suspension rule for real: write down in advance the condition that would pause testing and what must happen before resuming.
 
@@ -208,18 +208,18 @@ Then apply the suspension rule for real: write down in advance the condition tha
 | Plan completeness | Fields filled with an owner / 10 fields | 10/10; no field left to "TBD" without an owner and date |
 | Unresolved risks | Risks with mitigation owner and date / total top risks | 3/3 owned |
 
-**Insight:** a test *strategy* is the organization-wide approach; a test *plan* is that strategy applied to one release, with dates, owners, and suspension/resumption triggers. Agile teams still need the plan's decisions -- they live in the backlog, test approach, and definition of done rather than in a separate document. What cannot be cut is making entry, suspension, and exit criteria explicit before execution starts.
+**Insight:** a test *strategy* is the organization-wide approach; a test *plan* is that strategy applied to one release, with dates, owners, and suspension/resumption triggers. Agile teams still need the plan's decisions: they live in the backlog, test approach, and definition of done rather than in a separate document. What cannot be cut is making entry, suspension, and exit criteria explicit before execution starts.
 
 ## Sources
 
-- ISTQB Glossary (official API, glossary.istqb.org), checked on 2026-12-12 — test plan (objectives, means, and schedule), test strategy, test estimation, test environment, test data, and risk-based testing definitions are paraphrased here. <https://glossary.istqb.org/en/search>
-- Atlassian, "Software testing in continuous delivery" — how plan-driven testing adapts inside a delivery pipeline. <https://www.atlassian.com/continuous-delivery/software-testing>
+- ISTQB Glossary (official API, glossary.istqb.org), checked on 2026-12-12: test plan (objectives, means, and schedule), test strategy, test estimation, test environment, test data, and risk-based testing definitions are paraphrased here. <https://glossary.istqb.org/en/search>
+- Atlassian, "Software testing in continuous delivery": how plan-driven testing adapts inside a delivery pipeline. <https://www.atlassian.com/continuous-delivery/software-testing>
 
 ## Further reading
 
-- [Bug Life Cycle in Software Testing](/bug-life-cycle-software-testing/) -- statuses and handoffs for the defects a plan manages.
-- [How to Write a Bug Report Developers Will Actually Use](/how-to-write-effective-bug-report/) -- reporting format that fits the defect process.
-- [Software Reviews and Defect Amplification](/software-reviews-defect-amplification-guide/) -- why the review and approval gates in a plan pay off.
-- [WebApp Testing Essentials](/webapp-testing-guide/) -- a worked example of translating the plan into layers, configuration, and steps.
+- [Bug Life Cycle in Software Testing](/bug-life-cycle-software-testing/): statuses and handoffs for the defects a plan manages.
+- [How to Write a Bug Report Developers Will Actually Use](/how-to-write-effective-bug-report/): reporting format that fits the defect process.
+- [Software Reviews and Defect Amplification](/software-reviews-defect-amplification-guide/): why the review and approval gates in a plan pay off.
+- [WebApp Testing Essentials](/webapp-testing-guide/): a worked example of translating the plan into layers, configuration, and steps.
 
 {% include blog-footer.html %}

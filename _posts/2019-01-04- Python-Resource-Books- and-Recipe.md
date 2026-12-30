@@ -35,17 +35,17 @@ This is a curated list of free Python books and resources. Some are beginner-fri
 
 New to Python? Start with [How to Install Python on Windows](/how-to-install-python-on-windows/) and [Basic Python Coding for Beginners](/basic-python-coding/).
 
-## Legally free editions — read or download free from the author
+## Legally free editions: read or download free from the author
 
 These titles from the list below are offered free by their authors or publishers. Download/read them from these official pages:
 
-- **Automate the Boring Stuff with Python** by Al Sweigart — free to read online under a Creative Commons licence, with a free ebook from the publisher page: [automatetheboringstuff.com](https://automatetheboringstuff.com/)
-- **Cracking Codes with Python** by Al Sweigart — likewise free to read online under a Creative Commons licence via the author's free-books portal: [inventwithpython.com](https://inventwithpython.com/)
-- **A Byte of Python** by Swaroop C. H. — free online notes: [swaroopch.com/notes/python](https://www.swaroopch.com/notes/python/)
-- **Python for Everybody** by Charles Severance — free book with exercises: [py4e.com/book.php](https://www.py4e.com/book.php)
-- **Think Python** (2nd edition) by Allen Downey — free PDF from the publisher: [greenteapress.com/wp/think-python](https://greenteapress.com/wp/think-python/)
+- **Automate the Boring Stuff with Python** by Al Sweigart, free to read online under a Creative Commons licence, with a free ebook from the publisher page: [automatetheboringstuff.com](https://automatetheboringstuff.com/)
+- **Cracking Codes with Python** by Al Sweigart, likewise free to read online under a Creative Commons licence via the author's free-books portal: [inventwithpython.com](https://inventwithpython.com/)
+- **A Byte of Python** by Swaroop C. H., free online notes: [swaroopch.com/notes/python](https://www.swaroopch.com/notes/python/)
+- **Python for Everybody** by Charles Severance, free book with exercises: [py4e.com/book.php](https://www.py4e.com/book.php)
+- **Think Python** (2nd edition) by Allen Downey, free PDF from the publisher: [greenteapress.com/wp/think-python](https://greenteapress.com/wp/think-python/)
 
-Everything else in the list below is a bibliography recommendation — commercial books to buy, borrow, or read via a library, not free downloads.
+Everything else in the list below is a bibliography recommendation: commercial books to buy, borrow, or read via a library, not free downloads.
 
 ## How to Choose the Right Python Book for You
 
@@ -54,7 +54,7 @@ With such a vast collection, selecting the right book can feel overwhelming. Con
 *   **Your Current Skill Level:** Are you a beginner, intermediate, or advanced programmer?
 *   **Your Area of Interest:** Are you interested in web development, data science, machine learning, or something else?
 *   **Learning Style:** Do you prefer a theoretical or a project-based approach?
-*   **Edition and Date:** Prefer recent editions. Older titles in this list (for example, books written for Python 2.6/3.1 or Django 1.1) are kept for historical completeness — their APIs and idioms are outdated for new projects. Legitimately free starting points include the [official Python Tutorial](https://docs.python.org/3/tutorial/) and *Automate the Boring Stuff with Python* (free online from the author).
+*   **Edition and Date:** Prefer recent editions. Older titles in this list (for example, books written for Python 2.6/3.1 or Django 1.1) are kept for historical completeness; their APIs and idioms are outdated for new projects. Legitimately free starting points include the [official Python Tutorial](https://docs.python.org/3/tutorial/) and *Automate the Boring Stuff with Python* (free online from the author).
 
 ## Your Free Python Book Collection
 
@@ -209,7 +209,7 @@ Links may move over time; the repository folder above is the stable entry point.
 
 Turn this bibliography into a plan instead of a wish list:
 
-1. **Pick one book for one job.** Write the job in one sentence: "This book will help me ______ in my current work." If you cannot finish the sentence, you do not need the book yet -- park it.
+1. **Pick one book for one job.** Write the job in one sentence: "This book will help me ______ in my current work." If you cannot finish the sentence, you do not need the book yet; park it.
 2. **Source it legitimately:** publisher, bookstore, or library. (This site intentionally does not link book downloads; rights in commercial titles belong to their authors and publishers.)
 3. **Schedule application, not just reading:** for each chapter, name the small task, snippet, or note you will produce from it, and the date.
 
@@ -221,8 +221,8 @@ Turn this bibliography into a plan instead of a wish list:
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Chapters applied | Chapters with an artifact / chapters read | Artifacts keep pace with reading; a chapter read with no artifact goes on the re-do list |
-| Job check (monthly) | Can you point to where the book changed your work? (yes + example, or no) | "No" twice in a row means switch books -- the list above is long for a reason |
+| Job check (monthly) | Can you point to where the book changed your work? (yes + example, or no) | "No" twice in a row means switch books; the list above is long for a reason |
 
-**Insight:** a book you finished but never applied is entertainment, not training. One book tied to a real job, read with a pen and a practice folder open, outperforms five skimmed titles -- and tells you exactly which title on this list to buy next, if any.
+**Insight:** a book you finished but never applied is entertainment, not training. One book tied to a real job, read with a pen and a practice folder open, outperforms five skimmed titles, and tells you exactly which title on this list to buy next, if any.
 
 {% include blog-footer.html %}

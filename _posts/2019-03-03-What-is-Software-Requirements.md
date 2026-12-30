@@ -28,7 +28,7 @@ categories: [business analysis, requirements]
 canonical_url: "https://rafayethossain.github.io/2019-03-03-What-is-Software-Requirements/"
 meta_keywords: "what are software requirements, business system analysis, system analysis, business analysis, software requirements, functional requirements, non-functional requirements"
 ---
-An illustrative example (fictional): a banking app has a new requirement — when a customer clicks "View Balance," the current balance must appear within 3 seconds for 95% of requests, and only the account holder may see it. The first half is a functional requirement, the second half is a non-functional requirement plus an access rule, and a developer and tester can both check it without asking follow-up questions.
+An illustrative example (fictional): a banking app has a new requirement: when a customer clicks "View Balance," the current balance must appear within 3 seconds for 95% of requests, and only the account holder may see it. The first half is a functional requirement, the second half is a non-functional requirement plus an access rule, and a developer and tester can both check it without asking follow-up questions.
 
 Software requirements describe what a system must do and how well it must do it. Get them right and the team builds the right thing; get them wrong and even good execution wastes effort. This guide covers requirement types, how to write them well, and how to manage changes and traceability.
 
@@ -50,7 +50,7 @@ Requirements are usually grouped by what they describe: the business goal, the f
 
 - **Business requirements** state the project's purpose and how it supports organizational goals.
 - **Functional requirements** describe the features and behaviours the software must provide.
-- **Non-functional requirements** describe quality attributes such as performance, usability, security, reliability, and maintainability — how well the system must perform.
+- **Non-functional requirements** describe quality attributes such as performance, usability, security, reliability, and maintainability: how well the system must perform.
 - **Technical requirements** cover compatibility and integration with existing hardware, software, networks, and infrastructure.
 - **Constraints** are limits that apply across the product, such as budget, deadlines, platforms, and regulations.
 
@@ -107,10 +107,10 @@ Functional and Data Requirements: Specifies the actions the product must perform
 ## Categories at a glance
 
 - **Business requirements:** the goal and why the project exists.
-- **Functional requirements:** things the product must do — actions it takes and data it manipulates.
-- **Non-functional requirements:** properties it must have — performance, security, usability, reliability, and similar quality attributes.
+- **Functional requirements:** things the product must do: actions it takes and data it manipulates.
+- **Non-functional requirements:** properties it must have: performance, security, usability, reliability, and similar quality attributes.
 - **Technical requirements:** compatibility and integration with existing infrastructure.
-- **Constraints:** global limits that apply across the product — purpose, users, budget, deadlines, platforms, and regulations.
+- **Constraints:** global limits that apply across the product: purpose, users, budget, deadlines, platforms, and regulations.
 
 Most real requirements mix categories. "Checkout must complete in under 3 seconds for 95% of users" is functional (checkout completes) with a performance constraint attached. Classify for clarity, then trace them together.
 
@@ -124,11 +124,11 @@ Why Do We Need Requirements?
 - Guides the design of the eventual solution.
 - Without correct requirements, you cannot build the correct product.
 
-Older industry surveys (the 1994 Standish Group CHAOS report is the one usually quoted) repeatedly surfaced incomplete requirements, weak user involvement, and unrealistic expectations among project difficulties. The exact percentages vary by survey year and method, and the 1994 figures are often copied inaccurately — so this guide does not republish them as current facts. The durable lesson is qualitative: requirements quality and stakeholder involvement deserve attention early, before they become change requests.
+Older industry surveys (the 1994 Standish Group CHAOS report is the one usually quoted) repeatedly surfaced incomplete requirements, weak user involvement, and unrealistic expectations among project difficulties. The exact percentages vary by survey year and method, and the 1994 figures are often copied inaccurately, so this guide does not republish them as current facts. The durable lesson is qualitative: requirements quality and stakeholder involvement deserve attention early, before they become change requests.
 
 ## Role of Business Analysts in Gathering and Documenting Requirements:
 
-Business analysts play a crucial role in the requirements management process. They act as intermediaries between stakeholders and the development team, translating business needs into functional requirements. Business analysts employ various techniques to elicit requirements, such as interviews, workshops, and observations. They document and organize the gathered requirements, ensuring that they are complete, consistent, and unambiguous.
+Business analysts play a central role in the requirements management process. They act as intermediaries between stakeholders and the development team, translating business needs into functional requirements. Business analysts employ various techniques to elicit requirements, such as interviews, workshops, and observations. They document and organize the gathered requirements, ensuring that they are complete, consistent, and unambiguous.
 
 
 
@@ -153,17 +153,17 @@ Common quality criteria for a single requirement: it is clear and unambiguous, c
 
 ## SMART requirement check
 
-As a memory aid, this guide uses a SMART variant tailored to requirements (other teams expand SMART differently — the checks matter more than the letters):
+As a memory aid, this guide uses a SMART variant tailored to requirements (other teams expand SMART differently; the checks matter more than the letters):
 
 **SMART** = Specific, Measurable, Attainable, Reasonable (worth the effort), Traceable
 
 | Letter | What to check | Questions to ask | Practical guidance |
 |---|---|---|---|
-| **S** — Specific | Clear, unambiguous, consistent terminology, simple | What? Why? Who? Where? | Avoid "some", "several", and "many"; name pronouns clearly; give numbers with units; explain terms such as "transmitted" or "processed". |
-| **M** — Measurable | Progress can be measured and indicators are quantifiable | How much? How many? How will I know it is accomplished? | Define the measure during elicitation and name the test that will verify it. |
-| **A** — Attainable | The requirement is feasible within technical expertise, project scope, and budget | Is there a theoretical solution? Has it been done before? Are there environmental or political constraints? | Name who is responsible for delivering it, confirm time and resources, and reuse proven pieces where possible. |
-| **R** — Reasonable | The effort is worth the requirement | Is this worthwhile? Is the timing right? Does it fit our other efforts and needs? | Sanity-check the requirement in context before committing. |
-| **T** — Traceable | The requirement can be followed through design, implementation, and testing | Can I confirm it is met in the design? In the implementation? In testing? | Record originator, assumptions, business justification, dependencies, and importance. |
+| **S**: Specific | Clear, unambiguous, consistent terminology, simple | What? Why? Who? Where? | Avoid "some", "several", and "many"; name pronouns clearly; give numbers with units; explain terms such as "transmitted" or "processed". |
+| **M**: Measurable | Progress can be measured and indicators are quantifiable | How much? How many? How will I know it is accomplished? | Define the measure during elicitation and name the test that will verify it. |
+| **A**: Attainable | The requirement is feasible within technical expertise, project scope, and budget | Is there a theoretical solution? Has it been done before? Are there environmental or political constraints? | Name who is responsible for delivering it, confirm time and resources, and reuse proven pieces where possible. |
+| **R**: Reasonable | The effort is worth the requirement | Is this worthwhile? Is the timing right? Does it fit our other efforts and needs? | Sanity-check the requirement in context before committing. |
+| **T**: Traceable | The requirement can be followed through design, implementation, and testing | Can I confirm it is met in the design? In the implementation? In testing? | Record originator, assumptions, business justification, dependencies, and importance. |
 
 ### SMART check example (fictional)
 
@@ -189,11 +189,11 @@ Inevitably, changes to requirements occur throughout the software development li
 
 Traceability ensures that each requirement can be traced back to its origin and tracks changes throughout the software development process. It aids in understanding the rationale behind requirements, assessing the impact of changes, and maintaining consistency.
 
-Requirement Traceability Matrices (RTM) help establish traceability links between requirements, design elements, test cases, and other project artifacts — see the [RTM guide](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) for a worked format. Tools and automation can simplify and streamline traceability management, ensuring accurate tracking and facilitating compliance.
+Requirement Traceability Matrices (RTM) help establish traceability links between requirements, design elements, test cases, and other project artifacts. See the [RTM guide](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) for a worked format. Tools and automation can simplify and streamline traceability management, ensuring accurate tracking and facilitating compliance.
 
 ## Validating and Verifying Software Requirements:
 
-Requirements validation asks whether we captured the right needs: reviews, walkthroughs, and inspections with stakeholders check correctness, completeness, and alignment before build. Verification then checks the built software against those specified requirements, mainly through testing. Reviews can do a little of both — the distinction is the question being asked, not the meeting format.
+Requirements validation asks whether we captured the right needs: reviews, walkthroughs, and inspections with stakeholders check correctness, completeness, and alignment before build. Verification then checks the built software against those specified requirements, mainly through testing. Reviews can do a little of both; the distinction is the question being asked, not the meeting format.
 
 ### Requirement wording checklist
 
@@ -280,7 +280,7 @@ Then business requirement will help you to fulfill that rule. For the curfew rul
 
 ## Try it on your project (30 minutes)
 
-Take five fuzzy requirements from your current work (copy the wording pattern only -- anonymize content, use "Requirement A" labels) and rewrite each into testable form. A testable requirement names: the actor/condition, the behavior, and a measurable criterion with its verification method.
+Take five fuzzy requirements from your current work (copy the wording pattern only; anonymize content, use "Requirement A" labels) and rewrite each into testable form. A testable requirement names: the actor/condition, the behavior, and a measurable criterion with its verification method.
 
 | # | Original (fuzzy) | Rewritten: condition + behavior + measure | Verification method (test / review / analysis / demo) |
 |---|---|---|---|
@@ -290,21 +290,21 @@ Take five fuzzy requirements from your current work (copy the wording pattern on
 | 4 | | | |
 | 5 | | | |
 
-**Illustrative filled rows (fictional placeholders — format only, not benchmarks):**
+**Illustrative filled rows (fictional placeholders, format only, not benchmarks):**
 
 | # | Original (fuzzy) | Rewritten: condition + behavior + measure | Verification method |
 |---|---|---|---|
 | 1 | The system should be fast. | When a customer opens the balance screen, the system displays the current balance within 3 seconds for 95% of requests. | Test |
 | 2 | Users should find it easy to use. | When a new user opens the dashboard for the first time, they can locate the balances action within 30 seconds without help. | Usability test |
 
-Worked pattern (invented text, your content goes in the blanks): instead of "the system shall be fast," write "when ____ (condition), the system shall ____ (behavior) within ____ seconds in ____% of measured cases (measure), verified by ____ (method)." If you cannot fill the measure blank, the requirement is not ready for sign-off -- log it as an open question with an owner instead of passing it downstream.
+Worked pattern (invented text, your content goes in the blanks): instead of "the system shall be fast," write "when ____ (condition), the system shall ____ (behavior) within ____ seconds in ____% of measured cases (measure), verified by ____ (method)." If you cannot fill the measure blank, the requirement is not ready for sign-off; log it as an open question with an owner instead of passing it downstream.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Testability score | Rewritten requirements passing all four elements (condition, behavior, measure, method) / 5 | 5/5; partial rewrites stay on the open-questions list |
 | Verification coverage | Requirements whose method is a real test vs review-only | Critical behavior verified by test, not by opinion |
 
-**Insight:** a "shall" without a measure is a wish wearing a uniform. Verification (built to spec?) and validation (right thing for the user?) need different evidence -- testable wording is what lets a tester prove the first and a stakeholder confirm the second, instead of both arguing from the same vague sentence.
+**Insight:** a "shall" without a measure is a wish wearing a uniform. Verification (built to spec?) and validation (right thing for the user?) need different evidence; testable wording is what lets a tester prove the first and a stakeholder confirm the second, instead of both arguing from the same vague sentence.
 
 ## Sources and further reading
 

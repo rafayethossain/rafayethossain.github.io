@@ -45,7 +45,7 @@ Python's simplicity and readability are its biggest assets for new learners. It 
 
 ### 1. Code Every Single Day
 
-Pick a daily minimum you can keep on a bad day — 15–30 minutes is enough to start. Consistency over weeks matters more than occasional long sessions: you revisit yesterday's logic while it is still fresh.
+Pick a daily minimum you can keep on a bad day; 15–30 minutes is enough to start. Consistency over weeks matters more than occasional long sessions: you revisit yesterday's logic while it is still fresh.
 
 ### 2. Learn the Fundamentals First
 
@@ -53,7 +53,7 @@ Don't rush through the basics. A solid understanding of the fundamentals will ma
 
 ### 3. Write It Out
 
-Typing code is essential, but sketching first often clarifies thinking. Before coding, outline the program's logic and main functions on paper or a whiteboard — especially the parts you cannot yet explain.
+Typing code is essential, but sketching first often clarifies thinking. Before coding, outline the program's logic and main functions on paper or a whiteboard, especially the parts you cannot yet explain.
 
 ### 4. Take Strategic Breaks
 
@@ -85,9 +85,9 @@ Learning to code should be an enjoyable experience. Find projects that you are p
 
 ## Resources for Learning Python
 
-*   **Start here (free):** The [official Python Tutorial](https://docs.python.org/3/tutorial/) — structured, current, and free. Work through it actively.
-*   **Project book (free online):** *Automate the Boring Stuff with Python* — good when you learn by building small useful scripts.
-*   **Structured book:** *Python Crash Course* — fuller theory plus projects, if you prefer a single text.
+*   **Start here (free):** The [official Python Tutorial](https://docs.python.org/3/tutorial/), which is structured, current, and free. Work through it actively.
+*   **Project book (free online):** *Automate the Boring Stuff with Python*, good when you learn by building small useful scripts.
+*   **Structured book:** *Python Crash Course*, with fuller theory plus projects if you prefer a single text.
 *   **When stuck:** Search first, then ask with a minimal reproducible example on Stack Overflow or r/learnpython. A vague question gets vague answers.
 
 ## Frequently Asked Questions (FAQ)
@@ -98,7 +98,7 @@ A: It depends on your starting point and practice time, so treat any number as a
 
 **Q: What are the best resources for learning Python?**
 
-A: Start with one primary resource and finish it — the [official Python Tutorial](https://docs.python.org/3/tutorial/) is free and structured. Add a project book such as *Automate the Boring Stuff with Python* (free online) when you want guided projects. Courses and communities help most after you have a main thread to follow; collecting resources is not the same as using them.
+A: Start with one primary resource and finish it: the [official Python Tutorial](https://docs.python.org/3/tutorial/) is free and structured. Add a project book such as *Automate the Boring Stuff with Python* (free online) when you want guided projects. Courses and communities help most after you have a main thread to follow; collecting resources is not the same as using them.
 
 **Q: What are some common mistakes that beginners make when learning Python?**
 
@@ -114,12 +114,12 @@ A: The usual ones: tutorial-hopping without finishing anything, copy-typing exam
 <svg viewBox="0 0 700 165" width="700" role="img" aria-label="Learning loop: learn one concept, run code, log the result, re-drill surprises, repeat daily." style="max-width:100%;height:auto">
 <defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="105" y="40" width="112" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="161.0" y="60" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Learn</text><line x1="217" y1="61" x2="231" y2="61" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="231" y="40" width="112" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="287.0" y="60" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Run code</text><line x1="343" y1="61" x2="357" y2="61" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="357" y="40" width="112" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="413.0" y="60" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Log result</text><line x1="469" y1="61" x2="483" y2="61" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="483" y="40" width="112" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="539.0" y="60" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Re-drill</text><path d="M539.0,84 L539.0,125 L161.0,125 L161.0,90" fill="none" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#visArrow)" style="stroke:var(--color-accent)"/><text x="350.0" y="145" text-anchor="middle" font-size="12" font-weight="700" style="fill:var(--color-accent)">Repeat daily</text>
 </svg>
-<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Daily loop: executed or it did not happen -- surprises logged become the next drill.</figcaption>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Daily loop: executed or it did not happen; surprises logged become the next drill.</figcaption>
 </figure>
 
 ## Try it on your project (7 days, 15-30 minutes a day)
 
-Keep a one-page learning log. Each day: one micro-goal (a single concept from one chosen resource -- finish that resource before starting another), one snippet you actually execute, and one line on what surprised you.
+Keep a one-page learning log. Each day: one micro-goal (a single concept from one chosen resource; finish that resource before starting another), one snippet you actually execute, and one line on what surprised you.
 
 | Day | Micro-goal (one concept) | Snippet executed? (ran without error: y/n) | Surprise / fix needed |
 |---|---|---|---|
@@ -139,6 +139,6 @@ On day 7, re-run every snippet from the week in a fresh file. Anything you can n
 | Practice consistency | Days practiced / 7; minutes per day vs plan | 15-30 focused minutes daily beats one long weekend session you won't repeat |
 | Explain-back check (day 7) | Concepts you can explain aloud without notes / 7 | New resource starts only after this is mostly green |
 
-**Insight:** reading about code and running code are different skills that feel identical while you're doing them. The log forces the distinction: a day counts only when something executed. That single rule -- executed or it didn't happen -- is what separates a finished tutorial from a finished *chapter*.
+**Insight:** reading about code and running code are different skills that feel identical while you're doing them. The log forces the distinction: a day counts only when something executed. That single rule, executed or it didn't happen, is what separates a finished tutorial from a finished *chapter*.
 
 {% include blog-footer.html %}

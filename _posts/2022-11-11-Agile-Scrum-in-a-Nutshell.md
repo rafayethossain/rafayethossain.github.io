@@ -35,7 +35,7 @@ related_posts:
 topic: "Project Management"
 ---
 
-If you're new to the world of project management, you've probably heard the terms "Agile" and "Scrum" thrown around. But what do they actually mean? This guide breaks down the Scrum framework into its accountabilities, events, and artifacts, using current (2020) Scrum Guide terminology.
+New project managers often hear "Agile" and "Scrum" used as if they were interchangeable. This guide separates the two and breaks down the Scrum framework into its accountabilities, events, and artifacts, using current (2020) Scrum Guide terminology.
 
 ## What is Agile?
 
@@ -64,15 +64,15 @@ The Scrum framework provides a structured approach to Agile project management. 
 
 The Scrum Team is one cross-functional, self-managing team (typically 10 or fewer people, with no sub-teams or hierarchies) built around three accountabilities:
 
-1. **Product Owner:** Accountable for maximizing the value of the product and for effective Product Backlog management — developing and communicating the Product Goal, creating and clearly communicating Product Backlog items, ordering them, and keeping the backlog transparent and understood.
-2. **Scrum Master:** Accountable for establishing Scrum as defined in the Guide and for the Scrum Team's effectiveness — coaching on theory/practice, helping remove impediments, and facilitating events so they stay focused and timeboxed.
+1. **Product Owner:** Accountable for maximizing the value of the product and for effective Product Backlog management: developing and communicating the Product Goal, creating and clearly communicating Product Backlog items, ordering them, and keeping the backlog transparent and understood.
+2. **Scrum Master:** Accountable for establishing Scrum as defined in the Guide and for the Scrum Team's effectiveness: coaching on theory/practice, helping remove impediments, and facilitating events so they stay focused and timeboxed.
 3. **Developers:** Accountable for creating the Sprint Backlog plan, instilling quality by adhering to the Definition of Done, adapting the plan daily toward the Sprint Goal, and professional accountability for the Increment.
 
 ## Accountabilities in practice
 
-- **Product Owner:** orders the Product Backlog, clarifies items with stakeholders/Developers, and inspects progress toward the Product Goal at review. Release decisions stay empirical — work is not "done" until it meets the Definition of Done.
-- **Scrum Master:** coaches the team and organization, helps remove impediments, and protects event purpose/timeboxes — a facilitator of the framework, not a project administrator or external-request police.
-- **Developers:** select and size Product Backlog items, plan and build the Increment, estimate their own work, and adapt the Sprint Backlog daily. Developers — not the BA or PO — do the sizing.
+- **Product Owner:** orders the Product Backlog, clarifies items with stakeholders/Developers, and inspects progress toward the Product Goal at review. Release decisions stay empirical: work is not "done" until it meets the Definition of Done.
+- **Scrum Master:** coaches the team and organization, helps remove impediments, and protects event purpose/timeboxes. The role is that of a facilitator of the framework, not a project administrator or external-request police.
+- **Developers:** select and size Product Backlog items, plan and build the Increment, estimate their own work, and adapt the Sprint Backlog daily. Developers, not the BA or PO, do the sizing.
 
 ## The five Scrum events
 
@@ -93,8 +93,8 @@ Scrum teams use five events: sprint, sprint planning, daily Scrum, sprint review
 A daily 15-minute meeting where the team members discuss progress and plan their work for the day.
 
 - A short everyday meeting during Sprint, not more than 15 minutes.
-- The event's purpose is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog. Many teams use three prompts — what was accomplished, what is planned next, and what is blocking — but the format is the Developers' choice, not a status report to management.
-  - No issues or concerns raised during the meeting are allowed to be ignored due to the lack of time. Issues or concerns ought to be recorded by the Scrum Master and needs to be specifically handled after the meeting.
+- The event's purpose is to inspect progress toward the Sprint Goal and adapt the Sprint Backlog. Many teams use three prompts (what was accomplished, what is planned next, and what is blocking), but the format is the Developers' choice, not a status report to management.
+  - Issues or concerns raised in the meeting should not be dropped for lack of time. The Scrum Master should record them, and they should be handled after the meeting.
 
 4. Sprint Review:
    A working session where the Scrum Team and stakeholders inspect the outcome of the Sprint and progress toward the Product Goal, then adapt the Product Backlog.
@@ -125,9 +125,9 @@ A daily 15-minute meeting where the team members discuss progress and plan their
 
 Each artifact carries a commitment that makes progress inspectable:
 
-1. **Product Backlog** — an emergent, ordered list of what is needed to improve the product. Commitment: the **Product Goal**, the long-term objective the backlog serves. Refinement adds detail, order, and size; items small enough to be Done within one Sprint can be selected at planning. Developers do the sizing.
-2. **Sprint Backlog** — Sprint Goal + selected Product Backlog items + the plan for delivering them. Commitment: the **Sprint Goal**, the single objective that gives the Sprint focus. It is updated throughout the Sprint as learning occurs; scope may be clarified and renegotiated with the Product Owner without changing the goal.
-3. **Increment** — usable, additive steps toward the Product Goal. Commitment: the **Definition of Done**, the formal quality bar. Work that does not meet it cannot be part of an Increment, released, or presented as done at review — it returns to the Product Backlog.
+1. **Product Backlog**: an emergent, ordered list of what is needed to improve the product. Commitment: the **Product Goal**, the long-term objective the backlog serves. Refinement adds detail, order, and size; items small enough to be Done within one Sprint can be selected at planning. Developers do the sizing.
+2. **Sprint Backlog**: Sprint Goal + selected Product Backlog items + the plan for delivering them. Commitment: the **Sprint Goal**, the single objective that gives the Sprint focus. It is updated throughout the Sprint as learning occurs; scope may be clarified and renegotiated with the Product Owner without changing the goal.
+3. **Increment**: usable, additive steps toward the Product Goal. Commitment: the **Definition of Done**, the formal quality bar. Work that does not meet it cannot be part of an Increment, released, or presented as done at review; it returns to the Product Backlog.
 
 Burndown charts and person-hour estimates are optional forecasting practices some teams use; they are not required Scrum artifacts.
 
@@ -157,7 +157,7 @@ To implement Scrum, follow these steps:
 
 - **Planning (Day 0):** The Product Owner proposes how this Sprint could increase value; the team agrees a Sprint Goal. Developers select backlog items they forecast they can finish (using past performance, capacity, and the Definition of Done) and plan the work.
 - **During the Sprint:** Developers build toward the goal, adapting the Sprint Backlog daily. No changes should endanger the Sprint Goal; quality must not decrease.
-- **Review:** The Scrum Team and stakeholders inspect the outcome and progress toward the Product Goal, adapting the Product Backlog. Incomplete items return to the backlog — they are not presented as done.
+- **Review:** The Scrum Team and stakeholders inspect the outcome and progress toward the Product Goal, adapting the Product Backlog. Incomplete items return to the backlog; they are not presented as done.
 - **Retrospective:** The team inspects how the Sprint went and agrees improvements for the next one. Then the next Sprint begins immediately.
 
 ## Scrum User Stories
@@ -168,8 +168,8 @@ User stories are one common way to phrase Product Backlog items: a short descrip
 
 There are two common ways to split work across multiple teams, and some organizations use both:
 
-- Component team — responsible for implementation of a dedicated part of the system, such as the user interface, business logic, or infrastructure.
-- Feature team — responsible for end-to-end delivery of user stories or features from the Product Backlog.
+- Component team: responsible for implementation of a dedicated part of the system, such as the user interface, business logic, or infrastructure.
+- Feature team: responsible for end-to-end delivery of user stories or features from the Product Backlog.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 700 165" width="700" role="img" aria-label="Scrum events cycle within a sprint: planning, daily scrum adaptation, review, retrospective, then the next sprint begins." style="max-width:100%;height:auto">
@@ -195,9 +195,16 @@ Finish the walk by checking the three artifacts each carry their commitment: Pro
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Commitment coverage | Artifacts with commitment present / 3 | 3/3 named in writing before the sprint starts |
-| DoD honesty | Items presented at review only if DoD met (your last review, counts) | 100% -- incomplete items returned to the backlog visibly, not carried as "mostly done" |
+| DoD honesty | Items presented at review only if DoD met (your last review, counts) | 100%; incomplete items returned to the backlog visibly, not carried as "mostly done" |
 
 **Insight:** Scrum's inspect-and-adapt loop only works when each artifact's commitment makes progress inspectable. Without a Sprint Goal, mid-sprint changes have nothing to be judged against; without a real Definition of Done, "done" inflates sprint over sprint until the increment cannot be released.
+
+## Sources and further reading
+
+- [Agile Project Management for Beginners](/2022-11-05-Agile-Project-Management-for-Beginners/)
+- [How to Write SMART User Stories and Epics](/2022-11-15-A-Beginners-Guide-to-Writing-SMART-User-Story/)
+- [Agile vs. Waterfall: Choosing the Right Methodology](/2022-11-28-Agile-vs-Waterfall-Choosing-the-Right-Methodology-for-Your-Project/)
+- [The Project Manager's Guide to Effective Team Collaboration](/project-manager-team-collaboration-guide/)
 
 {% include blog-footer.html %}
 

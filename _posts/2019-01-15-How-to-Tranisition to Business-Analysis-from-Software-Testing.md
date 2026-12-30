@@ -29,7 +29,7 @@ topic: "Business Analysis"
 
 Are you a tester who keeps asking, "Why are we building this?" That question is a good sign. It means you're already thinking past the test case and toward the business problem.
 
-Moving from QA to business analysis doesn't mean throwing away your testing career. A lot of the work you already do — asking careful questions, spotting gaps, understanding how a feature affects real users — is BA work in disguise.
+Moving from QA to business analysis doesn't mean throwing away your testing career. A lot of the work you already do (asking careful questions, spotting gaps, understanding how a feature affects real users) is BA work in disguise.
 
 ## Why testers make good BAs
 
@@ -41,7 +41,7 @@ The shift usually looks like this:
 - **From bugs to business impact.** You spend more time with stakeholders, priorities, and trade-offs.
 - **From one feature to the whole flow.** You connect user needs, process, and delivery.
 
-Job titles vary — business systems analyst, functional analyst, product analyst, and BA are often used interchangeably. Judge openings by responsibilities (elicitation, documentation, stakeholder work, testing/UAT) rather than the title alone.
+Job titles vary: business systems analyst, functional analyst, product analyst, and BA are often used interchangeably. Judge openings by responsibilities (elicitation, documentation, stakeholder work, testing/UAT) rather than the title alone.
 
 If you want a bigger picture of the role, start with [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/) and the [Business Analyst career path guide](/business-analyst-career-path-guide/).
 
@@ -70,7 +70,7 @@ BAs spend a lot of time aligning people with different goals. You'll need to han
 
 ### Process and documentation
 
-Get comfortable with user stories, acceptance criteria, process flows, and simple diagrams. You don't need fancy documents. You need clear ones. The BABOK® Guide (IIBA) organizes this work into knowledge areas — use it as a map of what to learn, not as a script to follow word for word.
+Get comfortable with user stories, acceptance criteria, process flows, and simple diagrams. You don't need fancy documents. You need clear ones. The BABOK® Guide (IIBA) organizes this work into knowledge areas; use it as a map of what to learn, not as a script to follow word for word.
 
 ### Agile ways of working
 
@@ -89,7 +89,7 @@ You don't have to wait for a new job title to start doing BA work.
 
 Treat the timeline below as an example pace, not a deadline. A tester already joining refinement meetings may move faster; someone without stakeholder access should spend longer on observation and learning.
 
-### Days 1-30: Learn the landscape
+### Days 1-30: Learn the business domain
 
 - Read the domain and existing process docs.
 - Sit in on stakeholder or refinement meetings.
@@ -123,7 +123,7 @@ For more prep, see [Business Analyst job preparation tips](/2019-01-26-Business-
 ## Quick FAQ
 
 **Do I need a technical background to be a BA?**
-It depends on the role. Many business-facing BA roles weight problem framing and communication most; integration, data, and systems-analyst roles expect more technical depth. QA experience is an advantage either way — read each job description for the balance it asks for.
+It depends on the role. Many business-facing BA roles weight problem framing and communication most; integration, data, and systems-analyst roles expect more technical depth. QA experience is an advantage either way; read each job description for the balance it asks for.
 
 **Do I need a BA certification right away?**
 Not always. Certifications can help, but practical examples and solid fundamentals usually speak louder early on.
@@ -140,7 +140,7 @@ It depends on what you enjoy. Some BAs grow into senior BA roles, product roles,
 
 ## Try it on your project (45 minutes)
 
-Build your skills-transfer inventory. QA work already produces BA evidence -- map it before you claim a skills gap:
+Build your skills-transfer inventory. QA work already produces BA evidence; map it before you claim a skills gap:
 
 | QA artifact you already produce (generic name, no client/project names) | BA task it evidences | Gap if any |
 |---|---|---|
@@ -150,13 +150,20 @@ Build your skills-transfer inventory. QA work already produces BA evidence -- ma
 | | | |
 | | | |
 
-Fill five rows from your own recent work. Then list BA tasks with **no** artifact yet (for example, stakeholder interviews, process modeling, acceptance criteria workshops) -- that list is your learning plan, in priority order.
+Fill five rows from your own recent work. Then list BA tasks with **no** artifact yet (for example, stakeholder interviews, process modeling, acceptance criteria workshops): that list is your learning plan, in priority order.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Evidence rows | BA tasks backed by an artifact you can show / 5 rows | 5/5 mapped honestly; an artifact you cannot share (confidential) still counts if you can describe its *type* without names or data |
-| Gap plan | Top gap converted into one artifact to produce in the next 30 days (named, dated) | 1 artifact planned -- not "learn BA" in general |
+| Gap plan | Top gap converted into one artifact to produce in the next 30 days (named, dated) | 1 artifact planned, not "learn BA" in general |
 
-**Insight:** hiring managers promote evidence, not intentions. A tester who can show clarified requirements, traceability thinking, and stakeholder-facing defect reviews is already doing junior BA work under a QA title. The transition task is mostly making that visible (portfolio of artifact *types*, anonymized) and closing the one or two named gaps -- not starting from zero.
+**Insight:** hiring managers promote evidence, not intentions. A tester who can show clarified requirements, traceability thinking, and stakeholder-facing defect reviews is already doing junior BA work under a QA title. The transition task is mostly making that visible (portfolio of artifact *types*, anonymized) and closing the one or two named gaps, not starting from zero.
+
+## Sources and further reading
+
+- [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/): the BA role you are moving toward.
+- [Mastering Stakeholder Management](/mastering-stakeholder-management-guide/): the stakeholder work that dominates BA days.
+- [How to Write Test Cases](/how-to-write-test-cases-guide/): testing habits that transfer directly to requirements work.
+- [Introduction to Software Testing](/introduction-to-software-testing-guide/): your testing foundation, reframed for BA work.
 
 {% include blog-footer.html %}

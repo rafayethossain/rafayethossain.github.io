@@ -105,11 +105,11 @@ Using the network above (A precedes B and C; both precede D; D precedes E), assi
 - Path A-B-D-E: 2 + 3 + 4 + 2 = **11 weeks**
 - Path A-C-D-E: 2 + 1 + 4 + 2 = **9 weeks**
 
-The critical path is A-B-D-E at 11 weeks; C has 2 weeks of float (it can slip 2 weeks before delaying the finish). Forward pass: ES/EF run A(0-2), B(2-5), C(2-3), D starts at max(5,3)=5 (5-9), E(9-11). Backward pass from LF=11 gives zero float on A, B, D, E -- confirming the path.
+The critical path is A-B-D-E at 11 weeks; C has 2 weeks of float (it can slip 2 weeks before delaying the finish). Forward pass: ES/EF run A(0-2), B(2-5), C(2-3), D starts at max(5,3)=5 (5-9), E(9-11). Backward pass from LF=11 gives zero float on A, B, D, E, confirming the path.
 
 ## Advantages of CPM
 
-*   **Clear duration logic:** Shows exactly which sequence sets the finish date -- conditional on the estimates being realistic.
+*   **Clear duration logic:** Shows exactly which sequence sets the finish date, conditional on the estimates being realistic.
 *   **Task Prioritization:** Helps identify critical tasks that require close supervision and cannot be delayed.
 *   **Improved Resource Allocation:** Enables project managers to allocate resources effectively by focusing on critical activities.
 *   **Risk Mitigation:** Helps identify potential bottlenecks and risks that could disrupt the project timeline.
@@ -165,9 +165,9 @@ Activities and dependencies: ...
 
 ## Try it on your project (45 minutes)
 
-**Step 1 -- verify the worked example:** recompute this post's example yourself (durations A=2, B=3, C=1, D=4, E=2; paths A-B-D-E = 11 weeks, A-C-D-E = 9 weeks, so C carries 2 weeks of float). If your arithmetic differs, find the discrepancy before continuing -- CPM errors compound silently.
+**Step 1: verify the worked example:** recompute this post's example yourself (durations A=2, B=3, C=1, D=4, E=2; paths A-B-D-E = 11 weeks, A-C-D-E = 9 weeks, so C carries 2 weeks of float). If your arithmetic differs, find the discrepancy before continuing; CPM errors compound silently.
 
-**Step 2 -- run your own slice:** take five tasks from a current project (generic labels Task A-E, durations in days/weeks with their estimate basis, no real project names or dates). Build the dependency list, then do both passes:
+**Step 2: run your own slice:** take five tasks from a current project (generic labels Task A-E, durations in days/weeks with their estimate basis, no real project names or dates). Build the dependency list, then do both passes:
 
 | Task | Duration | ES | EF (= ES + dur) | LF | LS (= LF - dur) | Float (LS - ES) | Critical? |
 |---|---|---|---|---|---|---|---|
@@ -184,6 +184,13 @@ Forward pass: ES of a task = latest EF of its predecessors. Backward pass: LF of
 | Path arithmetic | Sum of durations along each candidate path, critical path identified | Sums independently re-added and matching the forward pass finish |
 | Float ownership | Non-critical tasks with float value written down (not assumed) | Every task's float known; near-critical tasks (small float) watched like critical ones |
 
-**Insight:** the critical path moves as estimates and progress change -- recalculate when durations slip, do not laminate the first calculation. And remember CPM assumes the durations you feed it: accuracy is conditional on estimate realism, and resource overallocation is invisible to pure CPM until you level resources separately.
+**Insight:** the critical path moves as estimates and progress change; recalculate when durations slip, and do not treat the first calculation as final. And remember CPM assumes the durations you feed it: accuracy is conditional on estimate realism, and resource overallocation is invisible to pure CPM until you level resources separately.
+
+## Sources and further reading
+
+- [How to Develop a Project Schedule as a Beginner Project Manager](/2023-01-05-How-to-Develop-a-Project-Schedule-as-a-Beginner-Project-Manager/)
+- [How to Create a Work Breakdown Structure (WBS)](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/)
+- [Project Monitoring and Control: A Practical Guide](/project-monitoring-control-guide/)
+- [The Ultimate Guide to Project Risk Management](/project-risk-management-guide/)
 
 {% include blog-footer.html %}

@@ -30,7 +30,7 @@ This is a collection of short Python snippets you can use for quick practice and
 
 If you're new to Python, start with [How to Install Python on Windows](/how-to-install-python-on-windows/), [Beginner tips for learning Python](/beginner-tips-for-learning-python/), and [Basic Python Coding for Beginners](/basic-python-coding/) before diving into these. For a next step, see the [Selenium first-script walkthrough](/2019-01-09-My-First-Python-Selenium-Script/) and the [free Python books list](/free-python-books/).
 
-**Note:** Many snippets are adapted from [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code/); check that project's current licence before reusing a snippet in your own work. Examples here were re-checked; prefer the standard-library equivalent where a note says one exists (for example `collections.Counter` or `statistics.mean`). Some sections repeat a small helper such as `spread` so a block can be copied and run on its own — define it once in your own file.
+**Note:** Many snippets are adapted from [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code/); check that project's current licence before reusing a snippet in your own work. Examples here were re-checked; prefer the standard-library equivalent where a note says one exists (for example `collections.Counter` or `statistics.mean`). Some sections repeat a small helper such as `spread` so a block can be copied and run on its own; define it once in your own file.
 
 | Section | What it covers |
 |---|---|
@@ -821,19 +821,26 @@ Do not collect snippets you have never run. Pick any three from this post, adapt
 | 2. | | | | |
 | 3. | | | | |
 
-If a snippet crashes or its output differs from any comment beside it, you have found exactly why this step exists -- record the difference and fix your copy.
+If a snippet crashes or its output differs from any comment beside it, you have found exactly why this step exists; record the difference and fix your copy.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Executed adaptations | Snippets run successfully with your own input / 3 chosen | 3/3 executed; "reads correctly" does not count |
 | Edge cases tested | Degenerate + surprising cases run / 6 planned (2 per snippet) | 6/6, with crashes recorded as findings, not hidden |
 
-**Insight:** a snippet copied from anywhere -- including this page -- is a claim, not a fact. The adapt-and-execute habit (your input, your edge cases, recorded output) is what turns a collection of tricks into a personal toolkit you can trust under deadline pressure.
+**Insight:** a snippet copied from anywhere, including this page, is a claim, not a fact. The adapt-and-execute habit (your input, your edge cases, recorded output) is what turns a collection of tricks into a personal toolkit you can trust under deadline pressure.
 
 ## Credits
 
 _Icons made by [Smashicons](https://www.flaticon.com/authors/smashicons) from [www.flaticon.com](https://www.flaticon.com/) is licensed by [CC 3.0 BY](http://creativecommons.org/licenses/by/3.0/)._
 
 Many snippets are adapted from [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code/); consult that repository's licence before republishing adapted code. Python standard-library alternatives are noted inline and can be checked in the [Python documentation](https://docs.python.org/3/library/).
+
+## Sources and further reading
+
+- [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code/): the collection many snippets here are adapted from; check its licence before reusing code.
+- Python documentation, [The Python Standard Library](https://docs.python.org/3/library/): reference for the standard-library alternatives noted inline (`collections.Counter`, `statistics.mean`, and others).
+- [How to Install Python on Windows](/how-to-install-python-on-windows/) and [Basic Python Coding for Beginners](/basic-python-coding/): setup and core syntax before trying these snippets.
+- [My First Python Selenium Script](/2019-01-09-My-First-Python-Selenium-Script/): a next step from short snippets to a browser test.
 
 {% include blog-footer.html %}

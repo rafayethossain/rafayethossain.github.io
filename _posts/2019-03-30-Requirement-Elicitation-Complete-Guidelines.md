@@ -38,26 +38,24 @@ categories: [business analysis, requirements]
 canonical_url: "https://rafayethossain.github.io/2019-03-30-Requirement-Elicitation-Complete-Guidelines/"
 meta_keywords: "requirements elicitation practical techniques and guidelines, system analysis, business analysis, business analyst, requirements elicitation, stakeholder interviews"
 ---
-Requirement elicitation is how a BA discovers what stakeholders actually need — often more than they can state directly. This guide introduces the main techniques (brainstorming, workshops, interviews, surveys, observation, document review, prototyping, and interface analysis), when each helps, and where each misleads. Background: [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/).
+Requirement elicitation is how a BA discovers what stakeholders actually need, often more than they can state directly. This guide introduces the main techniques (brainstorming, workshops, interviews, surveys, observation, document review, prototyping, and interface analysis), when each helps, and where each misleads. Background: [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/).
 
 ## Requirement elicitation basics
 
-Elicitation is the discovery work at the start of requirements practice: finding what the system should do, for whom, and under what constraints — including needs stakeholders have not articulated. It begins the requirements process; analysis, specification, and approval follow it.
+Elicitation is the discovery work at the start of requirements practice: finding what the system should do, for whom, and under what constraints, including needs stakeholders have not articulated. It begins the requirements process; analysis, specification, and approval follow it.
 
 Elicitation is **not** modeling. You may sketch or prototype during elicitation to provoke discussion, but turning raw needs into analyzed, specified requirements is the next stage (see [Mastering Requirements Analysis](/2019-04-04-Requirement-Analysis-Guidelines/)).
 
 ## Elicitation vs. gathering
 
-"Gathering" suggests customers already know exactly what they want and you simply write it down — like taking an order in a restaurant. Real stakeholder needs rarely arrive that clear: people describe solutions, omit constraints, disagree with each other, and cannot always articulate tacit knowledge. Elicitation is the disciplined work of asking, observing, and clarifying until the underlying need is visible. That is why BAs say "elicit," not just "collect."
+"Gathering" suggests customers already know exactly what they want and you simply write it down, like taking an order in a restaurant. Real stakeholder needs rarely arrive that clear: people describe solutions, omit constraints, disagree with each other, and cannot always articulate tacit knowledge. Elicitation is the disciplined work of asking, observing, and clarifying until the underlying need is visible. That is why BAs say "elicit," not just "collect."
 
 ## Requirement Elicitation Techniques
 
-There are several approaches you may use to go through and pull requirements from stakeholders, documents, and so on.
-
-And this will identify all those different technique. _Each technique has their benefits, advantages, and disadvantages and some best practices well._ So let's get into the first particular technique and this is brainstorming.
+Several approaches are available for drawing requirements from stakeholders, documents, and other sources. Each technique has its own benefits, drawbacks, and best practices. We'll start with brainstorming.
 
 1. Brainstorming:
-Brainstorming sessions encourage open and creative thinking, allowing stakeholders to generate and share ideas freely. This technique fosters collaboration, enhances communication, and surfaces innovative requirements.
+Brainstorming sessions encourage open and creative thinking, allowing stakeholders to generate and share ideas freely. This technique fosters collaboration, improves communication, and surfaces new requirements.
 
 2. Requirement Workshops:
 Workshops bring together stakeholders to collaboratively define and prioritize requirements. These sessions promote engagement, resolve conflicts, and ensure a shared understanding of project objectives.
@@ -77,7 +75,7 @@ Reviewing existing documentation, such as business reports or system specificati
 7. Prototyping:
 Creating prototypes, whether low-fidelity sketches or interactive mockups, helps stakeholders visualize the proposed solution, provide feedback, and refine requirements.
 
-No single technique finds everything. Choose and combine techniques by the question you need answered, stakeholder access, and time available — then validate what you heard before treating it as a requirement (see Key takeaways).
+No single technique finds everything. Choose and combine techniques by the question you need answered, stakeholder access, and time available, then validate what you heard before treating it as a requirement (see Key takeaways).
 
 ## Essential steps for elicitation
 
@@ -121,7 +119,7 @@ Engage with stakeholders from diverse backgrounds and roles to gain a holistic u
 - Clear Communication: 
 Establish effective communication channels to ensure a shared understanding among all stakeholders.
 - Use a Variety of Techniques: 
-Utilize a combination of techniques such as interviews, workshops, surveys, and observation to gather comprehensive requirements.
+Utilize a combination of techniques such as interviews, workshops, surveys, and observation to gather complete requirements.
 - Active Listening: 
 Actively listen to stakeholders to uncover implicit requirements and identify potential gaps.
 - Prioritize and Validate Requirements: 
@@ -130,18 +128,18 @@ Prioritize requirements based on their importance and validate them with stakeho
 Embrace an iterative approach to requirement elicitation, allowing for continuous refinement and validation.
  
 
-Let's dive deep with requirements elicitation techiniques: 
+Let's go through the requirement elicitation techniques in detail:
 
 ## Brainstorming: Elicitation Technique
  
 
-Brainstorming is used in requirement capturing to acquire as many ideas from a group of individuals as feasible. Generally used to find potential answers to issues and to explain specifics of possibilities.
+Brainstorming is used in requirements work to generate as many ideas as possible from a group. It is generally used to find potential answers to problems and explore the details of options.
 
 Brainstorming was popularized by advertising executive Alex Osborn, whose 1953 book *Applied Imagination* described the method.
 
-So you may use brainstorming to help solve an existing problem that may have arisen very early stages of the project, in the middle of the project, or towards the end of the project.
+You can use brainstorming to help solve a problem that arises early in a project, midway through it, or near the end.
 
-It might also be to generate thoughts and ideas, which is a common misperception or perspective held by many people. Gather in a room to brainstorm alternative solutions to a problem or to achieve an agreement.
+It can also be used simply to generate ideas, which is the purpose many people first associate with it. Bring a group together to brainstorm alternative solutions to a problem or to reach agreement.
 
 ## What are the different kinds of brainstorming?
 - Individual Brainstorming
@@ -169,7 +167,7 @@ It might also be to generate thoughts and ideas, which is a common misperception
 ### Disadvantage of Brainstorming:
 
 - One big thing is ideas aren't discussed or explored - just get lots of ideas out of the way and start looking at them.
-- You don't really dive into it, so that's kind of one of the cons. As well as the true meaning of that idea could be ambiguous or misunderstood.
+- Ideas are not explored in depth during the session, which is a drawback. The true meaning of an idea can also be ambiguous or misunderstood.
 - And high level of discussion can cause some issue there.
 - Some dump suggestions may be allowed for evaluation as well
 - It is possible for ideas to overlap.
@@ -198,7 +196,7 @@ It might also be to generate thoughts and ideas, which is a common misperception
 
 ## Requirement Elicitation Workshop
 
-The first thing is, **What is a requirement elicitation workshop?**
+**What is a requirement elicitation workshop?**
 
 A requirements workshop is a planned and facilitated event that brings together carefully selected stakeholders to find, refine, prioritize, validate, and debate needs. Workshop sessions are often managed by a competent facilitator. It is collaborative in nature and has its origins in Joint Application Design (JAD).
 
@@ -218,7 +216,7 @@ You also have a carefully selected set of stakeholders; you want to make sure th
 
 That is, you are defining, verifying, clarifying, and completing some needs and documenting them in the requirements document. This is the most popular type of workshop.
 
-So the method comes next, the **business process improvement workshop**. This one, you're actually diving into a specific process; it may be their as-is process, or you could be diving into their as-is process and working to mold it into the to-be process. So you have them in the room, and what you're going to do is work through and determine what those process improvements are.
+Next is the **business process improvement workshop**. Here you examine a specific process, either mapping the as-is state or working from the as-is process to shape the to-be process. With the group in the room, you work through the process and determine what needs to improve.
 
 You write the action or event on the (Sticky Note) and stick it on the board. You can move them around without having to erase or redraw anything, and doing so with a group of people seated around a table is incredibly simple.
 
@@ -230,7 +228,7 @@ As you may know, with agile, you must include the product **backlog** and requir
 
 ### Advantage of Requirement Workshop:
 
-- It helps you actually really get into the details and there are the real requirements
+- It helps the team get into the details and surface the real requirements
 - The brief intense session facilitates the collecting of relevant expressed criteria
 - Having the relevant stakeholders in attendance fosters buy-in.
 - The conditions put up are addressed and understood properly before moving to approval
@@ -239,14 +237,14 @@ As you may know, with agile, you must include the product **backlog** and requir
 
 ### Disadvantage of Requirement Workshop:
 
-- Workshops can be expensive, not just financially, but also in terms of time and coordination.
+- Workshops can be expensive in time and coordination as well as money.
 - It might be challenging to gather all of the relevant stakeholders in one place at the same time, especially those with decision-making authority.
 - To obtain a final decision, workshops may need to be repeated
 - The facilitator must be persuasive in order to lead the debate in the appropriate path. If they don't do a good job of directing the conversation, it might deviate and waste everyone's time.
 
 ## Requirement Workshop Best Practices:
 
-And these are best practices that We can come up with in utilizing requirement workshops. It help in those projects that are larger in size when they have multiple groups that can bring the groups together.
+These best practices help get the most from requirement workshops, especially on larger projects where several groups need to work together.
 
 Number one thing is, you need to determine the type of workshop ahead of time. In addition, as always when you're getting a group of people together you want to be very clear on what the objective of that meeting is and be very clear on what that session will deliver in the end.
 
@@ -254,15 +252,15 @@ Number one thing is, you need to determine the type of workshop ahead of time. I
 - How will it help?
 - And what problems are you ultimately solving?
 - Why did you bring all these people together to have this discussion?
-  It's really important for everybody to understand what everybody else is talking about and the best way and you've heard it a probably a million times, as _a visual or a picture is worth a thousand words_, and that really rings true here.
+  It's important that everybody understands what everybody else is talking about. You have probably heard it a million times, but _a picture is worth a thousand words_, and that rings true here.
 
 Writing requirement in word, you can definitely do that in a smart way. But writing that in a way that everybody can understand within a meeting can be a little bit difficult, so it's nice to use some type of visual models, whether it's the post-it notes to identify that process or whether you're creating some quick models, a Venn diagram or maybe just a quick view of kind of a visualization of that requirement how that could be solved.
 
-The next thing everyone kind of alluded to this, the facilitator should be experienced, you shouldn't be throwing a junior.
+The facilitator should be experienced; don't assign a junior to run the room.
 
-The next thing is don't invite everybody. You need to make sure grabbing one or two people out of those key areas and pull them into the room. Aim for a focused group (often 8–12 people) — large enough for diverse input, small enough to finish.
+The next thing is don't invite everybody. You need to make sure grabbing one or two people out of those key areas and pull them into the room. Aim for a focused group (often 8–12 people): large enough for diverse input, small enough to finish.
 
-The last thing is you need to remember you're an analyst, not a facilitator, so you're not there to take the order. You need to be bringing your experience and expertise to the table and kind of working through and massaging these requirements.
+Remember that you're an analyst, not an order-taker. Bring your experience and expertise to the table and work through the requirements with the group.
 
 If there's requirements that are conflicting with other requirements, call that out in this meeting, this is the perfect time to address those conflicting requirements and to come up with a solution for it.
 
@@ -270,7 +268,7 @@ If there's requirements that are conflicting with other requirements, call that 
 
 **What is interviewing?**
 
-It is like job interview but here you will be interviewing your stakeholders through a structured question to identify and elicit requirement.
+It is like a job interview, except you are interviewing stakeholders with structured questions to identify and elicit requirements.
 
 - Systematic discussion to drive out accurate requirements quickly
 - Gain understanding of high-level needs, constraints, and assumptions
@@ -315,13 +313,13 @@ It is like job interview but here you will be interviewing your stakeholders thr
 - Appropriately prepare for the interview
 - Schedule interviews ahead of time
 - Respect the person by being on time and display interest in the subject
-- Adapt your pace to the interviewee and allow silence after a question — rushed answers are usually shallow answers
+- Adapt your pace to the interviewee and allow silence after a question; rushed answers are usually shallow answers
 - Check understanding often
 - Let interviewee know what will be done with the information
 - One person conducts interview while the other documents the answers. If not possible, record the interview.
 - Ask for examples of their issues and document screen shots
 - Interview two to three users for each user category you are targeting
-- Be sure to interview end-users, not just senior management who think they know how the process/system is used
+- Be sure to interview end-users as well as senior management, who may think they know how the process or system is used
 - Create thank-you email appreciating their time and how the information will help create quality requirements – (sent with interview invite)
 - Create a follow-up email telling the person how the information will be used and the next steps for the project – (sent after interview)
 - Allow time in the schedule to debrief and finish documentation after each interview
@@ -363,7 +361,7 @@ It is like job interview but here you will be interviewing your stakeholders thr
 - Questions to stakeholders to quantify their thoughts
 - Review of quantifiable data already available.
 
-When you need input from more people than you can interview, a questionnaire survey scales the conversation. Respondents typically rate statements, rank options, or answer in their own words. Design questions carefully and pilot them: results can signal prevalence and priorities across a population, but triangulate with interviews and usage data before deciding priorities — a survey alone rarely explains *why*.
+When you need input from more people than you can interview, a questionnaire survey scales the conversation. Respondents typically rate statements, rank options, or answer in their own words. Design questions carefully and pilot them: results can signal prevalence and priorities across a population, but triangulate with interviews and usage data before deciding priorities. A survey alone rarely explains *why*.
 
 ## Types of survey questions
 
@@ -449,7 +447,7 @@ Analyzing Interface Time:
 
 - Customer review meetings:
   - Identify formal requirements to link information, people, and processes
-  - Drives a robust, complete, and accurate solution
+  - Drives a sound, complete, and accurate solution
 - Developer review meetings:
   - Happen early on
   - Review high-level requirements and system models
@@ -467,7 +465,7 @@ Analyzing Interface Time:
 
 ## Interface analysis best practices
 
-- Map every input, output, and handoff — including manual steps and people, not only software interfaces.
+- Map every input, output, and handoff, including manual steps and people as well as software interfaces.
 - Agree interface standards and constraints early with both customer and developer reviewers.
 - Treat interface analysis as a complement to modeling, not a replacement: it finds missing connections, then modeling describes them.
 
@@ -480,7 +478,7 @@ Analyzing Interface Time:
 
 ## Try it on your project (40 minutes)
 
-Plan one real elicitation session before you hold it. Fill this plan for your next session (roles only -- "Ops lead," "End-user rep" -- no real names or organizations):
+Plan one real elicitation session before you hold it. Fill this plan for your next session (roles only, such as "Ops lead" or "End-user rep"; no real names or organizations):
 
 | Information you still need | Technique chosen (interview / workshop / observation / document review / interface analysis) | Why this technique fits (tacit knowledge needs watching people work; explicit facts live in documents) | Output artifact and where it will be stored |
 |---|---|---|---|
@@ -488,13 +486,20 @@ Plan one real elicitation session before you hold it. Fill this plan for your ne
 | | | | |
 | | | | |
 
-Prepare 5-7 questions per information need -- a mix of open ("walk me through what happens when…") and confirming ("so the rule is…, is that right?"). After the session, log every unanswered question in an assumptions/open-questions list with an owner and a due date; unlogged unknowns are how requirements drift after sign-off.
+Prepare 5-7 questions per information need: a mix of open ("walk me through what happens when…") and confirming ("so the rule is…, is that right?"). After the session, log every unanswered question in an assumptions/open-questions list with an owner and a due date; unlogged unknowns are how requirements drift after sign-off.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
-| Session yield | Questions answered in-session / questions asked | High yield with the remainder logged -- not silently dropped |
+| Session yield | Questions answered in-session / questions asked | High yield with the remainder logged, not silently dropped |
 | Open-question aging | Open questions past their due date (count) | 0 overdue without a renewed date and owner |
 
-**Insight:** technique choice is a fit decision, not a preference. Interviews surface reasoning and priorities; observation surfaces the steps people no longer notice they take; document and interface analysis surface what the current system actually enforces. Using only interviews for tacit work is the classic elicitation failure -- you collect what people *say* they do, polished, instead of what they do.
+**Insight:** technique choice is a fit decision, not a preference. Interviews surface reasoning and priorities; observation surfaces the steps people no longer notice they take; document and interface analysis surface what the current system actually enforces. Using only interviews for tacit work is the classic elicitation failure: you collect what people *say* they do, polished, instead of what they do.
+
+## Sources and further reading
+
+- [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/): the basics before elicitation.
+- [Mastering Stakeholder Management](/mastering-stakeholder-management-guide/): know who to talk to and how.
+- [Requirements Analysis: A Practical Guide for Business Analysts](/2019-04-04-Requirement-Analysis-Guidelines/): what to do after you gather requirements.
+- [How to Write Effective Use Cases](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/): a useful way to model what you learn.
 
 {% include blog-footer.html %}

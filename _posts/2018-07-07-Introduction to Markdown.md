@@ -30,7 +30,7 @@ topic: "Python & Tools"
 ---
 Write `## Meeting notes` in a plain text file and it becomes a second-level heading; write `- [x] Send draft` and a GFM renderer draws a checked checkbox. That is Markdown: simple punctuation on plain text that stays readable as source and converts cleanly to HTML. It is used for notes, documentation, README files, and blog posts. If you keep those files in Git, see [Basic Git Commands](/basic-git-commands/) for the workflow that goes with them.
 
-Different tools support slightly different dialects. Core syntax — headings, lists, links, emphasis, and code — is portable. Tables, task lists, and strikethrough are extensions, common in GitHub Flavored Markdown (GFM). This blog's Jekyll/Kramdown pipeline is configured with GFM input, so it accepts those GFM extensions too; other renderers may not. When a document looks right in one preview and wrong in another, a dialect difference is usually the reason.
+Different tools support slightly different dialects. Core syntax (headings, lists, links, emphasis, and code) is portable. Tables, task lists, and strikethrough are extensions, common in GitHub Flavored Markdown (GFM). This blog's Jekyll/Kramdown pipeline is configured with GFM input, so it accepts those GFM extensions too; other renderers may not. When a document looks right in one preview and wrong in another, a dialect difference is usually the reason.
 
 ## Getting Started: The Basic Syntax
 
@@ -51,7 +51,7 @@ ATX headings use one to six hash characters (`#`) at the beginning of the line, 
 
 ### Paragraphs and Line Breaks
 
-Paragraphs are separated by one or more blank lines. To force a line break within a paragraph, end a line with two or more spaces — or with a backslash in CommonMark.
+Paragraphs are separated by one or more blank lines. To force a line break within a paragraph, end a line with two or more spaces, or with a backslash in CommonMark.
 
 **Syntax:**
 
@@ -243,7 +243,7 @@ Short notes for the **v1.2 release** of Project A.
 Run `git status` before tagging.
 ````
 
-## Pro Tips for Markdown Mastery
+## Tips for Writing Markdown
 
 *   **Preview in the target renderer.** Dialects differ, so check tables, task lists, and raw HTML where the document will actually be published.
 *   **Keep the source readable.** Blank lines around headings, lists, and code fences make the plain text easier to scan and debug.
@@ -255,7 +255,7 @@ Run `git status` before tagging.
 
 **Q: Can I use HTML in Markdown?**
 
-A: Most renderers pass raw HTML through, but hosting platforms may sanitize or strip tags for security — GitHub does. Test any HTML in the platform where you will publish, and prefer supported Markdown where it does the job.
+A: Most renderers pass raw HTML through, but hosting platforms may sanitize or strip tags for security; GitHub does. Test any HTML in the platform where you will publish, and prefer supported Markdown where it does the job.
 
 **Q: How do I escape special characters in Markdown?**
 
@@ -274,10 +274,10 @@ A: Markdown is plain-text formatting that converts to HTML; the source is meant 
 
 ## Try it on your project (20 minutes)
 
-Take one plain-text note about your own work (a meeting note or task list -- anonymize names and links first; use "Project A" and role labels instead of real names) and turn it into a short README-style document:
+Take one plain-text note about your own work (a meeting note or task list; anonymize names and links first, and use "Project A" and role labels instead of real names) and turn it into a short README-style document:
 
-1. Add a heading hierarchy (one `#`, then `##`/`###` -- never skip a level), a bulleted list, a small table, one link, and one image with alt text written for a reader who cannot see the image.
-2. Render the file where it will actually be read (for example GitHub or your site generator) -- do not judge it in a plain editor.
+1. Add a heading hierarchy (one `#`, then `##`/`###`, never skipping a level), a bulleted list, a small table, one link, and one image with alt text written for a reader who cannot see the image.
+2. Render the file where it will actually be read (for example GitHub or your site generator), not in a plain editor.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
@@ -285,13 +285,13 @@ Take one plain-text note about your own work (a meeting note or task list -- ano
 | Accessibility basics | Images with meaningful alt text / total images; inline code used for names/commands | 100% alt coverage; code formatting where it aids scanning |
 | Broken links | Links clicked in the rendered view that fail | 0 |
 
-**Insight:** core Markdown has no tables or task lists in some renderers, while GitHub-flavored Markdown does. A syntax that looks fine in your editor can silently break where it publishes -- always test in the target renderer, the same way you would run code before shipping it.
+**Insight:** core Markdown has no tables or task lists in some renderers, while GitHub-flavored Markdown does. A syntax that looks fine in your editor can silently break where it publishes, so always test in the target renderer, the same way you would run code before shipping it.
 
 ## Sources
 
-- CommonMark Spec (version 0.31.2), commonmark.org — core syntax for headings, emphasis, lists, links, images, code spans and blocks, and hard line breaks. <https://spec.commonmark.org/0.31.2/>
-- GitHub Flavored Markdown Spec (version 0.29-gfm), github.github.io — extensions for tables, task list items, strikethrough, and autolinks; also notes GitHub sanitizes rendered HTML. <https://github.github.io/gfm/>
-- GitHub Docs, "Basic writing and formatting syntax" — practical GFM reference for GitHub rendering. <https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax>
+- CommonMark Spec (version 0.31.2), commonmark.org: core syntax for headings, emphasis, lists, links, images, code spans and blocks, and hard line breaks. <https://spec.commonmark.org/0.31.2/>
+- GitHub Flavored Markdown Spec (version 0.29-gfm), github.github.io: extensions for tables, task list items, strikethrough, and autolinks; also notes GitHub sanitizes rendered HTML. <https://github.github.io/gfm/>
+- GitHub Docs, "Basic writing and formatting syntax": practical GFM reference for GitHub rendering. <https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax>
 
 Sources checked on 2026-12-12.
 

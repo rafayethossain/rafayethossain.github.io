@@ -39,7 +39,7 @@ Some BA candidates get interviews but struggle to turn them into offers. Often t
 
 This guide focuses on practical steps you can use before your next BA interview.
 
-Whether you're transitioning from another field or looking to advance your BA career, this guide gives you practical steps for networking, applications, resumes, and interviews.
+The sections cover networking, applications, resumes, and interviews.
 
 ## Why Traditional Job Search Approaches Fail for Business Analysts
 
@@ -50,14 +50,14 @@ Most job seekers make the same mistakes:
 - They treat networking as an afterthought
 - They wing behavioral interviews without preparation
 
-**The result?** Endless rejections and growing frustration.
+The usual result is repeated rejections and growing frustration.
 
-But here's what successful BA candidates do differently: they approach job searching like a business analyst would approach any project—with research, strategy, and systematic execution.
+But here's what successful BA candidates do differently: they approach job searching like a business analyst would approach any project, with research, strategy, and systematic execution.
 
 
 ## Part 1: Building Your Professional Network (The Hidden Job Market)
 
-Many roles are filled or influenced through referrals and professional networks before (or instead of) a public posting. If you only apply to job postings online, you miss those conversations — and the context people can share about the team.
+Many roles are filled or influenced through referrals and professional networks before (or instead of) a public posting. If you only apply to job postings online, you miss those conversations and the context people can share about the team.
 
 ### Start With Clear Networking Goals
 
@@ -67,18 +67,18 @@ Before attending a single networking event, ask yourself:
 - **Which industries excite me?** (Healthcare, finance, e-commerce, government)
 - **What's my ideal role progression?** (Junior BA → Senior BA → BA Manager)
 
-*Pro tip: Write down your answers. Vague networking leads to vague results.*
+*Tip: Write down your answers. Vague networking leads to vague results.*
 
 ### The Conference Strategy That Actually Works
 
-I used to attend industry conferences and collect business cards like trophies. Spoiler alert: that doesn't work.
+I used to attend industry conferences and collect business cards like trophies. That approach rarely works.
 
 Here's what does:
 
 **Before the event:**
 - Research speakers and key attendees on LinkedIn
 - Prepare 2-3 thoughtful questions about industry trends
-- Practice your 30-second introduction (not an elevator pitch—a conversation starter)
+- Practice your 30-second introduction (not an elevator pitch, a conversation starter)
 
 **During the event:**
 - Focus on quality over quantity (5 meaningful conversations beat 20 superficial ones)
@@ -90,9 +90,9 @@ Here's what does:
 - Reference specific points from your conversation
 - Offer value before asking for anything
 
-### Leverage Professional Associations Strategically
+### Use Professional Associations Strategically
 
-Don't just join the **International Institute of Business Analysis (IIBA)**—get involved:
+Joining the **International Institute of Business Analysis (IIBA)** is a start; get involved:
 
 - Volunteer for local chapter events
 - Contribute to online forums with helpful insights
@@ -115,7 +115,7 @@ A short, respectful informational interview is one of the most useful networking
 
 ## Part 2: Mastering the Modern Job Market
 
-The business analyst job market has evolved dramatically. Remote work, agile methodologies, and data-driven decision making have changed what employers want.
+The business analyst job market has changed. Remote work, agile methodologies, and data-driven decision making have shifted what employers want.
 
 ### Define Your Target Market Like a Pro
 
@@ -156,7 +156,7 @@ While you're job searching, don't stop learning. The most in-demand BA skills ri
 
 ### Build Your Digital Brand
 
-Your online presence is your 24/7 sales rep. Here's how to optimize it:
+Your online presence shapes what recruiters find when they search your name. Here's how to make it work for you:
 
 **LinkedIn optimization:**
 - Write a compelling headline that goes beyond "Business Analyst at Company X"
@@ -192,15 +192,15 @@ Instead, try:
 
 > "Business Analyst with 5+ years driving digital transformation initiatives that increased operational efficiency by 30% and reduced project delivery time by 25%. Expertise in stakeholder management, requirements gathering, and agile methodologies across healthcare and financial services industries."
 
-**Honesty check:** those numbers are placeholders. Use only metrics you can explain and evidence in interview follow-up ("How was efficiency measured?") — invented percentages collapse under one follow-up question. Honest ranges ("roughly 20–30%, based on cycle-time reports") beat false precision.
+**Honesty check:** those numbers are placeholders. Use only metrics you can explain and evidence in interview follow-up ("How was efficiency measured?"). Invented percentages collapse under one follow-up question. Honest ranges ("roughly 20–30%, based on cycle-time reports") beat false precision.
 
 ### Quantify Everything Possible
 
-Transform weak bullet points into powerful achievements:
+Rewrite weak bullet points as specific achievements:
 
 **Before:** "Responsible for gathering requirements from stakeholders"
 
-**After:** "Led requirements gathering sessions with 15+ stakeholders across 3 departments, resulting in a comprehensive project scope that was approved without revisions and delivered 2 weeks ahead of schedule"
+**After:** "Led requirements gathering sessions with 15+ stakeholders across 3 departments, resulting in a complete project scope that was approved without revisions and delivered 2 weeks ahead of schedule"
 
 **Before:** "Analyzed data to identify trends"
 
@@ -208,7 +208,7 @@ Transform weak bullet points into powerful achievements:
 
 ### The ATS-Friendly Keyword Strategy
 
-Many employers use Applicant Tracking Systems (ATS) to parse and rank applications. Include relevant keywords naturally — in skills and accomplishment bullets, not in a stuffed keyword block:
+Many employers use Applicant Tracking Systems (ATS) to parse and rank applications. Include relevant keywords naturally in skills and accomplishment bullets, not in a stuffed keyword block:
 
 - Business requirements gathering
 - Stakeholder management
@@ -219,7 +219,7 @@ Many employers use Applicant Tracking Systems (ATS) to parse and rank applicatio
 - User acceptance testing (UAT)
 - Business process modeling
 
-*Don't keyword stuff—weave them into your accomplishments naturally.*
+*Don't keyword stuff; weave them into your accomplishments naturally.*
 
 
 ## Part 4: Mastering Behavioral Interviews
@@ -236,8 +236,8 @@ Most people know STAR stands for Situation, Task, Action, Result. But they use i
 - Forgetting to mention Results
 
 **A useful balance (not a formula):**
-- **Situation/Task:** one or two sentences — enough context to follow the story.
-- **Action:** most of your answer — what *you* did, step by step, and why.
+- **Situation/Task:** one or two sentences, enough context to follow the story.
+- **Action:** most of your answer: what *you* did, step by step, and why.
 - **Result:** close with the outcome; quantify when you honestly can.
 
 ### Prepare Your Greatest Hits
@@ -253,7 +253,7 @@ Create a bank of 8-10 stories that showcase different competencies:
 7. **Process improvement:** Identifying and implementing efficiency gains
 8. **Collaboration:** Working with cross-functional teams
 
-*Pro tip: Practice these stories out loud. The ones that feel natural are your strongest.*
+*Tip: Practice these stories out loud. The ones that feel natural are your strongest.*
 
 ### Common BA Behavioral Questions and How to Approach Them
 
@@ -272,7 +272,7 @@ Create a bank of 8-10 stories that showcase different competencies:
 
 ## Part 5: Conquering Technical Interviews
 
-Technical interviews for business analysts aren't about coding—they're about problem-solving and technical communication.
+Technical interviews for business analysts aren't about coding; they're about problem-solving and technical communication.
 
 ### Common Technical Question Categories
 
@@ -302,7 +302,7 @@ When presented with a scenario, use this structure:
 
 ### Technical Communication Best Practice
 
-Remember: You're not just solving the problem—you're demonstrating how you'd communicate your approach to stakeholders.
+Remember: the interviewer is also watching how you would communicate your approach to stakeholders.
 
 **Do:**
 - Think out loud as you work through problems
@@ -357,7 +357,7 @@ Most importantly, treat rejection as feedback. Each interview shows you somethin
 
 ## Try it on your project (45 minutes)
 
-Audit your current resume bullet by bullet. For each experience bullet, check three things: a clear **action** verb describing *your* contribution, the **artifact** it produced (described generically -- "requirements workshop notes," never a confidential document or another organization's name), and a **verifiable result** you could defend in an interview (a count, a timeframe, a before/after you genuinely measured -- or an honest qualitative outcome if no number exists).
+Audit your current resume bullet by bullet. For each experience bullet, check three things: a clear **action** verb describing *your* contribution, the **artifact** it produced (described generically, such as "requirements workshop notes," never a confidential document or another organization's name), and a **verifiable result** you could defend in an interview (a count, a timeframe, a before/after you genuinely measured, or an honest qualitative outcome if no number exists).
 
 | # | Your bullet (shortened) | Action? | Artifact? | Defensible result? | Rewrite |
 |---|---|---|---|---|---|
@@ -372,8 +372,15 @@ Rewrite the three weakest bullets using the pattern: *Action + artifact + result
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|
 | Bullet quality | Bullets passing all three checks / bullets audited | 5/5 in your audit sample; then run the same check over the full resume |
-| Defensibility | Claims you could *not* explain if asked (count) | 0 -- every number on the resume must survive "how was that measured?" |
+| Defensibility | Claims you could *not* explain if asked (count) | 0; every number on the resume must survive "how was that measured?" |
 
-**Insight:** resumes fail interviews on defensibility, not formatting. A modest, provable claim ("cut clarification meetings by holding one weekly requirements review" -- where you can describe the before/after) beats an inflated percentage you invented under pressure. In interviews, use STAR for stories; a resume is an index of evidence, not the evidence itself.
+**Insight:** resumes fail interviews on defensibility, not formatting. A modest, provable claim ("cut clarification meetings by holding one weekly requirements review," where you can describe the before/after) beats an inflated percentage you invented under pressure. In interviews, use STAR for stories; a resume is an index of evidence, not the evidence itself.
+
+## Sources and further reading
+
+- [A Practical Business Analysis Curriculum for Beginners](/2019-01-20-A-Comprehensive-Curriculum-for-Beginners-IT-Business-Analysis-Course/): skills to build.
+- [The Business Analyst Career Path](/business-analyst-career-path-guide/): where the role can lead.
+- [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/): core BA concepts.
+- [How to Transition from QA to Business Analysis](/qa-to-ba-transition-guide/): if you're moving from testing.
 
 {% include blog-footer.html %}
