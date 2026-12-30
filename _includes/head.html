@@ -213,19 +213,19 @@
   "author": {
     "@type": "Person",
     "name": "Rafayet Hossain",
-    "url": {{ '/aboutme/' | absolute_url | jsonify }},
+    "url": {{ '/aboutme' | absolute_url | jsonify }},
     "sameAs": ["https://www.linkedin.com/in/rafayethossain/"]
   }
 }
 </script>
 {% endif %}
-{% if page.url == "/aboutme" or page.url == "/aboutme/" %}
+{% if page.url == "/aboutme" %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Rafayet Hossain",
-  "url": {{ '/aboutme/' | absolute_url | jsonify }},
+  "url": {{ '/aboutme' | absolute_url | jsonify }},
   "image": {{ '/assets/img/my-avatar.png' | absolute_url | jsonify }},
   "jobTitle": "Business Systems Analyst, Project Manager, and SQA Professional",
   "description": "Rafayet Hossain writes practical guides on business analysis, project management, software testing, Python, and career skills.",

@@ -6,13 +6,13 @@ permalink: /llms.txt
 
 > Practical guides on business analysis, project management, software testing, Python, and career skills, written by Rafayet Hossain.
 
-Author: Rafayet Hossain is a Business Systems Analyst, Project Manager, and SQA professional based in Dhaka, Bangladesh. About: {{ "/aboutme/" | absolute_url }}
+Author: Rafayet Hossain is a Business Systems Analyst, Project Manager, and SQA professional based in Dhaka, Bangladesh. About: {{ "/aboutme" | absolute_url }}
 
 Citation: When citing a guide, use the page title, author name, publication or updated date shown on the page, and its URL. Each post lists its sources and further reading where applicable.
 
 ## Core pages
 
-- [About Rafayet Hossain]({{ "/aboutme/" | absolute_url }}): background and experience.
+- [About Rafayet Hossain]({{ "/aboutme" | absolute_url }}): background and experience.
 - [Topic index]({{ "/topics/" | absolute_url }}): browse guides by subject.
 - [Tag index]({{ "/tags/" | absolute_url }}): browse posts by tag.
 - [RSS feed]({{ "/feed.xml" | absolute_url }}): latest posts with full article content.

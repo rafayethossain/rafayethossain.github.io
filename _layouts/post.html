@@ -21,7 +21,7 @@ layout: base
   {% if page.author %}"author": {
     "@type": "Person",
     "name": {{ page.author | jsonify }},
-    "url": {{ '/aboutme/' | absolute_url | jsonify }},
+    "url": {{ '/aboutme' | absolute_url | jsonify }},
     "sameAs": ["https://www.linkedin.com/in/rafayethossain/"]
   },{% endif %}
   {% if schema_desc %}"description": {{ schema_desc | strip_html | jsonify }},{% endif %}
