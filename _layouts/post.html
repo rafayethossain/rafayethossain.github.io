@@ -9,7 +9,7 @@ layout: base
 {% assign schema_image = page.cover-img %}
 {% if schema_image.first %}{% assign schema_image = schema_image.first %}{% endif %}
 {% assign schema_keywords = page.meta_keywords %}{% if schema_keywords == nil or schema_keywords == "" %}{% assign schema_keywords = page.tags | join: ", " %}{% endif %}
-{% assign schema_section = page.categories | first %}
+{% assign schema_section = page.topic %}{% if schema_section == nil or schema_section == "" %}{% assign schema_section = page.categories | first %}{% endif %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
