@@ -6,7 +6,7 @@ date: 2025-08-05
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
-description: "A practical guide to stakeholder management for business analysts and project teams. Learn how to identify stakeholders, prioritize them, use a RACI matrix, and communicate with less friction."
+description: "A practical guide to stakeholder management for BAs and project teams: identify stakeholders, prioritize them, use a RACI matrix, and communicate clearly."
 tags: [stakeholder management, stakeholder analysis, RACI matrix, project success, business analysis, project management]
 categories: [business analysis, project management]
 cover-img: /assets/img/cover.jpg

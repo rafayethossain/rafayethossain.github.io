@@ -6,7 +6,7 @@ date: 2026-12-26
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
-description: "What METR, BCG, WEF, and DORA research say about human-AI collaboration, plus a delegation ladder, a copyable agent brief, guardrails, a five-point run check, four habits that protect judgment, and a 45-minute trial with measurements."
+description: "What METR, BCG, WEF, and DORA research says about human-AI collaboration, with a delegation ladder, copyable agent brief, guardrails, and a judgment checklist."
 tags: [AI agents, human-AI collaboration, AI productivity, critical thinking, verification, AI skills, career development, AI literacy, future of work]
 categories: [career development]
 cover-img: /assets/img/cover.jpg

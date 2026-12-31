@@ -6,7 +6,7 @@ date: 2026-12-13
 last-updated: 2026-12-13
 last_modified_at: 2026-12-13
 author: "Rafayet Hossain"
-description: "How formal technical reviews, review metrics, sample-driven reviews, and defect amplification work -- with a computed example showing errors released with and without reviews."
+description: "How formal technical reviews, review metrics, sample-driven reviews, and defect amplification work, with a computed example of errors with and without reviews."
 tags: [software reviews, formal technical review, defect amplification, error density, quality assurance, testing]
 categories: [software testing]
 cover-img: /assets/img/cover.jpg

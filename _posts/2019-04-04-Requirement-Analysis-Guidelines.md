@@ -2,8 +2,8 @@
 layout: post
 title: "Requirements Analysis: A Practical Guide for Business Analysts"
 subtitle: "How to analyze, model, and refine software requirements so the team builds the right thing."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 tags:
   [
     "requirements analysis",
@@ -56,13 +56,9 @@ Requirements quality strongly influences whether a project succeeds: unclear or 
 
 ## What is Visual Modeling?
 
-Visual modeling is a graphical representation of something **complex** using a modeling language that makes it **easier to understand**.
+Visual modeling is a graphical representation of something **complex** using a modeling language that makes it **easier to understand**. It shows information visually rather than only through text. For example, an organizational chart is a visual model that clearly depicts hierarchy and reporting structures, which would be cumbersome to explain in text alone.
 
-It's a method of showing information visually rather than just through text. For example, an organizational chart is a visual model that clearly depicts hierarchy and reporting structures, which would be cumbersome to explain in text alone.
-
-## Benefits of Visual Modeling
-
-Visual modeling offers several benefits:
+Visual models help teams:
 
 - Make complex information easier to understand
 - Get all stakeholders involved
@@ -79,55 +75,25 @@ Visual models typically represent three things, in order:
 - **Future state (“to-be”):** how it should work after the change.
 - **Requirements to fill the gaps:** what must change between the two.
 
-## Business Models
+The worked example below uses this sequence on a fictional leave-approval gap.
 
-### Organizational Chart
+## Choosing a model: which question are you answering?
 
-This model shows who is in charge and who reports to whom. BAs use it occasionally to understand authority and escalation paths.
+Models answer different questions, so choose by the question and the audience rather than by habit. Business-facing models keep conversations with stakeholders clear; technical models are used most often by business analysts working closely with system design. Which model helps depends on the question, not the job title.
 
-### Competitive Comparison Matrix
-
-Used early in a project to compare candidate products or services against your needs, criterion by criterion.
-
-### Stakeholder Map
-
-Used to categorize your stakeholders and understand their roles and influence. ([Stakeholder Management & Stakeholder Analysis](/mastering-stakeholder-management-guide/))
-
-### Use Case Diagram
-
-Helps identify who will use your system and what they will do with it. ([Creating Effective Use Case: A Step-by-Step Guide for Software Developers](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/))
-
-### Process Flow Diagram
-
-A commonly used model to show a process from start to finish. It can be a unit-level (extremely high-level) view or a more detailed task-level view.
-
-- **Unit level:** the whole process in a few boxes, useful for stakeholder agreement on scope.
-- **Task level:** each step, decision, and handoff, useful for detailed requirements and testing.
-
-**User interface and wireframes:** sketches or mock-ups of screens. They elicit feedback on layout and flow before code exists; see the [wireframing guide](/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/).
-
-## Technical Models
-
-Technical models are used most often by business analysts working closely with system design; which model helps depends on the question, not the job title.
-
-1.  **System context diagram:** the system boundary and what external actors/systems exchange with it.
-2.  **Data flow diagram (DFD):** how data moves and transforms between processes, stores, and externals.
-3.  **CRUD matrix:** which user roles can Create, Read, Update, or Delete each data entity, a quick authorization/permission check.
-4.  **State diagram:** the states an object can be in, the events that move it, and the allowed transitions.
-5.  **Entity-relationship diagram (ERD):** entities, their attributes, and relationships (the data model's shape).
-
-## Choosing a model: BPMN or UML?
-
-Models answer different questions, so choose by the question and the audience rather than by habit.
-
-| Question you need to answer | Useful model | Where it is covered |
-|---|---|---|
-| How does this business process flow, step by step, and who does each step? | BPMN process map | [BPMN basics for business analysis](/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/) |
-| Who uses the system and what do they need to accomplish? | Use case diagram and use case descriptions | [Creating Effective Use Cases](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) |
-| Which roles can create, read, update, or delete each data entity? | CRUD matrix | — |
-| What states can an object be in, and what moves it between states? | State diagram | — |
-| What data does the system store, and how do entities relate? | Entity-relationship diagram | — |
-| Who is affected, and who decides? | Stakeholder map | [Stakeholder Management](/mastering-stakeholder-management-guide/) |
+| Question you need to answer | Model | Expected output | Validator |
+|---|---|---|---|
+| How is authority structured, and who escalates to whom? | Organizational chart | Reporting lines, authority, and escalation paths | Sponsoring executive or organizational owner |
+| Which candidate product or service best fits our needs? | Competitive comparison matrix | Candidates compared criterion by criterion | Business sponsor and evaluation team |
+| Who is affected, and who decides? | [Stakeholder map](/mastering-stakeholder-management-guide/) | Stakeholder groups, roles, and influence | Project sponsor |
+| Who uses the system, and what do they need to accomplish? | [Use case diagram and use case descriptions](/2019-04-15-Creating-Effective-Use-Case-A-Step-by-Step-Guide-for-Software-Developers/) | Actors, goals, system boundary, and main scenarios | Business stakeholders and development lead |
+| How does the process flow from start to finish, step by step, and who does each step? | [BPMN process map](/2019-04-20-BPMN-Basic-Guidelines-for-Business-Analysis/) or a simpler process flow diagram | Unit level: a few boxes showing the whole process for scope agreement. Task level: each step, decision, and handoff for detailed requirements and testing. | Process owner and workshop participants |
+| What screens and layout will users work with? | User interface sketches or [wireframes](/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/) | Screen layout, fields, navigation, and interaction flow | End users and product owner |
+| What is inside the system boundary, and what external actors or systems exchange with it? | System context diagram | System boundary, external actors and systems, and their exchanges | Solution architect and external system owners |
+| How does data move and transform between processes, stores, and external entities? | Data flow diagram (DFD) | Processes, data stores, external entities, and data flows | Process owner and solution architect |
+| Which roles can create, read, update, or delete each data entity? | CRUD matrix | Entity-by-role permission grid | Data owner and access administrator |
+| What states can an object be in, what moves it, and which transitions are allowed? | State diagram | States, events, transitions, and allowed or forbidden moves | Business owner and developer |
+| What data does the system store, and how do entities relate? | Entity-relationship diagram (ERD) | Entities, attributes, relationships, and cardinality | Data owner and developer |
 
 BPMN (maintained by the Object Management Group; see the [OMG BPMN specification](https://www.omg.org/spec/BPMN/)) fits business processes that business and technical readers must share. UML covers a wider set of software questions, including use cases, classes, sequences, and states. Many BA toolkits use both: BPMN for the business process, and use-case, ERD, or state models for the system that supports it.
 
@@ -139,17 +105,56 @@ BPMN (maintained by the Object Management Group; see the [OMG BPMN specification
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Analysis models answer named questions: current state, gaps, future state, validated.</figcaption>
 </figure>
 
-## Try it on your project (35 minutes)
+## Worked example: from vague wish to a testable requirement (fictional)
 
-Pick one requirement or process change from your current work and work through it in three columns: the as-is situation, the to-be situation, and the gap. Use generic labels only (no real organization or system names).
+A stakeholder asks for managers to approve leave "quickly." Analysis turns that wish into a visible gap and a testable requirement. All details below are fictional.
 
-**Illustrative example (fictional):**
+Start with the current and future state:
 
 | Current state (as-is) | Future state (to-be) | Gap / requirement |
 |---|---|---|
 | Manager approves leave on a paper form; HR rekeys it into the payroll system. | Manager approves in the HR system; payroll is updated automatically. | The HR system needs an approval queue and must send approved leave to payroll; include a path for when the manager is absent. |
 
-Apply the same three-column analysis to your own requirement. For each gap, note which model would make the gap visible (process map, use case, state diagram, data model, or CRUD matrix) and who must validate it.
+The gap names the missing path, but not what the path should do. A minimal state view for the manager-absent gap exposes the decision.
+
+**As-is state list (fictional):**
+
+`Submitted on paper` → `Awaiting manager` → `Approved` or `Rejected` → `Rekeyed into payroll`
+
+If the manager is away, `Awaiting manager` has no transition to a delegate; the request waits until the manager returns.
+
+**To-be state list (fictional):**
+
+`Draft` → `Submitted` → `Pending manager decision`
+
+When the manager is away and a delegate is assigned:
+
+`Pending manager decision` → `Pending delegate decision` → `Approved` or `Rejected` → `Sent to payroll`
+
+If no delegate is assigned, the route stays open and must be agreed with the business before build. The same is true of the trigger for "away." These are decision points to confirm with the business, not facts assumed by the model.
+
+Then derive the requirement. This is an illustrative statement; the trigger and the 1-business-day target are placeholders to confirm with the business:
+
+> When a manager is marked away and has assigned a delegate, the system shall allow the delegate to approve or reject a leave request pending for that manager within 1 business day of submission.
+
+Check it against the SMART variant and wording rules in [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/):
+
+| Check | Result for this requirement |
+|---|---|
+| Specific | Names the condition (manager marked away and delegate assigned), actor (delegate), object (leave request pending for that manager), and action (approve or reject). |
+| Measurable | A tester can set up the condition, check that both outcomes are available, and measure the decision against the agreed time target. |
+| Attainable | Feasibility must be confirmed with HR and the delivery team; the model does not assume technical capability. |
+| Reasonable | Closes the manager-absent gap identified in the current and future state models. |
+| Traceable | Links to the leave-approval gap and to the business decision on who may delegate. |
+| Wording | One sentence, one "shall", stated positively, with a named condition and no vague qualifier such as "quickly." |
+
+The 1-business-day target is an illustrative placeholder, not an agreed service level; replace it with the business's real threshold and record who confirmed it. The wording no longer leaves "quickly" undefined, and the manager-absent path is explicit enough to test.
+
+## Try it on your project (35 minutes)
+
+Pick one requirement or process change from your current work and work through it in three columns: the as-is situation, the to-be situation, and the gap. Use generic labels only (no real organization or system names). If the gap involves a status change or an exception, add a short as-is and to-be state list before writing the requirement.
+
+For each gap, note which model would make the gap visible (process map, use case, state diagram, data model, or CRUD matrix) and who must validate it. Use the worked example above as a model, then apply the same SMART and wording checks from [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/).
 
 | Current state (as-is) | Future state (to-be) | Gap / requirement | Model that shows the gap | Validator |
 |---|---|---|---|---|

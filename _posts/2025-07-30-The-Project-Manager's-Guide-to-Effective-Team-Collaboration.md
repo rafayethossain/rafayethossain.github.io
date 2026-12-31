@@ -6,7 +6,7 @@ date: 2025-07-30
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
-description: "How project managers build effective team collaboration: clear goals and roles, usable channels, trust, tool choices, conflict handling, and a measured two-week experiment."
+description: "How project managers build team collaboration: clear goals and roles, usable channels, trust, tool choices, conflict handling, and a two-week trial."
 tags: [project management, team collaboration, communication, leadership, project success, agile, teamwork]
 categories: [project management]
 cover-img: /assets/img/cover.jpg

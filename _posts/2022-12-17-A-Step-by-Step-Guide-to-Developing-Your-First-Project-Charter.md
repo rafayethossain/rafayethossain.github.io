@@ -12,8 +12,8 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
-last-updated: 2026-12-26
-last_modified_at: 2026-12-26
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 related_posts:
   - url: "/2019-02-07-Project-Initiation-Business-Analysis-Activities/"
     note: "early project work."
@@ -51,83 +51,61 @@ By defining the project's scope, objectives, timelines, budget, and team, the pr
 
 
 
-## Key Elements of a Project Charter
-
-A complete project charter includes the following key elements:
-
-
-### Executive Summary:
-The executive summary is the first section of a project charter that provides a high-level overview of the project. It should include the project's objectives, key stakeholders, and timelines. It should also briefly mention the project's scope, costs, and benefits. The executive summary should be concise and provide the reader with an understanding of the project's purpose and significance.
-
-### Project Objective:
-The project objective defines the purpose and expected outcomes of the project. It should be a clear and concise statement that identifies the problem or opportunity the project aims to address. The objective should be measurable and specific, so it can be easily evaluated against the project's success criteria.
-
-### Project Scope and Exclusion:
-The project scope outlines the boundaries and limitations of the project. It should define what is included and excluded from the project. The scope should be clearly defined to avoid misunderstandings and scope creep. Scope creep is when the project's objectives and deliverables increase beyond the original scope, which can lead to increased costs and delays.
-
-### Benefits & Costs:
-The benefits and costs section outlines the expected benefits and costs of the project. It should describe how the project will add value to the organization and justify its cost. It should also identify any risks and assumptions that could impact the project's benefits and costs.
-
-### Risks & Assumptions:
-The risk and assumptions section should identify the potential risks and assumptions that could impact the project's success. Risks are uncertainties that could have a negative impact on the project, and assumptions are factors that are believed to be true but are not yet validated. Identifying risks and assumptions upfront helps to mitigate their impact and ensure the project's success.
-
-### Measuring Success:
-The measuring success section outlines the metrics and KPIs used to evaluate the project's success. It should identify the key performance indicators that will be used to measure progress and ensure the project is meeting its objectives. The metrics should be specific, measurable, and realistic.
-
-### Project Timelines/ Milestones:
-In a charter, timelines stay high level: key milestones and a target finish window. Detailed tasks, durations, and dependencies belong to the schedule developed after authorization (see [WBS](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/) and [project scheduling](/2023-01-05-How-to-Develop-a-Project-Schedule-as-a-Beginner-Project-Manager/)).
-
-### Key stakeholders:
-The key stakeholders section outlines the stakeholders involved in the project and their roles and responsibilities. It should identify who will be impacted by the project and who has a stake in its success. The stakeholders' interests should be considered when developing the project's objectives and scope.
-
-Depending on the purpose and organizational practices, key elements can be changed. 
-
 ## How to Prepare a Project Charter
-With that context, here are the steps to develop your first IT project charter.
 
+Imagine a project manager tasked with implementing a new customer relationship management (CRM) system (hypothetical example; figures are illustrative, not benchmarks). Suppose the approved envelope is $100,000 with a target finish within six months. Your project will involve the entire sales and marketing team, as well as IT and customer support. You need to create a project charter that clearly defines the project's objectives, scope, and stakeholders, while also outlining the potential benefits, risks, and costs.
 
-Imagine a project manager tasked with implementing a new customer relationship management (CRM) system (hypothetical example; figures are illustrative, not benchmarks). Suppose the approved envelope is $100,000 with a target finish within six months. Your project will involve the entire sales and marketing team, as well as IT and customer support. You need to create a project charter that clearly defines the project’s objectives, scope, and stakeholders, while also outlining the potential benefits, risks, and costs.
+A complete charter covers the following sections. Each section below explains what it covers and shows how the CRM example could read. Depending on the purpose and organizational practices, sections can be adapted.
 
+### Executive Summary
 
-### Define the executive summary
-The executive summary is a brief overview of the project that provides context for the rest of the charter. It should include the project’s purpose, goals, and stakeholders. For your CRM project, your executive summary might read something like this:
+The executive summary is the first section of the charter: a concise, high-level overview of the project's purpose, objectives, scope, costs, benefits, key stakeholders, and timelines. Write it last, once the other sections are settled, because it summarizes them for decision makers.
+
+For the CRM project, it might read:
 
 “The purpose of this project is to implement a new customer relationship management system for our organization. The primary goal is to improve the customer experience by streamlining our sales and marketing processes. The project will involve the sales and marketing team, as well as IT and customer support. The expected outcome is increased customer satisfaction and retention.”
 
-Write the executive summary last, once the other sections are settled; it summarizes them for decision makers.
+### Project Objective
 
-### Identify project objectives
-The project objective defines what you hope to achieve through the project. It should be specific, measurable, achievable, relevant, and time-bound (SMART). For your CRM project, your objective might read:
+The project objective defines the purpose and expected outcomes in a clear, measurable statement that names the problem or opportunity the project addresses. Objectives should be SMART: specific, measurable, achievable, relevant, and time-bound, so they can be evaluated against the success criteria.
+
+For the CRM project:
 
 The project objective is to implement a new CRM system that will improve our customer relationship management process. The CRM system will help us to better understand our customers' needs and improve customer retention rates. We aim to increase sales by 10% by the end of the year.
 
+### Project Scope and Exclusion
 
+The scope defines the project's boundaries: what is included and explicitly excluded. Clear boundaries, agreed with the sponsor and stakeholders, reduce misunderstandings and scope creep (work expanding beyond the original scope, which increases cost and delay). Detailed requirements, the WBS, and the schedule come after authorization.
 
-### Define Project Scope and Exclusion
-The project scope outlines what is and is not included in the project. It helps to ensure that everyone on the project team understands the project’s boundaries. Meet with the project sponsor and stakeholders to clearly define the project's scope and boundaries. This will help to establish what is included and what is not included in the project. For your CRM project, your scope might read:
-
+For the CRM project:
 
 "The scope of the project includes the implementation of a new CRM system. The system will include features such as customer data management, lead tracking, and reporting. The exclusion of the project will be any custom development work that goes beyond the system's standard capabilities."
 
-### Define Benefits and Costs
-The benefits and costs section of the project charter outlines the potential benefits of the project and the associated costs. This section helps to ensure that the project is worth pursuing and provides a baseline for measuring success. For your CRM project
+### Benefits and Costs
 
-The benefits of the project include:
+This section explains how the project will add value to the organization and justifies its cost. The charter records the funding envelope and its basis; detailed cost estimates and tracking belong in the project budget after approval.
+
+For the CRM project, the benefits include:
 
 - Improved customer relationship management process
 - Better understanding of customer needs
 - Improved customer retention rates
 - Increased sales by 10%
 
-The costs of the project include:
+The costs include:
 
 - CRM system license fees - $50,000
 - Hardware and infrastructure costs - $20,000
 - Consulting and training fees - $20,000
 - Project management and administration costs - $10,000
 
-### Define Project Risk and Assumptions
-The risk and assumptions section identifies potential risks to the project’s success and outlines any assumptions that have been made. This section helps to ensure that the project team is aware of potential challenges and can proactively address them. For your CRM project:
+The four cost lines total the $100,000 envelope.
+
+### Risks and Assumptions
+
+Risks are uncertainties that could negatively affect the project; assumptions are factors believed to be true but not yet validated. Identifying both upfront helps the sponsor see what could go wrong and what the plan depends on. High-level entries belong in the charter; detailed risk responses are developed in the risk plan after authorization.
+
+For the CRM project:
 
 Risks:
 
@@ -142,10 +120,11 @@ Assumptions:
 - Adequate user training and support
 - Smooth integration with existing systems
 
-### Measuring Success of the Project
-The success of a project is measured by how well it meets the objectives and goals set out in the project charter. This is why it's crucial to define the success criteria in the charter. These criteria should be specific, measurable, attainable, relevant, and time-bound (SMART). 
+### Measuring Success
 
-For instance, the success of the project will be measured using the following KPIs:
+This section defines the metrics and success criteria used to evaluate the project. Each criterion needs a metric, a threshold, and a measurement point, so success can be judged against an agreed baseline rather than asserted after the fact.
+
+For the CRM project, success will be measured using these KPIs:
 
 - Customer retention rate
 - Sales growth
@@ -153,10 +132,13 @@ For instance, the success of the project will be measured using the following KP
 - System uptime
 - Project completion within budget and timeline
 
-consistently with the objective above, success could be judged on whether sales rose by the agreed 10% by year-end, measured against an agreed baseline rather than asserted after the fact.
+Consistent with the objective above, success could be judged on whether sales rose by the agreed 10% by year-end, measured against an agreed baseline.
 
 ### Project Timelines and Milestones
-The project timeline is an essential part of the project charter. It outlines the key activities and milestones that must be achieved to deliver the project on time. The timeline should be created using a Gantt chart, which visually shows the project tasks, dependencies, and durations. It's also important to identify the critical path, which is the longest sequence of tasks that must be completed to deliver the project on time. High-level milestones for this hypothetical might be:
+
+Charter timelines stay high level: key milestones and a target finish window (six months in this example). Detailed tasks, durations, dependencies, and the schedule come after authorization (see [WBS](/2022-12-13-Mastering-Project-Planning-to-Create-an-Effective-Work-Breakdown-Structure/) and [project scheduling](/2023-01-05-How-to-Develop-a-Project-Schedule-as-a-Beginner-Project-Manager/)).
+
+High-level milestones for the CRM project might be:
 
 - Charter approved → planning complete
 - Vendor selected and configured → acceptance testing complete
@@ -164,10 +146,11 @@ The project timeline is an essential part of the project charter. It outlines th
 
 Exact dates are set in the schedule after planning, not in the charter.
 
-
-
 ### Key Stakeholders
-Identifying and engaging key stakeholders is critical to project success. A stakeholder is anyone who has an interest or is impacted by the project. This includes project sponsors, customers, team members, suppliers, regulators, and the community. The project charter should identify the key stakeholders and their roles and responsibilities in the project. It's also important to engage stakeholders throughout the project to ensure their expectations are managed and their concerns are addressed. For this project,
+
+The charter identifies who is involved, who is impacted, and the roles and responsibilities of each group. Stakeholder interests should be considered when setting objectives and scope.
+
+For the CRM project:
 
 - Project sponsor: Provides funding and high-level support for the project
 - Project manager: Manages the project and oversees project team members
@@ -175,41 +158,25 @@ Identifying and engaging key stakeholders is critical to project success. A stak
 - IT team: Responsible for system installation, configuration, and maintenance
 - Customer support team: Uses the CRM system to manage customer requests and complaints
 
-During this step, you should also identify any training or development needs of the project team and develop a plan to address them.
-
-
+Also note any known training or development needs and where that support plan will be handled.
 
 ## Best Practices for Preparing a Project Charter
 
+A few habits keep the charter useful after approval:
 
-Practical tips when creating a project charter:
+### Keep it flexible through change control
+The charter is the baseline authorization. Material changes to scope, budget, or success criteria go through change control and, where needed, charter amendment; "flexible" must not mean silently rewritten.
 
-### Involve key stakeholders:
-It is essential to involve key stakeholders in the development of the project charter. By doing so, you can ensure that their interests and concerns are addressed in the charter.
-
-### Be clear and concise:
-A project charter should be clear and concise, and it should not be too lengthy. A well-written charter should be easy to understand and should clearly outline the project’s objectives, scope, and timelines.
-
-### Be SMART:
-Your project objectives should be SMART – specific, measurable, achievable, relevant, and time-bound. SMART objectives help ensure that everyone involved in the project is working towards the same goal.
-
-### Define roles and responsibilities:
-The project charter should clearly define the roles and responsibilities of each team member. This will help ensure that everyone understands their role in the project and can work together effectively.
-
-### Keep it flexible:
-Say so this way: the charter is the baseline authorization. Material changes to scope, budget, or success criteria go through change control and, where needed, charter amendment; “flexible” must not mean silently rewritten.
-
-### Use it as a reference:
+### Use it as a reference
 Use the project charter as a reference document throughout the project's life cycle, referring back to it frequently to ensure the project stays on track.
 
-### Keep it updated:
+### Keep it updated
 Record progress against the charter (milestones met, criteria status) in status reporting. Update the charter itself only when authorization-level facts change, with sponsor approval.
 
-### Review and approve:
-Once the project charter is complete, it should be reviewed and approved by all key stakeholders. This will help ensure that everyone is on the same page and understands the project’s goals, objectives, and scope.
+### Review and approve
+Once the charter is complete, key stakeholders review their sections, and the sponsor or authorizing body approves it. Record the approved version so everyone understands who authorized the project, its objectives, scope, and success criteria.
 
-
-A good project charter doesn't need to be long. It needs to make the project's purpose, scope, authority, and success criteria clear.
+The charter does not need to be long. It needs to make the project's purpose, scope, authority, and success criteria clear.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 135" width="680" role="img" aria-label="Charter milestone timeline from approval through planning, configuration, acceptance, to go-live." style="max-width:100%;height:auto">
@@ -223,7 +190,7 @@ A good project charter doesn't need to be long. It needs to make the project's p
 AI can organize approved sponsor inputs into charter sections, test whether objectives and success criteria are SMART, and expose missing scope boundaries or delegated authority. It cannot choose the sponsor's objective, funding envelope, authority limit, or success target. Use approved tools from the [AI-era skills guide](/ai-era-skills-guide/) (map checked on 2026-12-26; access and data terms vary). ChatGPT, Claude, or Gemini can draft from a sanitized sponsor brief; Microsoft Copilot can work in an approved Word draft under tenant permissions.
 
 1. **Collect sponsor inputs and sanitize them.** Use only approved inputs: purpose, expected outcomes, scope and exclusions, funding basis, high-level milestones, roles, constraints, and success measures. Index or round figures that are confidential.
-2. **Ask for a draft with every claim sourced.** Require each section to cite an input or be marked `OPEN QUESTION` or `ASSUMPTION`. Apply a SMART test to each objective and success criterion: specific, measurable, achievable, relevant, and time-bound.
+2. **Ask for a draft with every claim sourced.** Require each section to cite an input or be marked `OPEN QUESTION` or `ASSUMPTION`. Apply the SMART test from the Project Objective section to each objective and success criterion.
 3. **Review with the sponsor and project manager.** Check scope exclusions, budget basis, success measures, milestones, and delegated authority. Write the executive summary last. Only the sponsor or authorizing body approves the charter; record the approved version and any later amendment.
 4. **Measure review quality.** Track open questions resolved, review rounds, and time saved against the manual draft. Keep the prompt if the charter is clearer and no unsupported commitment survives.
 

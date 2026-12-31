@@ -4,7 +4,7 @@ layout: base
 
 {% include header.html type="post" %}
 
-{% assign schema_desc = page.description | default: page.subtitle %}
+{% assign schema_desc = page.description | default: page.share-description | default: page.subtitle %}
 {% assign schema_modified = page.last-updated | default: page.last_modified_at | default: page.date %}
 {% assign schema_image = page.cover-img %}
 {% if schema_image.first %}{% assign schema_image = schema_image.first %}{% endif %}

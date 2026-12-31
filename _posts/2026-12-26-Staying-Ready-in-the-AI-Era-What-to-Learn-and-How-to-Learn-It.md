@@ -6,7 +6,7 @@ date: 2026-12-26
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
-description: "What to learn for the AI era, where ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, DeepSeek, Gemini Notebook, OpenCode, GitHub Copilot, and Cursor fit BA and PM work, plus a monthly learning loop, a tutor prompt, and a 45-minute trial."
+description: "Where ChatGPT, Claude, Gemini, Copilot, Perplexity, DeepSeek, Grok, OpenCode, and Cursor fit BA and PM work, with a monthly learning loop and tutor prompt."
 tags: [AI skills, AI era, career readiness, ChatGPT, Claude, Gemini, Grok, Microsoft Copilot, Perplexity, DeepSeek, OpenCode, future of work]
 categories: [career development]
 cover-img: /assets/img/cover.jpg

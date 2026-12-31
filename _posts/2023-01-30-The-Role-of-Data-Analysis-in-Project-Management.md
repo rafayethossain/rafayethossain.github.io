@@ -68,7 +68,7 @@ Before choosing techniques, get the vocabulary straight, because teams arguing a
 | Metric | A quantitative measure relating two or more measures | Errors per KLOC = errors / thousands of lines of code |
 | Indicator | A metric (or combination) that supports an insight or decision | An error rate above your agreed threshold triggers a release review |
 
-**Process metrics** judge how the work is going and improve it over time: defects found before release, defect removal efficiency, rework effort, review effectiveness. **Product metrics** judge the software itself: size, complexity, structure, test coverage. (Project metrics, covering effort and schedule for one project, are a third, tactical kind used to run a single project.) Mixing the kinds produces bad decisions: a rising product defect count may mean worse code, better testing, or larger scope; process metrics tell you which.
+**Process metrics** judge how the work is going and improve it over time: defects found before release, defect removal efficiency, rework effort, review effectiveness. **Product metrics** judge the software itself: size, complexity, structure, test coverage. (Project metrics, covering effort and schedule for one project, are a third, tactical kind used to run a single project.) Mixing the kinds produces bad decisions: a rising product defect count may mean worse code, better testing, or larger scope; process metrics tell you which. When those metrics point to a repeatable defect pattern, a structured improvement loop such as [DMAIC](/2022-12-01-Achieving-Project-Success-with-DMAIC-Methodology/) gives the team a way to define, measure, analyze, improve, and control the change.
 
 Two size-oriented workhorses, with their known limits:
 

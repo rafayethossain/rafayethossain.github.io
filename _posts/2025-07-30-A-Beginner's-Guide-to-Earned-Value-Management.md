@@ -3,10 +3,10 @@ layout: post
 title: "A Beginner's Guide to Earned Value Management (EVM)"
 subtitle: "PV, EV, AC, CPI, SPI, and forecasting -- with worked formulas and honest limits"
 date: 2025-07-30
-last-updated: 2026-12-26
-last_modified_at: 2026-12-26
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 author: "Rafayet Hossain"
-description: "Learn the fundamentals of Earned Value Management (EVM) with this beginner-friendly guide. Understand key metrics, benefits, and a step-by-step approach to implementing EVM for better project control."
+description: "A beginner-friendly guide to Earned Value Management: key metrics, a hypothetical worked example, benefits and limits, and a practical setup approach."
 tags: [project management, EVM, earned value management, project control, project performance, project metrics, project budgeting]
 categories: [project management]
 cover-img: /assets/img/cover.jpg
@@ -45,6 +45,8 @@ Also known as Budgeted Cost of Work Scheduled (BCWS), PV represents the budgeted
 ### Earned Value (EV)
 
 Also known as Budgeted Cost of Work Performed (BCWP), EV represents the budgeted value of the work that has actually been completed to date. It answers the question: "How much work *has* been done by now, in terms of budget?"
+
+Because EV depends on how "completed" is measured, state the percent-complete rule up front. Percent-complete is often estimated subjectively; prefer objective rules such as 0/100, 50/50, or weighted milestones. EV is therefore a structured judgment, not pure objectivity.
 
 ### Actual Cost (AC)
 
@@ -88,17 +90,37 @@ From these core metrics, several key performance indicators (KPIs) and variances
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Illustrative shape only (not project data): how the three curves separate when a project is both late and over budget. BAC = Budget at Completion.</figcaption>
 </figure>
 
+### Worked example (hypothetical)
+
+The figures below are illustrative, not benchmarks. A six-month project has a budget at completion (BAC) of $120,000 and is reviewed at the end of Month 2, when one-third of the budgeted work was planned (PV = $40,000). Ratios are rounded to two decimal places, while the EAC calculation uses the unrounded CPI.
+
+| Input | Value |
+|---|---|
+| Reporting period | End of Month 2 of a 6-month project |
+| Planned Value (PV) | $40,000 |
+| Earned Value (EV) | $30,000 |
+| Actual Cost (AC) | $36,000 |
+| Budget at Completion (BAC) | $120,000 |
+
+| Metric | Formula and substitution | Result |
+|---|---|---|
+| Cost Variance (CV) | EV - AC = $30,000 - $36,000 | -$6,000 (over budget) |
+| Schedule Variance (SV) | EV - PV = $30,000 - $40,000 | -$10,000 (behind schedule) |
+| Cost Performance Index (CPI) | EV / AC = $30,000 / $36,000 | 0.83 |
+| Schedule Performance Index (SPI) | EV / PV = $30,000 / $40,000 | 0.75 |
+| Estimate at Completion (EAC) | BAC / CPI = $120,000 / (30,000 / 36,000), assuming future cost efficiency matches past efficiency | $144,000 |
+| To-Complete Performance Index (TCPI) | (BAC - EV) / (BAC - AC) = ($120,000 - $30,000) / ($120,000 - $36,000) = $90,000 / $84,000 | 1.07 |
+
+Read it together: work is behind schedule (SPI 0.75) and spending is ahead of earned value (CPI 0.83). Under the common EAC assumption that future cost efficiency equals past efficiency, finishing costs $144,000, which is $24,000 above BAC. To still hit the original $120,000, the remaining work needs a TCPI of 1.07, well above the 0.83 achieved so far. If the remaining work differs from the work done so far (for example, a new team or new technology), replace BAC / CPI with AC plus a fresh bottom-up estimate and state that assumption.
+
 ## Benefits of EVM
 
-EVM has several benefits for project managers and stakeholders:
+EVM gives project managers and stakeholders a shared, evidence-based view of performance:
 
-*   **Quantified performance view:** Integrates scope, schedule, and cost data, though EV still depends on how percent-complete is estimated, so it is structured judgment, not pure objectivity.
-*   **Early Problem Identification:** Helps identify cost overruns and schedule delays early, allowing for timely corrective actions before issues escalate.
-*   **Structured forecasting:** EAC formulas project final cost from current efficiency (see caveat below), aiding planning; forecasts improve only if the underlying performance pattern persists.
-*   **Enhanced Accountability:** By measuring progress against clear targets, EVM increases accountability among team members.
-*   **Better Decision-Making:** Gives managers clearer, data-driven evidence to make informed decisions.
-*   **Streamlined Communication:** Simplifies reporting and provides clear, data-backed reports to stakeholders, fostering better communication and confidence.
-*   **Risk Management:** Facilitates early identification of risks by consistently comparing planned versus actual performance.
+*   **Quantified performance view:** Integrates scope, schedule, and cost into one consistent picture of planned, earned, and actual performance.
+*   **Early problem identification:** Comparing planned, earned, and actual figures surfaces cost overruns and schedule delays while corrective options remain open.
+*   **Structured forecasting:** EAC and TCPI show what current performance implies for the remaining work, provided the stated assumptions hold.
+*   **Accountability and communication:** Clear targets and shared metrics give status reports evidence and give the team specific variances to discuss.
 
 ## Implementing EVM: A Step-by-Step Approach
 
@@ -115,7 +137,6 @@ Implementing Earned Value Management typically involves several steps:
 ## Limits to know
 
 - EVM needs a baselined WBS, schedule, and budget; without them PV is fiction.
-- Percent-complete is often estimated subjectively; prefer objective rules (0/100, 50/50, weighted milestones).
 - SPI trends to 1.0 at completion even on late projects, so track schedule slip against baseline dates as well.
 - Small projects may not repay the reporting overhead; scale the cadence to project size.
 

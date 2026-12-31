@@ -6,7 +6,7 @@ date: 2026-12-26
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
-description: "A working guide for project managers: task fit, a copyable status-update prompt, a sample traceable status line, a five-check review, a simple data rule, and a 30-minute trial with measurements."
+description: "How AI helps and hurts project management: task fit, a copyable status prompt, a traceable status line, five review checks, a data rule, and a 30-minute trial."
 tags: [AI in project management, project management, AI risk, project planning, risk management, AI governance, decision making, status reporting]
 categories: [project management]
 cover-img: /assets/img/cover.jpg

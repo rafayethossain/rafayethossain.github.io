@@ -61,7 +61,7 @@ Track these alongside the [monitoring and control routine](/project-monitoring-c
 
 **What it measures:** How well your deliverables meet stakeholder requirements and function in the real world.
 
-A perfect delivery timeline means little if the output does not work.
+A perfect delivery timeline means little if the output does not work. Preventing quality problems in the first place is the work of [quality assurance in project management](/2023-01-28-The-Importance-of-Quality-Assurance-in-Project-Management/).
 
 **Key quality indicators:**
 - **Defect rate:** How many issues surface post-delivery?

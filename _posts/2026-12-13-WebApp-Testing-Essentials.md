@@ -6,7 +6,7 @@ date: 2026-12-13
 last-updated: 2026-12-13
 last_modified_at: 2026-12-13
 author: "Rafayet Hossain"
-description: "Web application testing explained: server-side versus client-side error seriousness, the five layers between user and database, configuration testing, and a ten-step testing strategy."
+description: "Web application testing: server-side vs client-side error seriousness, five layers between user and database, configuration testing, and a ten-step strategy."
 tags: [webapp testing, web testing, configuration testing, compatibility testing, software testing]
 categories: [software testing]
 cover-img: /assets/img/cover.jpg

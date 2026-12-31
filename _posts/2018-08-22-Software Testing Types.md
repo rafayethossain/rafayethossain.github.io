@@ -6,7 +6,7 @@ date: 2025-08-05
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
-description: "A practical guide to software testing types: functional and non-functional testing, unit to acceptance testing, and how to choose the right mix for your project."
+description: "A practical guide to software testing types: functional and non-functional, unit through acceptance, and how to choose the right mix for a project."
 tags: [software testing types, functional testing, non-functional testing, unit testing, integration testing, system testing, acceptance testing, agile testing, waterfall testing]
 categories: [testing, software development]
 cover-img: /assets/img/cover.jpg

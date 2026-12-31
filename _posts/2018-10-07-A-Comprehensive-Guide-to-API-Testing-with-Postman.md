@@ -3,8 +3,8 @@ layout: post
 title: "API Testing with Postman: A Practical Guide"
 subtitle: "How to validate APIs with clear requests, checks, and repeatable tests."
 date: 2018-10-07
-last-updated: 2026-12-26
-last_modified_at: 2026-12-26
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 author: "Rafayet Hossain"
 description: "A practical guide to API testing with Postman: how to send requests, check responses, organize collections, and cover the basics of reliable API validation."
 tags: [API testing, Postman, software testing, API automation, REST API, QA, API development, testing tools]
@@ -30,13 +30,9 @@ related_posts:
 topic: "Software Testing"
 ---
 
-### Introduction
-
 APIs connect the parts of a system that users don't see. When an API fails, the UI, mobile app, or another service usually fails with it.
 
-Postman is a handy tool for testing APIs by hand and building repeatable checks. This guide covers the basics: how to send requests, what to verify in responses, and how to keep your tests organized.
-
-If you need a refresher on where API testing fits, see [Software Testing Types](/software-testing-types-guide/). This guide covers sending requests, verifying responses, organizing collections, and running repeatable checks, whether you do them as a developer, QA engineer, or business analyst.
+This guide covers how to test APIs with Postman: sending requests, verifying responses, organizing collections, and running repeatable checks, whether you do those checks as a developer, QA engineer, or business analyst. If you need a refresher on where API testing fits, see [Software Testing Types](/software-testing-types-guide/).
 
 ## What is API Testing?
 
@@ -117,6 +113,51 @@ Postman lets you write JavaScript in the Scripts area (post-response scripts; ol
     ```
 *   **Pre-request scripts:** Code that runs *before* the request is sent, useful for generating a timestamp, signing a request, or setting up data. See the [Postman docs on scripts](https://learning.postman.com/docs/tests-and-scripts/write-scripts/test-scripts).
 
+#### Worked example (synthetic): one endpoint from request to refusal
+
+The request, response, and token values below are invented for practice. Use your own API contract for the real method, path, headers, field names, and accepted status codes, and replace every placeholder before running anything.
+
+Assume a contract for `GET /v1/users/{id}` says the endpoint returns the authenticated user's `id` and `email` with `200 OK`. The request uses a placeholder host and token:
+
+```http
+GET /v1/users/123 HTTP/1.1
+Host: api.example.test
+Authorization: Bearer dummy-user-a-token
+Accept: application/json
+```
+
+A matching `200 OK` response body might look like this (synthetic data):
+
+```json
+{
+  "id": 123,
+  "email": "user.a@example.test"
+}
+```
+
+Assert the status code and the fields the contract promises:
+
+```javascript
+pm.test("Status code is 200", function () {
+    pm.response.to.have.status(200);
+});
+pm.test("Body returns the requested user", function () {
+    const jsonData = pm.response.json();
+    pm.expect(jsonData.id).to.eql(123);
+    pm.expect(jsonData.email).to.eql("user.a@example.test");
+});
+```
+
+For the unauthorized check, keep the same request but target another user's placeholder record, `/v1/users/456`, with the same dummy token. Assert that the API refuses the request:
+
+```javascript
+pm.test("Cross-user request is refused", function () {
+    pm.expect(pm.response.code).to.be.oneOf([401, 403]);
+});
+```
+
+If the API returns `200` with the other user's data instead, record it as a broken-access-control defect, not a test failure. This is the same happy-path, cross-user, and validation pattern used in the `Try it on your project` exercise below.
+
 ### 7. Running Collections (Collection Runner)
 
 The Collection Runner allows you to run all requests in a collection or folder sequentially, along with their tests.
@@ -125,17 +166,13 @@ The Collection Runner allows you to run all requests in a collection or folder s
 *   **Configure Run:** Specify order, iterations, data files (for data-driven testing), and delays.
 *   **View Results:** Displays pass/fail status for each request and test.
 
-### 8. Mock Servers (Brief Mention)
+### 8. Beyond manual requests: mocks, monitoring, and CI
 
-Where your plan allows, Postman mock servers can return saved example responses, useful for frontend development and for simulating error codes without a live backend.
+Use these when your checks need to run without a live backend, on a schedule, or as part of every build:
 
-### 9. Monitoring (Brief Mention)
-
-Postman Monitors (plan-dependent) can schedule collection runs to check uptime and alert on failures.
-
-### 10. Integration with CI/CD (Brief Mention)
-
-Postman tests can be integrated into CI/CD pipelines using Newman (its command-line runner) for automated API testing as part of the build and deployment process.
+*   **Mock servers (when the backend is unavailable or not ready):** Where your plan allows, Postman mock servers can return saved example responses, useful for frontend development and for simulating error codes without a live backend.
+*   **Monitoring (when you need scheduled checks):** Postman Monitors (plan-dependent) can schedule collection runs to check uptime and alert on failures.
+*   **CI/CD integration (when tests must run on every build):** Postman tests can be integrated into CI/CD pipelines using Newman (its command-line runner) for automated API testing as part of the build and deployment process.
 
 ## Best Practices for API Testing with Postman
 
@@ -186,7 +223,7 @@ Contract: ...
 
 ## Try it on your project (40 minutes)
 
-Build a small Postman collection for one endpoint of a sandbox, mock, or local API (never a production API with write operations; use placeholder names like "Endpoint A" and dummy tokens):
+Build a small Postman collection for one endpoint of a sandbox, mock, or local API (never a production API with write operations; use placeholder names like "Endpoint A" and dummy tokens). Follow the shape of the synthetic worked example in Step 6: one request, status and field assertions, one refusal check, and the validation cases below:
 
 1. **Happy path:** one request with valid input; assert status code and the key fields in the response body.
 2. **Negative authorization (BOLA check):** request a resource belonging to a different dummy user with the first user's token. The expected result is a refusal (401/403). If the API returns the other user's data, you have found a real defect class, not a test problem.

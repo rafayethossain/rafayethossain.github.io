@@ -3,8 +3,8 @@ layout: post
 title: "How to Install Selenium with Python (WebDriver Setup)"
 subtitle: "A step-by-step setup guide for getting Selenium and Python ready for web automation."
 date: 2019-01-08
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 author: "Rafayet Hossain"
 description: "A practical guide to installing Selenium with Python: prerequisites, package install, WebDriver setup, and a quick check that everything works."
 tags: [selenium, Python, WebDriver, test automation, Web Automation, Automated Testing, selenium Python, Installation Guide, QA, software testing]
@@ -122,92 +122,79 @@ python -c "import selenium; print(selenium.__version__)"
 
 **Expected output:** a Selenium 4.x version number (exact digits change with releases).
 
-## Step 3: Your first script (no manual driver download)
+## Step 3: Smoke-test your setup on a local page
 
 With Selenium 4.6+, **Selenium Manager downloads the correct browser driver for you**, so you no longer need `webdriver-manager` or a manually downloaded `chromedriver`. Just ensure the browser itself is installed and Selenium is up to date. If you see an "Unable to locate driver" error, check the [official driver-location troubleshooting](https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location/) (update Selenium, enable logging, or specify a driver path explicitly).
 
-Create `test_selenium.py`:
+Create a small local page, `smoke_test.html`:
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Smoke Test Page</title>
+</head>
+<body>
+  <h1>Selenium smoke test</h1>
+</body>
+</html>
+```
+
+Then create `test_selenium.py`:
 
 ```python
+from pathlib import Path
 from selenium import webdriver
-from selenium.webdriver.common.by import By
-from selenium.webdriver.support import expected_conditions as EC
-from selenium.webdriver.support.ui import WebDriverWait
 
 driver = webdriver.Chrome()
 try:
-    driver.get("https://www.google.com")
-    search_box = WebDriverWait(driver, 10).until(
-        EC.presence_of_element_located((By.NAME, "q"))
-    )
-    search_box.send_keys("Selenium Python")
-    search_box.submit()
-    WebDriverWait(driver, 10).until(EC.title_contains("Selenium Python"))
-    print(f"Page title: {driver.title}")
+    driver.get(Path("smoke_test.html").resolve().as_uri())
+    assert driver.title == "Smoke Test Page"
+    print("PASS")
 finally:
     driver.quit()
 ```
 
-Note the explicit wait instead of `time.sleep(2)`: the test continues as soon as the box/title is ready, and fails with a clear timeout if it never appears.
-
-### **Run Your First Test**
+**Run it:**
 
 ```bash
 python test_selenium.py
 ```
 
-**What should happen:** Chrome opens automatically, searches for "Selenium Python," and closes after printing the page title.
+**What should happen:** Chrome opens the local page, prints `PASS`, and closes. If the HTML file is missing or the title does not match, the script fails with an error instead of hanging.
 
-**If it works:** You have automated your first browser interaction.
+For a full line-by-line walkthrough of locating elements, typing, assertions, and failure handling, continue with [My First Selenium Python Script](/2019-01-09-My-First-Python-Selenium-Script/).
 
+## Step 4: Optional browser options
 
-## Step 4: Optimize Your Setup for Real-World Testing
+The smoke test is enough to confirm the setup. When you need a different browser mode, the same Selenium install can run headless or emulate a mobile device:
 
-### **Essential Selenium Imports**
-
-For serious automation work, you'll want these imports handy:
+**Headless Chrome (no visible browser):**
 
 ```python
 from selenium import webdriver
-from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
-from selenium.webdriver.common.keys import Keys
-from selenium.webdriver.common.action_chains import ActionChains
-```
-
-### **Configure Browser Options**
-
-**For headless testing (no visible browser):**
-```python
 from selenium.webdriver.chrome.options import Options
 
-chrome_options = Options()
-chrome_options.add_argument("--headless")
-driver = webdriver.Chrome(options=chrome_options)
+options = Options()
+options.add_argument("--headless")
+driver = webdriver.Chrome(options=options)
+driver.quit()
 ```
 
-**For mobile testing:**
+**Mobile emulation:**
+
 ```python
+from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 
-chrome_options = Options()
-chrome_options.add_experimental_option(
-    "mobileEmulation", {"deviceName": "iPhone 12"}
-)
-driver = webdriver.Chrome(options=chrome_options)
+options = Options()
+options.add_experimental_option("mobileEmulation", {"deviceName": "iPhone 12"})
+driver = webdriver.Chrome(options=options)
+driver.quit()
 ```
 
-### **Add Proper Wait Strategies**
-
-**Replace time.sleep() with smart waits:**
-```python
-# Wait up to 10 seconds for element to be clickable
-wait = WebDriverWait(driver, 10)
-element = wait.until(EC.element_to_be_clickable((By.ID, "submit-button")))
-element.click()
-```
-
+The [first-script walkthrough](/2019-01-09-My-First-Python-Selenium-Script/) covers locators, explicit waits, assertions, and a complete test flow.
 
 ## Common Setup Issues (And How to Fix Them)
 
@@ -241,7 +228,7 @@ WebDriverWait(driver, 10).until(
 Set up from a clean state and prove it with a verifying script against a harmless local page (a saved HTML file or `data:` page; no real websites with logins, no production systems):
 
 1. Create a fresh virtual environment, install Selenium into it with the venv's pip, and record the installed version.
-2. Write a five-line script that opens your local test page with Selenium Manager resolving the browser driver automatically (no manual driver downloads, no `chromedriver.exe` on your path), asserts the page title, prints PASS, and always quits the driver in a `finally` block.
+2. Write a small script that opens your local test page with Selenium Manager resolving the browser driver automatically (no manual driver downloads, no `chromedriver.exe` on your path), asserts the page title, prints PASS, and always quits the driver in a `finally` block.
 3. Run it twice: once normally, once with the page file temporarily renamed, and confirm the failure is a clear error, not a hang.
 
 | Measurement | How to record it | What "good" looks like |

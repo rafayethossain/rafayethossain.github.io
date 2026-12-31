@@ -2,9 +2,9 @@
 layout: post
 title: "How to Write SMART User Stories and Epics"
 subtitle: "A practical guide to writing clear user stories, epics, and acceptance criteria."
-share-description: "Learn how to write SMART user stories and epics with clear acceptance criteria, examples, and best practices."
-last-updated: 2026-12-26
-last_modified_at: 2026-12-26
+share-description: "How to write clear user stories, epics, SMART goals, acceptance criteria, and INVEST checks, with examples and a 2026 AI review workflow."
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 tags: [user stories, epics, agile, scrum, requirements, acceptance criteria, smart goals]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -35,27 +35,19 @@ meta_keywords: "how to write smart user stories and epics, user stories, epics, 
 ---
 A good user story is short, but it still needs to be clear enough for a team to estimate, build, and test. This guide shows a practical way to write user stories and epics: state the user's goal, check the story with SMART, and agree on acceptance criteria before planning.
 
-## What is a user story?
+## Stories and epics
 
 A user story is a short statement of what a user wants to achieve, written from that user's point of view: "As a [user], I want [goal] so that [benefit]." The card is only a starting point. The detail comes from conversation with stakeholders and from acceptance criteria agreed before the work is planned.
 
 Treat the format as a prompt, not a form to fill mechanically. A clear sentence that names the user, the goal, and the benefit matters more than perfect wording. For the wider requirements context, see [What Are Software Requirements?](/2019-03-03-What-is-Software-Requirements/).
 
-## What is an epic?
-
-An epic is a larger feature or outcome that is too big for one user story. The team breaks it into smaller user stories, each of which can be planned and delivered in an iteration. If a piece of work already needs several stories to explain it, it is probably still an epic.
-
-## Stories, epics, and how they fit
-
-- **Epic:** a larger outcome or feature too big for one story (for example, "customers can purchase products online").
-- **User story:** one small slice of that outcome, valuable on its own and completable within an iteration.
-- **Mapping:** keep each story linked to its epic so progress toward the outcome stays visible; an epic is done when its stories are done, not when its first story ships.
+An epic is a larger feature or outcome that is too big for one user story. The team breaks it into smaller user stories, each of which can be planned and delivered in an iteration. If a piece of work already needs several stories to explain it, it is probably still an epic. Keep each story linked to its epic so progress toward the outcome stays visible; an epic is done when its stories are done, not when its first story ships.
 
 ## Writing user stories with SMART
 
 SMART is a useful check, but apply it to the outcome and the plan, not just the sentence. Bill Wake, who coined INVEST for stories, uses SMART for tasks and goals: specific, measurable, achievable, relevant, and time-boxed. For a user story, that means the goal is specific, success can be checked with acceptance criteria, the work is small enough to finish, it supports the product goal, and delivery fits the sprint timebox. See Sources below.
 
-## Steps to write a SMART user story
+### Five steps to write a SMART user story
 
 1. **Name the user.** Use a real role (customer, salesperson, support agent), not just "user."
 2. **State the goal and benefit.** "As a [user], I want [goal] so that [benefit]."
@@ -63,17 +55,36 @@ SMART is a useful check, but apply it to the outcome and the plan, not just the 
 4. **Check it with SMART.** Specific goal, measurable success, achievable size, relevant to the product goal, and realistic inside the sprint timebox.
 5. **Add acceptance criteria.** Write the conditions that show the story is done, before estimation and planning.
 
-## Examples of SMART User Stories
+Write the story in the user's words, avoid technical jargon in the story statement itself, and agree it with the customer or product owner. Stories are conversation starters, not tickets thrown over a wall, so refine them during backlog refinement and sprint planning rather than polishing them alone.
 
-Let's take a look at some examples of SMART user stories:
+### Examples of SMART user stories
 
 - As a customer, I want to be able to view my order history, so I can track my purchases.
-
 - As a website visitor, I want to be able to search for products by name or category, so I can quickly find what I'm looking for.
-
 - As a salesperson, I want to be able to view my sales metrics, so I can track my progress towards my goals.
 
-## How to set acceptance criteria to user stories with an example
+### Check an existing story against SMART
+
+Take the order history story and test each criterion:
+
+| Criterion | Evidence in the story and its criteria |
+|---|---|
+| Specific | Names a customer, the order history view, and the purpose: tracking purchases. |
+| Measurable | The acceptance criteria below make success checkable: list orders, filter by date, status, or product, and open order details. |
+| Achievable | The story describes one outcome, so the team can assess whether it fits an iteration and size the work. |
+| Relevant | Supports the customer's ability to track purchases and check order history. |
+| Time-bound | Delivery is expected to fit the sprint timebox; if the goal has a real deadline, state it in the story or acceptance criteria. |
+
+### Weak to rewritten: one example
+
+The weak version below is an illustrative before version of the sales metrics example, not a real backlog item.
+
+- **Weak:** "As a salesperson, I want a dashboard."
+- **Rewritten:** "As a salesperson, I want to view my sales metrics, so I can track my progress towards my goals."
+
+The rewrite names the role, narrows the request to viewing sales metrics, and states the benefit. It still needs acceptance criteria before the team treats it as ready.
+
+## How to set acceptance criteria with an example
 
 Acceptance criteria define the conditions that need to be met for a user story to be considered done. Acceptance criteria are often written in a specific format and are used to ensure that the development team and the customer have a shared understanding of what needs to be done.
 
@@ -87,14 +98,6 @@ In Given/When/Then form, the same criteria read:
 
 - **Given** a signed-in customer with previous orders, **when** they open their order history, **then** they can see their orders, filter by date, status, or product, and open an order to see its items and shipping information.
 
-## Best practices (the short version)
-
-- Keep each story simple and in the user's words; avoid technical jargon in the story statement itself.
-- Collaborate with the customer/product owner while writing; stories are conversation starters, not tickets thrown over a wall.
-- Refine continuously (backlog refinement, sprint planning) rather than polishing stories in isolation.
-
-The checks that matter most are covered above: SMART for the goal and plan, INVEST for story readiness, acceptance criteria for "done."
-
 ## Check story quality with INVEST
 
 SMART checks the goal and the plan. INVEST checks whether the story itself is ready to plan. Bill Wake's criteria (see Sources) are:
@@ -106,36 +109,24 @@ SMART checks the goal and the plan. INVEST checks whether the story itself is re
 - **Small:** fits comfortably in an iteration. Split it if it behaves like several stories.
 - **Testable:** acceptance criteria (or tests) can show whether it is done.
 
-## Steps to writing SMART epics
+## Split and write epics
 
-- Identify the high-level requirement or feature that the epic will represent.
-- Break down the epic into smaller user stories that can be completed within an iteration.
-- Write user stories using the SMART framework.
-- Define acceptance criteria for each user story.
-- Prioritize user stories based on business value and risk.
+Breaking an epic into smaller user stories lets the team work on one feature or requirement at a time and deliver business value iteratively and incrementally. Use these steps:
 
-## Guide to Map User Stories with Epics
-Mapping user stories with epics is an essential part of Agile development. By breaking down epics into smaller user stories, the development team can work on features and requirements iteratively and incrementally.
+1. Identify the high-level requirement or feature that the epic will represent.
+2. Break the epic into smaller user stories that can be completed within an iteration.
+3. Write each user story using SMART.
+4. Define acceptance criteria for each user story.
+5. Prioritize the stories based on business value and risk.
 
-Let's take a look at an example of mapping user stories with epics:
+Map each story to its epic so progress toward the outcome stays visible. For example:
 
 - **Epic:** Customers can purchase products online, from browsing to payment.
-
-- User Stories:
-
+- **User Stories:**
     - As a customer, I want to be able to add products to my cart, so I can purchase multiple items at once.
     - As a customer, I want to be able to view my cart, so I can see the items I have selected.
     - As a customer, I want to be able to enter my billing and shipping information, so I can complete my purchase.
     - As a customer, I want to be able to review my order before finalizing the purchase, so I can make any necessary changes.
-
-By breaking down the epic into smaller user stories, the development team can focus on one feature or requirement at a time and deliver business value iteratively and incrementally.
-
-## Tools for Writing User Stories and Epics
-
-*   **Jira, Azure DevOps, Asana, Trello, Monday.com, ClickUp:** backlog and tracking tools. Choose the one your team already uses well; no tool fixes a vague story.
-*   **Spreadsheets (Excel/Google Sheets):** enough for a small backlog or a first draft.
-
-Good user stories are small, clear, and testable. If a story is vague, the acceptance criteria usually expose the problem.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 243" width="680" role="img" aria-label="Story anatomy stacked from epic outcome at the base through user story and acceptance criteria to the done check at the top." style="max-width:100%;height:auto">
@@ -173,6 +164,12 @@ Story and inputs: ...
 - Each acceptance criterion is testable, linked to an agreed rule, and written in Given/When/Then form where useful.
 - SMART and INVEST failures are fixed rather than waived, and each slice delivers value on its own.
 - Inputs are sanitized, a fresh reader has no blocking questions, and measured rework or clarification questions trend down.
+
+### Tools for writing and tracking stories
+
+Jira, Azure DevOps, Asana, Trello, Monday.com, and ClickUp are backlog and tracking tools. Spreadsheets (Excel or Google Sheets) are enough for a small backlog or a first draft. Choose the one your team already uses well; no tool fixes a vague story.
+
+Good user stories are small, clear, and testable. If a story is vague, the acceptance criteria usually expose the problem.
 
 ## Try it on your project (35 minutes)
 

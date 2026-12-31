@@ -6,7 +6,7 @@ date: 2026-12-26
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
-description: "A working guide to AI-assisted business analysis: help across the six BABOK knowledge areas, four failure modes, an elicitation follow-up prompt, a source-tagged drafting workflow with a copyable prompt, a traceability example row, and a 40-minute trial with measurements."
+description: "How AI helps across six BABOK knowledge areas, four failure modes, a source-tagged drafting workflow with a copyable follow-up prompt, and a 40-minute trial."
 tags: [AI in business analysis, business analysis, requirements engineering, requirements elicitation, traceability, BABOK, acceptance criteria, stakeholder interviews]
 categories: [business analysis]
 cover-img: /assets/img/cover.jpg

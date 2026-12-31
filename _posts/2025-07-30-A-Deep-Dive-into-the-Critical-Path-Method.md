@@ -6,7 +6,7 @@ date: 2025-07-30
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
-description: "Explore the Critical Path Method (CPM) in project management. Learn how to identify critical tasks, calculate project duration, and optimize schedules for efficient project delivery."
+description: "Learn the Critical Path Method: identify critical tasks, calculate project duration with a worked example, and use float to keep schedules realistic."
 tags: [project management, critical path method, CPM, project scheduling, project planning, task dependencies, project timeline]
 categories: [project management]
 cover-img: /assets/img/cover.jpg

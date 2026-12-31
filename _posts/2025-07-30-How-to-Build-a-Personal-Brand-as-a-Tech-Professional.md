@@ -6,7 +6,7 @@ date: 2025-07-30
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
-description: "A comprehensive guide for tech professionals on building a strong personal brand. Learn to define your niche, establish online presence, create content, and network effectively."
+description: "A practical guide for tech professionals on building a personal brand: define your niche, establish an online presence, create content, and network."
 tags: [personal brand, tech career, career development, software engineer, professional development, networking, thought leadership]
 categories: [career development]
 cover-img: /assets/img/cover.jpg

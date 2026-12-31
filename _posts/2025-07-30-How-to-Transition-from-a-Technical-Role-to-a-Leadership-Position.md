@@ -6,7 +6,7 @@ date: 2025-07-30
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
-description: "Learn how to successfully transition from a technical role to a leadership position. This guide covers mindset shifts, essential skills, and practical steps for tech professionals."
+description: "How to move from a technical role to leadership: mindset shifts, essential skills, and practical steps for tech professionals weighing lead and manager paths."
 tags: [career development, leadership, tech leadership, technical lead, management, career transition, soft skills, professional growth]
 categories: [career development]
 cover-img: /assets/img/cover.jpg

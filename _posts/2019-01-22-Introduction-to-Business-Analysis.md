@@ -2,8 +2,8 @@
 layout: post
 title: "An Introduction to Business Analysis"
 subtitle: "What business analysts do, the skills that matter, and where to start."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 tags: [system analysis, business analysis, business analyst, ba roles, ba skills, business analysis tools, career in business analysis]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -40,30 +40,27 @@ Business analysis is the practice of enabling change in an organization by defin
 
 In practice it means understanding the current state (how work happens today and where it hurts), defining a future state, and working out the transition between them, whether inside a single project or as part of ongoing improvement. It applies to strategic, tactical, and operational initiatives in businesses, government, and non-profits alike.
 
-## Who is a Business Analyst?
+## Why business analysis matters
+
+The short version: fewer surprises. When needs, options, and trade-offs are made explicit before build, teams spend less time reworking the wrong solution. Business analysis helps organizations:
+
+*   **Improve efficiency and manage risk:** thorough analysis addresses issues, streamlines business processes, and contributes to project success.
+*   **Bridge communication gaps:** business analysts connect business stakeholders and IT teams, keeping communication and collaboration clear through the project lifecycle.
+*   **Improve requirements quality:** accurate, complete requirements reduce costly rework.
+*   **Align stakeholders:** business analysts build shared understanding of project objectives, deliverables, and timelines.
+*   **Support project management:** their insights help with project scoping, estimation, resource allocation, and progress monitoring.
+*   **Support change management:** they facilitate the transition to new systems, assess impact, and help develop change strategies.
+*   **Treat business analysis as a strategic investment:** this helps organizations use technology to gain a competitive edge.
+
+The result to judge is whether stakeholders can explain the same problem, the same priorities, and the same definition of success.
+
+## Who is a business analyst?
 
 People perform business analysis under many titles: business analyst, systems analyst, functional consultant, product analyst, and others. What makes the work business analysis is the responsibilities, not the title.
 
-A business analyst is someone who performs business analysis responsibilities as outlined in the BABOK® Guide, regardless of job title or organizational role. Business analysts are in charge of gathering, synthesizing, and evaluating information from a number of sources inside an organization, such as tools, procedures, documents, and stakeholders. The business analyst is responsible for obtaining the actual demands of stakeholders, which frequently entails analyzing and clarifying their professed wishes, in order to discover underlying difficulties and reasons.
+A business analyst performs business analysis responsibilities as outlined in the BABOK® Guide, regardless of job title or organizational role. They gather, synthesize, and evaluate information from sources inside an organization, such as tools, procedures, documents, and stakeholders. They obtain stakeholder requirements and clarify stated wishes to uncover underlying problems and reasons.
 
-## Importance of Business Analysis in Organizations
-
-*   **Ensures Organizational Efficiency and Project Success:** Business analysis helps organizations improve efficiency and deliver projects successfully.
-*   **Bridges Communication Gaps:** Business analysts bridge the gap between business stakeholders and IT teams, facilitating effective communication and collaboration throughout the project lifecycle.
-*   **Accurate Requirements:** They gather accurate, complete requirements, avoiding costly rework and reducing project risks.
-*   **Stakeholder Alignment:** Business analysts ensure stakeholder alignment by promoting shared understanding of project objectives, deliverables, and timelines.
-*   **Efficient Project Management:** They contribute to efficient project management through valuable insights in project scoping, estimation, resource allocation, and monitoring project progress.
-*   **Minimizes Risks and Enhances Efficiency:** Business analysts minimize risks and enhance organizational efficiency by conducting thorough analysis, addressing issues, and streamlining business processes.
-*   **Supports Change Management:** They support change management by facilitating the transition to new systems, conducting impact assessments, and developing change management strategies.
-*   **Strategic Investment:** Treating business analysis as a strategic investment helps organizations use technology to gain a competitive edge.
-
-## Why use business analysis?
-
-The short version: fewer surprises. When needs, options, and trade-offs are made explicit before build, teams spend less time reworking the wrong solution. The benefits list above (alignment, accurate requirements, risk visibility) is the mechanism; the result to judge is whether stakeholders can explain the same problem, the same priorities, and the same definition of success.
-
-## Role of Business Analysis
-
-Business analysis is common in organizations, whether the BA sits on the business side or the IT side. Business analysts are responsible for ensuring that the solutions created and delivered meet the needs of stakeholders. They do the following tasks:
+Business analysis is common whether the BA sits on the business side or the IT side. Business analysts ensure that the solutions created and delivered meet stakeholder needs. Their work includes:
 
 *   Understanding enterprise problems and goals.
 *   Analyzing needs and solutions.
@@ -71,45 +68,39 @@ Business analysis is common in organizations, whether the BA sits on the busines
 *   Driving change.
 *   Facilitating stakeholder collaboration.
 
-A key part of this role involves understanding and defining what the business needs, which is often captured in the form of [software requirements](/2019-03-03-What-is-Software-Requirements/).
+A key part of the role is defining what the business needs, often captured as [software requirements](/2019-03-03-What-is-Software-Requirements/).
 
-### Business Analyst Responsibilities in Business
+### Responsibilities in business and IT
 
-*   Subject Matter Expert
-*   Goals and Objective of the Business
-*   How the organization will achieve them
-*   Process, How they link together
-*   Identifying problems and opportunities for change
-*   Defining documentation, processes for making team more efficient
-*   Research
+**On the business side, the BA may:**
 
-### Business Analyst Responsibilities in IT
+*   Act as a subject matter expert.
+*   Clarify business goals and objectives, and how the organization will achieve them.
+*   Understand processes and how they link together.
+*   Identify problems and opportunities for change.
+*   Define documentation and processes that make the team more efficient.
+*   Conduct research.
 
-*   Software Project
-*   Define Business Requirement and Translate Business needs to technical documents
-*   Defining various system and hardware if needed
-*   Modifying Processes
-*   Identifying needs & opportunity of a business
+**On the IT side, the BA may:**
 
-## Common Job Titles and Responsibilities of Business Analysts
+*   Work on software projects.
+*   Define business requirements and translate business needs into technical documents.
+*   Define systems and hardware if needed.
+*   Modify processes.
+*   Identify business needs and opportunities.
 
-In the field of business analysis, professionals undertake various roles with distinct job titles and responsibilities. Here are some common job titles and their corresponding responsibilities:
+### Common job titles and responsibilities
 
-1.  **Business Analyst:** Responsible for identifying business needs, gathering requirements, and facilitating effective communication between stakeholders and development teams. They analyze business processes, propose solutions, and ensure project objectives are met.
-
-2.  **Systems Analyst:** Focuses on evaluating and improving existing systems to meet business requirements. They conduct feasibility studies, design system specifications, and collaborate with stakeholders to ensure smooth system implementation.
-
-3.  **Data Analyst:** Gathers and analyzes data to provide insights that drive business decisions. They collect, clean, and interpret data, identifying trends and patterns to support strategic planning and decision-making.
-
-4.  **Product Owner:** Defines product vision, prioritizes features, and communicates requirements to development teams. They collaborate with stakeholders, manage product backlogs, and ensure the final product meets customer needs.
-
-5.  **Requirements Analyst:** Specializes in gathering and documenting business and system requirements. They facilitate workshops, conduct interviews, and create detailed requirement documents to guide development teams.
-
-6.  **Business Systems Analyst:** Bridges the gap between business and IT by translating business needs into technical specifications. They analyze systems, identify improvements, and ensure alignment between business goals and IT solutions.
-
-7.  **Business Process Analyst:** Focuses on analyzing and optimizing business processes to identify problems, opportunities, and gaps between current and future states.
-
-8.  **User Experience Analyst:** Designs the UI, UX, and interaction, with a focus on understanding end-user behavior.
+| Job title | Main responsibilities |
+|---|---|
+| Business Analyst | Identifies business needs, gathers requirements, facilitates communication between stakeholders and development teams, analyzes business processes, proposes solutions, and ensures project objectives are met. |
+| Systems Analyst | Evaluates and improves existing systems to meet business requirements; conducts feasibility studies, designs system specifications, and collaborates with stakeholders on implementation. |
+| Data Analyst | Gathers and analyzes data, identifies trends and patterns, and provides insights to support business decisions and strategic planning. |
+| Product Owner | Defines product vision, prioritizes features, communicates requirements to development teams, manages the product backlog, and ensures the final product meets customer needs. |
+| Requirements Analyst | Gathers and documents business and system requirements, facilitates workshops and interviews, and creates detailed requirement documents to guide development teams. |
+| Business Systems Analyst | Bridges business and IT by translating business needs into technical specifications, analyzes systems, identifies improvements, and aligns business goals with IT solutions. |
+| Business Process Analyst | Analyzes and optimizes business processes to identify problems, opportunities, and gaps between current and future states. |
+| User Experience Analyst | Designs UI, UX, and interaction, with a focus on understanding end-user behavior. |
 
 _You will be doing something different almost every day._
 
@@ -118,13 +109,20 @@ _You will be doing something different almost every day._
 The BABOK® Guide organizes business analysis into six knowledge areas. Real work loops between them rather than marching in a straight line:
 
 1. **Business Analysis Planning and Monitoring:** decide how the BA work will be done, who does it, and how progress is tracked.
-2. **Elicitation and Collaboration:** work with stakeholders to understand needs (interviews, workshops, observation, document analysis).
+2. **Elicitation and Collaboration:** work with stakeholders to understand needs (interviews, workshops, observation, document analysis). See [requirements elicitation](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/).
 3. **Requirements Life Cycle Management:** trace, prioritize, approve, and manage requirements as they change.
 4. **Strategy Analysis:** understand the current and future state and the change needed to move between them.
-5. **Requirements Analysis and Design Definition:** analyze, specify, and model requirements and solution options.
+5. **Requirements Analysis and Design Definition:** analyze, specify, and model requirements and solution options. See [requirements analysis](/2019-04-04-Requirement-Analysis-Guidelines/).
 6. **Solution Evaluation:** assess whether a delivered solution met the need, and what to change next.
 
 Your day-to-day tasks will draw on several areas at once; the map is for coverage, not ceremony.
+
+<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
+<svg viewBox="0 0 680 200" width="680" role="img" aria-label="Six-box grid of BABOK v3 knowledge areas." style="max-width:100%;height:auto">
+<defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="40" y="25" width="190" height="64" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="135.0" y="45" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Planning &amp;</text><text x="135.0" y="61" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">Monitoring</text><rect x="245" y="25" width="190" height="64" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="340.0" y="45" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Elicitation &amp;</text><text x="340.0" y="61" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">Collaboration</text><rect x="450" y="25" width="190" height="64" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="545.0" y="45" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Requirements</text><text x="545.0" y="61" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">Analysis &amp; Design</text><rect x="40" y="110" width="190" height="64" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="135.0" y="130" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Strategy</text><text x="135.0" y="146" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">Analysis</text><rect x="245" y="110" width="190" height="64" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="340.0" y="130" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Life Cycle</text><text x="340.0" y="146" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">Management</text><rect x="450" y="110" width="190" height="64" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="545.0" y="130" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Solution</text><text x="545.0" y="146" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">Evaluation</text>
+</svg>
+<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">The six BABOK v3 knowledge areas as a coverage map for your current role.</figcaption>
+</figure>
 
 ## Skills of a Good Business Analyst
 
@@ -216,42 +214,35 @@ None of these trends removes the core job: understanding the problem well enough
 
 ## Illustrative examples
 
-The scenarios below are **composites written for learning**, not reports of named companies. No metrics are claimed, because none were measured here. Use them to see the shape of BA work; for evidenced cases, read the project you are on.
+The scenario below is a **composite written for learning**, not a report of a named company. No metrics are claimed, because none were measured here.
 
-1.  **Case Study: Streamlining Inventory Management through Process Automation**
+### Inventory management through process automation (fictional composite)
 
-    In a competitive market, the manufacturing industry faces increasing pressure to optimize operations and reduce costs. A manufacturing company recognized the need to streamline their inventory management processes and turned to IT business analysis for a solution.
+A manufacturing company wanted to streamline inventory management and reduce costs. The IT business analyst analyzed the existing system and found manual data entry, discrepancies between physical inventory and records, and inefficient reporting. Automation looked like a clear opportunity.
 
-    The IT business analyst started by conducting a thorough analysis of the existing inventory management system. They identified several pain points, including manual data entry, discrepancies between physical inventory and records, and inefficient reporting procedures. It was evident that automation could provide significant benefits.
+The analyst worked with inventory managers, warehouse personnel, and IT teams through workshops and interviews to understand requirements and challenges. With those findings, the analyst built a business case for process automation, highlighting potential benefits: increased accuracy, reduced labor costs, faster order fulfillment, and better decisions through real-time data access.
 
-    The analyst collaborated with key stakeholders, including inventory managers, warehouse personnel, and IT teams, to understand their requirements and expectations. Through a series of workshops and interviews, they gained valuable insights into the challenges faced by different departments and identified opportunities for improvement.
+The analyst then worked with the development team on a solution using barcode scanning, automated synchronization between physical inventory and system records, and real-time reporting. During implementation, the analyst supported stakeholders through user training and monitored the rollout for issues.
 
-    With a clear understanding of the requirements, the analyst developed a detailed business case for process automation. The business case highlighted the potential benefits, including increased accuracy, reduced labor costs, faster order fulfillment, and improved decision-making through real-time data access.
+A real project would only claim outcomes like these with before-and-after data (entry-error counts, stock accuracy, fulfillment times). The composite's point is narrower: the BA work (process analysis, business case, training, and transition support) made those outcomes plausible and measurable. The BA contribution is the analysis and transition work; the automation itself is the system change.
 
-    Based on the business case, the IT business analyst collaborated with the IT development team to design and implement a software solution tailored to the company's specific needs. The solution included barcode scanning technology, automated data synchronization between physical inventory and the system, and real-time reporting capabilities.
+The scenario also shows the intended operational gains: less manual labor, more time for strategic tasks such as inventory trend analysis and supply-chain improvement, and management access to current data for stocking and cost decisions.
 
-    During the implementation phase, the analyst worked closely with the stakeholders to ensure a smooth transition. They conducted user training sessions to familiarize the inventory managers and warehouse personnel with the new system. The analyst also monitored the implementation process, addressing any issues or concerns that arose along the way.
+### Other common BA patterns
 
-    In a real project you would only claim results like these with before/after data (entry-error counts, stock accuracy, fulfillment times). The composite's point is narrower: the BA work (process analysis, business case, training, transition support) is what made those outcomes plausible and measurable.
+Three patterns appear often in business analysis work:
 
-    The reduction in manual labor also saved time and resources for the company. Employees could now focus on more strategic tasks, such as analyzing inventory trends, optimizing supply chain processes, and exploring new growth opportunities.
+*   **Customer journey analysis:** map the customer journey across touchpoints, find gaps and dependencies, and propose an integrated solution that gives a unified customer view. Satisfaction or loyalty gains would need survey or behavioral evidence, which is not claimed here.
+*   **Requirements management:** use stakeholder interviews, workshops, and iterative refinement to capture, prioritize, and communicate requirements to the development team. Done well, this reduces rework and scope surprises; timeline and budget results still depend on estimation, staffing, and decisions.
+*   **Business intelligence:** integrate data from multiple sources, analyze and visualize it, and present actionable insights to support informed decisions and strategic planning. Business performance claims would need measured outcomes, which this composite does not provide.
 
-    The real-time reporting capabilities provided management with accurate and up-to-date data on inventory levels, sales trends, and demand patterns. This let them make data-driven decisions, optimize inventory stocking strategies, and identify cost-saving opportunities.
+## Try it on your project (30 minutes)
 
-    The BA contribution in the scenario is the analysis and transition work; the automation itself is the system change.
+This activity has two parts. Use the warm-up to practice analyzing a problem, then map your current role to BABOK v3.
 
-2.  **Case Study: Enhancing Customer Experience through System Integration:**
-    In a retail company, an IT business analyst analyzed the customer journey across various touchpoints. By identifying gaps and dependencies in the existing systems, the analyst proposed an integrated solution aimed at a unified customer view. (Satisfaction or loyalty gains would need survey or behavioral evidence; none is claimed here.)
+### Warm-up: analyze a business problem
 
-3.  **Case Study: Managing Complex IT Projects with Effective Requirements Management:**
-    An IT business analyst played a critical role in a large-scale IT project by effectively managing requirements. Through stakeholder interviews, workshops, and iterative refinement, the analyst ensured that all project requirements were captured, prioritized, and communicated to the development team. Done well, that approach reduces rework and scope surprises. Timeline/budget outcomes still depend on estimation, staffing, and decisions; BA work improves the odds, it does not guarantee the landing.
-
-4.  **Case Study: Driving Data-Driven Decision-Making through Business Intelligence:**
-    An IT business analyst implemented a business intelligence solution that integrated data from multiple sources, providing actionable insights to key stakeholders. Through data analysis and visualization, the analyst aimed to support informed decisions and strategic planning. Business performance claims would require measured outcomes, which this composite does not provide.
-
-## Practical Exercise: Analyze a Business Problem
-
-Choose a real-world business problem you've observed (e.g., a slow checkout process on an e-commerce site, difficulty finding information on a company website, or an inefficient process at your workplace). Now, put on your Business Analyst hat and try to:
+Choose a real-world business problem you have observed (for example, a slow checkout process on an e-commerce site, difficulty finding information on a company website, or an inefficient process at your workplace). Put on your Business Analyst hat and try to:
 
 1.  **Identify the core problem:** What is the actual pain point or inefficiency?
 2.  **Identify key stakeholders:** Who is affected by this problem? Who would benefit from a solution?
@@ -259,18 +250,11 @@ Choose a real-world business problem you've observed (e.g., a slow checkout proc
 4.  **Outline the requirements:** What would a successful solution need to do? Include both functional and non-functional requirements.
 5.  **Consider the impact:** How would solving this problem benefit the business or its users?
 
-This exercise gives you practice in applying analytical and problem-solving skills to a realistic case. Share your analysis in the comments below!
+Share your analysis in the comments below.
 
-<figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
-<svg viewBox="0 0 680 200" width="680" role="img" aria-label="Six-box grid of BABOK v3 knowledge areas." style="max-width:100%;height:auto">
-<defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="40" y="25" width="190" height="64" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="135.0" y="45" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Planning &amp;</text><text x="135.0" y="61" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">Monitoring</text><rect x="245" y="25" width="190" height="64" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="340.0" y="45" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Elicitation &amp;</text><text x="340.0" y="61" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">Collaboration</text><rect x="450" y="25" width="190" height="64" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="545.0" y="45" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Requirements</text><text x="545.0" y="61" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">Analysis &amp; Design</text><rect x="40" y="110" width="190" height="64" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="135.0" y="130" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Strategy</text><text x="135.0" y="146" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">Analysis</text><rect x="245" y="110" width="190" height="64" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="340.0" y="130" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Life Cycle</text><text x="340.0" y="146" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">Management</text><rect x="450" y="110" width="190" height="64" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="545.0" y="130" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Solution</text><text x="545.0" y="146" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">Evaluation</text>
-</svg>
-<figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">The six BABOK v3 knowledge areas as a coverage map for your current role.</figcaption>
-</figure>
+### Map your role to BABOK v3
 
-## Try it on your project (30 minutes)
-
-Alongside the problem-analysis exercise above, map your *current role* onto BABOK v3's six knowledge areas. For each area, write one recent task you actually did (described generically, such as "clarified a disputed requirement in a review meeting," never a real project or client name) or mark it as a gap.
+Now map your *current role* onto BABOK v3's six knowledge areas. For each area, write one recent task you actually did (described generically, such as "clarified a disputed requirement in a review meeting," never a real project or client name) or mark it as a gap.
 
 | BABOK v3 knowledge area | Task I already do (one line) | Evidence I could show (artifact type) | Gap? |
 |---|---|---|---|
@@ -278,7 +262,7 @@ Alongside the problem-analysis exercise above, map your *current role* onto BABO
 | Elicitation and Collaboration | | | |
 | Requirements Analysis and Design Definition | | | |
 | Strategy Analysis | | | |
-| Requirements Analysis and Management (life cycle) | | | |
+| Requirements Life Cycle Management | | | |
 | Solution Evaluation | | | |
 
 | Measurement | How to record it | What "good" looks like |
@@ -287,10 +271,6 @@ Alongside the problem-analysis exercise above, map your *current role* onto BABO
 | Growth target | One gap area converted into a dated artifact plan (what you will produce, by when) | 1 target: the next thing you practice deliberately |
 
 **Insight:** business analysis is work, not a job title. Most people in adjacent roles (testing, support, development, operations) already perform parts of several knowledge areas. Naming the map turns "I want to move into BA" into a specific, evidence-backed gap list instead of a vague career wish.
-
-## Where to go next
-
-Pick one real process around you (ordering food, support tickets, onboarding) and write down the problem, the people involved, and what a better outcome would look like. That's business analysis in small form.
 
 ## Sources and further reading
 

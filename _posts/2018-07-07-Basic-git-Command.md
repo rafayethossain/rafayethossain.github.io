@@ -3,10 +3,10 @@ layout: post
 title: "Basic Git Commands for Beginners"
 subtitle: "Learn init, clone, add, commit, branch, merge, pull, and safer ways to undo changes."
 date: 2018-07-07
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 author: "Rafayet Hossain"
-description: "Learn the everyday Git commands for init, clone, add, commit, branch, merge, pull, and undoing changes safely."
+description: "Learn everyday Git commands for init, clone, add, commit, branch, merge, pull, and undo changes safely, with a workflow example and conflict resolution."
 tags: [git, version control, git tutorial, git for beginners, software development]
 categories: [development, tools]
 cover-img: /assets/img/cover.jpg
@@ -89,9 +89,9 @@ Merging is the process of integrating changes from one branch into another. Git 
 Often overlooked but critical, the staging area (or index) is an intermediate area where you prepare changes before committing them. It allows you to selectively choose which modifications will be part of your next commit. You `add` files to the staging area to tell Git, "These changes are ready to be saved together."
 
 
-## Essential Git Commands (with Examples)
+## Set up and save changes
 
-Here's a breakdown of the most frequently used Git commands, complete with practical examples to help you get started.
+These commands create a repository, stage files, commit snapshots, remove files, and set options. Replace branch and remote names in later examples with your own.
 
 ### 1. `git init` - Initialize a New Repository
 
@@ -109,15 +109,7 @@ To get a copy of a remote repository (e.g., from GitHub) onto your local machine
 git clone https://github.com/your-username/your-repo-name.git
 ```
 
-### 3. `git status` - Check Repository Status
-
-This command shows you the current state of your working directory and staging area, indicating which files are untracked, modified, or staged.
-
-```bash
-git status
-```
-
-### 4. `git add` - Stage Changes
+### 3. `git add` - Stage Changes
 
 Before committing, you need to tell Git which changes you want to include in your next snapshot. This is done by adding files to the staging area.
 
@@ -129,7 +121,7 @@ Before committing, you need to tell Git which changes you want to include in you
 git add .
 ```
 
-### 5. `git commit` - Save Changes to Repository
+### 4. `git commit` - Save Changes to Repository
 
 Once your changes are staged, you can commit them to your local repository. Each commit should represent a logical unit of work and include a descriptive message.
 
@@ -137,27 +129,28 @@ Once your changes are staged, you can commit them to your local repository. Each
 git commit -m "Descriptive commit message about your changes"
 ```
 
-### 6. `git push` - Upload Changes to Remote
+### 5. `git rm` - Remove Files
 
-To share your committed changes with a remote repository (e.g., GitHub), you use `git push`.
-
-```bash
-git push origin main
-```
-
-(Replace `origin` with your remote name and `main` with your branch name if different.)
-
-### 7. `git pull` - Download and Merge Remote Changes
-
-To fetch changes from a remote repository and automatically merge them into your current local branch, use `git pull`.
+To remove files from your working directory and stage the removal, use `git rm`.
 
 ```bash
-git pull origin main
+git rm unwanted-file.txt
 ```
 
-(Again, replace `origin` and `main` as appropriate.)
+### 6. `git config` - Get and Set Repository Options
 
-### 8. `git branch` - Manage Branches
+Beyond `user.name` and `user.email`, `git config` allows you to query or set various Git options.
+
+-   **List all configurations**: `git config --list`
+-   **Get a specific config**: `git config user.name`
+
+```bash
+git config --list
+```
+
+## Branch, merge, and release
+
+### 7. `git branch` - Manage Branches
 
 Branches allow you to develop features or fix bugs in isolation from the main codebase.
 
@@ -169,14 +162,13 @@ Branches allow you to develop features or fix bugs in isolation from the main co
 git branch
 ```
 
-### 9. `git switch` and `git restore` - Switch Branches or Restore Files
+### 8. `git switch` and `git restore` - Switch Branches or Restore Files
 
 Modern Git gives the old multi-purpose `git checkout` two clearer commands:
 
 -   **Switch to an existing branch**: `git switch feature-branch`
 -   **Create and switch to a new branch**: `git switch -c new-feature-branch`
--   **Discard unstaged changes in a file**: `git restore filename.txt`
--   **Unstage a file** (keep the changes): `git restore --staged filename.txt`
+-   **Discard or unstage files:** Use the Undo quick reference table below.
 
 `git checkout` still works, but `switch` only changes branches and `restore` only restores files, so each command is harder to misuse.
 
@@ -184,7 +176,7 @@ Modern Git gives the old multi-purpose `git checkout` two clearer commands:
 git switch feature-branch
 ```
 
-### 10. `git merge` - Combine Branches
+### 9. `git merge` - Combine Branches
 
 After developing on a separate branch, you'll often want to integrate those changes back into your main branch using `git merge`.
 
@@ -192,23 +184,50 @@ After developing on a separate branch, you'll often want to integrate those chan
 git merge feature-branch
 ```
 
-### 11. `git log` - View Commit History
+### 10. `git rebase` - Reapply Commits on Top of Another Base
 
-To see a chronological list of commits, including author, date, and commit message, use `git log`.
-
-```bash
-git log
-```
-
-### 12. `git diff` - See Changes
-
-This command shows the differences between your working directory and the staging area, between the staging area and the last commit, or between any two commits.
+`git rebase` is used to integrate changes from one branch into another by moving or combining a sequence of commits to a new base commit.
 
 ```bash
-git diff
+git rebase main
 ```
 
-### 13. `git remote` - Manage Remote Repositories
+Rebase rewrites commit hashes. Avoid rebasing commits that other people have already pulled from a shared branch; rebase your own local work before pushing, or use merge for shared history.
+
+### 11. `git tag` - Mark Milestones
+
+Tags are used to mark specific points in history as important (e.g., release versions).
+
+-   **Create a lightweight tag**: `git tag v1.0`
+-   **Create an annotated tag**: `git tag -a v1.0 -m "Version 1.0 release"`
+
+```bash
+git tag v1.0
+```
+
+## Sync with a remote
+
+### 12. `git push` - Upload Changes to Remote
+
+To share your committed changes with a remote repository (e.g., GitHub), you use `git push`.
+
+```bash
+git push origin main
+```
+
+(Replace `origin` with your remote name and `main` with your branch name if different.)
+
+### 13. `git pull` - Download and Merge Remote Changes
+
+To fetch changes from a remote repository and automatically merge them into your current local branch, use `git pull`.
+
+```bash
+git pull origin main
+```
+
+(Again, replace `origin` and `main` as appropriate.)
+
+### 14. `git remote` - Manage Remote Repositories
 
 Use `git remote` to view, add, or remove remote repositories.
 
@@ -219,7 +238,7 @@ Use `git remote` to view, add, or remove remote repositories.
 git remote -v
 ```
 
-### 14. `git fetch` - Download Remote Changes (without merging)
+### 15. `git fetch` - Download Remote Changes (without merging)
 
 `git fetch` downloads commits, files, and refs from a remote repository into your local repository, but it doesn't automatically merge them.
 
@@ -227,29 +246,43 @@ git remote -v
 git fetch origin
 ```
 
-### 15. `git reset` - Unstage Files or Undo Commits
+## Inspect history and changes
 
-`git reset` is a powerful command used to undo changes. Be cautious with `git reset --hard` as it discards local changes.
+### 16. `git status` - Check Repository Status
 
--   **Unstage a file**: `git restore --staged filename.txt`
--   **Undo last commit (soft)**: `git reset --soft HEAD~1` (removes the commit but keeps its changes staged in the index)
--   **Undo last commit (hard)**: `git reset --hard HEAD~1` (discards the commit and its changes)
+This command shows you the current state of your working directory and staging area, indicating which files are untracked, modified, or staged.
 
 ```bash
-git restore --staged filename.txt
+git status
 ```
 
-Run `git status` before any `--hard` reset: discarded uncommitted changes may not be recoverable. If you reset by mistake, `git reflog` lists recent HEAD positions and can help you recover the lost commit.
+### 17. `git log` - View Commit History
 
-### 16. `git rm` - Remove Files
-
-To remove files from your working directory and stage the removal, use `git rm`.
+To see a chronological list of commits, including author, date, and commit message, use `git log`.
 
 ```bash
-git rm unwanted-file.txt
+git log
 ```
 
-### 17. `git stash` - Temporarily Save Changes
+### 18. `git diff` - See Changes
+
+This command shows the differences between your working directory and the staging area, between the staging area and the last commit, or between any two commits.
+
+```bash
+git diff
+```
+
+## Undo and recover
+
+### 19. `git reset` - Unstage Files or Undo Commits
+
+`git reset` moves the current branch and can unstage files or undo commits. The safe variants, the destructive `--hard` option, and recovery with `git reflog` are all in the Undo quick reference table below.
+
+```bash
+git reset HEAD~1
+```
+
+### 20. `git stash` - Temporarily Save Changes
 
 `git stash push` saves your working copy changes and returns the working directory to the last commit, so you can switch tasks and reapply them later with `git stash apply` or `git stash pop`. Note: `git stash save` is deprecated in favour of `git stash push` in the official manual.
 
@@ -261,38 +294,18 @@ git rm unwanted-file.txt
 git stash push -m "WIP: Feature X"
 ```
 
-### 18. `git rebase` - Reapply Commits on Top of Another Base
+### Undo quick reference
 
-`git rebase` is used to integrate changes from one branch into another by moving or combining a sequence of commits to a new base commit.
+Check `git status` first. The destructive options below discard work.
 
-```bash
-git rebase main
-```
-
-Rebase rewrites commit hashes. Avoid rebasing commits that other people have already pulled from a shared branch; rebase your own local work before pushing, or use merge for shared history.
-
-### 19. `git tag` - Mark Milestones
-
-Tags are used to mark specific points in history as important (e.g., release versions).
-
--   **Create a lightweight tag**: `git tag v1.0`
--   **Create an annotated tag**: `git tag -a v1.0 -m "Version 1.0 release"`
-
-```bash
-git tag v1.0
-```
-
-### 20. `git config` - Get and Set Repository Options
-
-Beyond `user.name` and `user.email`, `git config` allows you to query or set various Git options.
-
--   **List all configurations**: `git config --list`
--   **Get a specific config**: `git config user.name`
-
-```bash
-git config --list
-```
-
+| Goal | Command | Keeps your changes? | Safety note |
+|---|---|---|---|
+| Unstage a file, keep edits | `git restore --staged <file>` | Yes, in the working tree | Non-destructive; check with `git status` |
+| Discard unstaged edits in a file | `git restore <file>` | No | Destructive: deletes edits in that file immediately |
+| Undo last commit, keep changes staged | `git reset --soft HEAD~1` | Yes, staged in the index | Non-destructive; check with `git status` |
+| Undo last commit, keep changes unstaged | `git reset HEAD~1` | Yes, in the working tree | Non-destructive; check with `git status` |
+| Undo last commit and discard its changes | `git reset --hard HEAD~1` | No | Destructive: deletes the commit's changes; run `git status` first |
+| Recover a commit after a mistaken reset | `git reflog`, then `git reset --soft <hash>` | Yes, if the commit is still in the reflog | Recovery does not restore uncommitted changes |
 
 ## A Simple Git Workflow Example
 
@@ -360,7 +373,7 @@ A: `git fetch` downloads remote changes but does not merge them into your local 
 
 **Q: How do I undo my last commit?**
 
-A: It depends on what you want to keep. `git restore --staged <file>` unstages a file but keeps your edits. `git restore <file>` discards unstaged edits in that file. `git reset --soft HEAD~1` undoes the last commit and keeps its changes staged in the index, while `git reset --hard HEAD~1` discards them.
+A: It depends on what you want to keep. The Undo quick reference table in "Undo and recover" above lists each case, the command, whether your changes survive, and the warnings for destructive resets.
 
 **Q: What is a `.gitignore` file?**
 
@@ -374,18 +387,6 @@ __pycache__/
 ```
 
 Never commit secrets such as API keys or passwords; `.gitignore` prevents accidental tracking only for files that are not already tracked, so add those patterns before your first commit.
-
-### Undo quick reference
-
-| Goal | Command | Keeps your changes? |
-|---|---|---|
-| Unstage a file, keep edits | `git restore --staged <file>` | Yes, in the working tree |
-| Discard unstaged edits in a file | `git restore <file>` | No |
-| Undo last commit, keep changes staged | `git reset --soft HEAD~1` | Yes, staged in the index |
-| Undo last commit, keep changes unstaged | `git reset HEAD~1` | Yes, in the working tree |
-| Undo last commit and discard its changes | `git reset --hard HEAD~1` | No |
-| Recover a commit after a mistaken reset | `git reflog`, then `git reset --soft <hash>` | Yes, if the commit is still in the reflog |
-
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 105" width="680" role="img" aria-label="Git workflow flow: initialize a repository, commit work, create a branch, merge with conflict resolution, then push. Recovery via reflog is the safety net." style="max-width:100%;height:auto">

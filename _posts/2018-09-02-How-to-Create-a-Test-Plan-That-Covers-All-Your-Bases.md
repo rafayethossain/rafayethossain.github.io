@@ -34,7 +34,7 @@ A test plan doesn't need to be a long document nobody reads. At its best, it's a
 
 If your team skips that agreement, testing usually turns into guesswork. People test different things, miss the risky areas, and argue about whether the release is ready.
 
-This guide walks through the parts of a test plan that actually help. It fits into the planning phase of the [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/), right before you start writing detailed [test cases](/how-to-write-test-cases-guide/).
+This guide walks through the parts of a test plan that actually help. It fits into the planning phase of the [Software Testing Life Cycle (STLC)](/software-testing-life-cycle-guide/), right before you start writing detailed [test cases](/how-to-write-test-cases-guide/). If you want starter fields for the plan, test cases, bug reports, and other QA documents, the [free software testing templates](/free-test-document-templates-for-your-software-project/) collect them in one place.
 
 ## What is a Test Plan?
 

@@ -6,7 +6,7 @@ date: 2026-12-13
 last-updated: 2026-12-13
 last_modified_at: 2026-12-13
 author: "Rafayet Hossain"
-description: "State-based testing explained: covering states, transitions, and risky sequences; statechart advantages; and object-oriented testing -- class-level units, thread/use/cluster integration, inheritance retesting."
+description: "State-based and object-oriented testing: states, transitions, risky sequences, statechart benefits, class units, integration levels, and inheritance retesting."
 tags: [state transition testing, state-based testing, object-oriented testing, integration testing, software testing]
 categories: [software testing]
 cover-img: /assets/img/cover.jpg

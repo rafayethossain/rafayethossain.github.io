@@ -6,7 +6,7 @@ date: 2025-07-30
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
-description: "Explore why soft skills like communication, teamwork, and problem-solving are crucial for tech professionals. Learn how these skills enhance career growth and project success."
+description: "Why communication, teamwork, and problem-solving matter for tech professionals, with a behavior table and practical ways to build these skills at work."
 tags: [soft skills, tech career, professional development, communication skills, teamwork, leadership, emotional intelligence, career growth]
 categories: [career development]
 cover-img: /assets/img/cover.jpg

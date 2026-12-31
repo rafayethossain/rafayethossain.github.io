@@ -37,7 +37,7 @@ meta_keywords: "how to write an srs document that the team actually uses, srs do
 ---
 An illustrative example (fictional): a requirements review stalls on the sentence "The system shall facilitate the implementation of user authentication protocols." Nobody agrees what "facilitate" means or how a tester would prove it. Rewritten as "Users must log in with their email and password," the same requirement becomes something a developer can build and a tester can verify.
 
-A lot of project confusion comes from that simple problem: people think they agreed on the requirements, but they didn't. A Software Requirements Specification (SRS) helps prevent it. It's a shared reference for what the system should do, what it shouldn't do, and how you'll know it's done.
+A lot of project confusion comes from that simple problem: people think they agreed on the requirements, but they didn't. A Software Requirements Specification (SRS) helps prevent it. It's a shared reference for what the system should do, what it shouldn't do, and how you'll know it's done. For the core activities behind a good specification, see [requirement specification techniques](/2019-05-01-Requirement-Specification-Techniques/).
 
 
 
@@ -186,7 +186,7 @@ Before declaring your SRS complete, run through these checkpoints. This is the s
 
 ## Using AI tools to draft an SRS (2026 update)
 
-AI can turn approved notes into requirement rows, expose ambiguity, and suggest testable wording. It cannot invent a threshold, regulation, stakeholder agreement, or priority. Pick an approved tool from the [AI-era tool map](/ai-era-skills-guide/) (checked 2026-12-26). Use Gemini Notebook or Claude Projects to keep a sanitized source pack together, ChatGPT, Claude, or Gemini to draft or critique wording, and Perplexity for public standards with the original text opened. Do not upload interview recordings, client documents, or personal data without permission and the right tool terms.
+AI can turn approved notes into requirement rows, expose ambiguity, and suggest testable wording. It cannot invent a threshold, regulation, stakeholder agreement, or priority. Pick an approved tool from the [AI-era tool map](/ai-era-skills-guide/) (checked 2026-12-26). Use Gemini Notebook or Claude Projects to keep a sanitized source pack together, ChatGPT, Claude, or Gemini to draft or critique wording, and Perplexity for public standards with the original text opened. Do not upload interview recordings, client documents, or personal data without permission and the right tool terms. For the broader BA workflow, see [AI in business analysis](/ai-in-business-analysis-guide/).
 
 1. **Build a source pack with IDs.** Use sanitized interview notes, workshop decisions, policy extracts, and data definitions. Give each source an ID such as `INT-01` or `POL-02`.
 2. **Draft a requirement table, not prose.** Require a source ID and acceptance criterion for every row. Unsupported items go to open questions.

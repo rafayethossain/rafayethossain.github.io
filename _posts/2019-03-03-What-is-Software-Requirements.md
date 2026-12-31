@@ -179,7 +179,7 @@ The targets above are illustrative placeholders, not benchmarks; replace them wi
 
 ## Documenting Software Requirements:
 
-Well-written requirement documents are essential for maintaining clarity and shared understanding among stakeholders and the development team. A well-structured requirement document typically includes sections such as an introduction, functional and non-functional requirements, constraints, assumptions, and acceptance criteria. Best practices for documenting requirements include using clear and concise language, avoiding ambiguity, and providing relevant examples and diagrams. Collaborative tools and platforms can facilitate requirements management, ensuring version control, traceability, and collaboration among team members.
+Well-written requirement documents are essential for maintaining clarity and shared understanding among stakeholders and the development team. A well-structured requirement document typically includes sections such as an introduction, functional and non-functional requirements, constraints, assumptions, and acceptance criteria. Best practices for documenting requirements include using clear and concise language, avoiding ambiguity, and providing relevant examples and diagrams. Collaborative tools and platforms can facilitate requirements management, ensuring version control, traceability, and collaboration among team members. For the core specification techniques and categories, see [requirement specification techniques](/2019-05-01-Requirement-Specification-Techniques/).
 
 ## Managing Changes in Software Requirements:
 

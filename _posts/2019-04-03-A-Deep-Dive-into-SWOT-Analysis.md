@@ -6,7 +6,7 @@ date: 2019-04-03
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
-description: "A practical guide to SWOT analysis: how to run it, avoid common mistakes, and turn findings into clear actions."
+description: "A practical guide to SWOT analysis: how to run it, avoid common mistakes, and turn the findings into clear priorities and actions."
 tags: [SWOT analysis, strategic planning, business analysis, project management, business strategy, examples]
 categories: [business analysis, strategic planning]
 cover-img: /assets/img/cover.jpg

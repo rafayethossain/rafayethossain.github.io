@@ -6,7 +6,7 @@ date: 2018-08-12
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
-description: "A practical glossary of software testing terms for QA professionals and beginners, with clear definitions for common concepts, testing types, and test artifacts."
+description: "A practical glossary of software testing terms for QA professionals and beginners, defining common concepts, testing types, and test artifacts."
 tags: [software testing, software testing Glossary, QA Terminology, testing Terms, quality assurance, QA, testing]
 categories: [Software Testing, QA]
 cover-img: /assets/img/diary.png

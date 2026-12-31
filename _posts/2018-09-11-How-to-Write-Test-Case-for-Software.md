@@ -33,7 +33,7 @@ A requirement says "the login should work." Simple enough, until you have to tes
 
 What counts as "work"? Which users? What happens when the password is wrong? What about a locked account? This is where a good test case helps. It turns a vague expectation into steps someone else can run, check, and trust.
 
-If you're new to QA, it helps to first understand where test cases sit in the bigger picture of the [Software Testing Life Cycle](/software-testing-life-cycle-guide/). This post focuses on the practical part: how to write test cases that are clear, useful, and easy to maintain.
+If you're new to QA, it helps to first understand where test cases sit in the bigger picture of the [Software Testing Life Cycle](/software-testing-life-cycle-guide/). This post focuses on the practical part: how to write test cases that are clear, useful, and easy to maintain. If you need starter templates for test cases, bug reports, a test plan, or other QA documents, see [free software testing templates](/free-test-document-templates-for-your-software-project/).
 
 ## What Makes a Test Case Truly Effective?
 

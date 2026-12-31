@@ -6,7 +6,7 @@ date: 2019-01-03
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
-description: "Practical tips for learning Python: daily practice, small projects, notes, and the right resources for beginners."
+description: "Ten practical tips for learning Python: daily coding, fundamentals, notes, pair programming, small projects, open source, asking for help, and useful resources."
 tags: [Python, Learn Python, Python for Beginners, Coding Tips, Programming, Python Tutorial, Online Courses, Books, Communities, How to Learn Python]
 categories: [Python, Development]
 cover-img: /assets/img/selenium-with-python.png
@@ -53,7 +53,7 @@ Don't rush through the basics. A solid understanding of the fundamentals will ma
 
 ### 3. Write It Out
 
-Typing code is essential, but sketching first often clarifies thinking. Before coding, outline the program's logic and main functions on paper or a whiteboard, especially the parts you cannot yet explain.
+Typing code is essential, but sketching first often clarifies thinking. Before coding, outline the program's logic and main functions on paper or a whiteboard, especially the parts you cannot yet explain. When you move those notes into a README or repository, the [Markdown guide](/mastering-markdown-for-beginners/) covers the formatting.
 
 ### 4. Take Strategic Breaks
 

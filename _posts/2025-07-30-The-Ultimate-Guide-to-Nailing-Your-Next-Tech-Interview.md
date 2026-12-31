@@ -6,7 +6,7 @@ date: 2025-07-30
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12
 author: "Rafayet Hossain"
-description: "A comprehensive guide to preparing for and excelling in tech interviews. Covers coding, system design, behavioral questions, and essential soft skills for landing your dream job."
+description: "How to prepare for a tech interview: coding, system design, behavioral questions, and soft skills, with a STAR plan, accommodations, and practice steps."
 tags: [tech interview, coding interview, system design, behavioral interview, career development, job search, software engineering, interview tips]
 categories: [career development]
 cover-img: /assets/img/cover.jpg

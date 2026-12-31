@@ -6,7 +6,7 @@ date: 2026-12-26
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
-description: "A 2026 field map of open-source agentic tools for developers, BAs, and PMs: runtimes, interfaces, frameworks, visual builders, coding agents, and MCP, plus license traps, a copyable legal-review note, a job-matching table, and a 30-minute evaluation gate."
+description: "A 2026 map of open-source agentic tools: runtimes, interfaces, frameworks, visual builders, coding agents, and MCP, plus license traps and an evaluation gate."
 tags: [open source AI, AI agents, agent frameworks, Model Context Protocol, local LLMs, licensing, developer tools, tool selection]
 categories: [tools]
 cover-img: /assets/img/cover.jpg

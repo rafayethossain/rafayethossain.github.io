@@ -14,8 +14,8 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 related_posts:
   - url: "/swot-analysis-guide/"
     note: "the full SWOT guide."
@@ -37,66 +37,7 @@ Before planning hardens, a short SWOT check can surface what the team believes w
 
 ## What is a SWOT analysis?
 
-SWOT stands for Strengths, Weaknesses, Opportunities, and Threats. Strengths/Weaknesses are internal to the project; Opportunities/Threats are external. The list itself decides nothing; prioritized, evidence-backed findings converted into actions do.
-
-## Why conduct a SWOT analysis?
-
-A SWOT analysis sorts what helps and what hurts the project into strengths, weaknesses, opportunities, and threats. You can then build on strengths, fix weaknesses, take up opportunities, and limit threats.
-
-## Benefits of SWOT analysis? 
-There are several benefits to conducting a SWOT analysis, including:
-
-### Identifying strengths and weaknesses:
-By analyzing the strengths and weaknesses of your project, you can identify areas where you excel and areas where you need to improve.
-
-### Recognizing opportunities:
-SWOT analysis can help you identify potential opportunities that you may have overlooked, such as new markets or partnerships.
-
-### Anticipating threats: 
-By analyzing the threats to your project, you can take proactive steps to mitigate them and avoid potential pitfalls.
-
-### Creating a roadmap for success: 
-By gaining a better understanding of your project's current position, you can create a roadmap for success that is based on data and informed decision-making.
-
-
-## How to conduct a SWOT analysis?
-
-### Identify project goals and objectives: 
-
-The first step is to clearly define your project goals and objectives. This will help you identify the areas where you need to focus your SWOT analysis.
-
-### Identify strengths:
-
-Once you've identified your project goals and objectives, the next step is to identify the strengths of your project. These could be things like available specialist skills, confirmed sponsor support, or reusable components your team already owns. (Write specific, evidenced strengths; "strong budget" alone proves little.)
-
-### Identify weaknesses: 
-After identifying your strengths, the next step is to identify your project's weaknesses. These could be things like a lack of resources, poor communication, or a tight deadline.
-
-### Identify opportunities:
-
-The next step is to identify any external opportunities that could benefit your project. These could be things like a new market, a new technology, or a potential partnership.
-
-### Identify threats: 
-
-Finally, you need to identify any external threats that could impact your project's success. These could be things like market competition, economic changes, or regulatory changes.
-
-Once you've completed your SWOT analysis, you can use the information you've gathered to develop a strategic plan to improve your project's outcomes. This could involve developing an action plan to address any weaknesses, using your strengths to take advantage of opportunities, and preparing contingency plans to mitigate any threats.
-
-## Best Practices for Conducting a SWOT Analysis
-
-To get the most out of your SWOT analysis, here are some best practices to follow:
-
-### Start with a clear goal in mind:
-
-Define the objective of your SWOT analysis and make sure that everyone involved is on the same page.
-
-### Gather data from a variety of sources:
-
-Gather data from internal and external sources, such as stakeholders, competitors, and industry reports.
-
-### Be honest and objective:
-
-Avoid bias by being honest and objective when analyzing your project's strengths, weaknesses, opportunities, and threats.
+SWOT stands for Strengths, Weaknesses, Opportunities, and Threats. Strengths and weaknesses are internal to the project; opportunities and threats are external. It sorts what helps and what hurts the project so the team can build on strengths, fix weaknesses, take up opportunities, and limit threats. The list is a starting point; prioritize it and turn the top findings into owned actions.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 820 305" width="820" role="img" aria-label="Project SWOT matrix for the workshop objective: strengths and weaknesses internal, opportunities and threats external." style="max-width:100%;height:auto">
@@ -105,19 +46,47 @@ Avoid bias by being honest and objective when analyzing your project's strengths
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Project SWOT: evidence-backed items only; prioritise by impact x evidence into at most three actions.</figcaption>
 </figure>
 
-### Prioritize your findings:
+## How to run the SWOT workshop in five steps
 
-Once you've completed your SWOT analysis, prioritize findings against the objective from Step 1: rank by impact and evidence strength, keep only the top few per quadrant for action planning, and park the rest.
+### Step 1: Set the objective
 
-### Use your findings to inform decision-making:
-Use the insights from your SWOT analysis to inform your decision-making and create a roadmap for success.
+Define the project goal the SWOT will inform, and make sure everyone in the room agrees on it. Keep it to one sentence so every item can be judged against it. For example: "Decide whether ____ can be delivered by ____ with acceptable risk."
 
-A SWOT analysis is most useful when it leads to decisions. Keep it short, honest, and tied to actions.
+**Output:** a one-sentence objective.
 
+### Step 2: Fill the four quadrants with evidence
+
+List strengths, weaknesses, opportunities, and threats. Strengths and weaknesses are internal to the project, such as specialist skills, confirmed sponsor support, or reusable components; weaknesses might be limited resources, poor communication, or a tight deadline. Opportunities and threats are external, such as a new market, technology, or partnership; threats might be market competition, economic changes, or regulatory changes. Gather data from internal and external sources such as stakeholders, competitors, and industry reports, and stay honest and objective instead of listing what the team wishes were true.
+
+Every item needs evidence you can point to, not an adjective: "two specialists confirmed available" beats "strong team". Check each item once against the internal/external rule; misclassified items are cheapest to fix while the room is still there.
+
+**Output:** evidence-tagged items in each quadrant, with a source and date, plus an impact rating on the objective (high, medium, or low, with a reason).
+
+### Step 3: Rank and shortlist
+
+Prioritize findings against the objective from Step 1. Rank by impact and evidence strength, keep only the top few per quadrant for action planning, and park the rest visibly.
+
+**Output:** a ranked shortlist per quadrant, with parked items listed separately.
+
+### Step 4: Turn findings into owned actions
+
+Convert the top items into actions. Give each action an owner role and a date, then classify it: does it use a strength on an opportunity (SO), fix a weakness via an opportunity (WO), use a strength against a threat (ST), or defend a weakness against a threat (WT)?
+
+**Output:** at most three live actions, each with an owner role, a date, and an SO/WO/ST/WT type label.
+
+### Step 5: Check and record the board
+
+Before the workshop ends, read each item aloud once and check its internal/external classification with the room. Confirm that every live action has an owner, a date, and a type, and that the parked list has a review point for the next gate.
+
+**Output:** a checked board, a short decision record, and a review point for parked items.
 
 ## Try it on your project (45-minute workshop)
 
-Run this project-applied SWOT in one workshop. First write the objective in one sentence ("Decide whether ____ can be delivered by ____ with acceptable risk"; yours, anonymized). Strengths/weaknesses are internal to the project; opportunities/threats are external. Every item needs evidence: a source you can point to, not an adjective ("two specialists confirmed available" beats "strong team").
+Run the five steps above on one real project, capturing each step's output in this worksheet.
+
+**Step 1 objective (one sentence):** ________________________________________________________________
+
+**Steps 2-3 board:** record items in each quadrant, then mark the shortlist and parked items.
 
 | Quadrant | Item (specific) | Evidence + date | Impact on the objective (high/med/low + why) |
 |---|---|---|---|
@@ -126,7 +95,15 @@ Run this project-applied SWOT in one workshop. First write the objective in one 
 | Opportunity (external) | | | |
 | Threat (external) | | | |
 
-Rank by impact x evidence strength, keep only the top few per quadrant for action planning, and park the rest visibly. Convert the top items into actions: each action gets an owner role and a date. Then classify each action: does it use a strength on an opportunity (SO), fix a weakness via an opportunity (WO), use a strength against a threat (ST), or defend a weakness against a threat (WT)?
+**Step 4 actions (at most three live):**
+
+| Action | Type (SO/WO/ST/WT) | Owner role | Date |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+
+**Step 5 record:** parked items and their review point: ____________________________________________
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|

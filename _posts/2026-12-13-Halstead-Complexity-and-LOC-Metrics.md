@@ -6,7 +6,7 @@ date: 2026-12-13
 last-updated: 2026-12-13
 last_modified_at: 2026-12-13
 author: "Rafayet Hossain"
-description: "Halstead software science explained with a fully counted worked example: vocabulary, length, volume, difficulty, effort. Plus LOC/KLOC size metrics, their uses, and their language-dependency limits."
+description: "Halstead software science with a fully counted worked example: vocabulary, length, volume, difficulty, and effort, plus language-dependent LOC/KLOC limits."
 tags: [halstead complexity, software metrics, LOC, KLOC, cyclomatic complexity, software size]
 categories: [software testing]
 cover-img: /assets/img/cover.jpg

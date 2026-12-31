@@ -6,7 +6,7 @@ date: 2025-07-30
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26
 author: "Rafayet Hossain"
-description: "A practical guide to project monitoring and control: what to track, when to act, and a checklist you can use to keep projects on scope, on time, and within budget."
+description: "A practical guide to project monitoring and control: what to track, when to act, and a checklist to keep projects on scope, on time, and within budget."
 tags: [project management, project monitoring, project control, project success, project checklist, project planning]
 categories: [project management]
 cover-img: /assets/img/cover.jpg
@@ -45,7 +45,7 @@ If you're building the plan from scratch, the [project management beginner's gui
 Project monitoring and control is the process of overseeing a project's execution to ensure it adheres to the established plan. It is a continuous function that spans from project initiation through closing. This phase is divided into two interdependent parts:
 
 *   **Project Monitoring:** This involves tracking the project's progress by collecting data on task completion, resource usage, budget expenditure, and other key metrics. The goal is to maintain visibility into the project's status and identify potential issues.
-*   **Project Control:** This is about implementing corrective actions to address any deviations identified during monitoring. It involves making adjustments to keep the project on scope, on budget, and on schedule while maintaining quality.
+*   **Project Control:** This is about implementing corrective actions to address any deviations identified during monitoring. It involves making adjustments to keep the project on scope, on budget, and on schedule while maintaining quality. Quality assurance is the preventive side of that work; see [why QA matters in project management](/2023-01-28-The-Importance-of-Quality-Assurance-in-Project-Management/).
 
 ## Why monitoring and control matter
 
@@ -110,6 +110,8 @@ Various tools and techniques aid in effective monitoring and control:
 ## Best Practices
 
 To maximize the effectiveness of project monitoring and control:
+
+When the same problem keeps returning, treat it as a process problem. A structured improvement cycle such as [DMAIC](/2022-12-01-Achieving-Project-Success-with-DMAIC-Methodology/) gives the team a way to define, measure, analyze, improve, and control the change.
 
 *   **Establish Clear Team Roles:** Ensure all team members understand their responsibilities, expectations, and timelines.
 *   **Designate a Point of Contact:** Have a clear person responsible for communication and coordination.
