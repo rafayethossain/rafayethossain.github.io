@@ -12,8 +12,8 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 related_posts:
   - url: "/2023-01-17-Mastering-Effective-Communication-for-Project-Management/"
     note: "practical communication habits."
@@ -115,30 +115,17 @@ Each stakeholder has different needs, preferences, and communication styles. For
 
 **Regular communication health checks:** Ask stakeholders directly: "Is our current communication meeting your needs? What would you change?"
 
-## Worked example (hypothetical)
+## Worked example: the slipped release, handled by the plan (hypothetical)
 
-For an e-commerce launch, the framework might produce:
+Return to the opening scene: the client learns from a chat message that a release slipped. The communication plan above changes what happens. The project is a generic e-commerce launch; names and dates are invented.
 
-**Your stakeholder map might look like:**
-- **Client:** Needs weekly progress reports, immediate notification of any risks to timeline or budget
-- **Development team:** Needs daily coordination, quick access to requirements and design specs
-- **Design team:** Needs alignment with development constraints, client feedback on iterations
-- **Marketing team:** Needs launch timeline updates, feature specifications for campaign planning
+1. **The signal arrives internally first.** The development lead flags that integration testing needs five more days. It goes onto the task board as a risk, not into a client chat.
+2. **The PM verifies before messaging.** The PM checks the new date against the critical path and confirms the affected milestone, then prepares the reason and the revised date.
+3. **The client gets direct, timely notice.** Because timeline risk was mapped as "immediate notification" in Step 2, the PM calls the client sponsor the same day, then confirms in email. The message states the slip, the cause in one line, the revised date, and what is being done.
+4. **The escalation path is used, not improvised.** If the sponsor cannot be reached and the slip affects a contractual date, the issue moves to the named executive in the plan's escalation column rather than leaking through informal chat.
+5. **The recurring cadence resumes.** The revised date appears in the weekly report and the fortnightly review, so the client hears the change once clearly and then tracks it through the normal rhythm.
 
-**Your communication schedule could be:**
-
-| When | Audience | Format | Sender (role) |
-|---|---|---|---|
-| Monday 9 AM | Development team | Video call standup, 15 minutes | Scrum Master or team lead |
-| Wednesday 2 PM | Client | Phone check-in, 30 minutes | Project manager |
-| Friday 4 PM | Client and sponsor | Email progress report with dashboard link | Project manager |
-| First Monday monthly | Executives | In-person briefing, 60 minutes | Project sponsor or project manager |
-
-**Your channel strategy:**
-- **Slack:** Daily team coordination and quick questions
-- **Email:** Formal client updates and documentation
-- **Video calls:** Complex discussions and decision-making sessions
-- **Project dashboard:** Real-time visibility into project status
+The same plan also defines who sends each message: the PM owns client schedule and risk communication; the team lead owns daily technical coordination; the sponsor owns executive briefings. The chat message in the opening scene fails because it skipped steps 1-4 and assigned no sender.
 
 ## The main pitfall: mismatch
 

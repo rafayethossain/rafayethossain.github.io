@@ -3,8 +3,8 @@ layout: post
 title: "Requirement Approval: Business, Technical, and Sponsor Sign-Off"
 subtitle: "How business, technical, and sponsor approvals turn draft requirements into a committed baseline."
 date: 2019-06-06
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 author: "Rafayet Hossain"
 tags:
   [
@@ -172,4 +172,3 @@ Now audit your last three approvals against this template. If an approval exists
 - [Requirement Traceability Matrices](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/) — linking approved requirements to design and tests.
 
 {% include blog-footer.html %}
-%}

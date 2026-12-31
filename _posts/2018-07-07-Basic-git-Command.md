@@ -39,7 +39,7 @@ Git is useful for developers because:
 -   **Change history:** Git records modifications so you can review past changes, see who changed a line and when, and return to an earlier version if needed.
 -   **Collaboration:** branches let several developers work in parallel, and merges bring their changes together.
 -   **Backup and recovery:** your history is stored locally and, once pushed, on a remote. Work you have not pushed exists only on your machine, so push regularly.
--   **Beyond code:** Git can track documentation and design assets as well as source files. Check large files before committing them.
+-   **Beyond code:** Git can track documentation and design assets as well as source files. Check large files before committing them. Documentation written in Markdown travels well with code; the [Markdown guide](/mastering-markdown-for-beginners/) covers the syntax.
 -   **Widely used:** documentation and hosting options are easy to find, and most editors and hosting services integrate with Git.
 
 

@@ -2,8 +2,8 @@
 layout: post
 title: "Your First Selenium Python Test: A Beginner Walkthrough"
 subtitle: "Write a simple browser test with Selenium and Python."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 tags: [software testing, test automation, Python, selenium, WebDriver]
 image: /assets/img/selenium-with-python.png
 bigimg: /assets/img/back.gif
@@ -160,7 +160,7 @@ WebDriverWait(driver, 10).until(EC.url_contains("pycon"))
 assert "Python" in driver.title
 ```
 
-Waiting for the URL to reflect the search verifies navigation happened; the title assert confirms we landed on a Python.org page. Checking `page_source` text would be brittle, because page wording changes often.
+Waiting for the URL to reflect the search verifies navigation happened; the title assert confirms we landed on a Python.org page. Checking `page_source` text would be brittle, because page wording changes often. Treat the title check as a smoke test that navigation worked, not proof that the search result is correct; the Try-it exercise adds a result-level assertion.
 
 ### Closing the Browser
 
@@ -181,15 +181,6 @@ _Solution:_ Delete `time.sleep()` habits and use explicit waits (`WebDriverWait`
 **Mistake #3:** Using outdated element locator methods
 _Solution:_ Modern Selenium uses `find_element(By.NAME, "q")` instead of `find_element_by_name("q")`
 
-## Taking Your Skills Further
-
-From this first test you can extend the same script in several directions:
-
-- **Form automation:** Fill out registration forms automatically
-- **UI regression testing:** Verify your website works after updates
-- **Cross-browser testing:** Run the same test on Chrome, Firefox, and Safari
-- **Data-driven testing:** Test with multiple search terms from a spreadsheet
-
 ### When it fails
 
 | Symptom | Likely cause | Where to look |
@@ -198,6 +189,16 @@ From this first test you can extend the same script in several directions:
 | `TimeoutException` waiting for `url_contains("pycon")` | Search did not submit or results URL changed | Check the search box value and the URL after pressing Enter |
 | `AssertionError` on the title check | Landed on an error or different page | Print `driver.title` and `driver.current_url` at failure |
 | Browser fails to start | Browser missing, outdated, or driver launch blocked | Update browser and Selenium; check the Selenium troubleshooting docs |
+
+
+## Taking Your Skills Further
+
+From this first test you can extend the same script in several directions:
+
+- **Form automation:** Fill out registration forms automatically
+- **UI regression testing:** Verify your website works after updates
+- **Cross-browser testing:** Run the same test on Chrome, Firefox, and Safari
+- **Data-driven testing:** Test with multiple search terms from a spreadsheet
 
 ## Sources
 
@@ -208,7 +209,7 @@ From this first test you can extend the same script in several directions:
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 105" width="680" role="img" aria-label="Flow of a robust first Selenium script, from launch to guaranteed cleanup." style="max-width:100%;height:auto">
-<defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="8" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="60.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Launch</text><line x1="112" y1="56" x2="124" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="124" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="176.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Open page</text><text x="176.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">local file</text><line x1="228" y1="56" x2="240" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="240" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="292.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Wait+find</text><text x="292.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">explicit</text><line x1="344" y1="56" x2="356" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="356" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="408.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Act</text><text x="408.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">click/type</text><line x1="460" y1="56" x2="472" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="472" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="524.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Assert</text><text x="524.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">visible state</text><line x1="576" y1="56" x2="588" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="588" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="640.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Quit</text><text x="640.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">finally</text>
+<defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="8" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="60.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Launch</text><line x1="112" y1="56" x2="124" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="124" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="176.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Open page</text><text x="176.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">python.org</text><line x1="228" y1="56" x2="240" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="240" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="292.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Wait+find</text><text x="292.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">explicit</text><line x1="344" y1="56" x2="356" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="356" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="408.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Act</text><text x="408.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">click/type</text><line x1="460" y1="56" x2="472" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="472" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="524.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Assert</text><text x="524.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">visible state</text><line x1="576" y1="56" x2="588" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="588" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="640.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Quit</text><text x="640.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">finally</text>
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Script flow: launch, open, wait and find, act, assert, quit in finally.</figcaption>
 </figure>

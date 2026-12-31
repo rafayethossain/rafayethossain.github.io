@@ -2,8 +2,8 @@
 layout: post
 title: "Python Snippets: A Small Collection of Useful Tricks"
 subtitle: "Short Python examples for quick reference and practice."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 tags: [Python, programming, code snippets]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -39,11 +39,13 @@ If you're new to Python, start with [How to Install Python on Windows](/how-to-i
 | Object | Working with dictionaries and objects |
 | String | Case checks, truncation, formatting and string helpers |
 
-## :books: List
+## List helpers
 
 ### bubble_sort
 
 Bubble_sort uses the technique of comparing and swapping
+
+Sorts the list **in place** and returns `None`; use the list variable after calling it, not the return value.
 
 ```py
 def bubble_sort(lst):
@@ -264,6 +266,8 @@ has_duplicates(y) # False
 
 Insertion sort builds a sorted prefix one item at a time, shifting larger elements right until the next item fits. The way that it goes about inserting elements, however, is what makes insertion sort so very interesting!
 
+Like bubble sort, this sorts **in place** and returns `None`.
+
 ```py
 def insertion_sort(lst):
 
@@ -352,6 +356,8 @@ Creates a list of elements, grouped based on the position in the original lists.
 
 Use `max` combined with `list comprehension` to get the length of the longest list in the arguments. Loops for `max_length` times grouping elements. If the input lists have different lengths, `fillvalue` is used. This snippet shadows Python's built-in `zip`; name it `zip_longest_lists` in shared code to avoid confusion. By default `fill_value` is `None`.
 
+With no input lists, `max([])` raises `ValueError`; call it with at least one list.
+
 ```py
 def zip(*args, fillvalue=None):
     max_length = max([len(lst) for lst in args])
@@ -374,7 +380,7 @@ zip(['a'], [1, 2], [True, False], fillvalue='_') # [['a', 1, True], ['_', 2, Fal
 </details>
 
 
-## :heavy_division_sign: Math
+## Math helpers
 
 ### average
 
@@ -383,6 +389,8 @@ zip(['a'], [1, 2], [True, False], fillvalue='_') # [['a', 1, True], ['_', 2, Fal
 Returns the average of two or more numbers.
 
 Takes the sum of all the `args` (starting from `0.0` so the result is a float) and divides it by `len(args)`.
+
+Calling it with no arguments raises `ZeroDivisionError`; pass at least one number.
 
 ```py
 def average(*args):
@@ -404,6 +412,8 @@ average(1, 2, 3) # 2.0
 Calculates the factorial of a number.
 
 Use recursion. If `num` is less than or equal to `1`, return `1`. Otherwise, return the product of `num` and the factorial of `num - 1`. Throws an exception if `num` is a negative or a floating point number.
+
+Python treats `True` as `1`, so `factorial(True)` returns `1`; validate the argument type if booleans must be rejected.
 
 ```py
 def factorial(num):
@@ -428,9 +438,9 @@ factorial(6) # 720
 
 Calculates the greatest common divisor between two or more numbers/lists.
 
-The `helperGcdfunction` uses recursion. Base case is when `y` equals `0`. In this case, return `x`. Otherwise, return the GCD of `y` and the remainder of the division `x/y`.
+The `_gcd` helper uses recursion. Base case is when `y` equals `0`. In this case, return `x`. Otherwise, return the GCD of `y` and the remainder of the division `x/y`.
 
-Uses the reduce function from the inbuilt module `functools`. Also defines a method `spread` for javascript like spreading of lists.
+Uses the reduce function from the inbuilt module `functools`. Also defines a method `spread` for javascript like spreading of lists. With no arguments, `reduce` has no starting value and raises `TypeError`; pass at least two numbers.
 
 ```py
 from functools import reduce
@@ -451,7 +461,7 @@ def gcd(*args):
     numbers.extend(spread(list(args)))
 
     def _gcd(x, y):
-        return x if not y else gcd(y, x % y)
+        return x if not y else _gcd(y, x % y)
 
     return reduce((lambda x, y: _gcd(x, y)), numbers)
 ```
@@ -471,7 +481,7 @@ Returns the least common multiple of two or more numbers.
 
 Use the `greatest common divisor (GCD)` formula and the fact that `lcm(x,y) = x * y / gcd(x,y)` to determine the least common multiple. The GCD formula uses recursion.
 
-Uses `reduce` function from the inbuilt module `functools`. Also defines a method `spread` for javascript like spreading of lists.
+Uses `reduce` function from the inbuilt module `functools`. Also defines a method `spread` for javascript like spreading of lists. With no arguments, `reduce` has no starting value and raises `TypeError`; pass at least two numbers.
 
 ```py
 from functools import reduce
@@ -552,7 +562,7 @@ min_n([1, 2, 3], 2) # [1,2]
 </details>
 
 
-## :card_file_box: Object
+## Object helpers
 
 ### all_unique
 
@@ -633,7 +643,7 @@ values_only(ages) # [10, 11, 9]
 </details>
 
 
-## :scroll: String
+## String helpers
 
 ### byte_size
 
@@ -682,6 +692,8 @@ capitalize('fooBar', True) # 'Foobar'
 Capitalizes the first letter of every word in a string.
 
 Uses `str.title()` to capitalize the first letter of every word in the string.
+
+`str.title()` also capitalizes after apostrophes, so `"don't".title()` becomes `"Don'T"`; use a word-boundary regex or a custom splitter when that matters.
 
 ```py
 def capitalize_every_word(string):

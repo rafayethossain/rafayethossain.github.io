@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Bug Life Cycle in Software Testing: Stages, Statuses, and What to Do at Each Step"
+share-title: "Bug Life Cycle: Stages and Statuses"
 subtitle: "A practical guide to how defects move from report to closure."
 date: 2025-06-30
 last-updated: 2026-12-13

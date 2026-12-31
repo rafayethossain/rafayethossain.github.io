@@ -3,8 +3,8 @@ layout: post
 title: "Halstead Complexity and LOC Metrics: Counting Programs, Honestly"
 subtitle: "Operators and operands, volume/difficulty/effort with a worked example, and what line-count metrics can and cannot tell you"
 date: 2026-12-13
-last-updated: 2026-12-13
-last_modified_at: 2026-12-13
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 author: "Rafayet Hossain"
 description: "Halstead software science with a fully counted worked example: vocabulary, length, volume, difficulty, and effort, plus language-dependent LOC/KLOC limits."
 tags: [halstead complexity, software metrics, LOC, KLOC, cyclomatic complexity, software size]
@@ -123,4 +123,3 @@ The trap is **language dependency**: the same function takes very different line
 - [Introduction to Software Testing](/introduction-to-software-testing-guide/): where metrics sit in the wider quality picture.
 
 {% include blog-footer.html %}
-ml %}

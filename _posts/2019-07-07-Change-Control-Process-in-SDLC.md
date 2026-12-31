@@ -3,8 +3,8 @@ layout: post
 title: "Change Control in the SDLC: From Request to Closure"
 subtitle: "How change requests are assessed, decided, implemented, tested, and recorded."
 date: 2019-07-07
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 author: "Rafayet Hossain"
 tags:
   [
@@ -37,7 +37,7 @@ categories: [business analysis, project management]
 canonical_url: "https://rafayethossain.github.io/2019-07-07-Change-Control-Process-in-SDLC/"
 meta_keywords: "change control in the sdlc from request to closure, change control process, sdlc, change management, impact analysis, business analysis, project management"
 ---
-In software projects, change is inevitable. Success hinges on managing it effectively. A defined **Change Control Process** within the Software Development Life Cycle (SDLC) provides the structure to handle modifications without derailing the project. This guide covers the essentials of change control, impact analysis, and their implementation.
+Two weeks before release, a stakeholder asks for a guest-checkout option. Without a controlled path, that request becomes an unpriced scope change discovered during testing; with one, it is analyzed, decided, tested, and recorded. A defined **Change Control Process** within the Software Development Life Cycle (SDLC) provides that path. This guide covers the essentials of change control, impact analysis, and their implementation.
 
 For a foundational understanding of Business Analysis, see the [introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/).
 
@@ -144,7 +144,7 @@ An **Impact Analysis Document** typically includes:
 
 ## Tools for Change Control Management
 
-Specialized tools make change control easier to run, and many are integrated into project management or ALM (Application Lifecycle Management) suites:
+Specialized tools make change control easier to run, and many are integrated into project management or ALM (Application Lifecycle Management) suites: Choose by traceability need: a simple issue workflow is enough when changes only need status and approval; use an ALM or requirements-management tool when each change request must link to requirements, test cases, and defects.
 
 *   **Jira:** Widely used for issue tracking and project management, Jira can be configured to manage change requests as specific issue types, with custom workflows for approval and tracking.
 *   **Azure DevOps (Boards):** work-item tracking with customizable boards and workflows for change requests.
@@ -161,17 +161,20 @@ While often associated with traditional Waterfall models, change control is equa
 
 In both environments, the core principles still apply: evaluate impact, gain consensus, and keep the process transparent.
 
-## Practical Exercise: Analyze a Change Request
+## Worked example: the guest-checkout request (hypothetical)
 
-Imagine you are a Business Analyst working on an e-commerce website. A new change request comes in: "Add a 'Guest Checkout' option to the website." Perform a high-level impact analysis for this change:
+The same guest-checkout request from the opening is processed below on paper. The company, dates, and figures are invented; impact levels are qualitative (none / low / high), and the development effort is left for the people doing the work to estimate.
 
-1.  **Identify affected areas:** What parts of the website (e.g., UI, database, payment gateway, user management) would likely be impacted?
-2.  **List potential benefits:** Why would this be a good change for the business or users?
-3.  **List potential drawbacks/risks:** What could go wrong? What are the challenges?
-4.  **Estimate effort (rough):** Would this be a small, medium, or large effort?
-5.  **Identify key stakeholders:** Who would need to be involved in the CCB decision for this change?
+| Stage | Filled example |
+|---|---|
+| Request | Add a guest-checkout path so buyers can order without creating an account. Requested by the product/marketing owner; stated justification is fewer checkout steps. |
+| Impact analysis | Scope: high, because checkout, order lookup, and account-linked order history assume a logged-in user. Schedule: medium, depending on existing payment and order APIs. Cost: not estimated here; development and QA provide their own estimates. Quality: medium, because the new path needs cases plus regression of the existing login checkout. |
+| Options | Implement now: may move the release date; defer to next release: keeps the current date but leaves the request queued; reject: keeps scope but must record the reason. |
+| Decision | Approve for the next planned release, not the current one, after the team confirms the payment and order-lookup dependencies; the current release keeps login checkout. Decided by the CCB/product owner role with authority for this lifecycle. |
+| Implementation + test evidence | Guest path built against the approved updated requirements; new guest-checkout cases and selected login-checkout regression cases pass; payment and order-confirmation behavior verified. |
+| Record closure | Change log updated with decision and date; requirements, test cases, and release notes updated; the request is closed. |
 
-This exercise will help you think critically about the implications of changes in a real-world scenario.
+The example shows the gate rule in action: the decision row is filled only after the impact row, and the approved change moves the baseline; it is not treated as a defect against the old requirements.
 
 ## Try it on your project (30 minutes)
 

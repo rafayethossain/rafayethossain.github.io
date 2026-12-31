@@ -3,11 +3,11 @@ layout: post
 title: "Basic Python Coding for Beginners"
 subtitle: "A small starter page for variables, numbers, booleans, and strings in Python."
 date: 2019-01-05
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 author: "Rafayet Hossain"
 description: "A beginner-friendly starter for basic Python coding: variables, numbers, booleans, strings, simple examples, and practice drills to try in your own interpreter."
-tags: [Python, Python for Beginners, Basic Python, Python Programming, Python Tutorial, Coding for Beginners, Variables, Data Types, Operators, Comments, Input, Output]
+tags: [Python, Python for Beginners, Basic Python, Python Programming, Python Tutorial, Coding for Beginners, Variables, Data Types, Operators, Strings]
 categories: [Python, Development]
 cover-img: /assets/img/selenium-with-python.png
 thumbnail-img: /assets/img/selenium-with-python.png
@@ -187,6 +187,9 @@ Need to use 'quotes' inside a string
 Another way to handle "quotes"
 This is a single string
 ```
+
+Watch two string traps. First, quotes must match: use double quotes outside when the text contains an apostrophe, or escape the inner quote with `\`. Second, the trailing backslash in the example joins the physical lines into one logical line, so the string contains the leading space from the next line but no newline; for multi-line text use triple quotes (`"""..."""`) instead.
+
 
 ## Try it on your project (20 minutes)
 

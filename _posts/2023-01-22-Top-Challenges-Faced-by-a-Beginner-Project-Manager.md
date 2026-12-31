@@ -2,8 +2,8 @@
 layout: post
 title: "Top Challenges for a Beginner Project Manager"
 subtitle: Practical ways to handle the common challenges of your first project management role.
-last-updated: 2026-12-13
-last_modified_at: 2026-12-13
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 tags: [project management, project manager]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -32,7 +32,7 @@ Your first project management role can feel messy fast. People expect answers, t
 
 That's normal. Most new project managers run into the same problems: unclear scope, weak communication, limited experience, and pressure from every direction. Most are manageable once you name them.
 
-The five challenges below recur for new project managers, with a practical response to each. Mini-examples such as Sarah, Mike, and Jessica are illustrative composites, not reported project results.
+The five challenges below recur for new project managers, with a practical response to each. The short examples are unnamed illustrative composites, not reported project results.
 
 ## Why First-Time Project Managers Struggle
 
@@ -189,7 +189,7 @@ Estimates often skew optimistic when they assume best-case conditions. Counter t
 
 ### Planning Poker, briefly
 
-Planning Poker is a structured estimating technique: the team discusses a story, then estimates simultaneously (cards or votes) to avoid anchoring, reveals together, and discusses the largest differences before re-estimating. Prerequisites: small, well-understood items and a team willing to surface disagreement.
+Planning Poker is a structured estimating technique: the team discusses a story, then estimates simultaneously (cards or votes) to avoid anchoring, reveals together, and discusses the largest differences before re-estimating. Prerequisites: small, well-understood items and a team willing to surface disagreement. Use it for those small, understood items; use three-point estimates for any major task with real uncertainty.
 
 ### The "Three-Point Estimation" Method
 
@@ -205,9 +205,13 @@ For any major task, get three estimates:
 
 - **Integration, testing, approval buffers:** extra time for system integration, defect fixing, and stakeholder reviews. Size each from your own estimate-vs-actual history where you have it; any percentage used without that evidence is a placeholder to be replaced after the first measured cycle.
 
-### Illustrative example
+### Illustrative calculation (hypothetical)
 
-_Illustration: a team habitually late uses three-point estimates for an integration; the wider, honest range replaces a single optimistic date, and delivery lands inside the range._
+Take the six-week ecommerce promise above. Asking the people doing the work gives an optimistic 4 weeks, a most-likely 6 weeks, and a pessimistic 10 weeks. The expected duration is:
+
+`(4 + 4 × 6 + 10) ÷ 6 = 38 ÷ 6 ≈ 6.33 weeks`
+
+The optimistic promise of 6 weeks is already shorter than the expected estimate, before any integration, testing, or approval buffer. The honest conversation is therefore about scope, date, or buffer, not about working faster. A team habitually late can use the same calculation for an integration task; the wider range replaces a single optimistic date, and delivery is then tracked against the range.
 
 ---
 

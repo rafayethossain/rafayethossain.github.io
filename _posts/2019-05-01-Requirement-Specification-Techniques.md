@@ -13,8 +13,8 @@ tags:
     requirements engineering,
     documentation
   ]
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
@@ -51,7 +51,7 @@ Categorizing requirements helps in organizing the SRS, prioritizing work, and es
 *   **Functional Requirements:** These define *what* the system must do. They describe the specific actions, behaviors, and functions of the software.
     *   **Example:** "The system shall allow users to register for a new account." or "The system shall calculate the total price of items in the shopping cart."
 *   **Non-Functional Requirements (NFRs):** These define *how* the system should perform. They describe the qualities of the system, such as performance, security, usability, and reliability.
-    *   **Example:** "The login page shall load in under 2 seconds for 95% of measured sessions." or "Passwords shall be stored only as strong salted hashes, never plaintext or reversible encryption." (Performance, Security)
+    *   **Example:** "The login page shall load in under 2 seconds for 95% of measured sessions" (illustrative numbers, not a recommended threshold). or "Passwords shall be stored only as strong salted hashes, never plaintext or reversible encryption." (Performance, Security)
 *   **Constraints:** These are global requirements or limitations that the project must adhere to, such as budget, timeline, or technology stack.
     *   **Example:** "The system must be developed using Python and Django." or "The project must be completed within 6 months."
 
@@ -62,7 +62,7 @@ Often, the initial requirements gathered from stakeholders are high-level and ne
 *   **Parsing:** Breaking down complex requirements into smaller, more manageable ones. Aim for one testable behavior per requirement. The word "and" often signals a split candidate: check whether the parts can be approved and tested independently before splitting.
     *   **Example:** "The system shall allow users to register and log in." can be parsed into "The system shall allow users to register." and "The system shall allow users to log in."
 *   **Interpreting:** Removing ambiguity and adding clarity to general statements.
-    *   **Example:** Changing "The system should be fast" to a measurable form such as "The system shall respond to user queries within 3 seconds for 90% of measured requests." Agree the percentile and measurement method with stakeholders; do not invent thresholds in the document.
+    *   **Example:** Changing "The system should be fast" to a measurable form such as "The system shall respond to user queries within 3 seconds for 90% of measured requests" (again illustrative). Agree the percentile and measurement method with stakeholders; do not invent thresholds in the document.
 *   **Focusing:** Combining overlapping or related requirements into a single, focused requirement.
 *   **Qualifying:** Adding details that specify how a requirement will be verified or tested.
 
@@ -80,7 +80,7 @@ Requirement attributes are metadata that provide additional information about ea
 
 ### 4. Prioritizing Requirements: Focusing on What Matters Most
 
-It's rare that a project has the time and resources to implement every single desired feature. That's why prioritization is crucial. A simple three-step process can help (for a fuller method, see [MoSCoW prioritization](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/)):
+It's rare that a project has the time and resources to implement every single desired feature. That's why prioritization is crucial. A simple three-step process can help (for a fuller method, see [MoSCoW prioritization](/2019-04-05-Mastering-Requirement-Analysis-Using-MoSCoW-Method/)); when customer satisfaction dynamics matter, [Kano analysis](/2019-04-07-Mastering-Requirement-Prioritizing-Using-Kano-Analysis/) adds a preference lens:
 
 1.  **Define Business Value:** Categorize each requirement as "Critical," "Important," or "Nice to Have." This aligns with business objectives.
 2.  **Estimate Cost/Effort:** Use a simple relative scale (for example 1–5) estimated by the people who will do the work. Developers size their own work; analysts should not guess effort alone. This helps in resource allocation.
@@ -109,7 +109,7 @@ The way requirements are documented can vary significantly depending on the proj
 
 ## Tools for Requirement Specification
 
-Various tools can aid in the requirement specification process, from simple office suites to specialized requirements management systems:
+Various tools can aid in the requirement specification process, from simple office suites to specialized requirements management systems: Choose by traceability needs: documents and spreadsheets suit small projects with one author; Jira or Azure DevOps suit teams already tracking work items; dedicated ALM tools such as DOORS or Jama fit regulated projects that need requirement-to-test traceability and formal baselines.
 
 *   **Microsoft Word/Google Docs:** Suitable for smaller projects or initial drafts of requirements documents. Offers basic formatting and collaboration features.
 *   **Microsoft Excel/Google Sheets:** useful for managing lists of requirements, especially for tracking attributes like priority, status, and traceability IDs.
@@ -118,17 +118,6 @@ Various tools can aid in the requirement specification process, from simple offi
 *   **Requirements Management Tools (e.g., IBM DOORS, Jama Connect, Helix ALM):** Dedicated tools designed for complex projects with stringent traceability, version control, and change management needs.
 *   **Diagramming Tools (e.g., Lucidchart, draw.io, Microsoft Visio):** Used to create visual models like process flows, use case diagrams, and data flow diagrams to supplement textual requirements.
 
-## Practical Exercise: Specify a Feature
-
-Choose a simple feature from an application you use daily (e.g., adding a new contact to your phone, ordering food online, or setting an alarm). Now, try to specify its requirements using the techniques discussed:
-
-1.  **Categorize:** Identify at least 2 functional requirements, 2 non-functional requirements, and 1 constraint for this feature.
-2.  **Derive:** Take one high-level functional requirement and break it down into 2-3 more detailed, specific requirements.
-3.  **Assign Attributes:** For each of your derived requirements, assign a unique ID, a priority (High/Medium/Low), and a status (e.g., Proposed).
-4.  **Validate (SMART):** Review your derived requirements against the SMART criteria. Are they specific, measurable, achievable, relevant, and testable?
-
-This exercise will help you apply the concepts of requirement specification in a practical context. Review your draft with a colleague and revise the vaguest requirement until they can test it without asking you what you meant.
-
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 243" width="680" role="img" aria-label="Spec sentence anatomy stacked from condition at the base through behavior and measure to verification method at the top." style="max-width:100%;height:auto">
 <defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="70" y="25" width="540" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.95;stroke:var(--color-border)"/><text x="340" y="45" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Verification</text><text x="340" y="61" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">method</text><rect x="90" y="77" width="500" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.81;stroke:var(--color-border)"/><text x="340" y="97" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Measure</text><text x="340" y="113" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">threshold</text><rect x="110" y="129" width="460" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.67;stroke:var(--color-border)"/><text x="340" y="149" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Behavior</text><text x="340" y="165" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">shall</text><rect x="130" y="181" width="420" height="42" rx="7" stroke-width="1.5" style="fill:var(--color-accent);fill-opacity:0.53;stroke:var(--color-border)"/><text x="340" y="201" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--color-heading)">Condition</text><text x="340" y="217" text-anchor="middle" font-size="11" style="fill:var(--color-text-main)">when</text>
@@ -136,9 +125,21 @@ This exercise will help you apply the concepts of requirement specification in a
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Specification anatomy: when, shall, within what measure, verified how.</figcaption>
 </figure>
 
+## Worked example: one registration requirement (hypothetical)
+
+The fragments in this post combine into one specification. The feature is generic and the threshold is provisional.
+
+1. **Categorize:** "A visitor can register with email and password" is a functional requirement; "the registration page responds quickly" is a non-functional requirement; "built with the approved stack" is a constraint.
+2. **Parse:** the compound statement "register and log in" splits into two independently testable requirements.
+3. **Attribute:** give the registration requirement ID `REQ-AUTH-001`, source "workshop decision (illustrative)", priority High, status Proposed.
+4. **Specify with a provisional measure:** "When a visitor submits a valid registration form, the system shall create the account and send a verification email; page response within 3 seconds for 90% of measured requests, provisional pending the first measurement."
+5. **Validate:** a tester can register with valid data, see the verification email, and measure response time; the vague word "quickly" is gone.
+
+Three pitfalls to check while doing this: do not split on every "and" when the parts cannot be tested independently; do not copy a threshold from another product as if it were agreed; and keep the current approved version in one place so reviewers do not comment on different drafts.
+
 ## Try it on your project (30 minutes)
 
-Take three vague specifications from your current work (paraphrase them; use "the system" and generic actors, with no real product names or figures) and rewrite each in this pattern: **When** [condition], **the system shall** [behavior], **within** [measure: threshold + percentile/window where relevant], **verified by** [test/review/analysis].
+Review your finished rewrite with a colleague and revise the vaguest requirement until they can test it without asking what you meant. Then take three vague specifications from your current work (paraphrase them; use "the system" and generic actors, with no real product names or figures) and rewrite each in this pattern: **When** [condition], **the system shall** [behavior], **within** [measure: threshold + percentile/window where relevant], **verified by** [test/review/analysis].
 
 | # | Original (vague) | Rewritten (pattern applied) | Threshold agreed with whom? |
 |---|---|---|---|

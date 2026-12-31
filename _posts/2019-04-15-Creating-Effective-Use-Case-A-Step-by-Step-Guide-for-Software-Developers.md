@@ -3,8 +3,8 @@ layout: post
 title: "How to Write Effective Use Cases"
 subtitle: "A step-by-step guide for clear, useful software use cases."
 share-description: "Learn how to write effective use cases with actors, goals, main and exception flows, plus a simple template and example."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 tags: [use case, user stories, requirements gathering, functional requirements, business analysis, system analysis]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -94,6 +94,8 @@ Here is a simple template you can use to structure your use cases:
 ```
 
 ## Use Case Example: User Login
+
+The login example below is a generic, illustrative use case, not a specification for a real system.
 
 **Use Case Name:** User Login
 

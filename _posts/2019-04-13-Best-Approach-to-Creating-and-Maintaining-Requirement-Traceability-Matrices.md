@@ -2,8 +2,8 @@
 layout: post
 title: "Requirement Traceability Matrix (RTM): A Practical Guide"
 subtitle: "How to create and maintain an RTM that keeps requirements, tests, and delivery aligned."
-last-updated: 2026-12-26
-last_modified_at: 2026-12-26
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 tags: [business system analysis, system analysis, business analysis, RTM, traceability matrix, requirements]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -46,7 +46,7 @@ Traceability is the ability to establish explicit relationships between related 
 *   **Coverage visibility:** An RTM shows which requirements have no test link yet. A link alone does not guarantee coverage quality: a weak or wrong test still leaves risk, so review adequacy, not only counts.
 *   **Impact Analysis:** It makes it easy to assess the impact of a proposed change. If a requirement changes, the RTM shows you exactly which design elements and test cases will be affected.
 *   **Prevents Scope Creep:** By tracing all work back to a specific requirement, an RTM helps prevent unapproved features from being added to the project.
-*   **Improved Communication:** It provides a single source of truth for all stakeholders, improving communication and reducing misunderstandings.
+*   **Improved Communication:** It gives stakeholders one shared view of requirement-to-test links, improving communication and reducing misunderstandings, provided the matrix is kept current and each link is reviewed for adequacy.
 
 ## The Core Components of an RTM
 
@@ -84,8 +84,10 @@ Here is a simple RTM template for an e-commerce website:
 | UR-01 | User can register for a new account. | BRD §1.1 | DS-01 | TC-01 | Pass | — |
 | LI-02 | User can log in with email and password. | BRD §1.2 | DS-02 | TC-02 | Pass | — |
 | SP-03 | User can search for products. | BRD §2.1 | DS-03 | TC-03 | Fail | BUG-123 |
+| EX-04 | User can export order history to CSV. | BRD §3.2 | — | — | Not run | — |
+| PM-05 | Saved payment method can be deleted. | BRD §4.1 | DS-05 | TC-05 | Fail | — |
 
-Use statuses such as Not run / Pass / Fail / Blocked; a "Fail" without a defect link is an unfinished row.
+The two added rows show the gaps the matrix exists to expose. EX-04 is an orphan requirement: it has no design or test link yet, so coverage is unknown. PM-05 is a failed test without a defect link, so it is not yet a finished row. Use statuses such as Not run / Pass / Fail / Blocked; a "Fail" without a defect link is an unfinished row.
 
 ## Best Practices for Maintaining Your RTM
 
@@ -105,7 +107,7 @@ An RTM doesn't need to be fancy. It just needs to be accurate, current, and easy
 
 ## Using AI tools to maintain an RTM (2026 update)
 
-AI can propose candidate links, find orphan rows, and draft a coverage summary from a small table. It cannot make a link adequate or invent requirement, test, or defect IDs. Follow the [AI-era skills guide](/ai-era-skills-guide/) and use an approved tool. For an approved Microsoft 365 workbook, Microsoft Copilot can help draft or summarize; ChatGPT, Claude, or Gemini can tidy a sanitized table export. DeepSeek can help check counts and formulas, but recalculate in the spreadsheet. Work on a copy and remove client data, tester names, and internal URLs first.
+AI can propose candidate links, find orphan rows, and draft a coverage summary from a small table. It cannot make a link adequate or invent requirement, test, or defect IDs. Follow the [AI-era skills guide](/ai-era-skills-guide/) and the [AI in business analysis workflow](/ai-in-business-analysis-guide/), and use an approved tool. For an approved Microsoft 365 workbook, Microsoft Copilot can help draft or summarize; ChatGPT, Claude, or Gemini can tidy a sanitized table export. DeepSeek can help check counts and formulas, but recalculate in the spreadsheet. Work on a copy and remove client data, tester names, and internal URLs first.
 
 1. **Export a small slice** with real IDs: requirements, design items, test cases, defects, and status. Keep the header row.
 2. **Ask for candidate links only from the supplied lists.** Require a reason for each candidate and a "human check" column. Do not let the assistant mark anything Pass.

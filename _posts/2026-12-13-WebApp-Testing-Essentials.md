@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "WebApp Testing Essentials: Layers, Error Seriousness, and a Testing Strategy"
+share-title: "WebApp Testing Essentials"
 subtitle: "Why client-side and server-side errors differ in impact, the five interaction layers, and a ten-step testing sequence"
 date: 2026-12-13
 last-updated: 2026-12-13

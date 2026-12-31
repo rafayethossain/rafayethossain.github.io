@@ -3,8 +3,8 @@ layout: post
 title: "A Beginner's Guide to Performance Testing"
 subtitle: "How to check whether your app stays fast, stable, and ready for real traffic."
 date: 2018-10-06
-last-updated: 2026-12-26
-last_modified_at: 2026-12-26
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 author: "Rafayet Hossain"
 description: "A beginner-friendly guide to performance testing: what it is, why it matters, common test types, key metrics, and practical first steps."
 tags: [performance testing, load testing, stress testing, scalability testing, software testing, QA, web performance, application performance]
@@ -29,8 +29,6 @@ related_posts:
     note: "tracking performance and risk after release planning."
 topic: "Software Testing"
 ---
-
-### Introduction
 
 An app can pass every functional test and still fail in the real world because it's slow, unstable, or falls over under load.
 
@@ -129,6 +127,18 @@ Different types of performance tests serve specific purposes:
 </svg>
 <figcaption style="color:var(--color-text-muted);font-size:0.92em;margin-top:0.4rem">Schematic percentile behaviour (not measured data): flat near the origin, then a sharp rise past the knee. Objectives are written at p95/p99 with a measurement window; averages hide the tail users feel.</figcaption>
 </figure>
+
+## Reading a results table (hypothetical example)
+
+The schematic curve above is not data. The table below shows how one load-test report might be read against the objective from Step 2 (login p95 within 2 seconds; error rate below 1%). All numbers are invented for practice.
+
+| Concurrent users | Login p95 response | Error rate | Verdict against objective |
+|---|---|---|---|
+| 100 | 0.8 s | 0.1% | Pass |
+| 500 | 1.9 s | 0.4% | Pass, close to the threshold |
+| 1,000 | 3.4 s | 2.1% | Fail: p95 and error rate both breach |
+
+The knee lies between 500 and 1,000 users in this invented run, so the next step is not to declare the system "slow" but to inspect the monitoring data at that load (database waits, CPU, connection pools), tune one bottleneck, and retest the same scenario. A single run is evidence for that environment and workload only.
 
 ## Using AI tools for performance testing (2026 update)
 

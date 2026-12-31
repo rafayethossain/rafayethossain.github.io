@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Software Reviews and Defect Amplification: Catch Errors Before They Multiply"
+share-title: "Software Reviews and Defect Amplification"
 subtitle: "Formal reviews, error density, sample-driven reviews, and a worked amplification model you can rerun with your own rates"
 date: 2026-12-13
 last-updated: 2026-12-13

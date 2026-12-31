@@ -12,8 +12,8 @@ bigimg: /assets/img/back.gif
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 related_posts:
   - url: "/2023-02-07-Mastering-User-Interface-Design-A-Step-by-Step-Introduction-to-Wireframes/"
     note: "go deeper into wireframes."
@@ -69,7 +69,7 @@ User feedback validates design decisions or exposes them as assumptions. Use sur
 
 Consistency builds familiarity and reduces learning time. A lightweight style guide for buttons, forms, typography, spacing, and visual guidelines keeps screens from drifting as the product grows. Choose color schemes and typography for readability and brand fit, and reuse established UI patterns and conventions where they match user expectations.
 
-Design accessibility and responsiveness into each component: keyboard order, labels, focus states, contrast, and layouts that survive small screens. Involving developers early makes these easier to implement and verify.
+Building on the WCAG target above, design accessibility and responsiveness into each component: keyboard order, labels, focus states, contrast, and layouts that survive small screens. Involving developers early makes these easier to implement and verify.
 
 ## Handoff, maintenance, and iteration
 
@@ -100,6 +100,19 @@ Sketch one screen of your own product at low fidelity on paper (label the produc
 | Persona evidence behind this design (research source + date, or "assumption, to validate") | |
 
 Then run the 3-user check: give the sketch (or a clickable low-fi version) to three people matching that role, ask them to complete the main task without coaching, and record successes, time, and every hesitation point.
+
+**Filled example (hypothetical):** a generic checkout screen for "App A" applies the same table. The findings below are invented for practice, not measured research.
+
+| Sketch element | Example entry |
+|---|---|
+| User role + goal | Returning customer on a phone, trying to pay for a cart without creating an account. |
+| Primary action | One dominant "Pay now" button; "Continue shopping" as a quiet text link. |
+| Information hierarchy | Order total first, then payment method, then the pay button; promo code collapsed behind a link. |
+| Navigation in/out | Arrives from cart review; exits to order confirmation or back to cart. |
+| Persona evidence | Support records show checkout drop-off on the payment step (illustrative source; real design would cite dates and counts). |
+
+In the hypothetical 3-user check, two users completed payment unaided; the third hesitated at the collapsed promo-code field and nearly left to search for a code. The iteration keeps the field collapsed but adds a short "No code needed" line, and moves the order total above payment details. The change is then re-tested with three new users rather than assumed to work.
+
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|

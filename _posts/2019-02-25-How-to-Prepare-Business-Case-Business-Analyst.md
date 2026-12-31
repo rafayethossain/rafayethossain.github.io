@@ -2,8 +2,8 @@
 layout: post
 title: "How to Prepare a Business Case for a Project"
 subtitle: "A practical guide to building a clear, convincing business case."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 tags: [business system analysis, system analysis, business analysis]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -35,27 +35,6 @@ Before an idea gets approved, you need to show why it's worth doing, what it wil
 ## Understanding the business objective
 
 Start with the objective, goal, and purpose, not the solution. A well-built product can still fail the project if it solves the wrong problem. Identify the organization's goals, the stakeholder needs behind them, and how you will know the objective was met, before discussing features.
-
-## Three questions to answer first
-
-1.  What is the purpose of the project?
-
-    - Why approve this project?
-    - Why are we budgeting for this project?
-
-2.  What are the goals and objectives of this project?
-
-    - What is the return on investment?
-    - What are the main critical pieces and components?
-
-3.  What does success look like for this project?
-    - How will it be measured?
-    - Have you defined the success metrics (and who owns them)?
-
-After you have those specifics, you can begin working through and eliciting requirements. Yes, there will be additional features and enhancements that customers may desire as part of the project, but your primary focus should be to address the problem that the project is designed to solve.
-
-Answering these three questions first prevents the common failure mode: building something well that nobody needed. The business case is where those answers get tested before money is committed.
-
 
 ## What is a business case?
 
@@ -93,7 +72,7 @@ Example (illustrative placeholder): support resolves cases in a median of 72 hou
 
 ### Phase 2: Identify potential solutions
 
-List every feasible option, including **do nothing** (which has costs too: the problem persists). For each option, outline benefits, costs, timeline, risks, and when the investment pays back. Check early whether any option's return could justify its cost; discovering a payback period far beyond your threshold after writing the full document wastes everyone's time. If a "cheap" option carries high delivery risk, say so plainly beside its price.
+List every feasible option, including **do nothing** (which has costs too: the problem persists). For each option, outline benefits, costs, timeline, risks, and when the investment pays back. Check early whether any option's return could justify its cost; discovering a payback period far beyond your threshold after writing the full document wastes everyone's time. Name whose payback threshold applies (for example, the sponsor's) and when it was agreed, before you assess the options against it. If a "cheap" option carries high delivery risk, say so plainly beside its price.
 
 ### Phase 3: Write the business case
 

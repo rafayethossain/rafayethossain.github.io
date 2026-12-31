@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Measure Project Success: 5 Practical Metrics for New Project Managers" 
+share-title: "Measuring Project Success"
 subtitle: On time and on budget is the baseline — value, quality, and stakeholder experience decide the rest
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12

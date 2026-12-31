@@ -3,8 +3,8 @@ layout: post
 title: "AI in Business Analysis: Faster Drafts, Same Accountability"
 subtitle: "Where AI helps across the six BABOK knowledge areas, how a polished requirement can mislead you, and the source trace that keeps a fast draft honest"
 date: 2026-12-26
-last-updated: 2026-12-26
-last_modified_at: 2026-12-26
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 author: "Rafayet Hossain"
 description: "How AI helps across six BABOK knowledge areas, four failure modes, a source-tagged drafting workflow with a copyable follow-up prompt, and a 40-minute trial."
 tags: [AI in business analysis, business analysis, requirements engineering, requirements elicitation, traceability, BABOK, acceptance criteria, stakeholder interviews]
@@ -115,7 +115,7 @@ Sources: ...
 
 3. **Review every row against its source.** Open the source, check the wording, and reject what is unsupported. Rewrite until each requirement is necessary, unambiguous, complete, consistent, singular, feasible, verifiable, and traceable. Convert acceptance criteria into Given-When-Then or whatever testable form your team already uses.
 4. **Reconcile conflicts in conversation.** Where the draft exposes contradictory needs, talk to the stakeholders and record the decision, date, and owner. AI can point at a conflict. Only people can settle it.
-5. **Baseline and link.** Add approved requirements to the traceability matrix: business objective, source, requirement, acceptance criterion, verification method (test, demonstration, or inspection), and status (proposed, approved, or rejected). AI can draft candidate links, but each link gets checked like any other claim.
+5. **Baseline and link.** Add approved requirements to the [traceability matrix](/2019-04-13-Best-Approach-to-Creating-and-Maintaining-Requirement-Traceability-Matrices/): business objective, source, requirement, acceptance criterion, verification method (test, demonstration, or inspection), and status (proposed, approved, or rejected). AI can draft candidate links, but each link gets checked like any other claim.
 
 One row in a working traceability matrix looks like this:
 

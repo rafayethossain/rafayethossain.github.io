@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Software Testing Life Cycle (STLC): Phases, Activities, and Deliverables"
+share-title: "Software Testing Life Cycle (STLC)"
 subtitle: "A practical walkthrough of the STLC phases and what each one should produce."
 date: 2025-08-05
 last-updated: 2026-12-26

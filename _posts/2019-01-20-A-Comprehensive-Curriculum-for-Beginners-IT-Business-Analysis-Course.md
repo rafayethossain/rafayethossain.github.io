@@ -2,8 +2,8 @@
 layout: post
 title: "A Practical Business Analysis Curriculum for Beginners"
 subtitle: "A step-by-step learning path for aspiring business analysts."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 tags: [business analysis, business analyst, ba course, business analysis fundamentals, requirements gathering]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -127,6 +127,10 @@ This final module is about getting job-ready: evidence-based resumes and intervi
 -   **6.3: Building Your Professional Network**
     -   Using LinkedIn and industry events to connect with other professionals.
 
+**Further reading:**
+- [The Business Analyst Career Path](/business-analyst-career-path-guide/)
+- [How to Prepare for a Business Analyst Job](/2019-01-26-Business-Analyst-Job-Preparation-Tips-and-Best-Practices/)
+
 By the end of this curriculum, you should have a solid foundation for junior BA work and a clearer idea of what to practice next.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
@@ -138,7 +142,7 @@ By the end of this curriculum, you should have a solid foundation for junior BA 
 
 ## Try it on your project (45 minutes to plan, 4 weeks to run)
 
-Turn the curriculum into a four-week study plan. For each week pick exactly one module from this post, and define three things before you start: the **artifact** you will produce (one page maximum), the **timebox** (total minutes), and the **finish check** (how you will know the artifact is good enough, using the module's own key outputs).
+Turn the curriculum into a four-week study plan. The curriculum has six modules but the plan has four weeks, so choose four modules now based on your biggest gaps and name the two deferred modules. For each week pick exactly one module, and define three things before you start: the **artifact** you will produce (one page maximum), the **timebox** (total minutes), and the **finish check** (how you will know the artifact is good enough, using the module's own key outputs).
 
 | Week | Module | Artifact to produce (anonymized practice version) | Timebox | Finish check |
 |---|---|---|---|---|
@@ -148,6 +152,8 @@ Turn the curriculum into a four-week study plan. For each week pick exactly one 
 | 4 | | | | |
 
 Use practice data ("Project A", invented requirements) for every artifact; never copy a real employer's documents.
+
+Deferred modules (write them here, with the week you will restart them): Module ____ restart week ____; Module ____ restart week ____. A skipped week reschedules the module and its artifact; it does not delete them.
 
 | Measurement | How to record it | What "good" looks like |
 |---|---|---|

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: A Beginner’s Guide to Developing and Managing an Effective Project Budget
+share-title: "Project Budget Guide for Beginners"
 subtitle: Practical tips for planning, tracking, and controlling a project budget.
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26

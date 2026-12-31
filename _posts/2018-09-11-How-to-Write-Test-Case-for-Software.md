@@ -203,7 +203,7 @@ Derive the rows from the actual business rule; the table's job is to make missin
 
 ### State Transition Testing
 
-**Concept**: Focuses on how an application changes its "state" in response to specific events or inputs. It maps the valid and invalid transitions between states.
+**Concept**: Focuses on how an application changes its "state" in response to specific events or inputs. It maps the valid and invalid transitions between states. For deriving transition and sequence coverage, see [state-based and object-oriented testing](/state-based-oo-testing-guide/).
 
 **Application**: Essential for testing systems with defined workflows, such as shopping carts (empty -> adding items -> checkout -> payment -> order confirmed), user registration flows, or document approval processes.
 

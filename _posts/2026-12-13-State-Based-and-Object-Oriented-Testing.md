@@ -1,10 +1,11 @@
 ---
 layout: post
 title: "State-Based and Object-Oriented Testing: Covering Transitions, Not Just States"
+share-title: "State-Based and OO Testing"
 subtitle: "State transition coverage, why statecharts beat flat diagrams, and how OO structure changes unit and integration testing"
 date: 2026-12-13
-last-updated: 2026-12-13
-last_modified_at: 2026-12-13
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 author: "Rafayet Hossain"
 description: "State-based and object-oriented testing: states, transitions, risky sequences, statechart benefits, class units, integration levels, and inheritance retesting."
 tags: [state transition testing, state-based testing, object-oriented testing, integration testing, software testing]
@@ -42,11 +43,17 @@ A compact coverage table keeps this honest. Here is one filled from the sample o
 
 | State (illustrative order) | Events handled | Invalid events tested (rejected) | Covered? |
 |---|---|---|---|
-| New | Pay -> Paid | Ship, Deliver, Cancel (not defined from New in this model) | |
-| Paid | Ship -> Shipped; Cancel -> Cancelled | Deliver; duplicate Pay | |
-| Shipped | Deliver -> Delivered; Cancel -> Cancelled | Pay; duplicate Ship | |
-| Delivered | (terminal in this model) | Pay, Ship, Cancel | |
-| Cancelled | (terminal in this model) | Pay, Ship, Deliver, Cancelled again | |
+| New | Pay -> Paid | Ship, Deliver, Cancel (not defined from New in this model) | Yes: TC-01 Pay; TC-02 Ship rejected |
+| Paid | Ship -> Shipped; Cancel -> Cancelled | Deliver; duplicate Pay | Yes: TC-03 Ship; TC-04 duplicate Pay and Deliver rejected |
+| Shipped | Deliver -> Delivered; Cancel -> Cancelled | Pay; duplicate Ship | Yes: TC-05 Deliver; TC-06 Cancel; TC-07 Pay rejected |
+| Delivered | (terminal in this model) | Pay, Ship, Cancel | Yes: TC-08 Cancel rejected |
+| Cancelled | (terminal in this model) | Pay, Ship, Deliver, Cancelled again | Yes: TC-09 terminal events rejected |
+
+Three cases show how the table becomes tests (IDs and results are hypothetical):
+
+*   **TC-04a, duplicate Pay from Paid:** send Pay again while the order is already Paid. The system rejects it and the state stays Paid; a second charge must not be created.
+*   **TC-04b, Deliver from Paid:** Deliver is defined only from Shipped, so the event is rejected and the state stays Paid.
+*   **TC-06, Cancel after Shipped:** the model allows Cancel from Shipped, so the order moves to Cancelled; a following Pay is then rejected because Cancelled is terminal. This is the risky sequence worth an explicit test, not an assumed one.
 
 **Limits of a basic state diagram:** flat diagrams explode. A simple "Cancel" event may need an arrow from *every* state; ten states means ten near-identical arrows, and concurrency (two independent substates) or history (return to where you left off) cannot be drawn clearly at all. **Statecharts** fix this with hierarchy (superstates group states, so Cancel hangs off the superstate once), concurrency indicators, and history markers. If your flat diagram needs arrows from everywhere to everywhere, that is the diagram telling you it wants to be a statechart.
 
@@ -69,6 +76,8 @@ OO testing keeps the goal (find errors), but the structure changes the strategy:
 | Special risks | Logic, boundary, and error-handling defects | **Inheritance and polymorphism:** inherited behavior must be retested in each subclassing context; encapsulation hides state, so observe through the interface |
 | Test design | Paths, boundaries | Random, partition (by state/attribute/category), and behaviour testing derived from state diagrams |
 | Validation | Against requirements | Against use cases and scenarios |
+
+A generic example makes the inheritance point concrete. Suppose an `Order` class holds items and implements `cancel()` and `calculateTotal()`, and a `SubscriptionOrder` subclass overrides `calculateTotal()` for recurring billing but inherits `cancel()`. The inherited `cancel()` must be retested on a `SubscriptionOrder` object because it now runs against subclass state and the overridden total rules; testing `Order.cancel()` alone is not enough. The subclass also needs its own tests for the overridden calculation and any new state.
 
 Review comes first in OO work: errors in analysis/design models (class diagrams, responsibility cards) propagate into every subclass, so model review is testing's front line, the same logic as defect amplification in reviews generally.
 

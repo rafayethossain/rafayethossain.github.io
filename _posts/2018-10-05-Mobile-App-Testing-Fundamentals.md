@@ -2,8 +2,8 @@
 layout: post
 title: "Mobile App Testing Fundamentals"
 subtitle: "A practical guide to testing mobile apps across devices, networks, and real user conditions."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 tags: [sqa, software testing, mobile testing, mobile app testing, quality assurance, QA, mobile development, android testing, ios testing]
 image: /assets/img/diary.png
 bigimg: /assets/img/cover.jpg
@@ -128,17 +128,6 @@ Use this checklist to cover the main test areas for a mobile application. Each i
     *   **Consistency**: Are common UI patterns and gestures (e.g., back buttons, search options for long lists, navigation menus) implemented consistently throughout the app and aligned with platform guidelines?
     *   **Branding**: Is the app name self-explanatory and reflective of its function? Is the branding consistent with overall company guidelines?
 
-## Practical Exercise: Test a Mobile App Feature
-
-Choose a mobile app you use frequently (for example a social, note-taking, or game app). Select one specific feature (for example logging in or sending a message). Use a test/demo account; never test exercises with real banking credentials or real payments. Now, try to perform the following tests:
-
-1.  **Functional Test:** Verify the core functionality of the feature. Does it do what it's supposed to do?
-2.  **Usability Test:** Is the feature easy to use and intuitive? Can you complete the task without any confusion?
-3.  **Interruption Test:** While using the feature, try to simulate an interruption (e.g., receive a call, switch to another app). Does the app handle the interruption gracefully and resume correctly?
-4.  **Network Test:** If possible, try using the feature with a slow or intermittent network connection. How does the app behave?
-
-Document your observations and any bugs you find. This hands-on exercise will help you understand the practical application of mobile testing fundamentals.
-
 ## The compatibility-matrix procedure
 
 The matrix in the exercise below follows a standard four-step procedure, worth naming explicitly because "test on many devices" without it degenerates into testing whatever is on the desk:
@@ -164,6 +153,15 @@ Build the device/OS matrix your testing actually needs, from your own analytics 
 | | | | |
 | | | | |
 | | | | |
+
+For one key feature on each high-ranking combination, also run the four checks from the feature exercise:
+
+1. **Functional:** the feature completes its core job with valid and invalid input.
+2. **Usability:** the task is completable with common gestures and clear feedback.
+3. **Interruption:** a call, notification, or app switch leaves the app in a resumable state.
+4. **Network:** the feature behaves correctly on slow/intermittent connectivity and after reconnecting.
+
+Record observations and bugs against the same device row so compatibility and feature results stay linked.
 
 Now rank the rows by *share × failure cost*. Your test devices and emulators should cover the top of that ranking first. If a top-row combination is untested, that is your next test investment; write it down as a risk with an owner.
 

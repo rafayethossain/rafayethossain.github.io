@@ -2,8 +2,8 @@
 layout: post
 title: "Kano Analysis: A Practical Guide to Prioritizing Requirements"
 subtitle: "How to separate must-haves, performance features, and delighters using the Kano model."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 tags: [business system analysis, system analysis, business analysis, kano analysis, requirements prioritization]
 image: /assets/img/diary.png
 bigimg: /assets/img/back.gif
@@ -53,12 +53,6 @@ The Kano model categorizes requirements into five categories:
 
 **Reverse requirements:** For at least one segment, having the feature *reduces* satisfaction (some users dislike what others love). Handle by segmenting or gating; do not ship universally on majority vote alone.
 
-## Benefits of Using Kano Analysis
-
-One of the key benefits of using Kano Analysis is that it can help you make better decisions about which requirements to prioritize. By categorizing requirements into different levels of importance, you can ensure that you're allocating resources to meet the most critical requirements first. This can help you achieve better project outcomes and increase stakeholder satisfaction.
-
-Another benefit of Kano Analysis is that it can help you identify which requirements are essential, and which are simply nice to have. This can help you avoid over-investing in requirements that are not critical to the success of the project, and instead focus on those that will make the biggest impact.
-
 ## Step-by-step: running a Kano study
 
 Kano classification comes from **paired questions**, not a 1–5 importance rating. For each candidate feature, ask both:
@@ -96,22 +90,6 @@ For a support-ticket app, the team surveys the paired questions for candidate fe
 
 No real company is claimed here; the point is the paired answers, not the ratings.
 
-### Best Practices for Successful Kano Analysis
-
-To ensure successful implementation of Kano analysis in requirement prioritization, here are some best practices to follow:
-
-- Involve stakeholders from the beginning
-  Involve stakeholders from the beginning to ensure that their needs and expectations are met.
-
-- Use a data-driven approach
-  Use data and analysis to prioritize requirements rather than relying on assumptions or opinions.
-
-- Communicate effectively
-  Effective communication is crucial to ensure that everyone understands the results and their implications.
-
-- Regularly review and update the prioritized requirements list
-  Review and update the prioritized requirements list regularly to ensure that it aligns with changing needs and expectations.
-
 ## Challenges of Using Kano Analysis
 
 One of the main challenges of using Kano Analysis is that it can be difficult to categorize requirements accurately. It's important to understand the different categories and what they represent, and to work closely with stakeholders to ensure that their needs are being accurately represented.
@@ -136,7 +114,7 @@ For each feature, ask the paired questions with these five answer options (I lik
 - **Functional:** "If this feature were present, how would you feel?"
 - **Dysfunctional:** "If this feature were absent, how would you feel?"
 
-Record each respondent's pair, then classify each feature using the standard Kano evaluation table (for example: like + dislike = Attractive; expect + tolerate = Must-be; neutral + dislike = One-dimensional; like + like or expect + expect patterns land in Questionable when contradictory; use the table in this post to classify, do not eyeball it).
+Record each respondent's pair, then classify each feature using the evaluation table in Step 3 above (for example: expect + dislike = Must-be; like + dislike = One-dimensional; like + neutral = Attractive; neutral + neutral = Indifferent; dislike + expect = Reverse). If a pair is not in that table, mark it Questionable and re-ask, since contradictory pairs usually signal a misunderstood feature. Use the table to classify, do not eyeball it.
 
 | Feature | Functional answers (tally by segment) | Dysfunctional answers (tally by segment) | Kano category per segment | Action |
 |---|---|---|---|---|

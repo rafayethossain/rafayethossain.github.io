@@ -3,8 +3,8 @@ layout: post
 title: "How to Write a Bug Report Developers Will Actually Use"
 subtitle: "A practical guide to writing bug reports that are clear, reproducible, and easy to act on."
 date: 2025-07-27
-last-updated: 2026-12-26
-last_modified_at: 2026-12-26
+last-updated: 2026-12-31
+last_modified_at: 2026-12-31
 author: "Rafayet Hossain"
 description: "Learn how to write bug reports that help developers reproduce and fix issues faster. Covers the key fields, good examples, and common mistakes to avoid."
 tags: [software testing, bug report, defect report, quality assurance, QA, software development, bug tracking, defect management]
@@ -193,17 +193,24 @@ Avoid these common pitfalls to ensure your bug reports are well-received and eff
 -   **Don't Guess the Cause**: Stick to factual observations. Avoid speculating about the root cause of the bug, as this can mislead developers and send them on unproductive investigations.
 -   **Don't Include Non-Bug Related Feedback**: Developers' workflows are optimized for bug resolution. Feature requests, suggestions, or general feedback should be submitted through appropriate channels to avoid cluttering the bug tracking system.
 
-## Practical Exercise: Craft Your Own Bug Report
+## Worked example: the Firefox login bug, assembled (hypothetical)
 
-Choose a bug you've recently encountered in any software application (a website, a mobile app, or even a desktop program). Now, try to write a thorough bug report for it, applying all the key elements and best practices discussed in this guide. Focus on:
+The field examples earlier in this post describe one defect in fragments. The report below assembles them into the finished artifact. It is illustrative; fields the fragments do not provide are marked MISSING rather than guessed.
 
-1.  **A clear, concise summary.**
-2.  **Precise, step-by-step reproduction steps.**
-3.  **Accurate expected vs. actual results.**
-4.  **Relevant environmental details.**
-5.  **Appropriate severity and priority.**
+| Field | Filled example |
+|---|---|
+| Summary | [Login] User unable to log in with valid credentials on Firefox |
+| Steps to reproduce | 1. Open a current Firefox version (record exact version in Environment) and go to `https://www.example.com/login`. 2. Enter `testuser@example.com` in Email. 3. Enter the test password in Password. 4. Click Sign In. |
+| Expected result | User is authenticated and redirected to the dashboard. |
+| Actual result | Page reloads with "Invalid username or password" below the password field; user stays on the login page. |
+| Frequency | MISSING: record whether it happens every attempt or intermittently, and how many tries. |
+| Environment | Current Firefox (exact version MISSING); operating system MISSING; test account `testuser@example.com`. |
+| Evidence | Screenshot `login_error_firefox.png` showing the error and the unchanged login page; attach the redacted network response if available. |
+| Regression range | MISSING: add last known good and first bad build if known. |
+| Severity (illustrative) | Critical: login is blocked for affected users with no workaround shown; confirm against the organization's severity definitions. |
+| Priority (illustrative) | High: blocks account access; product owner confirms urgency separately from severity. |
 
-Share your bug report with a colleague or a mentor for feedback. The more you practice, the clearer your reports become.
+Notice what the report does not contain: a guessed root cause, production credentials, or a second unrelated complaint. The Try-it exercise below turns your own weakest report into the same shape.
 
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 105" width="680" role="img" aria-label="Flow diagram of bug report fields from summary to severity and priority." style="max-width:100%;height:auto">
