@@ -79,7 +79,7 @@ The career path for a Business Analyst can vary, but it often looks something li
 
 *   **Entry-Level Business Analyst:** This is where you'll start your career. You'll learn the ropes and gain experience in all aspects of the BA role.
 *   **Senior Business Analyst:** After a few years of experience, you can move into a senior BA role. You'll take on more responsibility and work on more complex projects.
-*   **Lead Business Analyst or Product Owner:** With enough experience, you can move into a leadership role, where you'll be responsible for a team of BAs or the entire product backlog.
+*   **Lead Business Analyst or Product Owner:** With enough experience, you can move into a leadership role, where you'll be responsible for a team of BAs or the entire product backlog; the [technical-to-leadership transition guide](/tech-to-leadership-transition/) covers that shift.
 
 ## How to Get Started in Business Analysis
 

@@ -37,7 +37,7 @@ meta_keywords: "how to prepare for a business analyst job, project management, b
 ---
 Some BA candidates get interviews but struggle to turn them into offers. Often the gap isn't knowledge. It's preparation: how clearly you explain your thinking, how you tell project stories, and how well you connect your skills to the role.
 
-This guide focuses on practical steps you can use before your next BA interview.
+This guide focuses on practical steps you can use before your next BA interview. For broader tech-interview preparation, including coding and system-design rounds, see the [tech interview guide](/nail-tech-interview-guide/).
 
 The sections cover networking, applications, resumes, and interviews.
 

@@ -61,7 +61,7 @@ Monitoring and control support project success in several ways:
 
 Monitoring collects the signals; control acts on them. The checklist later in this post turns both into tickable items, so the lists below stay short.
 
-**Monitor against the baseline:** milestones and deliverables, schedule adherence, budget and cost performance, scope alignment, quality reviews, resource use, [risks](/2023-01-12-How-to-Identify-and-Manage-Project-Risk-as-a-Beginner/), and the KPIs the plan already defined. Scope changes are checked against the scope baseline, not approved informally.
+**Monitor against the baseline:** milestones and deliverables, schedule adherence, budget and cost performance, scope alignment, quality reviews, resource use, [risks](/2023-01-12-How-to-Identify-and-Manage-Project-Risk-as-a-Beginner/), and the [KPIs](/2023-01-30-The-Role-of-Data-Analysis-in-Project-Management/) the plan already defined. Scope changes are checked against the scope baseline, not approved informally.
 
 **Control when a signal breaches its threshold:** analyze the variance and its root cause, decide the corrective action, re-allocate resources or redistribute tasks, and where schedule, budget, or scope must change, revise the plan through change control and reset the baseline only after approval. Risk responses and mitigation run in parallel.
 
