@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Effective Communication Strategies for Project Management"
+share-title: "Effective Communication for PMs"
 subtitle: How to prepare Effective Communication Strategies as a beginner project manager.
 tags:
   [

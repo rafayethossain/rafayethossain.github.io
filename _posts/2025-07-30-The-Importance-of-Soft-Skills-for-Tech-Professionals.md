@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The Importance of Soft Skills for Tech Professionals"
+share-title: "Soft Skills for Tech Professionals"
 subtitle: "Communication, teamwork, and adaptability -- as observable work behaviors, not traits"
 date: 2025-07-30
 last-updated: 2026-12-13

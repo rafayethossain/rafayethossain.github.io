@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Stay Up-to-Date with the Latest Tech Trends"
+share-title: "Stay Current with Tech Trends"
 subtitle: "A small, sustainable routine: few trusted sources, community signal, and hands-on trials"
 date: 2025-07-30
 last-updated: 2026-12-31

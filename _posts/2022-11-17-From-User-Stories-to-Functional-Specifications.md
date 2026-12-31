@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "From User Stories to Functional Specifications"
+share-title: "User Stories to Specifications"
 subtitle: "Bridging the Gap Between User Needs and Technical Implementation"
 date: 2022-11-17
 last-updated: 2026-12-31

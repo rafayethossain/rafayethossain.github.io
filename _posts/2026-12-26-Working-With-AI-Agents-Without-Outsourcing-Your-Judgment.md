@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Working With AI Agents Without Outsourcing Your Judgment"
+share-title: "Working With AI Agents"
 subtitle: "What the research says, how to delegate at the right level, and the habits that keep the final call in your hands"
 date: 2026-12-26
 last-updated: 2026-12-26

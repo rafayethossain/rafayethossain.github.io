@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Learn How to Proactively Manage Risks to Keep Your Project on Track 
+share-title: "Project Risk Management Basics"
 subtitle: A beginner's guide to identifying and managing project risks.
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Staying Ready in the AI Era: What to Learn and How to Learn It"
+share-title: "Staying Ready in the AI Era"
 subtitle: "A practical plan for BAs and PMs: the skills that hold up, how to use the main AI assistants and coding agents sensibly, and a learning loop you can run in a month"
 date: 2026-12-26
 last-updated: 2026-12-26

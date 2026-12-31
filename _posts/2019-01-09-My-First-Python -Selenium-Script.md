@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Your First Selenium Python Test: A Beginner Walkthrough"
+share-title: "First Selenium Python Test"
 subtitle: "Write a simple browser test with Selenium and Python."
 last-updated: 2026-12-31
 last_modified_at: 2026-12-31

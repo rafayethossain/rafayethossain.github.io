@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Requirement Traceability Matrix (RTM): A Practical Guide"
+share-title: "Requirements Traceability Matrix"
 subtitle: "How to create and maintain an RTM that keeps requirements, tests, and delivery aligned."
 last-updated: 2026-12-31
 last_modified_at: 2026-12-31

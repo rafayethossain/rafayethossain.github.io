@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Halstead Complexity and LOC Metrics: Counting Programs, Honestly"
+share-title: "Halstead Complexity and LOC Metrics"
 subtitle: "Operators and operands, volume/difficulty/effort with a worked example, and what line-count metrics can and cannot tell you"
 date: 2026-12-13
 last-updated: 2026-12-31

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "BPMN for Business Analysts: A Practical Guide"
+share-title: "BPMN for Business Analysts"
 subtitle: "How to use BPMN to map, explain, and improve business processes."
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12

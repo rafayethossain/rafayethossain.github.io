@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Project Management Beginner's Guide: Your Essential Roadmap to Success"
+share-title: "Project Management Beginner's Guide"
 subtitle: "Key concepts, lifecycle phases, and practical tools to get started."
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Mastering Effective Email Communication for Project Management
+share-title: "Email Communication for PMs"
 subtitle: Practical email habits for clearer project communication.
 last-updated: 2026-12-13
 last_modified_at: 2026-12-13

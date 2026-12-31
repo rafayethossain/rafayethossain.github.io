@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "A/B Testing for Business Analysts: A Practical Guide"
+share-title: "A/B Testing for Business Analysts"
 subtitle: "A practical guide to planning, running, and reading A/B tests with confidence."
 date: 2019-04-06
 last-updated: 2026-12-31

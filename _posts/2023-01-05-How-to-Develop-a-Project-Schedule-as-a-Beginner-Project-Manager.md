@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Mastering the Art of Project Scheduling as a Beginner 
+share-title: "Project Scheduling for Beginners"
 subtitle: A step-by-step guide to building a realistic project schedule.
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26

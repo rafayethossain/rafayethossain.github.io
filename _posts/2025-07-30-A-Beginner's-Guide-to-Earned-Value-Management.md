@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "A Beginner's Guide to Earned Value Management (EVM)"
+share-title: "Earned Value Management Guide"
 subtitle: "PV, EV, AC, CPI, SPI, and forecasting -- with worked formulas and honest limits"
 date: 2025-07-30
 last-updated: 2026-12-31

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Requirements Elicitation: Practical Techniques and Guidelines"
+share-title: "Requirements Elicitation Guide"
 subtitle: "How to gather real requirements from stakeholders without guessing."
 share-description: "Learn practical requirement elicitation techniques, key steps, and best practices to gather real requirements from stakeholders."
 last-updated: 2026-12-31

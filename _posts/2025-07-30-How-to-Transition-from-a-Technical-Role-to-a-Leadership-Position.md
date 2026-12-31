@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Transition from a Technical Role to a Leadership Position"
+share-title: "Technical to Leadership Transition"
 subtitle: "A Guide for Tech Professionals on Shifting from Doing to Leading"
 date: 2025-07-30
 last-updated: 2026-12-13

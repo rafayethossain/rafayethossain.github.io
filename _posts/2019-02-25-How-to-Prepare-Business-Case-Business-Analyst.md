@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Prepare a Business Case for a Project"
+share-title: "Business Case Preparation Guide"
 subtitle: "A practical guide to building a clear, convincing business case."
 last-updated: 2026-12-31
 last_modified_at: 2026-12-31

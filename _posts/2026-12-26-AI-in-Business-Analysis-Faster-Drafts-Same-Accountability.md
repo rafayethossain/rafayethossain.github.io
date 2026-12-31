@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "AI in Business Analysis: Faster Drafts, Same Accountability"
+share-title: "AI in Business Analysis"
 subtitle: "Where AI helps across the six BABOK knowledge areas, how a polished requirement can mislead you, and the source trace that keeps a fast draft honest"
 date: 2026-12-26
 last-updated: 2026-12-31

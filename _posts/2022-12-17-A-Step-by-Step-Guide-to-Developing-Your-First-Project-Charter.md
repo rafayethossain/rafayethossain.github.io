@@ -1,6 +1,7 @@
 ---
 layout: post
 title: How to Prepare Your First Project Charter Effectively
+share-title: "First Project Charter Guide"
 subtitle: A Step-by-Step Guide to Developing Your First Project Charter
 tags:
   [

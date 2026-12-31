@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "API Testing with Postman: A Practical Guide"
+share-title: "API Testing with Postman"
 subtitle: "How to validate APIs with clear requests, checks, and repeatable tests."
 date: 2018-10-07
 last-updated: 2026-12-31

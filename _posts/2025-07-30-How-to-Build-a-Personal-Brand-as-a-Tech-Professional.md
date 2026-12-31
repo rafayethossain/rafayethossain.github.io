@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Build a Personal Brand as a Tech Professional"
+share-title: "Personal Brand for Tech Pros"
 subtitle: "Define a niche, show your work honestly, and stay consistent -- without hype"
 date: 2025-07-30
 last-updated: 2026-12-13

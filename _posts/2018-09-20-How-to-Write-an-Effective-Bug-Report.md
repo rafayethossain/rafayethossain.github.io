@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Write a Bug Report Developers Will Actually Use"
+share-title: "How to Write a Bug Report"
 subtitle: "A practical guide to writing bug reports that are clear, reproducible, and easy to act on."
 date: 2025-07-27
 last-updated: 2026-12-31

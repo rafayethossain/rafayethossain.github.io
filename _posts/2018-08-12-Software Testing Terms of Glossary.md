@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Software Testing Glossary: Common QA Terms Explained"
+share-title: "Software Testing Glossary"
 subtitle: "A plain-English reference for common software testing and QA terms."
 date: 2018-08-12
 last-updated: 2026-12-13

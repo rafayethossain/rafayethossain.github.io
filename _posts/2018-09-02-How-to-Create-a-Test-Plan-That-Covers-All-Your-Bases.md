@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Create a Test Plan That Actually Helps the Team"
+share-title: "Test Plan Guide for QA Teams"
 subtitle: "A practical guide to building a test plan that is clear, useful, and easy to follow."
 date: 2018-09-02
 last-updated: 2026-12-26

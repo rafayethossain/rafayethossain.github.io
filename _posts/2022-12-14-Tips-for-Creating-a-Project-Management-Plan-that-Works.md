@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "5 Practical Tips for a Project Management Plan That Works"
+share-title: "Project Management Plan Tips"
 subtitle: "How to build a project plan that helps the team, not just the paperwork."
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26

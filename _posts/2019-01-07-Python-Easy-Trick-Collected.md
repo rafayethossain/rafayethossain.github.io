@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Python Snippets: A Small Collection of Useful Tricks"
+share-title: "Python Snippets and Tricks"
 subtitle: "Short Python examples for quick reference and practice."
 last-updated: 2026-12-31
 last_modified_at: 2026-12-31

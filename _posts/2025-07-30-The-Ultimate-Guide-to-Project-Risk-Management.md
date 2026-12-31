@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The Ultimate Guide to Project Risk Management"
+share-title: "Project Risk Management Guide"
 subtitle: "Identification, analysis, response, and monitoring -- for threats and opportunities alike"
 date: 2025-07-30
 last-updated: 2026-12-31

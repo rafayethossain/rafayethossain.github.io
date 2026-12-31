@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Open-Source Agentic Tools: A Practical Map for 2026"
+share-title: "Open-Source Agentic Tools Map"
 subtitle: "Six layers of the agent stack, the license clauses that matter before you adopt, and a 60-minute way to choose without reading every README"
 date: 2026-12-26
 last-updated: 2026-12-26

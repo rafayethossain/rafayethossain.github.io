@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The Project Manager's Guide to Effective Team Collaboration"
+share-title: "Team Collaboration for PMs"
 subtitle: "Clear goals, open channels, and trust -- the working conditions that let a team collaborate"
 date: 2025-07-30
 last-updated: 2026-12-31

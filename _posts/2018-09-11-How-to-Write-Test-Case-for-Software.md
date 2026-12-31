@@ -1,10 +1,11 @@
 ---
 layout: post
 title: "How to Write Test Cases: A Practical Guide for QA Teams"
+share-title: "How to Write Test Cases"
 subtitle: "A clear, step-by-step way to write test cases that other people can actually run."
 date: 2025-08-05
-last-updated: 2026-12-26
-last_modified_at: 2026-12-26
+last-updated: 2027-01-01
+last_modified_at: 2027-01-01
 author: "Rafayet Hossain"
 description: "A practical guide to writing test cases: the essential fields, common design techniques, and simple habits that make your QA work easier to trust and maintain."
 tags: [how to write test cases, effective test cases, test case writing guide, test case elements, test case design techniques, qa best practices]
@@ -271,21 +272,6 @@ Here's the uncomfortable truth: **Most test suites become maintenance nightmares
 **Each sprint or release (example rhythm; adapt to yours):** update cases touched by changed features, add cases for new functionality, and retire cases that no longer reflect the product.
 **After an incident:** add a check that would have caught the escaped defect, then review nearby cases for the same pattern.
 
-## Practical Exercise: Write Your First Test Case
-
-Now it's your turn! Choose a simple feature from an application you use daily (e.g., logging into your email, adding an item to a shopping cart, sending a message on a chat app). Then, write a detailed test case for that feature using the 8 essential elements we discussed:
-
-1.  **Test Case ID:** (e.g., `EMAIL_LOGIN_001`)
-2.  **Test Case Name:** (e.g., `Verify successful login with valid credentials`)
-3.  **Test Objective:** (What is the goal of this test?)
-4.  **Preconditions:** (What needs to be true before you start?)
-5.  **Test Steps:** (Step-by-step actions)
-6.  **Expected Results:** (What should happen after each step or at the end?)
-7.  **Actual Results:** (Leave blank for now, you'll fill this during execution)
-8.  **Pass/Fail Criteria:** (How will you know if the test passed or failed?)
-
-Share your test case in the comments below or discuss it with a colleague. The best way to learn is by doing!
-
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 105" width="680" role="img" aria-label="Flow diagram of test case anatomy from objective to verdict." style="max-width:100%;height:auto">
 <defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="10" y="35" width="104" height="44" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="62.0" y="55" text-anchor="middle" font-size="12" font-weight="700" style="fill:var(--color-heading)">Objective</text><line x1="114" y1="57" x2="126" y2="57" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="126" y="35" width="104" height="44" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="178.0" y="55" text-anchor="middle" font-size="12" font-weight="700" style="fill:var(--color-heading)">Preconditions</text><line x1="230" y1="57" x2="242" y2="57" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="242" y="35" width="104" height="44" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="294.0" y="55" text-anchor="middle" font-size="12" font-weight="700" style="fill:var(--color-heading)">Steps</text><line x1="346" y1="57" x2="358" y2="57" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="358" y="35" width="104" height="44" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="410.0" y="55" text-anchor="middle" font-size="12" font-weight="700" style="fill:var(--color-heading)">Expected</text><text x="410.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">written first</text><line x1="462" y1="57" x2="474" y2="57" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="474" y="35" width="104" height="44" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="526.0" y="55" text-anchor="middle" font-size="12" font-weight="700" style="fill:var(--color-heading)">Actual</text><line x1="578" y1="57" x2="590" y2="57" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="590" y="35" width="104" height="44" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="642.0" y="55" text-anchor="middle" font-size="12" font-weight="700" style="fill:var(--color-heading)">Verdict</text><text x="642.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">pass/fail</text>
@@ -327,7 +313,7 @@ AI shortens the first pass. It does not decide the right answer for you.
 
 ## Try it on your project (30 minutes)
 
-Pick one function or field from your current work (call it "input X"; no real system names) that accepts a numeric or text input with a stated valid range. Write three test cases:
+If you do not have a suitable work input, use a simple feature from an app you use daily (email login, a shopping cart, or a chat message) and apply the same fields. Pick one function or field from your current work (call it "input X"; no real system names) that accepts a numeric or text input with a stated valid range. Write three test cases:
 
 1. **Equivalence partition:** one value from a valid class and one from each invalid class you can identify.
 2. **Boundary values:** for each limit, test just below, at, and just above it (for example, limits 1 and 100 give: 0, 1, 2, 99, 100, 101; pick the subset your risk justifies and say why).

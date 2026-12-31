@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Write an SRS Document That the Team Actually Uses"
+share-title: "How to Write an SRS Document"
 subtitle: "A practical guide to writing a clear Software Requirements Specification."
 last-updated: 2026-12-26
 last_modified_at: 2026-12-26

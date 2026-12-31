@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Requirement Specification: Techniques for Clear, Testable Requirements"
+share-title: "Requirement Specification Techniques"
 subtitle: "Categorize, derive, attribute, prioritize, and validate requirements — from user stories to an SRS."
 tags:
   [

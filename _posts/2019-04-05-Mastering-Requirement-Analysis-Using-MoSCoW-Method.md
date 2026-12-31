@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Prioritize Requirements with the MoSCoW Method"
+share-title: "MoSCoW Prioritization Guide"
 subtitle: "A practical way to sort must-haves, should-haves, could-haves, and won't-haves."
 last-updated: 2026-12-31
 last_modified_at: 2026-12-31

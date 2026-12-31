@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "Understanding Project Scope and Requirements"
+share-title: "Project Scope and Requirements"
 subtitle: "A practical guide for project managers to define scope, manage requirements, and avoid surprises."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2027-01-01
+last_modified_at: 2027-01-01
 tags:
   [
        project management,
@@ -125,4 +126,3 @@ The numbers and system names above are illustrative placeholders, not benchmarks
 - ISO/IEC/IEEE 29148 (requirements engineering) — reference standard if your organization mandates formal requirements conformance.
 
 {% include blog-footer.html %}
-%}

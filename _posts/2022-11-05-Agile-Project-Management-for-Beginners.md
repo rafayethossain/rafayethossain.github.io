@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Agile Project Management for Beginners: Your Essential Guide"
+share-title: "Agile Project Management Guide"
 subtitle: Master Agile Principles, Frameworks (Scrum, Kanban), and Implementation for Project Success
 tags: [agile project management, agile, scrum, kanban, lean, project management, agile principles]
 image: /assets/img/diary.png

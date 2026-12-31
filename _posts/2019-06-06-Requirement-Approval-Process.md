@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Requirement Approval: Business, Technical, and Sponsor Sign-Off"
+share-title: "Requirement Approval Process"
 subtitle: "How business, technical, and sponsor approvals turn draft requirements into a committed baseline."
 date: 2019-06-06
 last-updated: 2026-12-31

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "A Practical Business Analysis Curriculum for Beginners"
+share-title: "BA Curriculum for Beginners"
 subtitle: "A step-by-step learning path for aspiring business analysts."
 last-updated: 2026-12-31
 last_modified_at: 2026-12-31

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "From QA to BA: How to Make the Move Without Starting Over"
+share-title: "From QA to Business Analyst"
 subtitle: "A practical path for testers who want to work closer to the business problem."
 date: 2025-08-05
 last-updated: 2026-12-13

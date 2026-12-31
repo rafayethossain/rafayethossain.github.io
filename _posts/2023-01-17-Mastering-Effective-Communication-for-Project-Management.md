@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Communication Skills for Business Analysts in Project Management"
+share-title: "Communication for Project Managers"
 subtitle: Practical ways to communicate clearly with stakeholders, developers, and project teams.
 last-updated: 2026-12-13
 last_modified_at: 2026-12-12

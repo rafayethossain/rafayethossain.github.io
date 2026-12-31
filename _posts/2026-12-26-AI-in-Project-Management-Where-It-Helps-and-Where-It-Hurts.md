@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "AI in Project Management: Where It Helps and Where It Hurts"
+share-title: "AI in Project Management"
 subtitle: "What AI is good for on a real project, where a confident draft can mislead you, and a weekly workflow that leaves the decision with you"
 date: 2026-12-26
 last-updated: 2026-12-26

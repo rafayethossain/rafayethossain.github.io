@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How to Install Selenium with Python (WebDriver Setup)"
+share-title: "Install Selenium with Python"
 subtitle: "A step-by-step setup guide for getting Selenium and Python ready for web automation."
 date: 2019-01-08
 last-updated: 2026-12-31

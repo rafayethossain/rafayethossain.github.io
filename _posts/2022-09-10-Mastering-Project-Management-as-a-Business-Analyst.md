@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Project Management for Business Analysts: Where BA Work Meets Delivery"
+share-title: "Project Management for BAs"
 subtitle: "How BA work supports scope, schedule, risk, quality, and stakeholder alignment — without taking over the PM's job."
 date: 2025-08-05
 last-updated: 2026-12-31

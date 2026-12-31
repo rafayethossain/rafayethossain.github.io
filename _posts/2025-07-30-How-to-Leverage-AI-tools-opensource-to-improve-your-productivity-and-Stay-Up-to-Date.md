@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Open-Source AI Tools: How to Verify Them and Improve Your Productivity"
+share-title: "Open-Source AI Tools Guide"
 subtitle: "What open-source AI tools can do, how to verify them, and where people still need to check the output"
 date: 2025-07-30
 last-updated: 2026-12-31

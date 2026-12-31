@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "A Deep Dive into the Critical Path Method (CPM)"
+share-title: "Critical Path Method Guide"
 subtitle: "Find the longest path, protect zero-float tasks, and know CPM's limits"
 date: 2025-07-30
 last-updated: 2026-12-26

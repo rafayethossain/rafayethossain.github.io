@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Top Challenges for a Beginner Project Manager"
+share-title: "Beginner PM Challenges"
 subtitle: Practical ways to handle the common challenges of your first project management role.
 last-updated: 2026-12-31
 last_modified_at: 2026-12-31

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "SWOT Analysis: A Practical Guide with Examples"
+share-title: "SWOT Analysis with Examples"
 subtitle: "How to identify strengths, weaknesses, opportunities, and threats and turn them into decisions."
 date: 2019-04-03
 last-updated: 2026-12-13

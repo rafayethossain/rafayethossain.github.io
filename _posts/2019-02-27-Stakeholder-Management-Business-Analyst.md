@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Stakeholder Management: A Practical Guide for BAs and Project Teams"
+share-title: "Stakeholder Management Guide"
 subtitle: "How to identify the right people, understand their influence, and keep them aligned through the project."
 date: 2025-08-05
 last-updated: 2026-12-31

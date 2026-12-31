@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Requirements Analysis: A Practical Guide for Business Analysts"
+share-title: "Requirements Analysis Guide"
 subtitle: "How to analyze, model, and refine software requirements so the team builds the right thing."
 last-updated: 2026-12-31
 last_modified_at: 2026-12-31

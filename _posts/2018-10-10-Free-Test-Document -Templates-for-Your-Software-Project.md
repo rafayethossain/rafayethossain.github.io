@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Free Software Testing Templates for QA Teams"
+share-title: "Software Testing Templates"
 subtitle: "Ready-to-use templates for test plans, test cases, bug reports, and more."
 date: 2018-10-10
 last-updated: 2026-12-31

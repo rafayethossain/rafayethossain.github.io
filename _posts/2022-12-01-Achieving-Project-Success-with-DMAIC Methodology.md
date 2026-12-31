@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Achieving Project Success with DMAIC Methodology - A Beginner's Guide
+share-title: "DMAIC Methodology Guide"
 subtitle: A beginner's walkthrough of Define, Measure, Analyze, Improve, and Control — with an ecommerce worked example
 tags:
   [

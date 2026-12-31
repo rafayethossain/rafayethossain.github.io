@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Presentation Techniques for Business Analysts"
+share-title: "Presentation Skills for BAs"
 subtitle: Practical ways to present analysis clearly and get useful decisions.
 share-description: "Learn practical presentation techniques for business analysts, including the STORY framework for turning analysis into decisions."
 last-updated: 2026-12-13

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: A Step-by-Step Guide to Design Engaging Software Systems
+share-title: "Designing Engaging Software Systems"
 subtitle: The Art of Mastering User Interface Design  
 tags:
   [

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The Business Analyst Career Path: Roles, Skills, and Growth"
+share-title: "BA Career Path: Roles and Growth"
 subtitle: "A practical guide to BA roles, skills, and how the career can grow over time."
 last-updated: 2026-12-31
 last_modified_at: 2026-12-31

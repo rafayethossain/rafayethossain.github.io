@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Agile Scrum in a Nutshell: A Beginner's Guide"
+share-title: "Agile Scrum in a Nutshell"
 subtitle: "Roles, events, and artifacts in the 2020 Scrum Guide — and what actually happens in a sprint."
 date: 2022-11-11
 last-updated: 2026-12-31

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Kano Analysis: A Practical Guide to Prioritizing Requirements"
+share-title: "Kano Analysis Guide"
 subtitle: "How to separate must-haves, performance features, and delighters using the Kano model."
 last-updated: 2026-12-31
 last_modified_at: 2026-12-31

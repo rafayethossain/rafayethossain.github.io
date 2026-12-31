@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "From Business Analyst to Project Manager: Your Career Transition Guide"
+share-title: "From BA to Project Manager"
 subtitle: "Transferable BA skills, real PM gaps to close, and a practical way to test the fit."
 date: 2022-10-15
 last-updated: 2026-12-13

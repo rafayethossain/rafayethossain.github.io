@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "Project Initiation Activities for a Business Analyst"
+share-title: "Project Initiation for BAs"
 subtitle: "What a BA should clarify before a project gathers speed."
-last-updated: 2026-12-13
-last_modified_at: 2026-12-12
+last-updated: 2027-01-01
+last_modified_at: 2027-01-01
 tags: [system analysis, business analysis, business analyst, project management, project initiation, business case, feasibility study, project charter, stakeholder management]
 image: /assets/img/diary.png
 bigimg: /assets/img/cover.jpg
@@ -156,17 +157,6 @@ Project initiation, while crucial, often comes with its own set of hurdles. A sk
 *   **Resource Constraints:** Insufficient budget, personnel, or technology to execute the project.
     *   **BA Solution:** Highlight resource needs in the business case and feasibility study, and work with management to secure necessary allocations.
 
-## Practical Exercise: Initiate a Hypothetical Project
-
-Imagine you are the Business Analyst for a new project to implement an online feedback system for a local restaurant. Outline the key activities you would perform during the project initiation phase, focusing on the BA's role:
-
-1.  **Develop a mini-Business Case:** Briefly state the problem, proposed solution, and expected benefits.
-2.  **Conduct a mini-Feasibility Study:** What are some potential technical, operational, or economic challenges?
-3.  **Draft a high-level Project Charter:** What would be the project's purpose, objectives, and initial scope?
-4.  **Identify key stakeholders:** Who would you involve and why?
-
-This exercise will help you apply the concepts of project initiation in a practical scenario.
-
 <figure class="post-diagram" style="margin:1.5rem auto;text-align:center">
 <svg viewBox="0 0 680 105" width="680" role="img" aria-label="Initiation flow from problem statement through stakeholder and scope inputs to the sponsor charter decision." style="max-width:100%;height:auto">
 <defs><marker id="visArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--color-text-muted)"/></marker></defs><rect x="56" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="108.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Problem</text><text x="108.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">one sentence</text><line x1="160" y1="56" x2="172" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="172" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="224.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Stakeholders</text><text x="224.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">roles</text><line x1="276" y1="56" x2="288" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="288" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="340.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Scope</text><text x="340.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">in / out</text><line x1="392" y1="56" x2="404" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="404" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="456.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Charter</text><text x="456.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">inputs ready</text><line x1="508" y1="56" x2="520" y2="56" stroke-width="2.5" marker-end="url(#visArrow)" style="stroke:var(--color-text-muted)"/><rect x="520" y="35" width="104" height="42" rx="7" stroke-width="2" style="fill:var(--color-surface-alt);stroke:var(--color-text-muted)"/><text x="572.0" y="55" text-anchor="middle" font-size="12.5" font-weight="700" style="fill:var(--color-heading)">Decision</text><text x="572.0" y="71" text-anchor="middle" font-size="10.5" style="fill:var(--color-text-muted)">sponsor</text>
@@ -176,7 +166,7 @@ This exercise will help you apply the concepts of project initiation in a practi
 
 ## Try it on your project (30 minutes)
 
-Draft the BA input list for your next project's initiation (call it "Project A"; roles only, no real names). The sponsor owns authorization; your job is making sure the authorization decision has what it needs:
+Draft the BA input list for your next project's initiation (call it "Project A"; roles only, no real names). If you do not have a live project, use the hypothetical restaurant feedback system: write the one-sentence problem and mini business case, note technical/operational/economic feasibility risks, draft the charter objective and initial scope, and list the four key stakeholder roles with why each matters. The sponsor owns authorization; your job is making sure the authorization decision has what it needs:
 
 | Input needed for the charter decision | Answer or "unknown" (owner: ___) | Source (who/what will confirm) |
 |---|---|---|

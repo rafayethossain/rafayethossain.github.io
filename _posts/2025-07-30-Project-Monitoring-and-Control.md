@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Project Monitoring and Control: A Practical Guide (with Checklist)"
+share-title: "Project Monitoring and Control"
 subtitle: "How to spot project drift early and bring the work back on track."
 date: 2025-07-30
 last-updated: 2026-12-31

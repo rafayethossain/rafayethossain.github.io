@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Introduction to Software Testing: A Beginner's Guide"
+share-title: "Intro to Software Testing"
 subtitle: "What software testing is, why it matters, and where to start."
 date: 2025-08-05
 last-updated: 2026-12-13

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The Business Analyst's Guide to Agile Methodologies"
+share-title: "BA Guide to Agile Methods"
 subtitle: "A comprehensive guide for Business Analysts to master Agile methodologies, focusing on practical application, benefits, and challenges."
 date: 2019-05-10
 author: "Rafayet Hossain"

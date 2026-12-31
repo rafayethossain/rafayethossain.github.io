@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Change Control in the SDLC: From Request to Closure"
+share-title: "Change Control in the SDLC"
 subtitle: "How change requests are assessed, decided, implemented, tested, and recorded."
 date: 2019-07-07
 last-updated: 2026-12-31
