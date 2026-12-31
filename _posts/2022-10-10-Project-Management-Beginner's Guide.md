@@ -9,7 +9,7 @@ tags: [project management, project manager, project lifecycle, project planning,
 date: 2022-10-10
 author: "Rafayet Hossain"
 image: /assets/img/diary.png
-bigimg: /assets/img/back.gif
+bigimg: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg

@@ -13,7 +13,7 @@ cover-img: /assets/img/selenium-with-python.png
 thumbnail-img: /assets/img/selenium-with-python.png
 share-img: /assets/img/selenium-with-python.png
 image: /assets/img/selenium-with-python.png
-bigimg: /assets/img/back.gif
+bigimg: /assets/img/cover.jpg
 permalink: /how-to-install-python-on-windows/
 canonical_url: https://rafayethossain.github.io/how-to-install-python-on-windows/
 meta_keywords: "install python on windows, python windows setup, python installation guide, python for beginners, python tutorial, virtual environments, pip"

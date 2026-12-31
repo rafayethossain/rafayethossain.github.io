@@ -14,7 +14,7 @@ cover-img: /assets/img/selenium-with-python.png
 thumbnail-img: /assets/img/selenium-with-python.png
 share-img: /assets/img/selenium-with-python.png
 image: /assets/img/selenium-with-python.png
-bigimg: /assets/img/back.gif
+bigimg: /assets/img/cover.jpg
 permalink: /how-to-install-selenium-python-webdriver/
 canonical_url: https://rafayethossain.github.io/how-to-install-selenium-python-webdriver/
 meta_keywords: "install selenium python, selenium webdriver setup, python web automation, automated testing python, selenium tutorial, qa automation"

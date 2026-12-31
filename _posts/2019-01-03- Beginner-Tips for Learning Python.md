@@ -13,7 +13,7 @@ cover-img: /assets/img/selenium-with-python.png
 thumbnail-img: /assets/img/selenium-with-python.png
 share-img: /assets/img/selenium-with-python.png
 image: /assets/img/selenium-with-python.png
-bigimg: /assets/img/back.gif
+bigimg: /assets/img/cover.jpg
 permalink: /beginner-tips-for-learning-python/
 canonical_url: https://rafayethossain.github.io/beginner-tips-for-learning-python/
 meta_keywords: "learn python, python for beginners, how to learn python, python tutorial, python tips, coding for beginners, python programming"

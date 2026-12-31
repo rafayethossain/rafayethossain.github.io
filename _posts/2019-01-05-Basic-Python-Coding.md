@@ -13,7 +13,7 @@ cover-img: /assets/img/selenium-with-python.png
 thumbnail-img: /assets/img/selenium-with-python.png
 share-img: /assets/img/selenium-with-python.png
 image: /assets/img/selenium-with-python.png
-bigimg: /assets/img/back.gif
+bigimg: /assets/img/cover.jpg
 permalink: /basic-python-coding/
 canonical_url: https://rafayethossain.github.io/basic-python-coding/
 meta_keywords: "basic python coding, python fundamentals, python for beginners, python tutorial, python variables, python data types, python operators"

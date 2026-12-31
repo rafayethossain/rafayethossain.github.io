@@ -5,7 +5,7 @@ share-title: "Agile Project Management Guide"
 subtitle: Master Agile Principles, Frameworks (Scrum, Kanban), and Implementation for Project Success
 tags: [agile project management, agile, scrum, kanban, lean, project management, agile principles]
 image: /assets/img/diary.png
-bigimg: /assets/img/back.gif
+bigimg: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg

@@ -7,7 +7,7 @@ last-updated: 2026-12-31
 last_modified_at: 2026-12-31
 tags: [use case, user stories, requirements gathering, functional requirements, business analysis, system analysis]
 image: /assets/img/diary.png
-bigimg: /assets/img/back.gif
+bigimg: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg

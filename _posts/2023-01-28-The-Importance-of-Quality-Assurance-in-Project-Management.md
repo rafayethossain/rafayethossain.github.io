@@ -8,7 +8,7 @@ last_modified_at: 2026-12-13
 
 tags: [project management, project manager]
 image: /assets/img/diary.png
-bigimg: /assets/img/back.gif
+bigimg: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg

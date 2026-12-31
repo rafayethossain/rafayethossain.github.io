@@ -16,7 +16,7 @@ tags:
     project management
   ]
 image: /assets/img/diary.png
-bigimg: /assets/img/back.gif
+bigimg: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
 share-img: /assets/img/diary.png
 cover-img: /assets/img/cover.jpg

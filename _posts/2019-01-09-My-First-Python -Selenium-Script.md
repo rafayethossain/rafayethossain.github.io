@@ -7,7 +7,7 @@ last-updated: 2026-12-31
 last_modified_at: 2026-12-31
 tags: [software testing, test automation, Python, selenium, WebDriver]
 image: /assets/img/selenium-with-python.png
-bigimg: /assets/img/back.gif
+bigimg: /assets/img/cover.jpg
 thumbnail-img: /assets/img/selenium-with-python.png
 share-img: /assets/img/selenium-with-python.png
 cover-img: /assets/img/cover.jpg
