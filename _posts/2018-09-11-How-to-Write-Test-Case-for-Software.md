@@ -12,7 +12,7 @@ tags: [how to write test cases, effective test cases, test case writing guide, t
 categories: [testing, software development]
 cover-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
-share-img: /assets/img/share-image.png
+share-img: /assets/img/cover.jpg
 permalink: /how-to-write-test-cases-guide/
 canonical_url: https://rafayethossain.github.io/how-to-write-test-cases-guide/
 meta_keywords: "how to write test cases, effective test cases, test case writing guide, test case elements, test case design techniques, qa best practices"

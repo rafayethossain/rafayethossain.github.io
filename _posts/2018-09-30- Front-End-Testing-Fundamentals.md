@@ -21,11 +21,11 @@ tags:
        usability-testing,
        cross-browser-testing
   ]
-image: /assets/img/front-end-testing.png
-bigimg: /assets/img/front-end-testing.png
-thumbnail-img: /assets/img/front-end-testing.png
-share-img: /assets/img/front-end-testing.png
-cover-img: /assets/img/front-end-testing.png
+image: /assets/img/cover.jpg
+bigimg: /assets/img/cover.jpg
+thumbnail-img: /assets/img/cover.jpg
+share-img: /assets/img/cover.jpg
+cover-img: /assets/img/cover.jpg
 related_posts:
   - url: "/software-testing-types-guide/"
     note: "where front-end checks fit in the bigger testing mix."

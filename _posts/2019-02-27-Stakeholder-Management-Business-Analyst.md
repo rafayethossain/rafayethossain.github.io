@@ -12,7 +12,7 @@ tags: [stakeholder management, stakeholder analysis, RACI matrix, project succes
 categories: [business analysis, project management]
 cover-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
-share-img: /assets/img/share-image.png
+share-img: /assets/img/cover.jpg
 permalink: /mastering-stakeholder-management-guide/
 canonical_url: https://rafayethossain.github.io/mastering-stakeholder-management-guide/
 meta_keywords: "stakeholder management, stakeholder analysis, RACI matrix, project success, business analysis guide"

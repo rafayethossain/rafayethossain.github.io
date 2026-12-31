@@ -12,7 +12,7 @@ tags: [a/b testing, split testing, business analysis, data-driven decision makin
 categories: [business analysis, project management]
 cover-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
-share-img: /assets/img/share-image.png
+share-img: /assets/img/cover.jpg
 permalink: /a-b-testing-for-business-analysts/
 canonical_url: https://rafayethossain.github.io/a-b-testing-for-business-analysts/
 meta_keywords: "a/b testing, split testing, business analysis, data-driven decision making, conversion rate optimization, experimentation, product optimization"

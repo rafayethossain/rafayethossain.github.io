@@ -12,7 +12,7 @@ tags: [qa to ba, career transition, business analysis, software testing, busines
 categories: [career, business analysis]
 cover-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
-share-img: /assets/img/share-image.png
+share-img: /assets/img/cover.jpg
 permalink: /qa-to-ba-transition-guide/
 canonical_url: https://rafayethossain.github.io/qa-to-ba-transition-guide/
 meta_keywords: "qa to ba transition, software tester to business analyst, career change ba, business analysis career path, transferable qa skills"

@@ -12,7 +12,7 @@ tags: [introduction to software testing, what is software testing, software test
 categories: [testing, software development]
 cover-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
-share-img: /assets/img/share-image.png
+share-img: /assets/img/cover.jpg
 permalink: /introduction-to-software-testing-guide/
 canonical_url: https://rafayethossain.github.io/introduction-to-software-testing-guide/
 meta_keywords: "introduction to software testing, what is software testing, software testing basics, types of software testing"

@@ -19,7 +19,7 @@ tags:
   ]
 categories: [agile, project management]
 cover-img: /assets/img/cover.jpg
-share-img: /assets/img/share-image.png
+share-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
 permalink: /agile-scrum-in-a-nutshell/
 canonical_url: https://rafayethossain.github.io/agile-scrum-in-a-nutshell/

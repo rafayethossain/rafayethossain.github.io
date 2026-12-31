@@ -19,7 +19,7 @@ tags:
 categories: [career, project management]
 cover-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
-share-img: /assets/img/share-image.png
+share-img: /assets/img/cover.jpg
 permalink: /business-analyst-to-project-manager-transition-guide/
 canonical_url: https://rafayethossain.github.io/business-analyst-to-project-manager-transition-guide/
 meta_keywords: "business analyst to project manager, ba to pm transition, project management career path, business analyst skills for project management, project manager certifications"

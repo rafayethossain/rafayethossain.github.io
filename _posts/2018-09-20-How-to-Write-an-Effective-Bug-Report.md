@@ -13,7 +13,7 @@ categories: [testing, software development]
 cover-img: /assets/img/cover.jpg
 cover-img-alt: "A magnifying glass over a bug report form, symbolizing meticulous bug reporting."
 thumbnail-img: /assets/img/diary.png
-share-img: /assets/img/diary.jpg
+share-img: /assets/img/cover.jpg
 image: /assets/img/cover.jpg
 bigimg: /assets/img/cover.jpg
 permalink: /how-to-write-effective-bug-report/

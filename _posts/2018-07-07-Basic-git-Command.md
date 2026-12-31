@@ -11,7 +11,7 @@ tags: [git, version control, git tutorial, git for beginners, software developme
 categories: [development, tools]
 cover-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
-share-img: /assets/img/path.jpg
+share-img: /assets/img/cover.jpg
 image: /assets/img/cover.jpg
 bigimg: /assets/img/cover.jpg
 permalink: /basic-git-commands/

@@ -10,10 +10,10 @@ author: "Rafayet Hossain"
 description: "Free software testing templates for QA teams: test plan, test case, bug report, and other useful documents to help you start faster."
 tags: [software testing, QA, documentation, Templates, test plan, test strategy, bug report, Test Cases, quality assurance, test management, free software testing templates]
 categories: [Software Testing, QA]
-cover-img: /assets/img/test_documentation_cover.jpg
-thumbnail-img: /assets/img/test_documentation_thumb.jpg
-share-img: /assets/img/test_documentation_share.jpg
-image: /assets/img/test_documentation_cover.jpg
+cover-img: /assets/img/cover.jpg
+thumbnail-img: /assets/img/cover.jpg
+share-img: /assets/img/cover.jpg
+image: /assets/img/cover.jpg
 permalink: /free-test-document-templates-for-your-software-project/
 canonical_url: https://rafayethossain.github.io/free-test-document-templates-for-your-software-project/
 meta_keywords: "free software testing templates, test plan template, test case template, bug report template, QA documentation templates"

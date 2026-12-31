@@ -10,7 +10,7 @@ tags: [business analysis, agile, scrum, kanban, agile requirements, user stories
 categories: [business analysis, agile]
 cover-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
-share-img: /assets/img/share-image.png
+share-img: /assets/img/cover.jpg
 permalink: /the-business-analysts-guide-to-agile-methodologies/
 last-updated: 2026-12-31
 last_modified_at: 2026-12-31

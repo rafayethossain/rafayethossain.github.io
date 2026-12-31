@@ -9,11 +9,11 @@ author: "Rafayet Hossain"
 description: "Learn Markdown headings, emphasis, lists, links, images, code blocks, tables, and task lists, and where extensions differ by platform."
 tags: [Markdown, Markdown Guide, Cheatsheet, Writing, productivity, Technical Writing, Content Creation, Formatting]
 categories: [Writing, Tools]
-cover-img: /assets/img/markdown-guide.png
-thumbnail-img: /assets/img/markdown-guide.png
-share-img: /assets/img/markdown-guide.png
-image: /assets/img/markdown-guide.png
-bigimg: /assets/img/markdown-guide.png
+cover-img: /assets/img/cover.jpg
+thumbnail-img: /assets/img/cover.jpg
+share-img: /assets/img/cover.jpg
+image: /assets/img/cover.jpg
+bigimg: /assets/img/cover.jpg
 permalink: /mastering-markdown-for-beginners/
 canonical_url: https://rafayethossain.github.io/mastering-markdown-for-beginners/
 meta_keywords: "Introduction to Markdown, Markdown tutorial, Markdown syntax, Markdown guide, writing in Markdown"

@@ -12,7 +12,7 @@ tags: [business analysis, career path, business analyst salary, business analysi
 categories: [career, business analysis]
 cover-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
-share-img: /assets/img/share-image.png
+share-img: /assets/img/cover.jpg
 permalink: /business-analyst-career-path-guide/
 canonical_url: https://rafayethossain.github.io/business-analyst-career-path-guide/
 meta_keywords: "business analysis career path, business analyst salary, business analysis trends, business analyst skills, business analyst certifications"

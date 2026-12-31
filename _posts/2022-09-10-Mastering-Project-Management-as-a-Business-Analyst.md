@@ -12,7 +12,7 @@ tags: [project management for business analysts, business analyst project manage
 categories: [project management, business analysis]
 cover-img: /assets/img/cover.jpg
 thumbnail-img: /assets/img/diary.png
-share-img: /assets/img/share-image.png
+share-img: /assets/img/cover.jpg
 permalink: /mastering-project-management-for-business-analysts/
 canonical_url: https://rafayethossain.github.io/mastering-project-management-for-business-analysts/
 meta_keywords: "project management for business analysts, business analyst project management skills, ba and pm collaboration, requirements management, stakeholder management"
