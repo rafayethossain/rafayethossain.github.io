@@ -142,7 +142,7 @@ _Explore hand-picked technical books that won't cost you a penny—covering soft
 
 Learning new tech skills shouldn't break the bank. That's why I've put together a curated list of free technical books for developers and testers.
 
-Whether you're debugging your first Python script or designing comprehensive test strategies, these resources will accelerate your learning journey without the hefty price tag.
+Whether you're debugging your first Python script or designing comprehensive test strategies, these resources will accelerate your learning journey without the hefty price tag. For guided practice, start with [Basic Python Coding](/basic-python-coding/) and the [Software Testing Life Cycle](/software-testing-life-cycle-guide/).
 
 ## Why This Collection Exists
 
@@ -241,7 +241,7 @@ _Master the tools that power modern testing workflows._
 
 ### Automation Frameworks
 
-- **[Selenium 2.0 WebDriver API Guide](http://refcardz.dzone.com/refcardz/getting-started-selenium-20)** - Robust user acceptance testing
+- **[Selenium 2.0 WebDriver API Guide](http://refcardz.dzone.com/refcardz/getting-started-selenium-20)** - Robust user acceptance testing; also see [Install Selenium with Python](/how-to-install-selenium-python-webdriver/) and the [first Selenium script walkthrough](/2019-01-09-My-First-Python-Selenium-Script/)
 - **[TestNG Tutorial](http://www.tutorialspoint.com/testng/index.htm)** - Java testing framework mastery
 - **[JUnit Tutorial](http://www.tutorialspoint.com/junit/index.htm)** - Unit testing fundamentals
 
@@ -266,6 +266,15 @@ _From beginner scripts to advanced applications—your Python journey starts her
 **Access the complete Python library:** All books are available in our [Python Books Repository](https://github.com/rafayet13/Free-Python-Books/blob/master/book) with direct download links.
 
 _Note: This collection includes 50+ Python books covering web development, data science, automation, and specialized applications._
+
+## Related guides on this blog
+
+- [Requirements Elicitation: Practical Techniques and Guidelines](/2019-03-30-Requirement-Elicitation-Complete-Guidelines/)
+- [Requirements Analysis: A Practical Guide for Business Analysts](/2019-04-04-Requirement-Analysis-Guidelines/)
+- [An Introduction to Business Analysis](/2019-01-22-Introduction-to-Business-Analysis/)
+- [AI in Business Analysis: Faster Drafts, Same Accountability](/ai-in-business-analysis-guide/)
+- [How to Write an SRS Document That the Team Actually Uses](/2019-05-07-How-to-Write-SRS-Document/)
+- [The Business Analyst Career Path](/business-analyst-career-path-guide/)
 
 ## How to Make the Most of These Resources
 
